@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MAARİF 2028 | 398 Sayfalık Açık Kaynak TYMM 9-10 Soru Bankası</title>
+  <meta
+    name="description"
+    content="Türkiye Yüzyılı Maarif Modeli (TYMM) 9 ve 10. sınıf programlarına %100 uyumlu, 688/688 Python doğrulamalı, ücretsiz ve ticari olmayan 398 sayfalık hibrit TYT Sayısal + Türkçe soru bankası."
+  />
+  <link rel="canonical" href="https://vexorrz-a.github.io/maarif-2028-soru-bankasi/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="tr_TR" />
+  <meta property="og:title" content="MAARİF 2028: 398 Sayfalık Açık Kaynak TYT Soru Bankası" />
+  <meta
+    property="og:description"
+    content="644 ÇS + 44 ODSGM Açık Uçlu soru, 213 parametrik SVG, 22/22 mutasyon testi. Ücretsiz indir; CC BY-NC-SA 4.0 ile korunur."
+  />
+  <meta property="og:url" content="https://vexorrz-a.github.io/maarif-2028-soru-bankasi/" />
+  <meta property="og:image" content="https://vexorrz-a.github.io/maarif-2028-soru-bankasi/social-preview.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="MAARİF 2028: 398 Sayfalık Açık Kaynak TYT Soru Bankası" />
+  <meta
+    name="twitter:description"
+    content="TYMM 9-10 (2028+ TYT) sayısal odaklı ücretsiz soru bankası. 688/688 Python doğrulamalı."
+  />
+  <meta name="twitter:image" content="https://vexorrz-a.github.io/maarif-2028-soru-bankasi/social-preview.png" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230F172A'/%3E%3Crect x='5' y='11' width='3.6' height='10' rx='1.5' fill='%231D4ED8'/%3E%3Crect x='9.6' y='11' width='3.6' height='10' rx='1.5' fill='%230369A1'/%3E%3Crect x='14.2' y='11' width='3.6' height='10' rx='1.5' fill='%230F766E'/%3E%3Crect x='18.8' y='11' width='3.6' height='10' rx='1.5' fill='%2315803D'/%3E%3Crect x='23.4' y='11' width='3.6' height='10' rx='1.5' fill='%23BE123C'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('maarif-theme');
+        if (saved === 'dark' || saved === 'light') {
+          document.documentElement.setAttribute('data-theme', saved);
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+  <a class="skip-link" href="#icerik">İçeriğe geç</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#ust" aria-label="MAARİF 2028 ana bölüm">
+        <span class="brand-prism" aria-hidden="true">
+          <span style="background:#1D4ED8"></span>
+          <span style="background:#0369A1"></span>
+          <span style="background:#0F766E"></span>
+          <span style="background:#15803D"></span>
+          <span style="background:#BE123C"></span>
+        </span>
+        <span class="brand-wordmark">MAARİF 2028</span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Ana gezinme">
+        <a href="#onizleme">Önizleme</a>
+        <a href="#indir">Fasiküller</a>
+        <a href="#mufredat">2028 Müfredat</a>
+        <a href="#lisans">Doğrulama ve Lisans</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="icon-btn tactile"
+          id="themeToggle"
+          aria-label="Koyu temayı aç"
+          aria-pressed="false"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <a
+          class="star-link tactile"
+          href="https://github.com/vexorrz-a/maarif-2028-soru-bankasi"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="GitHub deposuna yıldız ver"
+        >
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true">
+            <path d="M12 2.4l2.92 5.91 6.53.95-4.72 4.6 1.11 6.5L12 17.29l-5.84 3.07 1.11-6.5-4.72-4.6 6.53-.95L12 2.4z"></path>
+          </svg>
+          <span>Yıldızla</span>
+          <span class="star-count" id="starCount" data-state="loading" aria-live="polite">
+            <span class="star-skeleton" aria-hidden="true"></span>
+          </span>
+        </a>
+
+        <button
+          type="button"
+          class="icon-btn menu-toggle tactile"
+          id="menuToggle"
+          aria-label="Menüyü aç"
+          aria-expanded="false"
+          aria-controls="mobileDrawer"
+        >
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobileDrawer" hidden>
+      <nav aria-label="Mobil gezinme">
+        <a href="#onizleme">Gerçek Sayfa Önizleme</a>
+        <a href="#indir">Fasikül ve PDF İndir</a>
+        <a href="#mufredat">2028 TYMM Müfredat Kontrolü</a>
+        <a href="#lisans">Doğrulama ve Lisans</a>
+        <a href="https://github.com/vexorrz-a/maarif-2028-soru-bankasi" target="_blank" rel="noopener noreferrer">GitHub Deposu</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="icerik">
+    <section class="hero" id="ust">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="hero-kicker">Türkiye Yüzyılı Maarif Modeli · 9 ve 10. Sınıf (2028+ TYT)</p>
+          <h1>2028 TYT için 398 sayfalık açık kaynak soru bankası.</h1>
+          <p class="hero-lead">
+            Eski 2018 müfredatından 11 ve 12. sınıfa taşınan konular ayıklandı. Matematik, Fizik, Kimya, Biyoloji ve sayısal odaklı TYT Türkçe toplam <strong>688 sorunun tamamı</strong> bağımsız Python çözücüleriyle test edildi, ücretsiz yayınlandı.
+          </p>
+
+          <div class="hero-actions">
+            <a
+              class="btn btn-primary tactile"
+              href="https://github.com/vexorrz-a/maarif-2028-soru-bankasi/releases/download/v1.0.0/MAARIF-2028-TYT-Sayisal-Turkce-Soru-Bankasi.pdf"
+            >
+              Master PDF İndir (398 sf · 22.8 MB)
+            </a>
+            <a
+              class="btn btn-secondary tactile"
+              href="https://github.com/vexorrz-a/maarif-2028-soru-bankasi"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              GitHub Deposunu İncele
+            </a>
+          </div>
+
+          <dl class="hero-ledger" aria-label="Doğrulanmış kitap verileri">
+            <div>
+              <dt>Tema / Modül</dt>
+              <dd>42</dd>
+            </div>
+            <div>
+              <dt>Doğrulanmış Öğe</dt>
+              <dd>644 ÇS + 44 AÜ</dd>
+            </div>
+            <div>
+              <dt>Parametrik SVG</dt>
+              <dd>213</dd>
+            </div>
+            <div>
+              <dt>Mutasyon Testi</dt>
+              <dd>22 / 22 PASS</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero-specimen">
+          <figure class="specimen-frame">
+            <img
+              src="preview/01-master-kapak.png"
+              alt="MAARİF 2028 Hibrit TYT Sayısal ve Türkçe Soru Bankası ana kapağı"
+              width="1080"
+              height="1528"
+              fetchpriority="high"
+            />
+            <figcaption>
+              <span>v1.0.0 · A4 Tablet Özel Tema</span>
+              <span>CC BY-NC-SA 4.0</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-preview" id="onizleme">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Gerçek Sayfa Önizleme</h2>
+            <p class="section-sub">PDF dosyasını indirmeden önce tüm derslerden doğrudan basılmış sayfaları inceleyin.</p>
+          </div>
+          <div class="tab-track" role="tablist" aria-label="Ders önizleme sekmeleri" id="previewTabs">
+            <span class="tab-indicator" id="tabIndicator" aria-hidden="true"></span>
+            <button type="button" role="tab" id="tab-kapak" aria-selected="false" aria-controls="previewPanel" tabindex="-1" data-key="kapak" class="tab-btn tactile">Kapak</button>
+            <button type="button" role="tab" id="tab-matematik" aria-selected="true" aria-controls="previewPanel" data-key="matematik" class="tab-btn tactile">Matematik</button>
+            <button type="button" role="tab" id="tab-fizik" aria-selected="false" aria-controls="previewPanel" tabindex="-1" data-key="fizik" class="tab-btn tactile">Fizik</button>
+            <button type="button" role="tab" id="tab-kimya" aria-selected="false" aria-controls="previewPanel" tabindex="-1" data-key="kimya" class="tab-btn tactile">Kimya</button>
+            <button type="button" role="tab" id="tab-biyoloji" aria-selected="false" aria-controls="previewPanel" tabindex="-1" data-key="biyoloji" class="tab-btn tactile">Biyoloji</button>
+            <button type="button" role="tab" id="tab-turkce" aria-selected="false" aria-controls="previewPanel" tabindex="-1" data-key="turkce" class="tab-btn tactile">TYT Türkçe</button>
+          </div>
+        </div>
+
+        <div class="preview-stage" id="previewPanel" role="tabpanel" aria-labelledby="tab-matematik">
+          <div class="preview-meta">
+            <p class="mono-label" id="previewCode">MAT-01 · 98 SAYFA</p>
+            <h3 id="previewTitle">TYMM Tema Pusulası ve KaTeX Soru Kartları</h3>
+            <p id="previewDesc">
+              Her tema öğrenme çıktıları, süreç bileşenleri, KB/MAB/EDE rozetleri ve tuzak notlarını içeren yarım sayfa pusulayla başlar.
+            </p>
+            <dl class="preview-specs">
+              <div>
+                <dt>Kapsam</dt>
+                <dd id="previewScope">11 Tema · 204 ÇS + 12 AÜ</dd>
+              </div>
+              <div>
+                <dt>Dosya Boyutu</dt>
+                <dd id="previewSize">6.78 MB</dd>
+              </div>
+              <div>
+                <dt>Baskı Düzeni</dt>
+                <dd id="previewLayout">61 Parametrik SVG</dd>
+              </div>
+            </dl>
+            <div class="preview-actions">
+              <button type="button" class="btn btn-secondary tactile" id="openLightbox">Tam Ekran İncele</button>
+              <a
+                class="btn btn-primary tactile"
+                id="previewDownload"
+                href="https://github.com/vexorrz-a/maarif-2028-soru-bankasi/releases/download/v1.0.0/01-Matematik-Fasikulu.pdf"
+              >
+                Matematik PDF İndir
+              </a>
+            </div>
+          </div>
+
+          <button type="button" class="preview-canvas tactile" id="previewImageBtn" aria-label="Önizleme sayfasını tam ekranda aç">
+            <img
+              id="previewImg"
+              src="preview/02-matematik-pusula.png"
+              alt="Matematik Tema 01 pusula ve soru kartları önizlemesi"
+              width="1080"
+              height="1528"
+            />
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-downloads" id="indir">
+      <div class="container">
+        <div class="section-head-compact">
+          <h2>Fasikül İndirme İndeksi</h2>
+          <p class="section-sub">Her PDF, tablet kalemiyle çözüm alanı, optik cevap anahtarı, adım adım çözümler ve ODSGM analitik rubriklerini içerir.</p>
+        </div>
+
+        <div class="table-wrap">
+          <table class="ledger-table">
+            <thead>
+              <tr>
+                <th scope="col">Kitap / Fasikül</th>
+                <th scope="col" class="num">Sayfa</th>
+                <th scope="col" class="num">Tema</th>
+                <th scope="col" class="num">Soru (ÇS + AÜ)</th>
+                <th scope="col" class="num">SVG</th>
+                <th scope="col" class="num">Boyut</th>
+                <th scope="col" class="act-col">İşlemler</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="ledger-master">
+                <td class="cell-title">
+                  <span class="swatch" style="background:#0F172A" aria-hidden="true"></span>
+                  <strong>Master Kitap (Tüm Dersler)</strong>
+                </td>
+                <td class="num" data-label="Sayfa">398</td>
+                <td class="num" data-label="Tema">42</td>
+                <td class="num" data-label="Soru">644 + 44</td>
+                <td class="num" data-label="SVG">213</td>
+                <td class="num" data-label="Boyut">22.84 MB</td>
+                <td class="act-col">
+                  <div class="row-actions">
+                    <a class="row-btn primary tactile" href="https://github.com/vexorrz-a/maarif-2028-soru-bankasi/releases/download/v1.0.0/MAARIF-2028-TYT-Sayisal-Turkce-Soru-Bankasi.pdf">İndir</a>
+                    <button type="button" class="row-btn copy-btn tactile" data-url="https://github.com/vexorrz-a/maarif-2028-soru-bankasi/releases/download/v1.0.0/MAARIF-2028-TYT-Sayisal-Turkce-Soru-Bankasi.pdf" aria-label="Master PDF indirme bağlantısını kopyala">Kopyala</button>
+                  </div>
+                </td>
+              </tr>
+              <tr>
+                <td class="cell-title">
+                  <span class="swatch" style="background:#1D4ED8" aria-hidden="true"></span>
+                  <strong>Fasikül 01: Matematik</strong>
+                </td>
+                <td class="num" data-label="Sayfa">98</td>
+                <td class="num" data-label="Tema">11</td>
+                <td class="num" data-label="Soru">204 + 12</td>
+                <td class="num" data-label="SVG">61</td>
+                <td class="num" data-label="Boyut">6.78 MB</td>
+                <td class="act-col">
+                  <div class="row-actions">
+                    <a class="row-btn tactile" href="https://github.com/vexorrz-a/maarif-2028-soru-bankasi/releases/download/v1.0.0/01-Matematik-Fasikulu.pdf">İndir</a>
+                    <button type="button" class="row-btn copy-btn tactile" data-url="https://github.com/vexorrz-a/maarif-2028-soru-bankasi/releases/download/v1.0.0/01-Matematik-Fasikulu.pdf" aria-label="Matematik fasikülü bağlantısını kopyala">Kopyala</button>
+                  </div>
+                </td>
+              </tr>
+              <tr>
+                <td class="cell-title">
+                  <span class="swatch" style="background:#0369A1" aria-hidden="true"></span>
+                  <strong>Fasikül 02: Fizik</strong>
+                </td>
+                <td class="num" data-label="Sayfa">60</td>
+                <td class="num" data-label="Tema">8</td>
+                <td class="num" data-label="Soru">96 + 8</td>
+                <td class="num" data-label="SVG">40</td>
+                <td class="num" data-label="Boyut">3.59 MB</td>
+                <td class="act-col">
+                  <div class="row-actions">
+                    <a class="row-btn tactile" href="https://github.com/vexorrz-a/maarif-2028-soru-bankasi/releases/download/v1.0.0/02-Fizik-Fasikulu.pdf">İndir</a>
+                    <button type="button" class="row-btn copy-btn tactile" data-url="https://github.com/vexorrz-a/maarif-2028-soru-bankasi/releases/download/v1.0.0/02-Fizik-Fasikulu.pdf" aria-label="Fizik fasikülü bağlantısını kopyala">Kopyala</button>
+                  </div>
+                </td>
+              </tr>
+              <tr>
+                <td class="cell-title">
+                  <span class="swatch" style="background:#0F766E" aria-hidden="true"></span>
+                  <strong>Fasikül 03: Kimya</strong>
+                </td>
+                <td class="num" data-label="Sayfa">64</td>
+                <td class="num" data-label="Tema">7</td>
+                <td class="num" data-label="Soru">98 + 7</td>
+                <td class="num" data-label="SVG">33</td>
+                <td class="num" data-label="Boyut">3.64 MB</td>
+                <td class="act-col">
+                  <div class="row-actions">
+                    <a class="row-btn tactile" href="https://github.com/vexorrz-a/maarif-2028-soru-bankasi/releases/download/v1.0.0/03-Kimya-Fasikulu.pdf">İndir</a>
+                    <button type="button" class="row-btn copy-btn tactile" data-url="https://github.com/vexorrz-a/maarif-2028-soru-bankasi/releases/download/v1.0.0/03-Kimya-Fasikulu.pdf" aria-label="Kimya fasikülü bağlantısını kopyala">Kopyala</button>
+                  </div>
+                </td>
+              </tr>
+              <tr>
+                <td class="cell-title">
+                  <span class="swatch" style="background:#15803D" aria-hidden="true"></span>
+                  <strong>Fasikül 04: Biyoloji</strong>
+                </td>
+                <td class="num" data-label="Sayfa">82</td>
+                <td class="num" data-label="Tema">8</td>
+                <td class="num" data-label="Soru">96 + 8</td>
+                <td class="num" data-label="SVG">39</td>
+                <td class="num" data-label="Boyut">3.77 MB</td>
+                <td class="act-col">
+                  <div class="row-actions">
+                    <a class="row-btn tactile" href="https://github.com/vexorrz-a/maarif-2028-soru-bankasi/releases/download/v1.0.0/04-Biyoloji-Fasikulu.pdf">İndir</a>
+                    <button type="button" class="row-btn copy-btn tactile" data-url="https://github.com/vexorrz-a/maarif-2028-soru-bankasi/releases/download/v1.0.0/04-Biyoloji-Fasikulu.pdf" aria-label="Biyoloji fasikülü bağlantısını kopyala">Kopyala</button>
+                  </div>
+                </td>
+              </tr>
+              <tr>
+                <td class="cell-title">
+                  <span class="swatch" style="background:#BE123C" aria-hidden="true"></span>
+                  <strong>Fasikül 05: TYT Türkçe (Sayısal Odaklı)</strong>
+                </td>
+                <td class="num" data-label="Sayfa">89</td>
+                <td class="num" data-label="Tema">8</td>
+                <td class="num" data-label="Soru">150 + 9</td>
+                <td class="num" data-label="SVG">40</td>
+                <td class="num" data-label="Boyut">4.89 MB</td>
+                <td class="act-col">
+                  <div class="row-actions">
+                    <a class="row-btn tactile" href="https://github.com/vexorrz-a/maarif-2028-soru-bankasi/releases/download/v1.0.0/05-TYT-Turkce-Sayisal-Fasikulu.pdf">İndir</a>
+                    <button type="button" class="row-btn copy-btn tactile" data-url="https://github.com/vexorrz-a/maarif-2028-soru-bankasi/releases/download/v1.0.0/05-TYT-Turkce-Sayisal-Fasikulu.pdf" aria-label="TYT Türkçe fasikülü bağlantısını kopyala">Kopyala</button>
+                  </div>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="table-note">
+          Tüm sürümler ve SHA-256 doğrulama özetleri:
+          <a href="https://github.com/vexorrz-a/maarif-2028-soru-bankasi/releases/tag/v1.0.0" target="_blank" rel="noopener noreferrer">GitHub Releases v1.0.0</a>
+        </p>
+      </div>
+    </section>
+
+    <section class="section section-curriculum" id="mufredat">
+      <div class="container">
+        <div class="section-head-compact">
+          <h2>2028 TYMM Müfredat Kontrol Aracı</h2>
+          <p class="section-sub">Hangi konu 2028 TYT havuzunda kaldı, hangisi 11-12. sınıfa taşındı veya 9-10'a yeni indi? Anında sorgulayın.</p>
+        </div>
+
+        <div class="filter-bar">
+          <div class="chip-group" role="group" aria-label="Ders filtresi" id="subjectFilters">
+            <button type="button" class="chip active tactile" data-subject="Tümü" aria-pressed="true">Tümü</button>
+            <button type="button" class="chip tactile" data-subject="Matematik" aria-pressed="false">Matematik</button>
+            <button type="button" class="chip tactile" data-subject="Fizik" aria-pressed="false">Fizik</button>
+            <button type="button" class="chip tactile" data-subject="Kimya" aria-pressed="false">Kimya</button>
+            <button type="button" class="chip tactile" data-subject="Biyoloji" aria-pressed="false">Biyoloji</button>
+            <button type="button" class="chip tactile" data-subject="TYT Türkçe" aria-pressed="false">TYT Türkçe</button>
+          </div>
+
+          <div class="search-field">
+            <label for="topicSearch">Konu ara</label>
+            <input
+              type="search"
+              id="topicSearch"
+              placeholder="ör. Optik, Mitoz, Vektör, Algoritma"
+              autocomplete="off"
+            />
+          </div>
+        </div>
+
+        <p class="result-meta" id="curriculumCount" aria-live="polite">28 başlık listeleniyor</p>
+
+        <ul class="curriculum-list" id="curriculumList"></ul>
+
+        <div class="empty-state" id="curriculumEmpty" hidden>
+          <p><strong>Eşleşen müfredat başlığı bulunamadı.</strong></p>
+          <p>Farklı bir anahtar kelime deneyin veya seçili ders filtresini sıfırlayın.</p>
+          <button type="button" class="btn btn-secondary tactile" id="resetFilter">Filtreyi Sıfırla</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-about" id="lisans">
+      <div class="container split-grid">
+        <div class="split-panel">
+          <h2>Birim Testli Doğrulama Mimarisi</h2>
+          <p>
+            Bir soru bankasındaki cevap anahtarı veya diyagram hatasını engellemek için her içerik dosyası derleme öncesinde üç otomatik kapıdan geçer:
+          </p>
+          <ol class="verify-steps">
+            <li>
+              <strong>JS / KaTeX / SVG Kapısı</strong>
+              <span><code>scripts/validate-bank.mjs</code> tüm şemayı, KaTeX sözdizimini (pusula ve rubrik dâhil), TYMM kodlarını ve SVG çakışmalarını denetler.</span>
+            </li>
+            <li>
+              <strong>42 Bağımsız Python Çözücü</strong>
+              <span><code>validators/&lt;ders&gt;/verify_*.py</code> altında 688/688 öğe yeniden hesaplanır ve 22/22 negatif mutasyon testi çalıştırılır.</span>
+            </li>
+            <li>
+              <strong>Görsel Taşma Denetimi</strong>
+              <span><code>scripts/visual-audit.mjs</code> 59 HTML parçasında, 644 soru kartında ve 213 SVG'de taşma olmadığını (0 overflow) doğrular.</span>
+            </li>
+          </ol>
+          <div class="panel-links">
+            <a href="https://github.com/vexorrz-a/maarif-2028-soru-bankasi/tree/main/validators" target="_blank" rel="noopener noreferrer">Python Doğrulayıcıları Gör</a>
+            <a href="https://github.com/vexorrz-a/maarif-2028-soru-bankasi/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener noreferrer">Katkı Rehberi</a>
+          </div>
+        </div>
+
+        <div class="split-panel license-panel">
+          <h2>Gayriticari Lisans (© 2026 vexorrz-a)</h2>
+          <p>
+            Ücretsiz eğitim ve topluluk katkısına açıktır; <strong>kopyalanıp ticari amaçla satılması kesinlikle yasaktır.</strong>
+          </p>
+          <dl class="license-rows">
+            <div>
+              <dt>İçerik, Sorular, SVG ve PDF'ler</dt>
+              <dd>
+                <a href="https://github.com/vexorrz-a/maarif-2028-soru-bankasi/blob/main/LICENSE-CONTENT" target="_blank" rel="noopener noreferrer">CC BY-NC-SA 4.0</a>
+              </dd>
+            </div>
+            <div>
+              <dt>PDF Motoru, Şema ve Python Kodları</dt>
+              <dd>
+                <a href="https://github.com/vexorrz-a/maarif-2028-soru-bankasi/blob/main/LICENSE-CODE" target="_blank" rel="noopener noreferrer">PolyForm Noncommercial 1.0.0</a>
+              </dd>
+            </div>
+          </dl>
+          <ul class="license-rules">
+            <li><strong>Serbest:</strong> Öğrencilerin indirmesi, öğretmenlerin sınıfta ücretsiz kullanması ve atıfla aynı lisans altında paylaşım.</li>
+            <li><strong>Yasak:</strong> Yazılı izin olmadan basıp satmak, ücretli kurs veya uygulama aboneliklerine eklemek.</li>
+          </ul>
+          <p class="support-line">
+            Bu çalışma işinize yaradıysa daha fazla öğrenciye ulaşması için
+            <a href="https://github.com/vexorrz-a/maarif-2028-soru-bankasi" target="_blank" rel="noopener noreferrer">GitHub'da yıldız bırakabilirsiniz</a>.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong class="footer-brand">MAARİF 2028</strong>
+        <p class="footer-copy">© 2026 vexorrz-a · CC BY-NC-SA 4.0 ve PolyForm Noncommercial 1.0.0</p>
+      </div>
+      <nav class="footer-links" aria-label="Alt bilgi bağlantıları">
+        <a href="https://github.com/vexorrz-a/maarif-2028-soru-bankasi" target="_blank" rel="noopener noreferrer">GitHub Deposu</a>
+        <a href="https://github.com/vexorrz-a/maarif-2028-soru-bankasi/releases/tag/v1.0.0" target="_blank" rel="noopener noreferrer">Release v1.0.0</a>
+        <a href="https://github.com/vexorrz-a/maarif-2028-soru-bankasi/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener noreferrer">Katkı Rehberi</a>
+      </nav>
+    </div>
+  </footer>
+
+  <dialog id="lightbox" class="lightbox" aria-labelledby="lightboxTitle">
+    <div class="lightbox-head">
+      <h2 id="lightboxTitle">Sayfa Önizleme</h2>
+      <button type="button" class="icon-btn tactile" id="closeLightbox" aria-label="Tam ekran önizlemeyi kapat">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <path d="M18 6L6 18M6 6l12 12"></path>
+        </svg>
+      </button>
+    </div>
+    <div class="lightbox-body">
+      <img id="lightboxImg" src="preview/02-matematik-pusula.png" alt="Matematik Tema 01 pusula ve soru kartları önizlemesi" width="1080" height="1528" />
+    </div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden>
+    <svg class="toast-check" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M5 13l4 4L19 7"></path>
+    </svg>
+    <span id="toastText">Bağlantı kopyalandı</span>
+  </div>
+</body>
+</html>

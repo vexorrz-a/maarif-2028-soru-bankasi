@@ -1,14 +1,27 @@
 # MAARİF 2028: Hibrit TYT Sayısal + Türkçe Soru Bankası
 
-[![TYMM 2028+](https://img.shields.io/badge/M%C3%BCfredat-TYMM%209--10%20(2028%2B%20TYT)-1D4ED8)](https://github.com/vexorrz-a/maarif-2028-soru-bankasi)
+[![TYMM 2028+](https://img.shields.io/badge/M%C3%BCfredat-TYMM%209--10%20(2028%2B%20TYT)-1D4ED8)](https://vexorrz-a.github.io/maarif-2028-soru-bankasi/)
+[![Canlı Site](https://img.shields.io/badge/Canl%C4%B1%20%C4%B0ndirme%20Sitesi-GitHub%20Pages-0F172A)](https://vexorrz-a.github.io/maarif-2028-soru-bankasi/)
 [![Sayfa](https://img.shields.io/badge/Master%20PDF-398%20A4%20Sayfa-0F172A)](https://github.com/vexorrz-a/maarif-2028-soru-bankasi/releases/tag/v1.0.0)
 [![Doğrulama](https://img.shields.io/badge/Python%20Do%C4%9Frulama-688%2F688%20PASS-15803D)](#doğrulama-ve-kalite-güvencesi)
 [![İçerik Lisansı](https://img.shields.io/badge/%C4%B0%C3%A7erik%20%26%20PDF-CC%20BY--NC--SA%204.0-BE123C)](LICENSE-CONTENT)
 [![Kod Lisansı](https://img.shields.io/badge/Motor%20Kodu-PolyForm%20Noncommercial%201.0.0-0369A1)](LICENSE-CODE)
 
+**Canlı İndirme Sitesi ve 2028 Müfredat Kontrol Aracı:** [https://vexorrz-a.github.io/maarif-2028-soru-bankasi/](https://vexorrz-a.github.io/maarif-2028-soru-bankasi/)
+
+![MAARİF 2028 Sosyal Önizleme](docs/social-preview.png)
+
 **Türkiye Yüzyılı Maarif Modeli (TYMM)** 9 ve 10. sınıf öğretim programlarına (**2028+ TYT Sayısal Odaklı**) %100 uyumlu, sıfır AYT Edebiyat ezberi içeren, **398 sayfalık** açık kaynak ve ticari olmayan (gayriticari) soru bankası ile parametrik PDF/doğrulama motoru.
 
 > **Özet (English):** Open-source, non-commercial 398-page Turkish TYT hybrid question bank aligned with Turkey's 2028+ TYMM Grade 9-10 curriculum (Math, Physics, Chemistry, Biology, and science-focused Turkish). All 688 items are independently verified in Python, rendered via KaTeX + 12 parametric SVG generators, and licensed under **CC BY-NC-SA 4.0** (content/PDFs) and **PolyForm Noncommercial 1.0.0** (code). **Commercial resale is strictly prohibited.**
+
+---
+
+## Örnek Sayfalar
+
+| Matematik (Tema Pusulası) | Fizik (1B Hareket Grafikleri) | Kimya (Stokiyometri) | TYT Türkçe (Bilimsel Veri) |
+| :---: | :---: | :---: | :---: |
+| ![Matematik Tema 01](docs/preview/02-matematik-pusula.png) | ![Fizik FIZ-05](docs/preview/03-fizik-grafik.png) | ![Kimya KIM-04](docs/preview/04-kimya-stokiyometri.png) | ![TYT Türkçe TRK-05](docs/preview/06-turkce-veri.png) |
 
 ---
 
