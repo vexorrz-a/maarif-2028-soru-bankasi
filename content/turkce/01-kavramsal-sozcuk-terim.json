@@ -1,0 +1,1014 @@
+{
+  "meta": {
+    "bookTitle": "MAARİF 2028 · Hibrit TYT Sayısal + Türkçe Soru Bankası",
+    "subject": "TYT Türkçe",
+    "subjectKey": "turkce",
+    "gradeLevels": [
+      9,
+      10
+    ],
+    "themeNumber": 1,
+    "themeId": "TRK-01",
+    "title": "Kavramsal Sözcük, Bilimsel Terim ve Bağlamsal Anlam",
+    "accentColor": "#BE123C",
+    "accentDark": "#881337",
+    "pastelBg": "#FFF1F2",
+    "borderColor": "#FECDD3",
+    "estimatedPages": 10
+  },
+  "pusula": {
+    "learningOutcomes": [
+      {
+        "code": "T.O.9.2 / T.O.10.2",
+        "text": "Bilimsel, teknolojik ve sayısal bağlamlı metinlerde çok anlamlı sözcüklerin gerçek, mecaz, yan ve terim anlamlarını bağlam içi işlevleriyle ayırt edebilme",
+        "processComponents": [
+          "Aynı sözcüğün farklı bilim dallarındaki (fizik, kimya, biyoloji, istatistik, bilişim) teknik terim karşılıklarını gündelik çağrışımlardan ayırır.",
+          "Kavram alanı ilişki ağlarını ve veri grafiklerini okuyarak disiplinler arası anlam aktarımını nicel kanıtlarla yorumlar."
+        ]
+      },
+      {
+        "code": "T.O.9.3 / T.Y.10.1",
+        "text": "Somutlama, soyutlama, kalıp söz ve bilimsel metaforların anlatıma katkısını ve oluşturabileceği kavram yanılgısı risklerini çözümleyebilme",
+        "processComponents": [
+          "Soyut bir bilimsel süreci somut imgeye büründürme (somutlama) ile somut anlamlı bir sözcüğün soyut nitelik kazanmasını (soyutlama) bağlamdan saptar.",
+          "Metaforun yapısal sınırları aşıldığında doğan mekanik/iradi yanılgıları belirleyerek ifadeyi nesnel terimlerle yeniden kurgular."
+        ]
+      }
+    ],
+    "tymmBadges": {
+      "kb": [
+        "KB2.1",
+        "KB2.4",
+        "KB2.7",
+        "KB2.10",
+        "KB2.14",
+        "KB2.16",
+        "KB2.19",
+        "KB2.20"
+      ],
+      "alan": [
+        "T.O",
+        "T.Y"
+      ],
+      "egilim": [
+        "E1.3",
+        "E3.4",
+        "E3.6",
+        "E3.7",
+        "E3.10"
+      ],
+      "sdb": [
+        "SDB1.2",
+        "SDB2.1",
+        "SDB3.3"
+      ],
+      "ede": [
+        "Dürüstlük",
+        "Sorumluluk",
+        "Duyarlılık"
+      ],
+      "okuryazarlik": [
+        "Bilgi Okuryazarlığı",
+        "Veri Okuryazarlığı",
+        "Görsel Okuryazarlık",
+        "Dijital Okuryazarlık",
+        "Sürdürülebilirlik Okuryazarlığı"
+      ]
+    },
+    "keyFormulas": [
+      "Çok anlamlılıkta temel ölçüt sözcüğün tekil sözlük maddesi değil, cümledeki kavram alanı ve işlevsel bağıdır: aynı sözcük bir cümlede gerçek, başka bir cümlede bilimsel terim veya kalıp söz olabilir.",
+      "Veri ve grafik sorularında mutlak fark ($b - a$) ile oransal değişim ($\\frac{b - a}{a} \\times 100$) mutlaka ayrı hesaplanır; eşit mutlak artışlar farklı başlangıç değerlerinde farklı yüzdeler üretir.",
+      "**Somutlama** soyut bir kavramı duyusal imgeye dönüştürür ('genelleme kapısını kilitlemek'); **soyutlama** somut anlamlı bir sözcüğe soyut nitelik yükler ('keskin itiraz', 'soğuk yorum').",
+      "TDK kuralına göre düzeltme işareti (`hâlâ`/`hala`, `kar`/`kâr`), ayrı-bitişik yazım (`yanı sıra`, `ön yargı`, `art arda`, `yarı iletken`) ve özneden sonraki noktalı virgül (`;`) doğrudan anlam karışıklığını önler."
+    ],
+    "trapNotes": [
+      "Bilimsel bir nesnenin ('mercek', 'tüp', 'kablo') geçtiği her cümle terim anlamlı değildir; sözcüğün o bilim dalına özgü tanımlı kavramı karşılayıp karşılamadığına bakılmalıdır.",
+      "İstatistikteki 'anlamlı fark' ifadesi, günlük dildeki 'büyük, önemli veya kesin kanıtlanmış' anlamıyla karıştırılmamalı; yalnızca şans olasılığının düşüklüğünü ifade ettiği unutulmamalıdır.",
+      "Popüler bilim metinlerindeki metaforları ('moleküler makas', 'yaşamın yazılım kodu') gerçek mekanik veya tasarlanmış süreç sanmak, TYT Türkçe ve Fen sorularının ortak kavram yanılgısı tuzağıdır."
+    ]
+  },
+  "tests": [
+    {
+      "tier": 1,
+      "title": "TEST 01 · HIZLI SÜREÇ GİRİŞİ",
+      "subtitle": "Çok Anlamlılık, Bilimsel Terim, Soyutlama ve Kalıp Söz Ayrımı",
+      "questions": [
+        {
+          "id": "TRK-01-01",
+          "tier": 1,
+          "tymmCodes": [
+            "KB2.14",
+            "T.O",
+            "Bilgi Okuryazarlığı"
+          ],
+          "contextTag": "Çok Anlamlılık & Terim",
+          "stem": "\"Kırılmak\" sözcüğü gündelik dilde katı bir nesnenin parçalanmasını (gerçek anlam), duygusal incinmeyi ya da direncin azalmasını (mecaz anlam); doğa bilimlerinde ise dalga ya da ışının farklı ortama geçerken doğrultu değiştirmesini (terim anlam) karşılayabilir. Buna göre aşağıdaki cümlelerin hangisinde \"kırılmak\" sözcüğü **bilimsel bir terim** anlamıyla kullanılmıştır?",
+          "options": {
+            "A": "Laboratuvardaki kalın cam mercek, masadan sertçe düşünce iki yerinden kırıldı.",
+            "B": "Deprem sırasında üretilen enine dalgalar, yer kabuğundan mantoya geçerken yoğunluk farkı nedeniyle kırılır.",
+            "C": "Aylarca süren saha çalışması sonuç vermeyince araştırma ekibinin umutları kırıldı.",
+            "D": "Yeni vergi düzenlemesi, iç piyasadaki yüksek enflasyon direncinin kısa sürede kırılmasını sağladı.",
+            "E": "Tatil günü yağan yoğun kar yüzünden gözlemevindeki gece programı tamamen kırıldı."
+          },
+          "answer": "B",
+          "solution": "A şıkkında geçen \"mercek\" sözcüğü optik çağrışım yaratsa da merceğin düşüp ikiye ayrılması katı cismin fiziksel parçalanmasıdır (gerçek anlam). C, D ve E şıklarında ise \"kırılmak\" sırasıyla umudun yitirilmesi, etkinin/direncin azalması ve planın aksaması gibi mecaz/yan anlamlarda kullanılmıştır. B şıkkında sismik dalgaların bir katmandan yoğunluğu farklı başka bir katmana geçerken doğrultu değiştirmesi, doğrudan dalga fiziği ve yer bilimi terimi olan **kırılma** kavramını karşılar.",
+          "trapNote": "A şıkkındaki 'mercek' ve 'laboratuvar' sözcükleri bilimsel ortam çağrışımı yapsa da fiilin kendisi fiziksel parçalanma (gerçek anlam) bildirir.",
+          "verifyRef": "verify_trk_01_01"
+        },
+        {
+          "id": "TRK-01-02",
+          "tier": 1,
+          "tymmCodes": [
+            "KB2.7",
+            "KB2.14",
+            "T.O"
+          ],
+          "contextTag": "Somut Anlam -> Soyutlama",
+          "stem": "Somut anlamlı bir sözcüğün bağlam içinde duyularla algılanamayan soyut bir niteliği ya da ilişkiyi karşılayacak biçimde kullanılmasına **soyutlama** denir. Buna göre aşağıdaki cümlelerin hangisinde altı çizili sözcük, bu tanıma uygun biçimde **soyutlama** yoluyla kullanılmıştır?",
+          "options": {
+            "A": "Otomasyon hattındaki **keskin** bıçaklar, silikon plakaları mikrometre hassasiyetiyle böler.",
+            "B": "Soğutma sıvısı sızdığı için işlemci yüzeyindeki ısı, **sıcak** alarm sınırını hızla aştı.",
+            "C": "Buzul çekirdeklerinde tespit edilen **ince** toz tabakası, antik bir yanardağ patlamasına işaret eder.",
+            "D": "İstatistik uzmanının hipoteze yönelttiği **keskin** itiraz, deney tasarımının sıfırdan kurulmasını gerektirdi.",
+            "E": "Rüzgâr tünelindeki sensör, kanat ucundan ayrılan **hafif** hava akımını anlık olarak kaydetti."
+          },
+          "answer": "D",
+          "solution": "A şıkkındaki \"keskin\" bıçakların fiziksel kesiciliğini, C şıkkındaki \"ince\" toz tabakasının fiziksel kalınlığını, E şıkkındaki \"hafif\" hava akımının düşük yoğunluk/şiddetini, B şıkkındaki \"sıcak\" ise termal fiziksel durumu bildirir; bunların tamamı gerçek somut kullanımlardır. D şıkkında ise dokunma/kesicilik duyusuna dayanan somut \"keskin\" sıfatı, bir argümanın \"etkili, tavizsiz ve belirleyici\" niteliğini anlatarak **soyutlama** kazanmıştır.",
+          "trapNote": "Sözcüğün yalnızca bilimsel bir cümlede geçmesi soyutlama oluşturmaz; belirleyici ölçüt, nitelediği kavramın ('itiraz') duyularla algılanamayan soyut bir varlık olmasıdır.",
+          "verifyRef": "verify_trk_01_02"
+        },
+        {
+          "id": "TRK-01-03",
+          "tier": 1,
+          "tymmCodes": [
+            "KB2.14",
+            "T.O",
+            "E3.6"
+          ],
+          "contextTag": "Kavram Alanı & Kalıp Söz",
+          "stem": "Aşağıdaki cümlelerde koyu yazılmış söz gruplarından hangisi, diğerlerinden farklı olarak belirli bir bilim dalına ait **kavram alanı terimi değil**, günlük dilden aktarılmış mecazlı bir **kalıp söz (deyim)** niteliğindedir?",
+          "options": {
+            "A": "Dönme ekseni eğikliğinin yol açtığı **gün ışığı süresi** değişimi, mevsimsel enerji alımını belirler.",
+            "B": "Katı hâl fiziğinde **enerji bandı** aralığı, malzemenin yalıtkan mı yarı iletken mi olduğunu ortaya koyar.",
+            "C": "Genişletilmiş klinik gözlemler, ilacın gözden kaçan yan etkilerinin **su yüzüne çıkmasını** sağladı.",
+            "D": "Çözelti kimyasında **buhar basıncı** düşüşü, uçucu olmayan çözünenin derişimiyle doğrudan ilişkilidir.",
+            "E": "Hidrolojide **yer altı suyu** tablasının çekilmesi, kurak dönemlerde obruk oluşumunu tetikler."
+          },
+          "answer": "C",
+          "solution": "A şıkkındaki \"gün ışığı süresi\" astronomi ve iklim bilimi, B şıkkındaki \"enerji bandı\" katı hâl fiziği, D şıkkındaki \"buhar basıncı\" kimya, E şıkkındaki \"yer altı suyu\" ise hidroloji ve yer bilimi kavram alanlarına ait teknik terimlerdir. C şıkkındaki \"su yüzüne çıkmak\" ifadesi ilk bakışta sıvı fiziği çağrışımı yapsa da bağlamda gizli kalmış bilimsel bir gerçeğin \"görünür ve bilinir hâle gelmesi\" anlamını taşıyan kalıplaşmış bir deyimdir.",
+          "trapNote": "'Su yüzüne çıkmak' ifadesi 'su' ve 'yüzey' sözcüklerini barındırdığı için hidroloji terimi sanılabilir; oysa cümlede klinik yan etkilerin açığa çıkmasını anlatır.",
+          "verifyRef": "verify_trk_01_03"
+        }
+      ]
+    },
+    {
+      "tier": 2,
+      "title": "TEST 02 · BAĞLAM, DENEY VE VERİ",
+      "subtitle": "Derlem Tabloları, Diyagramlar, Metafor Riski ve TDK İşlev Tuzakları",
+      "questions": [
+        {
+          "id": "TRK-01-04",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.4",
+            "KB2.10",
+            "T.O",
+            "Veri Okuryazarlığı"
+          ],
+          "contextTag": "Derlem Tablosu & Oran",
+          "stem": "Bir üniversite dil bilimi ekibi, 460 cümlelik bir bilim ve popüler kültür derleminde dört çok anlamlı sözcüğün kullanım dağılımını aşağıdaki tabloda göstermiştir. Tablodaki verilere göre aşağıdakilerden hangisi **kesinlikle doğrudur**?",
+          "table": {
+            "headers": [
+              "Sözcük",
+              "Toplam",
+              "Terim Anlam",
+              "Gerçek Anlam",
+              "Mecaz / Kalıp"
+            ],
+            "rows": [
+              [
+                "Bağ",
+                "120",
+                "72",
+                "30",
+                "18"
+              ],
+              [
+                "Kök",
+                "160",
+                "88",
+                "48",
+                "24"
+              ],
+              [
+                "Direnç",
+                "80",
+                "40",
+                "12",
+                "28"
+              ],
+              [
+                "Eşik",
+                "100",
+                "45",
+                "20",
+                "35"
+              ]
+            ]
+          },
+          "options": {
+            "A": "Terim anlam kullanım sayısı en yüksek olan sözcük 'kök', terim anlam oranı en yüksek olan sözcük ise 'bağ'dır.",
+            "B": "Mecaz/kalıp kullanım oranı en yüksek olan sözcük, aynı zamanda mecaz sayısı da en fazla olan 'eşik'tir.",
+            "C": "Derlemdeki tüm sözcük kullanımlarının yarıdan fazlası gerçek veya mecaz/kalıp anlamında gerçekleşmiştir.",
+            "D": "Terim anlam oranı %50'nin altında kalan tek sözcük, toplam kullanımı en düşük olan 'direnç'tir.",
+            "E": "'Bağ' sözcüğünün gerçek anlam kullanım oranı, 'kök' sözcüğünün gerçek anlam kullanım oranından yüksektir."
+          },
+          "answer": "A",
+          "solution": "Terim anlam sayıları karşılaştırıldığında en yüksek değer $88$ ile 'kök' sözcüğüne aittir ($88 > 72 > 45 > 40$). Terim anlam oranları ise 'bağ' için $\\frac{72}{120} = \\%60$, 'kök' için $\\frac{88}{160} = \\%55$, 'direnç' için $\\frac{40}{80} = \\%50$ ve 'eşik' için $\\frac{45}{100} = \\%45$ bulunur; dolayısıyla oran bakımından en yüksek sözcük 'bağ'dır (A doğru). B yanlıştır: mecaz/kalıp oranı 'eşik'te $\\frac{35}{100} = \\%35$, 'direnç'te $\\frac{28}{80} = \\%35$ olup eşittir. C yanlıştır: toplam terim kullanımı $245/460 > \\%50$'dir (gerçek+mecaz = $110+105 = 215 < 230$). D yanlıştır: %50 altında kalan tek sözcük 'eşik'tir (%45). E yanlıştır: 'bağ' gerçek anlam oranı $\\frac{30}{120} = \\%25$, 'kök' ise $\\frac{48}{160} = \\%30$'dur.",
+          "trapNote": "Sayısal derlem tablolarında toplam sayının farklı olması (80, 100, 120, 160), en yüksek adet ile en yüksek oranın farklı sözcüklere düşmesine yol açar.",
+          "verifyRef": "verify_trk_01_04"
+        },
+        {
+          "id": "TRK-01-05",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.10",
+            "T.O",
+            "Veri Okuryazarlığı",
+            "Görsel Okuryazarlık"
+          ],
+          "contextTag": "Terim Sıklık Grafiği",
+          "stem": "Aşağıdaki sütun grafiğinde, eşit hacimli (1000'er cümlelik) **Popüler Bilim** ve **Hakemli Makale** alt derlemlerinde dört sözcüğün yalnızca **terim anlamıyla** kullanım sayıları verilmiştir. Grafikteki verilere göre aşağıdakilerden hangisi **söylenemez**?",
+          "svgSpec": {
+            "type": "groupedBarChart",
+            "title": "Metin Türüne Göre Terim Anlamlı Kullanım Sıklığı",
+            "width": 370,
+            "height": 195,
+            "maxY": 60,
+            "stepY": 15,
+            "unit": "adet/1000 cümle",
+            "categories": [
+              "Dalga",
+              "Çekim",
+              "İletken",
+              "Sürtünme"
+            ],
+            "series": [
+              {
+                "name": "Popüler Bilim",
+                "color": "#F43F5E",
+                "values": [
+                  24,
+                  16,
+                  20,
+                  15
+                ]
+              },
+              {
+                "name": "Hakemli Makale",
+                "color": "#881337",
+                "values": [
+                  48,
+                  40,
+                  35,
+                  27
+                ]
+              }
+            ]
+          },
+          "options": {
+            "A": "Dört sözcüğün hakemli makalelerdeki toplam terim kullanımı, popüler bilim metinlerindekinin tam iki katıdır.",
+            "B": "Popüler bilimden hakemli makaleye geçişte mutlak artış bakımından 'dalga' ve 'çekim' eşit değişim göstermiştir.",
+            "C": "Oransal artış bakımından 'sürtünme' sözcüğündeki değişim (%80), 'iletken' sözcüğündeki değişimden (%75) yüksektir.",
+            "D": "Popüler bilim metinlerindeki dört sözcüklük toplam terim kullanımında en büyük pay 'dalga' sözcüğüne aittir.",
+            "E": "Hakemli makalelerde popüler bilim metinlerine göre oransal artışı en yüksek olan sözcük 'dalga'dır."
+          },
+          "answer": "E",
+          "solution": "Toplamlar Popüler Bilim için $24 + 16 + 20 + 15 = 75$ ve Hakemli Makale için $48 + 40 + 35 + 27 = 150$'dir; oran tam olarak $150/75 = 2$'dir (A doğru). Mutlak artışlar: Dalga $48 - 24 = 24$, Çekim $40 - 16 = 24$, İletken $35 - 20 = 15$, Sürtünme $27 - 15 = 12$ olduğundan Dalga ve Çekim eşittir (B doğru). Oransal artışlar: Sürtünme $\\frac{12}{15} = \\frac{4}{5} = \\%80$, İletken $\\frac{15}{20} = \\frac{3}{4} = \\%75$ (C doğru). Popüler bilimde en yüksek pay $\\frac{24}{75} = \\%32$ ile Dalga'dadır (D doğru). Ancak oransal artışta Dalga $\\frac{24}{24} = \\%100$ iken Çekim $\\frac{24}{16} = \\frac{3}{2} = \\%150$ artışla zirvededir; bu nedenle E söylenemez.",
+          "trapNote": "Dalga ve Çekim'in mutlak artışta +24 ile eşit olması, başlangıç değeri daha küçük olan Çekim'in oransal artışta (%150) Dalga'yı (%100) geçtiğini gizleyen klasik bir tuzaktır.",
+          "verifyRef": "verify_trk_01_05"
+        },
+        {
+          "id": "TRK-01-06",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.14",
+            "T.O",
+            "E3.7"
+          ],
+          "contextTag": "Çok Anlamlılık Matrisi",
+          "stem": "\"Gerilim\" sözcüğünün farklı bağlamlardaki dört anlamı aşağıda numaralanmıştır:\n1. Birim yük başına düşen elektriksel potansiyel farkı (elektromanyetizma terimi).\n2. Birim kesit alanına etki eden iç kuvvet (mukavemet ve mühendislik terimi).\n3. İki grup veya toplum arasındaki anlaşmazlık ve gerginlik durumu (soyut/mecaz anlam).\n4. Bir telin, yayın veya ipin çekilerek gergin tutulması hâli (fiziksel durum).\nBuna göre aşağıdaki cümlelerin hangisinde \"gerilim\" sözcüğü, yukarıda numaralanmış anlamların **hiçbiriyle örtüşmez**?",
+          "options": {
+            "A": "Yüksek gerilim hatlarında enerji kaybını azaltmak için potansiyel farkı artırılırken akım düşürülür.",
+            "B": "Köprü kirişinin orta açıklığındaki çekme gerilimi, çeliğin akma sınırını aşmadıkça kalıcı biçim değişimi oluşmaz.",
+            "C": "Keman telinin gerilimi artırıldığında telde oluşan duran dalganın temel frekansı yükselir.",
+            "D": "Yönetmen, bilimsel bir keşfin öyküsünü anlattığı belgeselde izleyiciyi son sahneye dek canlı tutan güçlü bir gerilim kurdu.",
+            "E": "İki araştırma ekibi arasındaki veri paylaşımı anlaşmazlığı, uluslararası kongrede ciddi bir gerilim yarattı."
+          },
+          "answer": "D",
+          "solution": "A şıkkı doğrudan elektriksel potansiyel farkını (1. anlam), B şıkkı mühendislikte kiriş kesitine etki eden çekme kuvvetini (2. anlam), C şıkkı telin gerginlik hâlini (4. anlam), E şıkkı ise iki ekip arasındaki uyuşmazlığı ve gerginliği (3. anlam) karşılamaktadır. D şıkkındaki \"gerilim\" ise anlatıda izleyicinin merak, beklenti ve heyecan yoğunluğunu ifade eden ayrı bir anlamda kullanılmıştır; dolayısıyla verilen dört anlamın hiçbiriyle örtüşmez.",
+          "trapNote": "D şıkkında 'belgeselde bilimsel bir keşif' geçse de 'gerilim kurmak' ifadesi fiziksel gerginliği ya da toplumsal çatışmayı değil, dramatik merak yoğunluğunu anlatır.",
+          "verifyRef": "verify_trk_01_06"
+        },
+        {
+          "id": "TRK-01-07",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.7",
+            "KB2.19",
+            "T.O",
+            "Bilgi Okuryazarlığı"
+          ],
+          "contextTag": "Bilimsel Metafor & Somutlama",
+          "stem": "Aşağıdaki parçaya göre bilimsel kavram öğretiminde **metafor ve somutlama** kullanımıyla ilgili hangisine **kesinlikle ulaşılabilir**?\n\"Bilim iletişimcileri, gen düzenleme süreçlerini anlatırken mikroskobik mekanizmaları çoğu kez günlük nesnelerle somutlar. Örneğin rehber RNA molekülü hedef DNA dizisini bulan bir 'adres etiketi', Cas9 enzimi ise o noktadan kesim yapan bir 'moleküler makas' olarak tanımlanır. Ancak bu metaforlar, öğrencilerin süreci gerçekte çelik makas gibi mekanik bir kesim sanmasına yol açabilir; oysa gerçekleşen olay, enzim ve nükleik asit arasındaki kimyasal bağların kırılıp yeniden kurulmasıdır.\"",
+          "options": {
+            "A": "Bilimsel metinlerde metafor kullanımı, öğrencilerin kavram yanılgısını tamamen ortadan kaldırır.",
+            "B": "Somutlama amaçlı metaforlar, mikroskobik süreçlerin anlaşılmasını kolaylaştırsa da kimyasal gerçekliğin mekanik sanılması riskini taşır.",
+            "C": "'Moleküler makas' ifadesi, biyokimyada enzimin çelik benzeri sert bir yapıda olduğunu belirten gerçek anlamlı bir terimdir.",
+            "D": "DNA üzerindeki düzenlemeler, enzimin fiziksel basınç uygulayarak molekül zincirini koparmasıyla gerçekleşir.",
+            "E": "Rehber RNA'nın 'adres etiketi' olarak adlandırılması, somut anlamlı bir sözcüğün soyutlanmasına tipik bir örnektir."
+          },
+          "answer": "B",
+          "solution": "Parça, 'adres etiketi' ve 'moleküler makas' metaforlarının mikroskobik mekanizmaları günlük nesnelerle somutlamak amacıyla kullanıldığını, ancak bunun süreci çelik makas gibi mekanik bir kesim sanma riski doğurduğunu açıkça belirtmektedir (B doğru). A parçadaki uyarıyla çelişir. C ve D metaforu gerçeklik/mekanik işlem sanan kavram yanılgısının ta kendisidir. E ise kavramı tersine çevirir: soyut/mikroskobik moleküler tanıma sürecini günlük nesneye ('adres etiketi') benzetmek **soyutlama** değil **somutlama**dır.",
+          "trapNote": "E şıkkı somutlama ve soyutlama terimlerini bilinçli olarak yer değiştirir; bir süreci günlük nesneyle görünür kılmak daima somutlamadır.",
+          "verifyRef": "verify_trk_01_07"
+        },
+        {
+          "id": "TRK-01-08",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.14",
+            "KB2.19",
+            "T.O",
+            "E3.4"
+          ],
+          "contextTag": "Bağlamsal Anlam & Kalıp",
+          "stem": "Aşağıdaki parçada geçen **\"görünmez süzgeç\"** sözüyle anlatılmak istenen aşağıdakilerden hangisidir?\n\"Bilimsel dergilerde yalnızca istatistiksel olarak anlamlı bulunan deneylerin yayımlanması, literatürün gerçeği olduğundan daha iyimser yansıtmasına neden olur. Negatif sonuçların çekmeceye kaldırılması, araştırma alanının pusulasını şaşırmasına yol açar. Çünkü bir hipotezi çürüten temiz bir deney de en az doğrulayan deney kadar değerli bilgi taşır. Tekrarlanabilirlik kriziyle yüzleşen disiplinler, son yıllarda veri setlerini sonuçtan bağımsız yayımlayarak bu **görünmez süzgeci** kırmaya çalışıyor.\"",
+          "options": {
+            "A": "Deney düzeneğindeki mikroskobik kirleticileri ayıran laboratuvar filtresi",
+            "B": "Araştırmacıların istatistiksel yazılım kullanarak aykırı verileri temizleme yöntemi",
+            "C": "Yalnızca anlamlı veya olumlu sonuçların yayımlanıp negatif bulguların dışarıda bırakılmasıyla oluşan seçici eleme mekanizması",
+            "D": "Hakem heyetinin bilimsel dili sadeleştirerek teknik terimleri metinden ayıklama ilkesi",
+            "E": "Makale başlıklarında kullanılan anahtar sözcüklerin arama motorlarınca sıralanması"
+          },
+          "answer": "C",
+          "solution": "Parçanın girişinde kurulan nedensellik bağı, 'görünmez süzgeç' ifadesinin göndergesini kesin olarak belirler: yalnızca istatistiksel açıdan anlamlı deneylerin yayımlanması ve negatif sonuçların 'çekmeceye kaldırılması' literatürü tek yönlü biçimde eleyen örtülü bir yayım yanlılığı oluşturur. C şıkkı tam olarak bu seçici eleme mekanizmasını tanımlar. A sözcüğün gerçek laboratuvar anlamını hedefleyen tuzaktır; B, D ve E ise metinde sözü edilmeyen veri temizleme, dil sadeleştirme ve indeksleme süreçleridir.",
+          "trapNote": "Süzgeç sözcüğünün laboratuvar filtresini (A) veya istatistiksel veri temizliğini (B) çağrıştırması, önceki cümlede tanımlanan 'negatif sonuçların yayımlanmaması' bağlamını kaçıranlar için kurulmuştur.",
+          "verifyRef": "verify_trk_01_08"
+        },
+        {
+          "id": "TRK-01-09",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.4",
+            "KB2.10",
+            "T.O",
+            "Görsel Okuryazarlık",
+            "Veri Okuryazarlığı"
+          ],
+          "contextTag": "Kavram Alanı Aktarım Ağı",
+          "stem": "Fiziksel anlamıyla 'kapı altındaki basamak' olan **eşik** sözcüğünün disiplinler arası anlam aktarım ve eş-oluşum geçiş sayılarını gösteren aşağıdaki yönlü ağa göre hangisi **kesinlikle doğrudur**?",
+          "svgSpec": {
+            "type": "dagGraph",
+            "title": "Eşik Kavramı Disiplinler Arası Anlam Aktarım Ağı",
+            "width": 365,
+            "height": 195,
+            "nodes": [
+              {
+                "id": "S1",
+                "label": "Fiziksel",
+                "x": 54,
+                "y": 97,
+                "pill": true
+              },
+              {
+                "id": "S2",
+                "label": "Nöroloji",
+                "x": 165,
+                "y": 42,
+                "pill": true
+              },
+              {
+                "id": "S3",
+                "label": "Ekoloji",
+                "x": 165,
+                "y": 152,
+                "pill": true
+              },
+              {
+                "id": "S4",
+                "label": "Bilişim",
+                "x": 278,
+                "y": 42,
+                "pill": true
+              },
+              {
+                "id": "S5",
+                "label": "Sosyoloji",
+                "x": 292,
+                "y": 152,
+                "pill": true
+              }
+            ],
+            "edges": [
+              {
+                "from": "S1",
+                "to": "S2",
+                "weight": 18,
+                "labelT": 0.48
+              },
+              {
+                "from": "S1",
+                "to": "S3",
+                "weight": 14,
+                "labelT": 0.48
+              },
+              {
+                "from": "S2",
+                "to": "S4",
+                "weight": 10,
+                "labelT": 0.5
+              },
+              {
+                "from": "S2",
+                "to": "S3",
+                "weight": 6,
+                "labelT": 0.5
+              },
+              {
+                "from": "S3",
+                "to": "S5",
+                "weight": 15,
+                "labelT": 0.5
+              },
+              {
+                "from": "S4",
+                "to": "S5",
+                "weight": 9,
+                "labelT": 0.5
+              }
+            ]
+          },
+          "options": {
+            "A": "Fiziksel anlamdan Sosyolojiye ulaşan yönlü yollar arasında en yüksek toplam geçiş değerine sahip hat 'Fiziksel -> Nöroloji -> Ekoloji -> Sosyoloji'dir (39).",
+            "B": "Gelen ve giden toplam aktarım sayısı en yüksek olan ara düğüm, 19 geçişle Bilişim alanıdır.",
+            "C": "Ekoloji alanına giren aktarım ağırlıklarının toplamı, Nöroloji alanından çıkan aktarım ağırlıklarının toplamına eşittir.",
+            "D": "Bilişim üzerinden Sosyolojiye ulaşan 3 adımlı yolun toplam değeri, doğrudan Ekoloji üzerinden giden 2 adımlı yolun değerinden küçüktür.",
+            "E": "Ağdaki tüm yönlü geçişlerin tam yarısı (%50), doğrudan Fiziksel düğümden çıkmaktadır."
+          },
+          "answer": "A",
+          "solution": "Fiziksel (S1) düğümden Sosyoloji (S5) düğümüne giden tüm yönlü yollar tek tek hesaplanır: S1 -> S3 -> S5 = $14 + 15 = 29$; S1 -> S2 -> S4 -> S5 = $18 + 10 + 9 = 37$; S1 -> S2 -> S3 -> S5 = $18 + 6 + 15 = 39$. En yüksek toplam geçiş değeri tekil olarak **39** olup A doğrudur. B yanlıştır: toplam etkileşim (gelen + giden) Bilişim'de $10 + 9 = 19$, Nöroloji'de $18 + 16 = 34$, Ekoloji'de $20 + 15 = 35$'tir. C yanlıştır: Ekoloji girişi $14 + 6 = 20$, Nöroloji çıkışı $10 + 6 = 16$'dır. D yanlıştır: Bilişim hattı $37 > 29$'dur. E yanlıştır: ağdaki toplam ağırlık $18 + 14 + 10 + 6 + 15 + 9 = 72$'dir; Fiziksel çıkış $18 + 14 = 32$ olduğundan payı $\\frac{32}{72} = \\frac{4}{9} \\approx \\%44,4$'tür.",
+          "trapNote": "Nöroloji'den Ekoloji'ye inen düşük ağırlıklı (6) ara geçişi atlayan okuyucu, en yüksek yolun Bilişim üzerinden giden 37'lik hat olduğunu sanarak A'yı kaçırır.",
+          "verifyRef": "verify_trk_01_09"
+        },
+        {
+          "id": "TRK-01-10",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.14",
+            "T.Y",
+            "E3.7"
+          ],
+          "contextTag": "TDK Yazım & Kısaltma",
+          "stem": "Bilimsel bir makaleden alınan aşağıdaki numaralanmış cümlelerden hangisinde TDK Yazım Kılavuzu'na aykırı bir **yazım yanlışı** vardır?\n(I) Katı hâl fiziğinde yarı iletken malzemelerin elektrik iletkenliği, katkı maddeleriyle hassas biçimde ayarlanır.\n(II) Bu tür sistemler art arda bağlandığında toplam direnç, bireysel dirençlerin toplamına eşit olur.\n(III) Laboratuvarda ölçülen sapma 0,25 mm'yi aşmadığı sürece optik hizalama geçerli kabul edilir.\n(IV) Araştırmacılar, deney sonucunu etkileyebilecek herhangi bir dış ön yargıdan kaçınmak için kör deney protokolü uyguladı.\n(V) Hazırlanan raporda teknik terimlerin büyük bölümü TÜBİTAK'ın bilim sözlüğünden alınmış; yanısıra yabancı kısaltmalara da Türkçe karşılık önerilmiştir.",
+          "options": {
+            "A": "I",
+            "B": "II",
+            "C": "III",
+            "D": "IV",
+            "E": "V"
+          },
+          "answer": "E",
+          "solution": "(I) cümlede 'katı hâl' düzeltme işaretiyle ve 'yarı iletken' ayrı doğru yazılmıştır. (II) cümlede ikileme niteliğindeki 'art arda' ayrı yazılmıştır (doğru). (III) cümlede uluslararası ölçü kısaltması olan 'mm'ye gelen ek açılımın ('milimetre') okunuşuna uyarak 'mm'yi' biçiminde doğru getirilmiştir. (IV) cümlede 'herhangi' bitişik, 'ön yargıdan' ise ayrı yazılmıştır (doğru). (V) cümlede büyük harfli kısaltmanın sözcük gibi okunuşuna göre yazılan 'TÜBİTAK'ın' doğrudur; ancak **yanısıra** sözcüğü TDK'ye göre bitişik değil **yanı sıra** biçiminde ayrı yazılmalıdır.",
+          "trapNote": "V. cümledeki 'TÜBİTAK'ın' kısaltmasına takılan öğrenciler, satır sonlarında gözden kaçan 'yanısıra -> yanı sıra' bitişik yazım hatasını fark edemeyebilir.",
+          "verifyRef": "verify_trk_01_10"
+        }
+      ]
+    },
+    {
+      "tier": 3,
+      "title": "TEST 03 · 2028 ÖSYM TAVAN VE ZENGİNLEŞTİRME",
+      "subtitle": "Çift Metin Sentezi, İstatistiksel Anlam, Kavramsal Çelişki ve İşlev Analizi",
+      "questions": [
+        {
+          "id": "TRK-01-11",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.7",
+            "KB2.19",
+            "KB2.20",
+            "T.O",
+            "E3.10"
+          ],
+          "contextTag": "Disiplinler Arası Terim",
+          "stem": "Aşağıdaki iki metinden hareketle **\"entropi\"** terimiyle ilgili hangisi **kesinlikle söylenebilir**?\n**Metin I (Termodinamik):** Kapalı ve yalıtılmış bir sistemde entropi, enerjinin yararlı işe dönüştürülemeyen bölümünün ve erişilebilir mikroskobik durum sayısının nicel ölçüsüdür; gündelik dilde sanıldığı gibi tek başına 'dağınık bir masa' anlamına indirgenemez.\n**Metin II (Bilgi Kuramı):** Claude Shannon'ın bilgi kuramında entropi, bir kaynağın ürettiği iletideki belirsizlik ve ortalama bilgi içeriğinin ölçüsüdür; olasılık dağılımı keskinleştikçe kaynak entropisi düşer.",
+          "options": {
+            "A": "Termodinamik ve bilgi kuramı, entropi kavramını yalnızca matematiksel biçim açısından değil, ölçtüğü fiziksel büyüklükler bakımından da bire bir özdeş tanımlar.",
+            "B": "Aynı sözcük, farklı bilim dallarında birbirinden bağımsız olguları ölçen teknik terimlere dönüşebilir; dolayısıyla gündelik 'düzensizlik' çağrışımı, her iki bağlamı da eksiksiz karşılamaz.",
+            "C": "Bilgi kuramındaki entropi, termodinamikteki ısı kaybını gündelik dile yaklaştırmak amacıyla uydurulmuş bir somutlamadır.",
+            "D": "Termodinamikte entropi artışı her zaman gözle görülür fiziksel kirlenme ve mekanik aşınma biçiminde ortaya çıkar.",
+            "E": "Her iki metinde de entropi kavramı, bilimsel terminolojiden çıkarılarak edebî bir metafor hâline getirilmiştir."
+          },
+          "answer": "B",
+          "solution": "Metin I entropiyi enerji dönüşüm sınırı ve mikroskobik durum sayısı üzerinden, Metin II ise iletideki olasılıklı belirsizlik ve ortalama bilgi miktarı üzerinden tanımlar. Bu nedenle ikisi bire bir aynı fiziksel büyüklüğü ölçmez (A yanlış); ikisi de gündelik somutlama veya edebî metafor değil kesin nicel terimdir (C ve E yanlış). D aşırı genelleme hatası taşır. B şıkkı, aynı sözcüğün farklı disiplinlerde ayrı olguları ölçen teknik terimlere dönüşebileceğini ve gündelik 'düzensizlik' çağrışımının her iki tanımı da eksik bıraktığını eksiksiz ifade eder.",
+          "trapNote": "İki metinde de 'entropi' sözcüğü ve 'ölçü' kavramı geçtiği için bunları fiziksel açıdan tamamen özdeş kabul etmek (A), terim-bağlam ayrımını gözden kaçırmaktır.",
+          "verifyRef": "verify_trk_01_11"
+        },
+        {
+          "id": "TRK-01-12",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.14",
+            "KB2.16",
+            "T.O",
+            "E3.7"
+          ],
+          "contextTag": "Anlam Özellikleri Sınıflaması",
+          "stem": "Aşağıdaki numaralanmış cümlelerde koyu yazılmış ifadelerin anlam özellikleri, sırasıyla aşağıdakilerin hangisinde doğru verilmiştir?\n(I) Yapay zekâ modelinin aşırı öğrenmesi, eğitim verilerini ezberleyip **genelleme kapısını kilitlemesinden** doğar.\n(II) Çözelti soğutulduğunda çözünen maddenin bir bölümü **aşırı doymuş** kararsız dengeden ayrılarak kristalleşir.\n(III) Uzman, iki deney arasındaki yöntem farkına oldukça **soğuk** ve mesafeli bir yorum getirdi.\n(IV) Aylarca süren saha ölçümleri, iklim tahminindeki belirsizliği gidererek tüm taşların **yerine oturmasını** sağladı.",
+          "options": {
+            "A": "Bilimsel Terim - Somutlama - Soyutlama - Kalıp Söz",
+            "B": "Somutlama - Kalıp Söz - Soyutlama - Bilimsel Terim",
+            "C": "Soyutlama - Bilimsel Terim - Somutlama - Kalıp Söz",
+            "D": "Somutlama - Bilimsel Terim - Soyutlama - Kalıp Söz",
+            "E": "Somutlama - Soyutlama - Bilimsel Terim - Kalıp Söz"
+          },
+          "answer": "D",
+          "solution": "(I) cümlede soyut bir öğrenme/genelleme olanağı, fiziksel olarak kilitlenen bir kapı imgesine büründürülmüştür (**Somutlama**). (II) cümlede 'aşırı doymuş' ifadesi, çözünürlük sınırının üzerinde çözünen içeren kimyasal sistemi tanımlayan kesin bir **Bilimsel Terim**dir. (III) cümlede sıcaklık duyusuna dayalı somut 'soğuk' sıfatı, bir yorumun ilgisiz ve eleştirel niteliğini karşılayarak **Soyutlama** kazanmıştır. (IV) cümlede 'yerine oturmak', dağınık taşların fiziksel yerleşmesini değil, belirsizliğin çözülüp düzen sağlanmasını anlatan bir **Kalıp Söz**dür. Doğru sıralama D'dedir.",
+          "trapNote": "En sık düşülen tuzak, C şıkkındaki gibi (I) somutlama ile (III) soyutlamayı karıştırmak ya da (II)'deki 'doymuş' sözcüğünü gündelik/mecaz sanmaktır.",
+          "verifyRef": "verify_trk_01_12"
+        },
+        {
+          "id": "TRK-01-13",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.10",
+            "KB2.19",
+            "T.O",
+            "Veri Okuryazarlığı",
+            "Görsel Okuryazarlık"
+          ],
+          "contextTag": "Terminoloji Eğilim Grafiği",
+          "stem": "2020-2025 yılları arasında yayımlanan yapay zekâ ve biyomedikal makalelerdeki tüm yeni kavram adlandırmaları yalnızca üç stratejiye ayrılmıştır (%100 toplam): **Yabancı Alıntı**, **Türkçe Terim** ve grafikte doğrudan çizilmeyen **Hibrit Kalıp** (kısmen Türkçe, kısmen yabancı bileşenli). Grafiğe göre aşağıdakilerden hangisine **kesinlikle ulaşılamaz**?",
+          "svgSpec": {
+            "type": "lineChart",
+            "title": "Bilimsel Terimleştirme Stratejisi Eğilimi (2020-2025)",
+            "width": 365,
+            "height": 195,
+            "minY": 0,
+            "maxY": 60,
+            "stepY": 15,
+            "unit": "%",
+            "categories": [
+              "2020",
+              "2021",
+              "2022",
+              "2023",
+              "2024",
+              "2025"
+            ],
+            "series": [
+              {
+                "name": "Yabancı Alıntı",
+                "color": "#64748B",
+                "dashed": true,
+                "values": [
+                  50,
+                  44,
+                  38,
+                  22,
+                  16,
+                  10
+                ]
+              },
+              {
+                "name": "Türkçe Terim",
+                "color": "#881337",
+                "values": [
+                  18,
+                  24,
+                  28,
+                  44,
+                  48,
+                  54
+                ]
+              }
+            ]
+          },
+          "options": {
+            "A": "Altı yıllık dönemde yıllık ortalama payı en yüksek olan strateji Türkçe Terim (%36), en düşük olan ise Yabancı Alıntı (%30) olmuştur.",
+            "B": "Hibrit Kalıp stratejisinin payı hiçbir yılda bir önceki yıla göre azalmamış, 2020'den 2025'e %12,5 artmıştır.",
+            "C": "2022'den 2023'e geçilirken Türkçe Terim payındaki artış, diğer iki stratejide oluşan toplam net azalıştan fazladır.",
+            "D": "Türkçe Terim payı 2020'den 2025'e üç katına çıkmış (%200 artmış), Yabancı Alıntı payı ise beşte birine inmiştir (%80 azalmıştır).",
+            "E": "2022-2023 aralığında gerçekleşen Türkçe Terim artışı (+16 puan), diğer tüm ardışık yıl aralıklarındaki artışlardan büyüktür."
+          },
+          "answer": "C",
+          "solution": "Önce her yıl $H = 100 - (Y + T)$ formülüyle grafikte çizilmeyen Hibrit Kalıp serisi hesaplanır: $2020: 32$, $2021: 32$, $2022: 34$, $2023: 34$, $2024: 36$, $2025: 36$. Yıllık ortalamalar: Türkçe Terim $(18+24+28+44+48+54)/6 = 216/6 = \\%36$, Hibrit Kalıp $204/6 = \\%34$, Yabancı Alıntı $180/6 = \\%30$ (A doğru). Hibrit Kalıp hiç azalmamış ve $32$'den $36$'ya $\\frac{4}{32} = \\%12,5$ artmıştır (B doğru). 2020->2025 değişiminde Türkçe Terim $18 \\to 54$ ($+36$ puan, 3 kat = %200 artış), Yabancı Alıntı $50 \\to 10$ ($-40$ puan, 1/5'ine inme = %80 azalış) olmuştur (D doğru). Ardışık Türkçe Terim artışları $+6, +4, +16, +4, +6$ olduğundan zirve $+16$ ile 2022-2023'tedir (E doğru). C ise yanlıştır: toplam her yıl %100'e sabitlendiği için 2022->2023 arasında Türkçe Terim artışı ($+16$), Yabancı Alıntı ($-16$) ve Hibrit Kalıp ($0$) değişimlerinin net azalışına ($16$) **büyüklükçe eşittir**, ondan fazla olamaz.",
+          "trapNote": "Grafikte yalnızca iki çizginin görünmesi, 3. bileşenin (Hibrit Kalıp) yıllık %100 toplamını sabitleme ilkesini gizler; bu yüzden +16'lık artışla net -16'lık azalış zorunlu olarak eşittir.",
+          "verifyRef": "verify_trk_01_13"
+        },
+        {
+          "id": "TRK-01-14",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.7",
+            "KB2.19",
+            "T.O",
+            "E3.6"
+          ],
+          "contextTag": "Bilim Felsefesi & Metafor",
+          "stem": "Bu parçaya göre bilimsel anlatımda metafor kullanımına ilişkin **asıl uyarı** aşağıdakilerden hangisidir?\n\"Moleküler biyolojide DNA'nın 'yaşamın yazılım kodu', mutasyonların ise 'yazım hatası' biçiminde adlandırılması, bilgisayar bilimiyle ortak bir kavram alanı kurarak halkın konuya erişimini kolaylaştırır. Ancak bir yazılım kodunun amaçlı bir tasarımcı ve sabit bir komut-çıktı mantığı gerektirmesi, bu metaforu gereğinden fazla zorlayan okuyucuyu yanıltır. Çünkü genler bağımsız bir iradeyle hareket etmez; protein üretimi, hücre içi kimyasal derişimlere ve çevresel sinyallere bağlı olasılıklı etkileşimlerle biçimlenir. Bilim insanları, bu tür metaforları açıklayıcı iskele olarak kullanmalı; kuramsal sınırları zorladıkları anda ise yerlerine kesin terimsel tanımları koymalıdır.\"",
+          "options": {
+            "A": "Yardımcı bir somutlama aracı olan metaforun kendi yapısal çağrışımlarını, incelenen olgunun gerçek çalışma ilkesiyle özdeşleştirmek yanıltıcı çıkarımlara yol açar.",
+            "B": "Farklı disiplinlerin kavram alanlarından ödünç alınan ifadeler, bilim iletişiminde hiçbir koşulda anlaşılabilirlik sağlamaz.",
+            "C": "Biyolojik süreçlerin bütünüyle rastlantısal ve kuralsız olduğu gerçeği, yazılım metaforu yüzünden gözden kaçırılır.",
+            "D": "Hücre içi kimyasal etkileşimleri açıklayabilmek için tüm teknik terimler gündelik dildeki deyimlerle değiştirilmelidir.",
+            "E": "Bilgisayar bilimine ait teknik terimler, biyoloji alanında doğrudan gerçek anlam kazanarak kesinleşmiştir."
+          },
+          "answer": "A",
+          "solution": "Parça, yazılım metaforunun ilk etapta halkın konuya erişimini kolaylaştırdığını ('açıklayıcı iskele') belirtir; bu nedenle B yanlıştır. 'Olasılıklı etkileşimler', süreçlerin bütünüyle kuralsız olduğu anlamına gelmez (C yanlış). Metnin sonunda teknik terimlerin deyimlerle değiştirilmesi değil, metaforun sınırına gelindiğinde terimsel tanımlara dönülmesi savunulur (D yanlış). E ise metaforik ödünçlemeyi gerçek anlam sanır. A şıkkı, yazılım kodundaki 'amaçlı tasarımcı ve sabit komut-çıktı' çağrışımlarının genlerin olasılıklı kimyasal işleyişiyle özdeşleştirilmemesi gerektiği yönündeki asıl uyarıyı tam olarak yansıtır.",
+          "trapNote": "C şıkkındaki 'bütünüyle rastlantısal ve kuralsız' ifadesi, parçadaki 'olasılıklı etkileşim' kavramını uç bir genellemeye taşıyarak kurulmuş ince bir çeldiricidir.",
+          "verifyRef": "verify_trk_01_14"
+        },
+        {
+          "id": "TRK-01-15",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.14",
+            "KB2.20",
+            "T.O",
+            "Veri Okuryazarlığı",
+            "E3.10"
+          ],
+          "contextTag": "İstatistiksel Anlam Tuzağı",
+          "stem": "İstatistikte **\"anlamlı\"** terimi, gözlemlenen bir farkın yalnızca şans eseri ortaya çıkma olasılığının düşük olduğunu ifade eder; farkın günlük yaşamda büyük, yararlı ya da kesin biçimde kanıtlanmış olduğu anlamına gelmez. Buna göre aşağıdaki cümlelerin hangisinde \"anlamlı\" sözcüğü, bu **terimsel sınıra sadık kalınarak** kullanılmıştır?",
+          "options": {
+            "A": "İlacın 100.000 kişilik örneklemde iyileşme süresini ortalama 4 saat kısaltması istatistiksel olarak anlamlı bulunduğundan, bu ilaç kesinlikle tüm hastalar için devrim niteliğinde bir çözüm sunar.",
+            "B": "Küçük gruptaki iki ortalama arasında gözlenen 0,1 puanlık fark anlamlı çıkmadığına göre, incelenen yöntemler gerçekte kesinlikle birbirinin aynısıdır.",
+            "C": "Müdürün açılış konuşmasındaki anlamlı vurgular, laboratuvardaki tüm cihazların kalibrasyon sorununu giderdi.",
+            "D": "Çok geniş bir örneklemde gözlenen fark istatistiksel olarak anlamlı olsa da etki büyüklüğü klinik açıdan önemsiz kaldığından tedavi kılavuzu değiştirilmedi.",
+            "E": "İstatistiksel anlamlılık testinden geçen bir hipotez, hiçbir tekrar deneyine gerek kalmaksızın doğa yasası statüsü kazanır."
+          },
+          "answer": "D",
+          "solution": "Soru kökündeki terimsel sınır, istatistiksel anlamlılığı 'büyük etki', 'klinik önem' ve 'mutlak kesinlik' iddialarından ayırır. A şıkkı 4 saatlik kısalmayı 'devrim niteliğinde ve kesin çözüm'e, E şıkkı ise tekrarlanmamış hipotezi 'doğa yasası'na genişleterek terim sınırını ihlal eder. B şıkkı 'anlamlı fark bulunamadı' sonucunu 'yöntemler kesinlikle aynıdır' yargısına çevirerek yanlış mantık kurar (küçük örneklemde gerçek fark gözden kaçabilir). C şıkkı gündelik ('manidar') anlamdır. Yalnızca D şıkkı istatistiksel anlamlılık ile klinik etki büyüklüğünü birbirinden doğru biçimde ayırır.",
+          "trapNote": "A ve E şıkları bilimsel tını taşısalar da 'anlamlı' teriminin gündelik 'büyük/kesin' çağrışımını bilimsel sonuçmuş gibi gizlice metne sızdırır.",
+          "verifyRef": "verify_trk_01_15"
+        },
+        {
+          "id": "TRK-01-16",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.14",
+            "KB2.19",
+            "T.O",
+            "E3.7"
+          ],
+          "contextTag": "Kavramsal Terim Çelişkisi",
+          "stem": "Aşağıdaki numaralanmış cümlelerin hangilerinde bilimsel terimler, **kavram karşılıklarına aykırı** biçimde kullanılmıştır?\n(I) Ses dalgalarının dar bir aralıktan geçerken doğrusal yayılımdan saparak bükülmesi, **kırınım** terimiyle açıklanır.\n(II) Işığın saydam olmayan bir yüzeyce tutularak ısı enerjisine dönüştürülmesi sürecine **soğurulma** adı verilir.\n(III) Farklı iki ortamın ayırıcı yüzeyine gelen ışının ortam değiştirmeden aynı ortama geri dönmesine **kırılma** denir.\n(IV) Aynı anda aynı noktada karşılaşan iki dalganın genliklerinin üst üste binerek birbirini güçlendirmesi ya da sönümlemesi **girişim** olarak tanımlanır.\n(V) Bir maddenin birim hacmindeki kütlesi olan **özgül ağırlık** kavramı, kütle çekimi ivmesinden bağımsızdır.",
+          "options": {
+            "A": "I ve III",
+            "B": "III ve V",
+            "C": "II ve IV",
+            "D": "I ve V",
+            "E": "II ve III"
+          },
+          "answer": "B",
+          "solution": "(I) dalga bükülmesi olan kırınım (difraksiyon), (II) ışığın yüzeyce tutulup ısıya dönüşmesi olan soğurulma ve (IV) dalgaların süperpozisyonu olan girişim kavramlarını doğru tanımlar. Buna karşılık (III) cümlede ışının ortam değiştirmeden aynı ortama geri dönmesi kırılma değil **yansıma** terimidir; kırılma için ışının farklı ortama geçmesi gerekir. (V) cümlede ise birim hacim kütlesi olan ve çekim ivmesinden ($g$) bağımsız büyüklük özgül ağırlık değil **özkütle**dir; özgül ağırlık birim hacmin ağırlığı olup $g$'ye bağlıdır. Bu nedenle hatalı terim kullanımları III ve V'tedir.",
+          "trapNote": "(I)'deki 'kırınım' ile (III)'teki 'kırılma' sözcüklerinin ses benzerliği, ayrıca (V)'teki 'özgül ağırlık' ile 'özkütle' kavramlarının gündelik yaşamda birbirinin yerine kullanılması temel çeldiricilerdir.",
+          "verifyRef": "verify_trk_01_16"
+        },
+        {
+          "id": "TRK-01-17",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.4",
+            "KB2.10",
+            "KB2.16",
+            "T.O",
+            "Görsel Okuryazarlık"
+          ],
+          "contextTag": "Sistem Kavram Ağı Analizi",
+          "stem": "Bir sistem bilimi dersliğinde oluşturulan kavram alanı ağındaki yönlü oklar ve üzerlerindeki sayılar, bir kavramdan diğerine aktarılan **ortak çekirdek terim sayısını** göstermektedir. Ağdaki bağlantılara ve kavramların işlevlerine göre aşağıdakilerden hangisi **yanlıştır**?",
+          "svgSpec": {
+            "type": "dagGraph",
+            "title": "Sistem ve Denge Kavram Alanı Ağı",
+            "width": 365,
+            "height": 212,
+            "nodes": [
+              {
+                "id": "N1",
+                "label": "Sistem",
+                "x": 50,
+                "y": 105,
+                "pill": true
+              },
+              {
+                "id": "N2",
+                "label": "Denge",
+                "x": 152,
+                "y": 42,
+                "pill": true
+              },
+              {
+                "id": "N3",
+                "label": "Geri Besleme",
+                "x": 152,
+                "y": 168,
+                "pill": true
+              },
+              {
+                "id": "N4",
+                "label": "Kararlılık",
+                "x": 284,
+                "y": 42,
+                "pill": true
+              },
+              {
+                "id": "N5",
+                "label": "Homeostazi",
+                "x": 284,
+                "y": 105,
+                "pill": true
+              },
+              {
+                "id": "N6",
+                "label": "Aşırı Sapma",
+                "x": 284,
+                "y": 168,
+                "pill": true
+              }
+            ],
+            "edges": [
+              {
+                "from": "N1",
+                "to": "N2",
+                "weight": 6,
+                "labelT": 0.48
+              },
+              {
+                "from": "N1",
+                "to": "N3",
+                "weight": 8,
+                "labelT": 0.48
+              },
+              {
+                "from": "N2",
+                "to": "N4",
+                "weight": 5,
+                "labelT": 0.5
+              },
+              {
+                "from": "N2",
+                "to": "N5",
+                "weight": 7,
+                "labelT": 0.5
+              },
+              {
+                "from": "N3",
+                "to": "N5",
+                "weight": 9,
+                "labelT": 0.5
+              },
+              {
+                "from": "N3",
+                "to": "N6",
+                "weight": 4,
+                "labelT": 0.5
+              },
+              {
+                "from": "N4",
+                "to": "N5",
+                "weight": 3,
+                "labelT": 0.5
+              }
+            ]
+          },
+          "options": {
+            "A": "En yüksek gelen ortak terim toplamına (19) sahip olan uç kavram, negatif geri besleme ve dengeyle ilişkilenen 'Homeostazi'dir.",
+            "B": "'Sistem' kavramından 'Homeostazi'ye ulaşan yollar arasında kenar sayısı en fazla olan hat (3 kenar), toplam ortak terim ağırlığı en yüksek olan hat değildir.",
+            "C": "Hem 'Homeostazi' hem 'Aşırı Sapma', doğrudan 'Geri Besleme' kavramından terim devralan iki ayrı uç kavramdır.",
+            "D": "Ağdaki tüm yönlü bağlantıların ağırlık toplamı 42 olup bu toplamın tam üçte biri (14), doğrudan 'Sistem' çatı kavramından çıkan oklara aittir.",
+            "E": "Gelen ortak terim toplamı giden ortak terim toplamından büyük olan tek ara (hem ok alan hem ok veren) kavram 'Geri Besleme'dir."
+          },
+          "answer": "E",
+          "solution": "Düğüm giriş/çıkış toplamları şöyledir: Sistem (giriş $0$, çıkış $6+8=14$), Denge (giriş $6$, çıkış $5+7=12$), Geri Besleme (giriş $8$, çıkış $9+4=13$), Kararlılık (giriş $5$, çıkış $3$), Homeostazi (giriş $7+9+3=19$, çıkış $0$), Aşırı Sapma (giriş $4$, çıkış $0$). A doğrudur (Homeostazi girişi $19$). Sistem -> Homeostazi yolları: N1->N3->N5 = $8+9=17$ (2 kenar), N1->N2->N5 = $6+7=13$ (2 kenar), N1->N2->N4->N5 = $6+5+3=14$ (3 kenar); en uzun adım sayısı ($14$) en yüksek ağırlığa ($17$) sahip değildir (B doğru). Homeostazi ve Aşırı Sapma çıkışları $0$ olup ikisi de Geri Besleme'den ok alır (C doğru). Tüm kenar toplamı $6+8+5+7+9+4+3=42$, Sistem çıkışı $14$ olduğundan $\\frac{14}{42} = \\frac{1}{3}$ (D doğru). E yanlıştır: ara düğümlerden yalnızca **Kararlılık** için giriş $>$ çıkış ($5 > 3$) sağlanırken **Geri Besleme** için $8 < 13$'tür.",
+          "trapNote": "Ağdaki en büyük ara toplam (8 + 13 = 21) 'Geri Besleme' düğümüne ait olduğu için öğrencinin gelen/giden ok yönlerini ters okuyup E şıkkını doğru sanması hedeflenmiştir.",
+          "verifyRef": "verify_trk_01_17"
+        },
+        {
+          "id": "TRK-01-18",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.14",
+            "KB2.20",
+            "T.O",
+            "T.Y",
+            "Sürdürülebilirlik Okuryazarlığı"
+          ],
+          "contextTag": "Noktalama, Yazım & İşlev",
+          "stem": "Aşağıdaki numaralanmış cümlelerden oluşan bilimsel metinde geçen yazım, noktalama ve anlam özellikleriyle ilgili hangisi **yanlıştır**?\n(I) İklim modelleri; yüzey sıcaklığı, deniz buzu kalınlığı ve atmosferik nem gibi birbiriyle etkileşim hâlindeki değişkenleri eş zamanlı işler.\n(II) Kutup bölgelerinde **kar** örtüsünün azalması yüzey yansıtıcılığını düşürdüğünden enerji dengesi bozulur; bu süreç, **yapay zekâ** destekli benzetimlerde **hâlâ** yüksek belirsizlik taşır.\n(III) Kurumun yayımladığı **TÜBİTAK'a** ait teknik rehberde, model çıktılarının mutlak gerçek değil olasılıklı kestirim olduğu vurgulanır.\n(IV) Dolayısıyla veri **açığı** bulunan katmanlarda kesin hüküm kurmak bilimsel dürüstlükle bağdaşmaz.",
+          "options": {
+            "A": "(I) numaralı cümlede noktalı virgül (;), aralarında virgül bulunan iki bağımsız sıralı cümleyi birbirinden ayırmak için kullanılmıştır.",
+            "B": "(II) numaralı cümlede geçen 'hâlâ' sözcüğündeki düzeltme işareti, yazılışları benzer ama anlamları farklı iki sözcüğün ('hala' / 'hâlâ') karışmasını önler.",
+            "C": "(II) numaralı cümlede 'kar' sözcüğü yağış anlamında olduğundan düzeltme işareti almadan yazılmış; 'yapay zekâ' tamlamasında ise ince ünlüyle okunuşu göstermek için düzeltme işareti korunmuştur.",
+            "D": "(III) numaralı cümlede 'TÜBİTAK'a' kısaltmasına getirilen ek, harflerin tek tek okunuşuna ('ke'ye) göre değil, kısaltmanın sözcük gibi okunuşuna göre seçilmiştir.",
+            "E": "(IV) numaralı cümledeki 'veri açığı' tamlamasında 'açık' sözcüğü, fiziksel bir aralık anlamından sıyrılarak 'eksiklik, yetersizlik' biçiminde kavramsal/soyut bir anlam kazanmıştır."
+          },
+          "answer": "A",
+          "solution": "(I) numaralı cümlede tek bir yüklem ('işler') bulunduğundan iki bağımsız sıralı cümle yoktur; noktalı virgül (;), kendisinden sonra virgülle ayrılmış eş görevli ögeler ('yüzey sıcaklığı, deniz buzu kalınlığı ve atmosferik nem') geldiği için **özneyi** ('İklim modelleri') belirgin kılmak amacıyla kullanılmıştır. Bu nedenle A yanlıştır. B, 'hâlâ' / 'hala' anlam ayrımını; C, 'kar' (yağış) ve 'yapay zekâ' (ince okunuş) yazımını; D, sözcük gibi okunan büyük harfli kısaltmada 'TÜBİTAK'a' ek kuralını; E ise 'açık' sözcüğünün 'eksiklik/yetersizlik' biçiminde soyut anlam kazanmasını doğru açıklar.",
+          "trapNote": "Noktalı virgülün en sık ezberlenen görevi 'virgüllü sıralı cümleleri ayırmak' olduğu için, tek yüklemli (I). cümlede özneyi ayırma işlevi dikkatle kontrol edilmezse A doğru sanılabilir.",
+          "verifyRef": "verify_trk_01_18"
+        }
+      ]
+    }
+  ],
+  "openEnded": [
+    {
+      "id": "TRK-01-OE1",
+      "title": "Bilimsel Metinlerde Anlam Katmanları, Kavram Dağılımı ve Terimleştirme Raporu",
+      "tymmCodes": [
+        "KB2.10",
+        "KB2.14",
+        "KB2.19",
+        "T.O",
+        "T.Y",
+        "Veri Okuryazarlığı",
+        "Görsel Okuryazarlık"
+      ],
+      "totalPoints": 12,
+      "context": "Bir bilim iletişimi merkezi; Mühendislik, Tıp ve Ekoloji disiplinlerinden seçilen eşit hacimli üç derlemde (her disiplinde $n = 200$ hedeflenen çok anlamlı ifade; toplam $600$ ifade) sözcüklerin hangi anlam katmanında kullanıldığını aşağıdaki grafikte raporlamıştır. Ayrıca derlemden alınan üç örnek cümle şöyledir:\n- **C1 (Mühendislik):** \"Yarı iletken **eşik** gerilimi aşıldığında transistör doyuma ulaşır.\"\n- **C2 (Tıp):** \"Bağışıklık hücreleri, yabancı proteinleri **tanıyıp işaretleyen bir devriye ordusu** gibi davranır.\"\n- **C3 (Ekoloji):** \"Uzun süren kuraklık uyarıları **kulak ardı edildiğinde**, ekosistemin **geri dönüş eşiği** aşılır.\"",
+      "svgSpec": {
+        "type": "groupedBarChart",
+        "title": "Disiplinlere Göre Anlam Katmanı Dağılımı (n=200/alan)",
+        "width": 385,
+        "height": 200,
+        "maxY": 150,
+        "stepY": 30,
+        "unit": "adet",
+        "categories": [
+          "Mühendislik",
+          "Tıp",
+          "Ekoloji"
+        ],
+        "series": [
+          {
+            "name": "Terim Anlam",
+            "color": "#881337",
+            "values": [
+              130,
+              110,
+              90
+            ]
+          },
+          {
+            "name": "Somutlama",
+            "color": "#BE123C",
+            "values": [
+              44,
+              60,
+              76
+            ]
+          },
+          {
+            "name": "Kalıp Söz",
+            "color": "#64748B",
+            "values": [
+              26,
+              30,
+              34
+            ]
+          }
+        ]
+      },
+      "parts": [
+        {
+          "label": "a",
+          "prompt": "Grafikteki verilere göre üç disiplinin toplamında ($600$ ifade) Terim Anlam, Somutlama ve Kalıp Söz kategorilerinin sadeleşmiş kesir ve yüzde paylarını hesaplayınız. Terim Anlam payının %50'nin altında kaldığı tek disiplini sayısal kanıtıyla belirleyiniz.",
+          "points": 3
+        },
+        {
+          "label": "b",
+          "prompt": "Somutlama kullanım sayısının Mühendislik alanından Ekoloji alanına mutlak farkını ve oransal artışını (sadeleşmiş kesir ve onda birliğe yuvarlanmış yüzde olarak) hesaplayınız. Bu artışın bilim iletişiminde doğurabileceği bir kavram yanılgısı riskini yazınız.",
+          "points": 3
+        },
+        {
+          "label": "c",
+          "prompt": "Verilen C1, C2 ve C3 örnek cümlelerindeki koyu yazılmış ifadelerin anlam katmanlarını (terim anlam, somutlama/metafor, kalıp söz) gerekçeleriyle eşleştiriniz. C3 cümlesindeki iki ayrı yapıyı mutlaka ayrı ayrı sınıflandırınız.",
+          "points": 3
+        },
+        {
+          "label": "d",
+          "prompt": "C2 cümlesindeki metaforun öğrencide oluşturabileceği 'hücrelerin bilinçli bir asker gibi karar verdiği' yanılgısını gidermek için aynı olguyu anlatan tek cümlelik nesnel ve terimsel bir yeniden yazım öneriniz; tercih gerekçenizi kısaca açıklayınız.",
+          "points": 3
+        }
+      ],
+      "rubric": [
+        {
+          "criterion": "a) Toplam Anlam Katmanı Oranları ve Eşik Kontrolü",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "Üç kategori toplamı (330, 180, 90), sadeleşmiş kesir ve yüzdeleri (11/20=%55, 3/10=%30, 3/20=%15) ile Ekoloji (%45 < %50) kanıtı eksiksiz doğrudur."
+            },
+            {
+              "label": "Kısmi",
+              "points": 2,
+              "descriptor": "Toplam oranlar doğru ancak Ekoloji kanıtı veya kesir sadeleştirmesi eksiktir."
+            },
+            {
+              "label": "Başlangıç",
+              "points": 1,
+              "descriptor": "Yalnızca tek kategorinin oranı veya toplamı doğru hesaplanmıştır."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Hesaplama yapılmamış ya da grafik verileri yanlış okunmuştur."
+            }
+          ]
+        },
+        {
+          "criterion": "b) Mutlak Fark, Oransal Artış ve Kavram Yanılgısı Riski",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "Mutlak fark (32), kesir (8/11) ve yaklaşık yüzde (%72,7) doğru hesaplanmış; somutlama artışının gerçek mekanizmayı basitleştirip yanılgı yaratma riski gerekçelendirilmiştir."
+            },
+            {
+              "label": "Kısmi",
+              "points": 2,
+              "descriptor": "Sayısal fark/oran doğru ancak risk açıklaması yüzeysel kalmıştır (ya da tersi)."
+            },
+            {
+              "label": "Başlangıç",
+              "points": 1,
+              "descriptor": "Yalnızca mutlak fark (32) doğru yazılmıştır."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Oransal artış hatalı kurulmuş (ör. taban 76 alınmış) ve risk açıklanmamıştır."
+            }
+          ]
+        },
+        {
+          "label": "c) Örnek Cümlelerde Anlam Katmanı Eşleştirmesi",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "C1 terim anlam, C2 somutlama/metafor, C3 ise 'kulak ardı edildiğinde' (kalıp söz) ve 'geri dönüş eşiği' (terim anlam) biçiminde doğru ayrıştırılıp gerekçelendirilmiştir."
+            },
+            {
+              "label": "Kısmi",
+              "points": 2,
+              "descriptor": "C1 ve C2 doğru ancak C3'teki iki yapı tek kategori altında birleştirilmiştir."
+            },
+            {
+              "label": "Başlangıç",
+              "points": 1,
+              "descriptor": "Yalnızca tek cümle doğru sınıflandırılmıştır."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Hiçbir örnek doğru gerekçelendirilmemiştir."
+            }
+          ]
+        },
+        {
+          "label": "d) Metafor Arındırmalı Nesnel/Terimsel Yeniden Yazım",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "Reseptör-antijen bağlanması veya kimyasal/biyolojik tanıma vurgulu, bilinç/irade yüklemeyen tek cümlelik nesnel yeniden yazım kurulmuş ve gerekçesi açıklanmıştır."
+            },
+            {
+              "label": "Kısmi",
+              "points": 2,
+              "descriptor": "Yeniden yazım nesneldir ancak kısmen metafor kalıntısı ('savaşır', 'komutan' vb.) içerir veya gerekçe eksiktir."
+            },
+            {
+              "label": "Başlangıç",
+              "points": 1,
+              "descriptor": "Metaforun sakıncasına değinilmiş fakat geçerli bir yeniden yazım üretilememiştir."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Yanıt boş bırakılmış veya iradi metafor aynen tekrarlanmıştır."
+            }
+          ]
+        }
+      ],
+      "sampleSolution": "**a)** Her kategorinin üç disiplindeki toplamı: Terim Anlam $= 130 + 110 + 90 = 330$, Somutlama $= 44 + 60 + 76 = 180$, Kalıp Söz $= 26 + 30 + 34 = 90$ (genel toplam $330 + 180 + 90 = 600$). Buna göre paylar: Terim Anlam $= \\frac{330}{600} = \\frac{11}{20} = \\%55$, Somutlama $= \\frac{180}{600} = \\frac{3}{10} = \\%30$, Kalıp Söz $= \\frac{90}{600} = \\frac{3}{20} = \\%15$. Disiplin bazında terim oranları: Mühendislik $130/200 = \\%65$, Tıp $110/200 = \\%55$, Ekoloji $90/200 = \\%45$. Dolayısıyla %50'nin altında kalan tek disiplin **Ekoloji**dir ($90 < 100$; terim dışı toplam $76 + 34 = 110$, yani $\\%55$).\n**b)** Somutlama kullanımı Mühendislikte $44$, Ekolojide $76$'dır. Mutlak fark $76 - 44 = 32$ adettir. Oransal artış $\\frac{32}{44} = \\frac{8}{11} \\approx \\%72,7$'dir. Somutlama sıklığının yüksekliği, okuyucunun karmaşık ekolojik veya biyolojik geri besleme ilişkilerini gündelik nesnelerle bire bir özdeşleştirerek gerçek mekanizmayı yanlış modellemesine yol açabilir.\n**c)** C1'deki **eşik** gerilimi, elektronikte transistörün iletime geçtiği tanımlı voltaj sınırını anlattığı için **terim anlam**dır. C2'deki **tanıyıp işaretleyen bir devriye ordusu** ifadesi, mikroskobik bağışıklık tepkisini insanlı/askeri bir imgeyle görünür kıldığı için **somutlama (metafor)** niteliğindedir. C3'te iki ayrı katman vardır: **kulak ardı edildiğinde** uyarıları önemsememe anlamında **kalıp söz (deyim)**, **geri dönüş eşiği** ise ekosistemin eski dengesine dönemeyeceği kritik sınırı ifade eden **terim anlam**dır.\n**d)** Önerilen nesnel yeniden yazım: *\"Bağışıklık hücreleri, yüzeylerindeki özgül reseptörlerin yabancı antijenlere kimyasal olarak bağlanmasıyla aktive olur ve hedef molekülleri işaretleyerek yıkım sürecini başlatır.\"* Bu yazımda bilinçli karar alma çağrışımı yapan askeri metafor ('devriye ordusu') kaldırılmış; olgunun gerçek biyokimyasal işleyişi (reseptör-antijen bağlanması) doğrudan terimsel doğrulukla ifade edilmiştir.",
+      "verifyRef": "verify_trk_01_oe1"
+    }
+  ]
+}

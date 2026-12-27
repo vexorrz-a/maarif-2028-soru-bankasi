@@ -1,0 +1,1531 @@
+{
+  "meta": {
+    "bookTitle": "MAARİF 2028 · Hibrit TYT Sayısal + Türkçe Soru Bankası",
+    "subject": "Biyoloji",
+    "subjectKey": "biyoloji",
+    "gradeLevels": [
+      9
+    ],
+    "themeNumber": 2,
+    "themeId": "BIY-02",
+    "title": "Yaşam II: Yaşamın Kimyası, Organik Bileşikler ve Enzimler",
+    "accentColor": "#15803D",
+    "accentDark": "#14532D",
+    "pastelBg": "#F0FDF4",
+    "borderColor": "#BBF7D0",
+    "estimatedPages": 7
+  },
+  "pusula": {
+    "learningOutcomes": [
+      {
+        "code": "BİY.9.1.2 / BİY.9.1.3",
+        "text": "Canlıların yapısında bulunan inorganik ve organik bileşiklerin kimyasal özelliklerini, dehidrasyon-hidroliz bağ/su ilişkilerini ve biyolojik rollerini çözümleyebilme",
+        "processComponents": [
+          "Su, mineral ve asit-baz-tuz dengesinin enzimatik etkinlik ve hücresel homeostazi üzerindeki etkisini verilerle açıklar.",
+          "Karbonhidrat, trigliserit, polipeptit ve nükleik asitlerdeki bağ türlerini ve sentez/hidroliz sırasında değişen su miktarlarını hesaplar.",
+          "Vitaminler, fosfolipitler ve steroitlerin hidroliz edilmeme veya zar yapısı/düzenleyicilik özelliklerini polimerlerden ayırt eder."
+        ]
+      },
+      {
+        "code": "BİY.9.1.4",
+        "text": "Enzimlerin çalışma mekanizmasını, hızını etkileyen çevresel ve kimyasal etmenleri ile DNA, RNA ve ATP moleküllerinin yapısal farklarını deneysel veriler ve grafiklerle değerlendirebilme",
+        "processComponents": [
+          "Sıcaklık, pH, su oranı, substrat derişimi, yarışmalı/yarışmasız inhibitör ve geri bildirim eğrilerinden nicel çıkarımlar yapar.",
+          "DNA ve RNA baz/pentoz verilerini Chargaff kuralları, hidrojen bağı yoğunluğu ($T_m$) ve fosfodiester köprüleri üzerinden analiz eder.",
+          "ATP'nin yapısal bağlarını ve fosforilasyon-defosforilasyon dönüşümündeki kütle/su korunumunu hesaplar."
+        ]
+      }
+    ],
+    "tymmBadges": {
+      "kb": [
+        "KB2.4",
+        "KB2.8",
+        "KB2.10",
+        "KB2.16",
+        "KB2.17",
+        "KB2.19"
+      ],
+      "alan": [
+        "FBAB1",
+        "FBAB3",
+        "FBAB5",
+        "FBAB7",
+        "FBAB10"
+      ],
+      "egilim": [
+        "E1.3",
+        "E3.2",
+        "E3.6",
+        "E3.7"
+      ],
+      "sdb": [
+        "SDB1.2",
+        "SDB3.3"
+      ],
+      "ede": [
+        "Sağlıklı Yaşam",
+        "Sorumluluk",
+        "Dürüstlük",
+        "Tasarruf"
+      ],
+      "okuryazarlik": [
+        "Veri Okuryazarlığı",
+        "Görsel Okuryazarlık",
+        "Bilgi Okuryazarlığı"
+      ]
+    },
+    "keyFormulas": [
+      "Doğrusal polimerde $k$ ayrı zincir ve toplam $n$ monomer varsa: $\\text{bağ sayısı} = \\text{H}_2\\text{O} = n - k$.",
+      "Trigliserit sentezi: $1\\text{ gliserol} + 3\\text{ yağ asidi} \\to 1\\text{ trigliserit} + 3\\text{ H}_2\\text{O}$ (3 ester bağı).",
+      "Çift zincirli doğrusal DNA ($N$ nükleotit): $A=T$, $G=C$, $\\text{H bağı} = 2A+3G = N+G$, $\\text{fosfodiester bağı} = N-2$.",
+      "ATP'de $1$ glikozit, $1$ fosfoester ve $2$ yüksek enerjili fosfoanhidrit bağı bulunur; tam hidrolizde $4\\text{ H}_2\\text{O}$ tüketilir.",
+      "Sıcaklık denatürasyonunda ve pH bozulmasında peptit bağları korunur; $\\%15$ su altındaki inaktivasyon tersinirdir."
+    ],
+    "trapNotes": [
+      "Trigliserit, vitamin ve steroitler (kolesterol) polimer değildir; kolesterol ve vitaminler hidroliz edilmez ve ester bağı taşımaz.",
+      "Denatürasyon sırasında proteinlerin birincil yapısı (peptit bağları ve amino asit sırası) kopmaz; yalnızca üç boyutlu işlevsel yapı bozulur.",
+      "Yarışmalı (kompetitif) inhibitörde yüksek substrat derişimi maksimum hıza ulaşmayı sağlar; yarışmasız (non-kompetitif) inhibitörde $V_{\\max}$ düşer.",
+      "Farklı uzunluktaki çift zincirli DNA parçalarında ısıl kararlılığı ($T_m$) toplam hidrojen bağı sayısı değil, G+C oranı (baz çifti başına H bağı) belirler."
+    ]
+  },
+  "tests": [
+    {
+      "tier": 1,
+      "title": "TEST 01 · HIZLI SÜREÇ GİRİŞİ",
+      "subtitle": "İnorganik Bileşikler ve Dehidrasyon-Hidroliz Bağ/Su Hesapları",
+      "questions": [
+        {
+          "id": "BIY-02-01",
+          "tier": 1,
+          "tymmCodes": [
+            "KB2.4",
+            "FBAB1",
+            "E3.7"
+          ],
+          "contextTag": "Su, Mineral ve pH Dengesi",
+          "stem": "Canlılarda görev yapan inorganik bileşiklerin (su, mineraller ve asit-baz-tuz sistemleri) özellikleriyle ilgili aşağıdaki laboratuvar gözlemleri kaydedilmiştir:\nI. Suyun yüksek öz ısısı ve yüksek buharlaşma ısısı, canlı vücudundaki ani sıcaklık değişimlerini sınırlar.\nII. Minerallerin tamamı doğrudan hücre solunumuyla ATP üretiminde yakıt olarak kullanılır ve hidrolizle monomerlerine ayrılır.\nIII. $\\text{Mg}^{2+}$, $\\text{Fe}^{2+}$ gibi mineraller bazı enzimlerin protein kısmına (apoenzim) kofaktör olarak bağlanabilir.\nIV. Ortamdaki su oranının $\\%15$'in altına düşmesi enzim etkinliğini geçici olarak durdurur; suyun tekrar eklenmesiyle etkinlik yeniden başlayabilir.\nBuna göre yukarıdaki ifadelerden hangileri doğrudur?",
+          "options": {
+            "A": "I ve III",
+            "B": "I, III ve IV",
+            "C": "I, II ve III",
+            "D": "II ve IV",
+            "E": "I, II, III ve IV"
+          },
+          "answer": "B",
+          "solution": "İnorganik bileşikler canlılar tarafından sentezlenemez, dışarıdan hazır alınır, sindirime (hidrolize) uğramaz ve hücresel enerji kaynağı (ATP substratı) olarak kullanılmaz. Bu nedenle II. ifade yanlıştır. Suyun molekülleri arasındaki hidrojen bağlarından doğan yüksek öz ısı ve yüksek buharlaşma ısısı canlılarda termal kararlılık sağlar (I doğrudur). $\\text{Mg}^{2+}$ ve $\\text{Fe}^{2+}$ gibi mineral iyonları pek çok enzimin yapısına kofaktör olarak katılır (III doğrudur). Ayrıca enzimlerin aktif çalışması için ortamda yaklaşık $\\%15$'lik asgari su oranı gerekir; bu eşiğin altında inaktivasyon tersinirdir (IV doğrudur). Dolayısıyla doğru yanıt I, III ve IV'tür.",
+          "trapNote": "Öğrenciler minerallerin düzenleyici rolünü enerji vericilikle karıştırabilir; mineraller ve su asla ATP eldesinde yakıt olmaz.",
+          "verifyRef": "verify_biy_02_01"
+        },
+        {
+          "id": "BIY-02-02",
+          "tier": 1,
+          "tymmCodes": [
+            "KB2.10",
+            "FBAB3",
+            "E3.6"
+          ],
+          "contextTag": "Dehidrasyon Stoikiometrisi",
+          "stem": "Bir deney modelinde aşağıdaki organik moleküller monomerlerinden dehidrasyon tepkimeleriyle sentezlenmektedir:\n- $4$ molekül sükroz\n- $3$ molekül trigliserit (nötral yağ)\n- Toplam $26$ amino asitten oluşan $2$ ayrı doğrusal polipeptit zinciri\n- $12$ glikoz molekülünden oluşan dallanmamış $1$ nişasta parçası\nBuna göre tüm sentez tepkimeleri tamamlandığında toplam kaç molekül su ($\\text{H}_2\\text{O}$) açığa çıkar?",
+          "table": {
+            "headers": [
+              "Molekül Grubu",
+              "Sentezlenen Yapı",
+              "Bağ Türü"
+            ],
+            "rows": [
+              [
+                "Disakkarit",
+                "4 molekül sükroz",
+                "Glikozit"
+              ],
+              [
+                "Lipit",
+                "3 molekül trigliserit",
+                "Ester"
+              ],
+              [
+                "Protein",
+                "2 ayrı doğrusal zincir (toplam 26 amino asit)",
+                "Peptit"
+              ],
+              [
+                "Polisakkarit",
+                "1 dallanmamış nişasta parçası (12 glikoz)",
+                "Glikozit"
+              ]
+            ]
+          },
+          "options": {
+            "A": "45",
+            "B": "49",
+            "C": "51",
+            "D": "48",
+            "E": "52"
+          },
+          "answer": "D",
+          "solution": "Her bir dehidrasyon bağının oluşumunda $1$ molekül $\\text{H}_2\\text{O}$ açığa çıkar. 1) Sükroz bir disakkarittir (glikoz + fruktoz); her sükrozda $1$ glikozit bağı bulunduğundan $4 \\times 1 = 4$ molekül su çıkar. 2) Her trigliseritte $1$ gliserol ve $3$ yağ asidi arasında $3$ ester bağı kurulur; $3 \\times 3 = 9$ molekül su çıkar. 3) Toplam $n=26$ amino asit $k=2$ ayrı doğrusal zincire dizildiğinden $n - k = 26 - 2 = 24$ peptit bağı ve $24$ molekül su oluşur. 4) Dallanmamış $12$ glikozlu tek nişasta parçasında $12 - 1 = 11$ glikozit bağı ve $11$ molekül su açığa çıkar. Toplam su sayısı: $4 + 9 + 24 + 11 = 48$ olarak bulunur.",
+          "trapNote": "İki ayrı polipeptit zincirinde 26 - 1 = 25 almak (49 sonucu) veya trigliseritte 4 monomerden dolayı 4 bağ saymak (51 sonucu) en sık yapılan hatadır.",
+          "verifyRef": "verify_biy_02_02"
+        }
+      ]
+    },
+    {
+      "tier": 2,
+      "title": "TEST 02 · BAĞLAM, DENEY VE VERİ",
+      "subtitle": "Enzim Kinetiği Grafikleri, Besin Tayini ve Nükleik Asit Verileri",
+      "questions": [
+        {
+          "id": "BIY-02-03",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.16",
+            "FBAB5",
+            "Görsel Okuryazarlık"
+          ],
+          "contextTag": "Enzim ve Sıcaklık Grafiği",
+          "stem": "Grafikte aynı substratla çalışan iki farklı enzimin (memeli kaynaklı $X$ ve termofil bakteri kaynaklı $Y$) sıcaklığa bağlı başlangıç tepkime hızları verilmiştir. Yeterli substrat ve eşit enzim içeren 4 deney tüpüne şu işlemler uygulanıyor:\n- Tüp 1: $X$ enzimi $0\\,^\\circ\\text{C}$'de bekletilip $35\\,^\\circ\\text{C}$'ye getiriliyor.\n- Tüp 2: $X$ enzimi $60\\,^\\circ\\text{C}$'de $10$ dakika bekletilip $35\\,^\\circ\\text{C}$'ye soğutuluyor.\n- Tüp 3: $Y$ enzimi $20\\,^\\circ\\text{C}$'den $60\\,^\\circ\\text{C}$'ye ısıtılıyor.\n- Tüp 4: $Y$ enzimi $85\\,^\\circ\\text{C}$'de $10$ dakika bekletilip $60\\,^\\circ\\text{C}$'ye soğutuluyor.\n\nBuna göre;\nI. Tüp 1 ve Tüp 3'te ilgili enzimler kendi maksimum tepkime hızlarına ulaşabilir.\nII. Tüp 2 ve Tüp 4'te sıcaklık optimum değere çekildiğinden tepkimeler yeniden maksimum hızla başlar.\nIII. $X$ ve $Y$ enzimlerinin tepkime hızları $45\\,^\\circ\\text{C}$ ile $50\\,^\\circ\\text{C}$ arasındaki bir sıcaklıkta eşitlenir.\nIV. $40\\,^\\circ\\text{C}$'de $X$ enziminin tepkime hızı, $Y$ enziminin tepkime hızının $2$ katından fazladır.\nyargılarından hangileri doğrudur?",
+          "svgSpec": {
+            "type": "coordinatePlot",
+            "title": "Sıcaklığa Bağlı Enzim Tepkime Hızı",
+            "width": 350,
+            "height": 210,
+            "padL": 38,
+            "padR": 44,
+            "padT": 28,
+            "padB": 32,
+            "xMin": 0,
+            "xMax": 85,
+            "yMin": 0,
+            "yMax": 90,
+            "xStep": 10,
+            "yStep": 20,
+            "xTicks": [
+              0,
+              10,
+              20,
+              30,
+              40,
+              50,
+              60,
+              70,
+              80
+            ],
+            "yTicks": [
+              0,
+              20,
+              40,
+              60,
+              80
+            ],
+            "xLabel": "T (°C)",
+            "yLabel": "Hız (birim/dk)",
+            "polylines": [
+              {
+                "points": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    10,
+                    16
+                  ],
+                  [
+                    20,
+                    38
+                  ],
+                  [
+                    30,
+                    68
+                  ],
+                  [
+                    35,
+                    80
+                  ],
+                  [
+                    40,
+                    68
+                  ],
+                  [
+                    45,
+                    40
+                  ],
+                  [
+                    50,
+                    15
+                  ],
+                  [
+                    55,
+                    0
+                  ]
+                ],
+                "color": "#15803D",
+                "width": 2.2,
+                "label": "X",
+                "labelPos": [
+                  35,
+                  80
+                ],
+                "labelDx": -2,
+                "labelDy": -8
+              },
+              {
+                "points": [
+                  [
+                    20,
+                    0
+                  ],
+                  [
+                    30,
+                    10
+                  ],
+                  [
+                    40,
+                    25
+                  ],
+                  [
+                    45,
+                    35
+                  ],
+                  [
+                    50,
+                    46
+                  ],
+                  [
+                    60,
+                    60
+                  ],
+                  [
+                    70,
+                    42
+                  ],
+                  [
+                    75,
+                    20
+                  ],
+                  [
+                    80,
+                    0
+                  ]
+                ],
+                "color": "#0F766E",
+                "width": 2.2,
+                "dashed": true,
+                "label": "Y",
+                "labelPos": [
+                  60,
+                  60
+                ],
+                "labelDx": -2,
+                "labelDy": -8
+              }
+            ],
+            "points": [
+              {
+                "x": 35,
+                "y": 80,
+                "color": "#15803D",
+                "label": "",
+                "dx": 0,
+                "dy": 0
+              },
+              {
+                "x": 40,
+                "y": 68,
+                "color": "#15803D",
+                "label": "68",
+                "dx": -11,
+                "dy": -6
+              },
+              {
+                "x": 40,
+                "y": 25,
+                "color": "#0F766E",
+                "label": "25",
+                "dx": 10,
+                "dy": 4
+              },
+              {
+                "x": 60,
+                "y": 60,
+                "color": "#0F766E",
+                "label": "",
+                "dx": 0,
+                "dy": 0
+              }
+            ]
+          },
+          "options": {
+            "A": "I, III ve IV",
+            "B": "I ve II",
+            "C": "I, II ve III",
+            "D": "III ve IV",
+            "E": "Yalnız I ve III"
+          },
+          "answer": "A",
+          "solution": "Düşük sıcaklık enzimlerin üç boyutlu yapısını bozmaz, yalnızca kinetik enerjiyi azalttığı için tepkimeyi tersinir olarak durdurur. Bu nedenle Tüp 1 ($X$, $0 \\to 35\\,^\\circ\\text{C}$) $80$ birim/dk ve Tüp 3 ($Y$, $20 \\to 60\\,^\\circ\\text{C}$) $60$ birim/dk maksimum hızlarına ulaşır (I doğrudur). Yüksek sıcaklıkta ($X$ için $55\\,^\\circ\\text{C}$ üzeri, $Y$ için $80\\,^\\circ\\text{C}$ üzeri) protein yapısı tersinmez olarak denatüre olur; sıcaklık optimuma geri çekilse de Tüp 2 ve Tüp 4 çalışmaz (II yanlıştır). Grafikte $45\\,^\\circ\\text{C}$'de $v_X = 40 > v_Y = 35$ iken $50\\,^\\circ\\text{C}$'de $v_X = 15 < v_Y = 46$ olduğundan iki eğri $45\\text{--}50\\,^\\circ\\text{C}$ arasında kesişir (III doğrudur). $40\\,^\\circ\\text{C}$'de $v_X = 68$ ve $v_Y = 25$'tir; $68 > 2 \\times 25 = 50$ olduğundan IV. yargı da doğrudur. Dolayısıyla doğru yanıt I, III ve IV'tür.",
+          "trapNote": "Düşük sıcaklıkta inaktivasyon ile yüksek sıcaklıkta denatürasyonu aynı saymak, Tüp 2 ve Tüp 4'ün yeniden hızlanacağını düşündürür.",
+          "verifyRef": "verify_biy_02_03"
+        },
+        {
+          "id": "BIY-02-04",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.17",
+            "FBAB7",
+            "Veri Okuryazarlığı"
+          ],
+          "contextTag": "Nükleik Asit Baz Analizi",
+          "stem": "Üç farklı hücresel yapıdan izole edilen ve **her birinde toplam nükleotit sayısı eşit ($N = 200$) olan** $K$, $L$ ve $M$ nükleik asit örneklerindeki belirli azotlu organik bazların sayıları sütun grafiğinde verilmiştir.\n\nBuna göre bu örneklerle ilgili;\nI. $L$ örneğinde $45$ urasil bazı ve $200$ riboz şekeri bulunur.\nII. $K$ örneğinin çift zincirli bir DNA molekülü olduğu doğrulanırsa bu molekülde $260$ zayıf hidrojen bağı yer alır.\nIII. $M$ örneğinde guanin ve sitozin sayıları eşit olduğu için $M$ kesinlikle çift zincirli bir DNA'dır.\nIV. $M$ örneğinde pürin bazlarının toplamının pirimidin bazlarının toplamına oranı $2/3$'tür.\nçıkarımlarından hangileri kesinlikle doğrudur?",
+          "svgSpec": {
+            "type": "groupedBarChart",
+            "title": "Nükleik Asit Örneklerinde Baz Sayıları (N = 200)",
+            "width": 350,
+            "height": 200,
+            "maxY": 80,
+            "stepY": 20,
+            "unit": "adet (N=200)",
+            "categories": [
+              "Örnek K",
+              "Örnek L",
+              "Örnek M"
+            ],
+            "series": [
+              {
+                "name": "Adenin",
+                "color": "#15803D",
+                "values": [
+                  40,
+                  55,
+                  30
+                ]
+              },
+              {
+                "name": "Guanin",
+                "color": "#0F766E",
+                "values": [
+                  60,
+                  40,
+                  50
+                ]
+              },
+              {
+                "name": "Sitozin",
+                "color": "#0369A1",
+                "values": [
+                  60,
+                  60,
+                  50
+                ]
+              },
+              {
+                "name": "Timin",
+                "color": "#D97706",
+                "values": [
+                  40,
+                  0,
+                  70
+                ]
+              }
+            ]
+          },
+          "options": {
+            "A": "I ve II",
+            "B": "II ve III",
+            "C": "I, II ve IV",
+            "D": "I, III ve IV",
+            "E": "II, III ve IV"
+          },
+          "answer": "C",
+          "solution": "Toplam nükleotit sayısı her örnekte $N = 200$'dür. 1) $L$ örneğinde timin $0$'dır; bu nedenle $L$ bir RNA molekülüdür ve şekeri ribozdur ($200$ adet). Urasil sayısı $U = 200 - (55 + 40 + 60) = 45$ olur (I doğrudur). 2) $K$ örneğinde $A = T = 40$ ve $G = C = 60$ ($40 + 60 + 60 + 40 = 200$). Çift zincirli DNA ise zayıf hidrojen bağı sayısı $2A + 3G = 2(40) + 3(60) = 80 + 180 = 260$ bulunur (II doğrudur). 3) $M$ örneğinde timin bulunduğundan ($T = 70$) DNA'dır; ancak $A = 30 \\ne T = 70$ olduğu için çift zincirli olamaz, **tek zincirli DNA**dır. Yalnızca $G = C = 50$ olması çift zincirlilik kanıtı değildir (III yanlıştır). 4) $M$ örneğinde toplam pürin $= A + G = 30 + 50 = 80$, toplam pirimidin $= C + T = 50 + 70 = 120$ olup oran $80/120 = 2/3$'tür (IV doğrudur). Dolayısıyla doğru yanıt I, II ve IV'tür.",
+          "trapNote": "Yalnızca G = C eşitliğine bakarak M örneğini çift zincirli DNA sanmak sık yapılan bir tuzaktır; Chargaff kuralı hem A = T hem G = C eşitliğini birlikte gerektirir.",
+          "verifyRef": "verify_biy_02_04"
+        },
+        {
+          "id": "BIY-02-05",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.16",
+            "FBAB5",
+            "E3.7"
+          ],
+          "contextTag": "pH Tamponu ve Enzim Karışımı",
+          "stem": "Aynı substratla tepkimeye giren ve birbirinden bağımsız çalışan üç enzimin ($E_1, E_2, E_3$) eşit molaritede ve önceden denatüre edilmeden farklı pH tamponlarına doğrudan eklendiğindeki başlangıç tepkime hızları grafikte verilmiştir.\nÜç enzimin eşit miktarda ve birlikte bulunduğu bir biyoreaktörde (enzimler arası etkileşim olmadığı kabul edilerek) **toplam başlangıç tepkime hızı** hangi tam sayı pH değerinde en yüksek olur ve bu toplam hız kaç birim/dk'dır?",
+          "svgSpec": {
+            "type": "coordinatePlot",
+            "title": "pH Değerine Bağlı Enzim Tepkime Hızları",
+            "width": 350,
+            "height": 210,
+            "padL": 38,
+            "padR": 36,
+            "padT": 28,
+            "padB": 32,
+            "xMin": 0,
+            "xMax": 12,
+            "yMin": 0,
+            "yMax": 92,
+            "xStep": 1,
+            "yStep": 20,
+            "xTicks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12
+            ],
+            "yTicks": [
+              0,
+              20,
+              40,
+              60,
+              80
+            ],
+            "xLabel": "pH",
+            "yLabel": "Hız (birim/dk)",
+            "polylines": [
+              {
+                "points": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    1,
+                    40
+                  ],
+                  [
+                    2,
+                    70
+                  ],
+                  [
+                    3,
+                    45
+                  ],
+                  [
+                    4,
+                    18
+                  ],
+                  [
+                    5,
+                    0
+                  ]
+                ],
+                "color": "#DC2626",
+                "width": 2.1,
+                "label": "E1",
+                "labelPos": [
+                  2,
+                  70
+                ],
+                "labelDx": -5,
+                "labelDy": -8
+              },
+              {
+                "points": [
+                  [
+                    4,
+                    0
+                  ],
+                  [
+                    5,
+                    25
+                  ],
+                  [
+                    6,
+                    60
+                  ],
+                  [
+                    7,
+                    80
+                  ],
+                  [
+                    8,
+                    60
+                  ],
+                  [
+                    9,
+                    25
+                  ],
+                  [
+                    10,
+                    0
+                  ]
+                ],
+                "color": "#15803D",
+                "width": 2.1,
+                "label": "E2",
+                "labelPos": [
+                  7,
+                  80
+                ],
+                "labelDx": -5,
+                "labelDy": -8
+              },
+              {
+                "points": [
+                  [
+                    6,
+                    0
+                  ],
+                  [
+                    7,
+                    18
+                  ],
+                  [
+                    8,
+                    45
+                  ],
+                  [
+                    9,
+                    60
+                  ],
+                  [
+                    10,
+                    40
+                  ],
+                  [
+                    11,
+                    15
+                  ],
+                  [
+                    12,
+                    0
+                  ]
+                ],
+                "color": "#1D4ED8",
+                "width": 2.1,
+                "dashed": true,
+                "label": "E3",
+                "labelPos": [
+                  9,
+                  60
+                ],
+                "labelDx": -4,
+                "labelDy": -8
+              }
+            ],
+            "points": [
+              {
+                "x": 7,
+                "y": 18,
+                "color": "#1D4ED8",
+                "label": "18",
+                "dx": -9,
+                "dy": 4
+              },
+              {
+                "x": 8,
+                "y": 60,
+                "color": "#15803D",
+                "label": "60",
+                "dx": 10,
+                "dy": -5
+              },
+              {
+                "x": 8,
+                "y": 45,
+                "color": "#1D4ED8",
+                "label": "45",
+                "dx": -11,
+                "dy": 3
+              },
+              {
+                "x": 9,
+                "y": 25,
+                "color": "#15803D",
+                "label": "25",
+                "dx": -10,
+                "dy": -5
+              }
+            ]
+          },
+          "options": {
+            "A": "pH = 2 ; 70 birim/dk",
+            "B": "pH = 6 ; 60 birim/dk",
+            "C": "pH = 7 ; 98 birim/dk",
+            "D": "pH = 9 ; 85 birim/dk",
+            "E": "pH = 8 ; 105 birim/dk"
+          },
+          "answer": "E",
+          "solution": "Tampon çözeltideki toplam başlangıç hızı $v_{\\text{toplam}} = v_{E_1} + v_{E_2} + v_{E_3}$ değerlerinin her tam sayı pH için toplanmasıyla bulunur. Grafikten okunan kritik pH değerleri: pH $= 2$: $70 + 0 + 0 = 70$; pH $= 6$: $0 + 60 + 0 = 60$; pH $= 7$: $0 + 80 + 18 = 98$; pH $= 8$: $0 + 60 + 45 = 105$; pH $= 9$: $0 + 25 + 60 = 85$ birim/dk'dır. $E_2$ enziminin tek başına en hızlı olduğu pH $= 7$ yerine, hem $E_2$ hem $E_3$'ün birlikte yüksek hızda çalıştığı **pH $= 8$** değeri **105 birim/dk** ile mutlak maksimumu verir.",
+          "trapNote": "Tek başına en yüksek tepe değerine sahip E2'nin optimumu (pH = 7) seçilirse E3'ün pH = 8'deki sıçraması gözden kaçar.",
+          "verifyRef": "verify_biy_02_05"
+        },
+        {
+          "id": "BIY-02-06",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.8",
+            "FBAB3",
+            "Sağlıklı Yaşam"
+          ],
+          "contextTag": "Besin Tayini ve Vitaminler",
+          "stem": "Bir laboratuvarda saf organik bileşikler içeren $T_1, T_2, T_3$ ve $T_4$ deney tüplerine iyot (nişasta ayracı), biüret (protein ayracı) ve Sudan III (yalnızca nötral yağlar/trigliseritlerle pozitif renk veren ayıraç) eklenmiş; ayrıca her tüpün ayırt edici biyokimyasal davranışı tabloya kaydedilmiştir. (Saf vitamin ve kolesterol örnekleri bu üç ayıraçla renk vermez.)\nBuna göre tüplerdeki maddelerin eşleştirmesi aşağıdakilerden hangisinde doğru verilmiştir?",
+          "table": {
+            "headers": [
+              "Tüp",
+              "İyot",
+              "Biüret",
+              "Sudan III",
+              "Ayırt Edici Davranış"
+            ],
+            "rows": [
+              [
+                "T1",
+                "+",
+                "-",
+                "-",
+                "Tam hidrolizinde tek tip monosakkarit (glikoz) oluşur"
+              ],
+              [
+                "T2",
+                "-",
+                "+",
+                "-",
+                "85 °C'de işlevini yitirir ancak peptit bağları korunur"
+              ],
+              [
+                "T3",
+                "-",
+                "-",
+                "+",
+                "Tam hidrolizinde açığa çıkan ürün ortam pH'ını düşürür"
+              ],
+              [
+                "T4",
+                "-",
+                "-",
+                "-",
+                "Hidroliz edilmez; yağda çözünür ve karaciğerde depolanabilir"
+              ]
+            ]
+          },
+          "options": {
+            "A": "T1: Glikojen | T2: Protein | T3: Fosfolipit | T4: C vitamini",
+            "B": "T1: Nişasta | T2: Protein | T3: Trigliserit | T4: A vitamini",
+            "C": "T1: Nişasta | T2: Yağ asidi | T3: Trigliserit | T4: B vitamini",
+            "D": "T1: Selüloz | T2: Protein | T3: Kolesterol | T4: D vitamini",
+            "E": "T1: Nişasta | T2: Protein | T3: Trigliserit | T4: C vitamini"
+          },
+          "answer": "B",
+          "solution": "Tablodaki ayıraçlar adım adım çözümlenirse: $T_1$ iyotla pozitif ($+$) renk verip tek tip glikoz monomerine ayrıldığından **nişasta**dır (glikojen iyotla kahverengi-kırmızı, selüloz mavi-mor vermez). $T_2$ biüretle pozitif ($+$) olup $85\\,^\\circ\\text{C}$'de denatüre olurken peptit bağlarını koruduğundan **protein**dir. $T_3$ Sudan III ile pozitif ($+$) olup hidrolizinde yağ asitleri serbest kaldığı için ortam pH'ını düşürdüğünden **trigliserit (nötral yağ)**tir. $T_4$ üç ayıraçla da negatif ($-$), hidroliz edilmeyen, **yağda çözünen ve karaciğerde depolanabilen** bir molekül olduğundan suda çözünen B/C vitamini olamaz; **A vitamini** (A, D, E, K grubundan) olmalıdır.",
+          "trapNote": "Suda çözünen B ve C vitaminleri fazlası idrarla atıldığı için karaciğerde depolanmaz; kolesterol ise Sudan III ile nötral yağ gibi tepkime vermez.",
+          "verifyRef": "verify_biy_02_06"
+        },
+        {
+          "id": "BIY-02-07",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.10",
+            "FBAB7",
+            "E3.6"
+          ],
+          "contextTag": "DNA Hidrojen ve Fosfodiester Bağları",
+          "stem": "Doğrusal ve çift zincirli bir DNA molekülünde toplam **$N = 2400$** nükleotit bulunmaktadır. Bu DNA molekülündeki zayıf hidrojen bağı sayısının toplam nükleotit sayısına oranı $\\dfrac{13}{10}$ olarak ölçülmüştür.\nBuna göre bu DNA molekülünde sırasıyla **timin bazı**, **guanin bazı** ve **iki komşu nükleotit arasındaki toplam fosfodiester bağı** sayıları kaçtır?",
+          "options": {
+            "A": "720 ; 480 ; 2398",
+            "B": "480 ; 720 ; 2399",
+            "C": "480 ; 720 ; 2400",
+            "D": "480 ; 720 ; 2398",
+            "E": "600 ; 600 ; 2398"
+          },
+          "answer": "D",
+          "solution": "Çift zincirli DNA'da $A = T$ ve $G = C$ olduğundan $A + G = N/2 = 1200$'dür. Zayıf hidrojen bağı sayısı: $H = \\dfrac{13}{10} \\times 2400 = 3120$. Ayrıca $H = 2A + 3G = 2(A + G) + G = N + G$ eşitliğinden $G = 3120 - 2400 = 720$ bulunur ($C = 720$). Buradan $A = T = 1200 - 720 = 480$ elde edilir. Doğrulama: $2(480) + 3(720) = 960 + 2160 = 3120$. Doğrusal çift zincirli DNA'nın her bir zincirinde $1200$ nükleotit bulunduğundan zincir başına $1200 - 1 = 1199$ fosfodiester bağı kurulur; toplamda $2 \\times 1199 = 2398$ ($= N - 2$) fosfodiester bağı vardır.",
+          "trapNote": "Çift zincirli DNA'da iki serbest 3' ve 5' uç çifti olduğu için fosfodiester bağı N - 1 (2399) değil, N - 2 (2398) olarak hesaplanır.",
+          "verifyRef": "verify_biy_02_07"
+        }
+      ]
+    },
+    {
+      "tier": 3,
+      "title": "TEST 03 · 2028 ÖSYM TAVAN VE ZENGİNLEŞTİRME",
+      "subtitle": "İnhibitör Çaprazlaşması, ATP Korunumu, Geri Bildirim ve DNA Termal Kararlılığı",
+      "questions": [
+        {
+          "id": "BIY-02-08",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.17",
+            "KB2.19",
+            "FBAB5",
+            "Görsel Okuryazarlık"
+          ],
+          "contextTag": "İnhibitör Kinetiği Çaprazlaşması",
+          "stem": "Sabit ve sınırlı enzim derişimi altında substrat derişimine ($S$, mM) bağlı başlangıç tepkime hızları **Kontrol** (inhibitörsüz), **Eğri I** (inhibitör 1 eklenmiş) ve **Eğri II** (inhibitör 2 eklenmiş) olarak ölçülmüş ve modeller şu denklemlere tam uymuştur:\n$v_{\\text{Kontrol}}(S) = \\dfrac{100S}{2 + S}$, $\\quad v_{\\text{I}}(S) = \\dfrac{100S}{8 + S}$, $\\quad v_{\\text{II}}(S) = \\dfrac{60S}{2 + S}$.\n\nGrafik ve denklemler incelendiğinde;\nI. Eğri I yarışmalı (kompetitif), Eğri II yarışmasız (non-kompetitif) inhibitör etkisini gösterir.\nII. $S = 4\\text{ mM}$ derişiminde Eğri II'nin tepkime hızı, Eğri I'in hızından daha yüksektir.\nIII. $S = 14\\text{ mM}$ derişiminde Eğri I'in tepkime hızı, Eğri II'nin hızından daha düşüktür.\nIV. İki inhibitörlü eğri $S = 7\\text{ mM}$ derişiminde eşit hıza ulaşır ve substrat çok artırıldığında yalnızca Eğri I kontrolün maksimum hızına ($100$) yaklaşır.\nifadelerinden hangileri doğrudur?",
+          "svgSpec": {
+            "type": "coordinatePlot",
+            "title": "Substrat Derişimi ve İnhibitör Eğrileri",
+            "width": 350,
+            "height": 215,
+            "padL": 38,
+            "padR": 44,
+            "padT": 28,
+            "padB": 32,
+            "xMin": 0,
+            "xMax": 24,
+            "yMin": 0,
+            "yMax": 110,
+            "xStep": 4,
+            "yStep": 20,
+            "xTicks": [
+              0,
+              4,
+              7,
+              12,
+              16,
+              20,
+              24
+            ],
+            "yTicks": [
+              0,
+              20,
+              40,
+              60,
+              80,
+              100
+            ],
+            "xLabel": "S (mM)",
+            "yLabel": "Hız (birim/dk)",
+            "lines": [
+              {
+                "x1": 0,
+                "y1": 100,
+                "x2": 24,
+                "y2": 100,
+                "color": "#94A3B8",
+                "width": 1.1,
+                "dashed": true,
+                "label": "Vmax=100",
+                "labelT": 0.25,
+                "labelDx": 0,
+                "labelDy": -6
+              },
+              {
+                "x1": 0,
+                "y1": 60,
+                "x2": 24,
+                "y2": 60,
+                "color": "#CBD5E1",
+                "width": 1.1,
+                "dashed": true,
+                "label": "",
+                "labelT": 0.5,
+                "labelDx": 0,
+                "labelDy": 0
+              }
+            ],
+            "polylines": [
+              {
+                "points": [
+                  [
+                    0,
+                    0.0
+                  ],
+                  [
+                    1,
+                    33.33
+                  ],
+                  [
+                    2,
+                    50.0
+                  ],
+                  [
+                    3,
+                    60.0
+                  ],
+                  [
+                    4,
+                    66.67
+                  ],
+                  [
+                    5,
+                    71.43
+                  ],
+                  [
+                    6,
+                    75.0
+                  ],
+                  [
+                    7,
+                    77.78
+                  ],
+                  [
+                    8,
+                    80.0
+                  ],
+                  [
+                    10,
+                    83.33
+                  ],
+                  [
+                    12,
+                    85.71
+                  ],
+                  [
+                    14,
+                    87.5
+                  ],
+                  [
+                    16,
+                    88.89
+                  ],
+                  [
+                    18,
+                    90.0
+                  ],
+                  [
+                    20,
+                    90.91
+                  ],
+                  [
+                    22,
+                    91.67
+                  ],
+                  [
+                    24,
+                    92.31
+                  ]
+                ],
+                "color": "#15803D",
+                "width": 2.2,
+                "label": "Kontrol",
+                "labelPos": [
+                  24,
+                  92.31
+                ],
+                "labelDx": -28,
+                "labelDy": -8
+              },
+              {
+                "points": [
+                  [
+                    0,
+                    0.0
+                  ],
+                  [
+                    1,
+                    11.11
+                  ],
+                  [
+                    2,
+                    20.0
+                  ],
+                  [
+                    3,
+                    27.27
+                  ],
+                  [
+                    4,
+                    33.33
+                  ],
+                  [
+                    5,
+                    38.46
+                  ],
+                  [
+                    6,
+                    42.86
+                  ],
+                  [
+                    7,
+                    46.67
+                  ],
+                  [
+                    8,
+                    50.0
+                  ],
+                  [
+                    10,
+                    55.56
+                  ],
+                  [
+                    12,
+                    60.0
+                  ],
+                  [
+                    14,
+                    63.64
+                  ],
+                  [
+                    16,
+                    66.67
+                  ],
+                  [
+                    18,
+                    69.23
+                  ],
+                  [
+                    20,
+                    71.43
+                  ],
+                  [
+                    22,
+                    73.33
+                  ],
+                  [
+                    24,
+                    75.0
+                  ]
+                ],
+                "color": "#1D4ED8",
+                "width": 2.1,
+                "label": "I",
+                "labelPos": [
+                  24,
+                  75.0
+                ],
+                "labelDx": 4,
+                "labelDy": 2
+              },
+              {
+                "points": [
+                  [
+                    0,
+                    0.0
+                  ],
+                  [
+                    1,
+                    20.0
+                  ],
+                  [
+                    2,
+                    30.0
+                  ],
+                  [
+                    3,
+                    36.0
+                  ],
+                  [
+                    4,
+                    40.0
+                  ],
+                  [
+                    5,
+                    42.86
+                  ],
+                  [
+                    6,
+                    45.0
+                  ],
+                  [
+                    7,
+                    46.67
+                  ],
+                  [
+                    8,
+                    48.0
+                  ],
+                  [
+                    10,
+                    50.0
+                  ],
+                  [
+                    12,
+                    51.43
+                  ],
+                  [
+                    14,
+                    52.5
+                  ],
+                  [
+                    16,
+                    53.33
+                  ],
+                  [
+                    18,
+                    54.0
+                  ],
+                  [
+                    20,
+                    54.55
+                  ],
+                  [
+                    22,
+                    55.0
+                  ],
+                  [
+                    24,
+                    55.38
+                  ]
+                ],
+                "color": "#DC2626",
+                "width": 2.1,
+                "dashed": true,
+                "label": "II",
+                "labelPos": [
+                  24,
+                  55.38
+                ],
+                "labelDx": 4,
+                "labelDy": 2
+              }
+            ],
+            "points": [
+              {
+                "x": 7,
+                "y": 46.67,
+                "color": "#0F172A",
+                "hollow": false,
+                "label": "(7; 46,7)",
+                "dx": 2,
+                "dy": 14
+              }
+            ]
+          },
+          "options": {
+            "A": "I ve IV",
+            "B": "I, II ve IV",
+            "C": "I, II ve III",
+            "D": "II ve III",
+            "E": "I, II, III ve IV"
+          },
+          "answer": "B",
+          "solution": "Substrat $S \\to \\infty$ iken $v_{\\text{Kontrol}} \\to 100$, $v_{\\text{I}} \\to 100$ ve $v_{\\text{II}} \\to 60$ olur. Yüksek substratla etkisi aşılabilen Eğri I **yarışmalı (kompetitif)**, maksimum hızı düşüren Eğri II **yarışmasız (non-kompetitif)** inhibitördür (I doğrudur). Kesişim noktası: $\\dfrac{100S}{8+S} = \\dfrac{60S}{2+S} \\implies 200+100S = 480+60S \\implies 40S = 280 \\implies S = 7\\text{ mM}$ ve $v = \\dfrac{140}{3} \\approx 46,7$ birim/dk (IV doğrudur). $S = 4\\text{ mM}$'de $v_{\\text{I}}(4) = \\dfrac{400}{12} \\approx 33,3$ ve $v_{\\text{II}}(4) = \\dfrac{240}{6} = 40$ olduğundan Eğri II daha hızlıdır (II doğrudur). $S = 14\\text{ mM}$'de ise $v_{\\text{I}}(14) = \\dfrac{1400}{22} \\approx 63,6$ ve $v_{\\text{II}}(14) = \\dfrac{840}{16} = 52,5$ olup Eğri I daha **yüksektir**; III yanlıştır. Dolayısıyla doğru yanıt I, II ve IV'tür.",
+          "trapNote": "Yarışmalı inhibitörün her substrat derişiminde yarışmasızdan daha hızlı olduğunu sanmak, S < 7 mM bölgesindeki çaprazlaşmayı kaçırmaya yol açar.",
+          "verifyRef": "verify_biy_02_08"
+        },
+        {
+          "id": "BIY-02-09",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.10",
+            "KB2.19",
+            "FBAB3",
+            "E3.6"
+          ],
+          "contextTag": "ATP Bağları ve İki Aşamalı Hidroliz",
+          "stem": "ATP molekülünde $1$ glikozit, $1$ fosfoester ve $2$ yüksek enerjili fosfoanhidrit bağı bulunur; bu bağların her birinin hidrolizi için $1$ molekül $\\text{H}_2\\text{O}$ harcanır. Başlangıçta ortamda yalnızca $N$ molekül ATP bulunan bir deney düzeneğinde iki aşamalı hidroliz uygulanıyor:\n- **1. aşama:** $a$ adet ATP molekülü $\\text{ADP} + \\text{P}_i$'ye, $b = 2a$ adet ATP molekülü ise $\\text{AMP} + 2\\text{P}_i$'ye hidroliz ediliyor ($a + b < N$) ve bu aşamada toplam **$100$** adet serbest $\\text{P}_i$ açığa çıkıyor.\n- **2. aşama:** Ortamdaki tüm sağlam ATP, oluşan ADP ve oluşan AMP molekülleri en küçük yapıtaşlarına (adenin, riboz ve serbest $\\text{P}_i$) kadar tamamen hidroliz ediliyor ve yalnızca bu 2. aşamada toplam **$260$** molekül $\\text{H}_2\\text{O}$ tüketiliyor.\n\nBuna göre **1. aşama sonunda dokunulmadan kalan ATP moleküllerindeki toplam yüksek enerjili fosfoanhidrit bağı sayısı** ile **2. aşama sonunda ortamda bulunan toplam serbest $\\text{P}_i$ sayısının** toplamı kaçtır?",
+          "options": {
+            "A": "270",
+            "B": "300",
+            "C": "310",
+            "D": "330",
+            "E": "360"
+          },
+          "answer": "D",
+          "solution": "1. aşamada açığa çıkan serbest $\\text{P}_i$ sayısı: $1 \\cdot a + 2 \\cdot b = a + 2(2a) = 5a = 100 \\implies a = 20$ ve $b = 40$ bulunur. Dolayısıyla 1. aşama sonunda ortamda $N - 60$ sağlam ATP, $20$ ADP ve $40$ AMP vardır. Tam hidroliz için 1 sağlam ATP için $4$, 1 ADP için $3$ ve 1 AMP için $2$ molekül $\\text{H}_2\\text{O}$ gerekir. 2. aşama su denklemi: $4(N - 60) + 20(3) + 40(2) = 260 \\implies 4(N - 60) + 140 = 260 \\implies 4(N - 60) = 120 \\implies N - 60 = 30 \\implies N = 90$. Sağlamlık kontrolü: Toplam su $= 100 + 260 = 360 = 4 \\times 90$. 1. aşama sonunda kalan $30$ ATP molekülünde $30 \\times 2 = 60$ yüksek enerjili bağ vardır; 2. aşama sonunda toplam $90 \\times 3 = 270$ serbest $\\text{P}_i$ bulunur. Toplam: $60 + 270 = 330$.",
+          "trapNote": "ATP'deki 3 fosfatın tamamının yüksek enerjili bağla bağlı olduğunu sanmak (2 yerine 3 almak) ve AMP hidrolizindeki 2 bağı unutmak sonucu değiştirir.",
+          "verifyRef": "verify_biy_02_09"
+        },
+        {
+          "id": "BIY-02-10",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.16",
+            "KB2.19",
+            "FBAB5",
+            "FBAB10"
+          ],
+          "contextTag": "Takım Enzimler ve Negatif Geri Bildirim",
+          "stem": "Bir hücre özütünde tek yönlü ve takım hâlinde çalışan enzimlerin oluşturduğu dallanmış metabolik yol aşağıda verilmiştir:\n$K \\xrightarrow{E_1} L \\xrightarrow{E_2} M \\xrightarrow{E_3} N$ ve dallanma kolu $L \\xrightarrow{E_4} P$.\nSistemde üç adet tersinir **negatif geri bildirim (allosterik inhibisyon)** kuralı geçerlidir (eşik aşılınca ilgili enzim tam bloke olur):\n1) Ortamda aşırı **$N$** birikirse $E_2$ inhibe olur.\n2) Ortamda aşırı **$P$** birikirse $E_4$ inhibe olur.\n3) Ortamda aşırı **$L$** birikirse $E_1$ inhibe olur.\n\nBuna göre başlangıçta tüm ara/son ürünlerin tükenmiş olduğu özütte yapılan aşağıdaki deneysel müdahalelerden hangisinin sonucu **kesinlikle doğrudur**?",
+          "options": {
+            "A": "Ortamda yalnızca aşırı K bulunurken E2 seçici inhibitörle bloke edilirse P üretilmeden hemen K tüketimi durur.",
+            "B": "Ortamda yalnızca M bulunurken E1 bloke edilirse geriye dönük L ve P molekülleri sentezlenir.",
+            "C": "Ortamda aşırı K ve aşırı N birlikte bulunurken E4 bloke edilirse M birikmeye devam eder.",
+            "D": "Ortamda yalnızca aşırı K bulunurken E3 bloke edilirse P üretimi tamamen durur ve N sentezi artar.",
+            "E": "Ortamda aşırı K bulunurken E2 bloke edilirse önce P üretimi sürer; P eşiği aşınca E4, ardından biriken L nedeniyle E1 inhibe olur ve K tüketimi durur."
+          },
+          "answer": "E",
+          "solution": "Tek yönlü yolda her seçenek kural bazlı izlenir: A yanlıştır; $E_2$ bloke edilince $L$, açık olan $E_4$ koluna yönelir ve önce $P$ üretilir. B yanlıştır; tepkimeler tek yönlü olduğundan $M$'den geriye $L$ veya $P$ üretilemez, yalnız $N$ sentezlenir. C yanlıştır; aşırı $N$, $E_2$'yi doğrudan inhibe ettiği için $L$'den $M$ üretimi durur. D yanlıştır; $E_3$ bloke edilince $N$ üretimi durur ve $M$ birikir; $E_4$ doğrudan kapanmadığı için $P$ sentezi sürebilir. E doğrudur; aşırı $K$ varken $E_2$ bloke edilirse $L$ önce $E_4$ üzerinden $P$ üretir. $P$ eşiği aştığında $E_4$ kapanır; çıkışsız kalan $L$ birikip eşiği aşarak $E_1$'i inhibe eder ve $K$ tüketimi durur.",
+          "trapNote": "Ara ürün L'nin doğrudan K'ye dönüşeceğini düşünmek veya tek yönlü enzim yolağında geri akış beklemek yanlış çıkarıma götürür.",
+          "verifyRef": "verify_biy_02_10"
+        },
+        {
+          "id": "BIY-02-11",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.10",
+            "FBAB3",
+            "E3.7"
+          ],
+          "contextTag": "Çok Zincirli Protein ve Denatürasyon",
+          "stem": "Üç ayrı doğrusal polipeptit zincirinden ($Z_1, Z_2, Z_3$) oluşan bir protein kompleksinin sentezi sırasında toplam **$147$ molekül su** açığa çıkmıştır. Zincirlerdeki amino asit sayıları arasında $n_1 = 2n_2$ ve $n_3 = n_2 + 10$ ilişkisi vardır. Ortalama bir amino asidin kütlesi $120\\text{ Da}$ ve bir su molekülünün kütlesi $18\\text{ Da}$ kabul edilmektedir.\nBuna göre **(i) $Z_1$ zincirindeki amino asit sayısı**, **(ii) protein kompleksi $85\\,^\\circ\\text{C}$'de denatüre edildiğinde tüketilen su molekülü sayısı** ve **(iii) protein kompleksinin tam hidrolizinde eklenen toplam su kütlesi (Da)** sırasıyla hangi seçenekte verilmiştir?",
+          "options": {
+            "A": "(70 ; 147 ; 2646)",
+            "B": "(69 ; 0 ; 2646)",
+            "C": "(70 ; 0 ; 2646)",
+            "D": "(70 ; 0 ; 2682)",
+            "E": "(45 ; 0 ; 2646)"
+          },
+          "answer": "C",
+          "solution": "$k = 3$ ayrı doğrusal zincirde toplam amino asit sayısı $n = n_1 + n_2 + n_3 = \\text{su} + k = 147 + 3 = 150$'dir. İlişkileri yerine koyarsak: $2n_2 + n_2 + (n_2 + 10) = 150 \\implies 4n_2 = 140 \\implies n_2 = 35$. Buradan $n_1 = 2(35) = 70$ ve $n_3 = 35 + 10 = 45$ elde edilir. (Doğrulama: peptit bağları $= 69 + 34 + 44 = 147$.) $85\\,^\\circ\\text{C}$'deki **denatürasyonda** proteinin üç boyutlu yapısı bozulur fakat birincil yapıdaki peptit bağları kopmaz ve su tüketilmez ($0$ molekül $\\text{H}_2\\text{O}$). Protein kütlesi $150(120) - 147(18) = 18000 - 2646 = 15354\\text{ Da}$ olup tam hidrolizde $147$ peptit bağı yıkıldığı için $147 \\times 18 = 2646\\text{ Da}$ su eklenir.",
+          "trapNote": "Isıl denatürasyonun peptit bağlarını kopararak su tükettiğini sanmak veya 3 ayrı zincir yerine 1 zincir varsayıp 149 x 18 = 2682 Da almak yaygın hatadır.",
+          "verifyRef": "verify_biy_02_11"
+        },
+        {
+          "id": "BIY-02-12",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.17",
+            "KB2.19",
+            "FBAB7",
+            "Veri Okuryazarlığı"
+          ],
+          "contextTag": "DNA Termal Kararlılığı (Tm)",
+          "stem": "Aşağıdaki tabloda dört farklı doğrusal çift zincirli DNA parçasının ($D_1, D_2, D_3, D_4$) toplam nükleotit sayısı ($N$) ve baz/bağ bilgileri verilmiştir. Eşit iyonik derişimli tamponda çift zincirli DNA parçalarının ısıl denatürasyon (iki zincirin ayrılma) sıcaklığı **$T_m$**, toplam uzunluktan ziyade **baz çifti başına düşen ortalama hidrojen bağı sayısı (dolayısıyla G+C oranı)** arttıkça yükselir.\nBuna göre bu DNA parçalarının **$T_m$ değerlerine göre yüksekten düşüğe doğru** sıralanışı aşağıdakilerden hangisidir?",
+          "table": {
+            "headers": [
+              "DNA Parçası",
+              "Toplam Nükleotit (N)",
+              "Ek Yapısal Veri"
+            ],
+            "rows": [
+              [
+                "D1",
+                "1000",
+                "(A + T) / (G + C) = 3 / 2"
+              ],
+              [
+                "D2",
+                "800",
+                "G / N = 3 / 10"
+              ],
+              [
+                "D3",
+                "1200",
+                "Toplam zayıf H bağı = 1500"
+              ],
+              [
+                "D4",
+                "600",
+                "Adenin (A) sayısı = 90"
+              ]
+            ]
+          },
+          "options": {
+            "A": "D4 > D2 > D3 > D1",
+            "B": "D3 > D1 > D2 > D4",
+            "C": "D1 > D3 > D2 > D4",
+            "D": "D3 > D2 > D4 > D1",
+            "E": "D1 > D2 > D3 > D4"
+          },
+          "answer": "A",
+          "solution": "Her DNA parçası için $G + C$ oranı ve nükleotit başına hidrojen bağı ($H/N$) ayrı ayrı hesaplanır: - **$D_1$ ($N=1000$):** $(A+T)/(G+C) = 3/2 \\implies G+C = 400$ ($G=C=200$, $A=T=300$), $H = 1200$, $\\%(G+C) = \\%40$, $H/N = 1,20$. - **$D_2$ ($N=800$):** $G = 800 \\times 3/10 = 240$ ($C=240$, $A=T=160$), $H = 1040$, $\\%(G+C) = \\%60$, $H/N = 1,30$. - **$D_3$ ($N=1200$):** $H = N + G \\implies 1500 = 1200 + G \\implies G = 300$ ($C=300$, $A=T=300$), $\\%(G+C) = \\%50$, $H/N = 1,25$. - **$D_4$ ($N=600$):** $A = T = 90 \\implies G + C = 420$ ($G=C=210$), $H = 810$, $\\%(G+C) = \\%70$, $H/N = 1,35$. En fazla toplam H bağı $D_3$'te ($1500$) olsa da $T_m$'yi belirleyen G+C oranı sırası $D_4 (\\%70) > D_2 (\\%60) > D_3 (\\%50) > D_1 (\\%40)$ şeklindedir.",
+          "trapNote": "Toplam hidrojen bağı sırasını (D3 > D1 > D2 > D4) veya yalnız guanin sayısı sırasını (D3 > D2 > D4 > D1) doğrudan erime sıcaklığı sanmak tuzaktır.",
+          "verifyRef": "verify_biy_02_12"
+        }
+      ]
+    }
+  ],
+  "openEnded": [
+    {
+      "id": "BIY-02-OE1",
+      "title": "Kontrollü Biyoreaktörde Enzim Kinetiği, Su Eşiği ve Enerji Bağları Analizi",
+      "tymmCodes": [
+        "KB2.16",
+        "KB2.19",
+        "FBAB5",
+        "FBAB7",
+        "Veri Okuryazarlığı",
+        "Dürüstlük"
+      ],
+      "totalPoints": 12,
+      "context": "Bir biyoteknoloji laboratuvarında, bir dipeptit substratını ($S$) hidroliz ederek $2$ molekül serbest amino asit ($A$) oluşturan ($1\\text{ mmol } S + 1\\text{ mmol H}_2\\text{O} \\to 2\\text{ mmol } A$) ve optimum koşulları $37\\,^\\circ\\text{C}$, pH $= 7$ olan $P$ proteaz enzimi incelenmektedir. Her biri $1\\text{ L}$ hacimli, $37\\,^\\circ\\text{C}$'de, pH $= 7$ ve $\\%80$ su oranında tutulan üç kontrollü deney tüpü kurulmuştur:\n- **Tüp K (Kontrol):** $1$ birim enzim + $30\\text{ mmol}$ substrat $S$\n- **Tüp L:** $2$ birim enzim + $30\\text{ mmol}$ substrat $S$\n- **Tüp M:** $1$ birim enzim + $45\\text{ mmol}$ substrat $S$\n\nTüplerde zamanla oluşan serbest amino asit ($A$) derişimleri grafikte verilmiştir.",
+      "svgSpec": {
+        "type": "coordinatePlot",
+        "title": "Zamana Bağlı Oluşan Ürün (Amino Asit) Derişimi",
+        "width": 350,
+        "height": 215,
+        "padL": 38,
+        "padR": 44,
+        "padT": 28,
+        "padB": 32,
+        "xMin": 0,
+        "xMax": 12,
+        "yMin": 0,
+        "yMax": 100,
+        "xStep": 2,
+        "yStep": 20,
+        "xTicks": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10,
+          12
+        ],
+        "yTicks": [
+          0,
+          20,
+          40,
+          60,
+          80,
+          100
+        ],
+        "xLabel": "t (dk)",
+        "yLabel": "[A] (mM)",
+        "polylines": [
+          {
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                2,
+                20
+              ],
+              [
+                4,
+                40
+              ],
+              [
+                6,
+                54
+              ],
+              [
+                8,
+                60
+              ],
+              [
+                12,
+                60
+              ]
+            ],
+            "color": "#15803D",
+            "width": 2.2,
+            "label": "K",
+            "labelPos": [
+              12,
+              60
+            ],
+            "labelDx": 5,
+            "labelDy": 3
+          },
+          {
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                2,
+                40
+              ],
+              [
+                3,
+                54
+              ],
+              [
+                4,
+                60
+              ],
+              [
+                12,
+                60
+              ]
+            ],
+            "color": "#1D4ED8",
+            "width": 2.2,
+            "dashed": true,
+            "label": "L",
+            "labelPos": [
+              4,
+              60
+            ],
+            "labelDx": -4,
+            "labelDy": -8
+          },
+          {
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                2,
+                20
+              ],
+              [
+                4,
+                40
+              ],
+              [
+                6,
+                60
+              ],
+              [
+                8,
+                80
+              ],
+              [
+                10,
+                90
+              ],
+              [
+                12,
+                90
+              ]
+            ],
+            "color": "#D97706",
+            "width": 2.2,
+            "label": "M",
+            "labelPos": [
+              12,
+              90
+            ],
+            "labelDx": 5,
+            "labelDy": 3
+          }
+        ],
+        "points": [
+          {
+            "x": 2,
+            "y": 20,
+            "color": "#15803D",
+            "label": "20",
+            "dx": 10,
+            "dy": 8
+          },
+          {
+            "x": 2,
+            "y": 40,
+            "color": "#1D4ED8",
+            "label": "40",
+            "dx": -11,
+            "dy": -5
+          }
+        ]
+      },
+      "parts": [
+        {
+          "label": "a",
+          "prompt": "Grafiğe göre $0\\text{--}2$ dakika aralığındaki ortalama ürün oluşum hızlarını Tüp K, Tüp L ve Tüp M için (mM/dk biriminde) ayrı ayrı hesaplayınız. Tüp K ve Tüp M'de başlangıç hızlarının eşit ancak plato (maksimum ürün) değerlerinin farklı olmasının nedenini açıklayınız.",
+          "points": 3
+        },
+        {
+          "label": "b",
+          "prompt": "$1\\text{ L}$ hacimli Tüp M tepkimesi plato değerine ($90\\text{ mM}$) ulaştığında kaç mmol dipeptit parçalanmış, kaç mmol peptit bağı kırılmış ve kaç mmol $\\text{H}_2\\text{O}$ tüketilmiştir? Ayrıca Tüp M tepkimesi **başlamadan önce** $60\\,^\\circ\\text{C}$'de bekletilip $37\\,^\\circ\\text{C}$'ye soğutulsaydı ve ayrı bir Tüp N'de su oranı $\\%12$ tutulsaydı tepkimelerin neden ilerlemeyeceğini **tersinir / tersinmez** kavramlarıyla karşılaştırınız.",
+          "points": 3
+        },
+        {
+          "label": "c",
+          "prompt": "Aynı proteaz enziminin protein kısmı (apoenzim) saf ortamda tek başına substratı parçalayamazken ortama $\\text{Mg}^{2+}$ eklendiğinde tepkime başlamaktadır. Apoenzim, kofaktör ve holoenzim kavramlarıyla gözlemi açıklayınız ve aynı mineral iyonunun başka bir apoenzimle de çalışıp çalışamayacağını gerekçesiyle yazınız.",
+          "points": 3
+        },
+        {
+          "label": "d",
+          "prompt": "Deneyin devamında $20\\text{ mmol}$ ATP molekülü $\\text{AMP} + 2\\text{P}_i$ düzeyine hidroliz ediliyor. Ayrıca her biri $60$ amino asitten oluşan $1\\text{ mmol}$ tek zincirli doğrusal polipeptit dehidrasyonla sentezleniyor. (i) Kırılan toplam yüksek enerjili fosfat bağı miktarını (mmol), (ii) polipeptit sentezinde açığa çıkan $\\text{H}_2\\text{O}$ miktarını (mmol) ve (iii) iki değer arasındaki sayısal farkı hesaplayınız.",
+          "points": 3
+        }
+      ],
+      "rubric": [
+        {
+          "criterion": "a) Başlangıç Hızları ve Plato Yorumu",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "vK=10, vL=20 ve vM=10 mM/dk doğru hesaplanır; eşit enzim + doygunluk ve farklı substrat plato nedeni eksiksiz açıklanır."
+            },
+            {
+              "label": "Kısmi",
+              "points": 2,
+              "descriptor": "Hızlar doğru hesaplanır fakat plato veya doygunluk gerekçesi eksik kalır."
+            },
+            {
+              "label": "Sınırlı",
+              "points": 1,
+              "descriptor": "Yalnızca hızlardan biri/ikisi veya yalnızca plato değerleri doğru ifade edilir."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Sayısal değerler ve biyokimyasal açıklama hatalıdır veya boştur."
+            }
+          ]
+        },
+        {
+          "criterion": "b) Hidroliz Stoikiometrisi, Denatürasyon ve Su Eşiği",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "45 mmol dipeptit/peptit bağı/su doğru bulunur; 60 °C tersinmez denatürasyon ve %12 su tersinir inaktivasyon doğru ayırt edilir."
+            },
+            {
+              "label": "Kısmi",
+              "points": 2,
+              "descriptor": "45 mmol değerleri doğrudur ancak tersinir/tersinmez karşılaştırmasında tek eksik vardır."
+            },
+            {
+              "label": "Sınırlı",
+              "points": 1,
+              "descriptor": "Yalnızca stoikiometri veya yalnızca sıcaklık/su mekanizmalarından biri doğrudur."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Bağ/su hesabı ve inaktivasyon yorumu hatalıdır veya boştur."
+            }
+          ]
+        },
+        {
+          "criterion": "c) Apoenzim, Kofaktör ve Holoenzim Özgüllüğü",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "Apoenzim + kofaktör = holoenzim doğru kurulur ve bir mineral kofaktörün birden fazla apoenzimle çalışabileceği, substrat özgüllüğünü apoenzimin belirlediği açıklanır."
+            },
+            {
+              "label": "Kısmi",
+              "points": 2,
+              "descriptor": "Holoenzim yapısı doğru açıklanır ancak özgüllük gerekçesi yüzeysel bırakılır."
+            },
+            {
+              "label": "Sınırlı",
+              "points": 1,
+              "descriptor": "Yalnızca Mg2+ iyonunun kofaktör olduğu belirtilir."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Kavramlar yanlış eşleştirilir veya yanıt boştur."
+            }
+          ]
+        },
+        {
+          "label": "d) ATP ve Polipeptit Bağ/Su Karşılaştırması",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "40 mmol yüksek enerjili fosfat bağı, 59 mmol H2O ve fark = 19 mmol eksiksiz ve doğru hesaplanır."
+            },
+            {
+              "label": "Kısmi",
+              "points": 2,
+              "descriptor": "40 mmol ve 59 mmol değerlerinden biri doğru, diğeri işlem hatası içerir veya fark atlanır."
+            },
+            {
+              "label": "Sınırlı",
+              "points": 1,
+              "descriptor": "Yalnızca tek bir bağ formülü veya tek doğru ara değer yazılır."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Tüm sayısal hesaplamalar hatalıdır veya yanıt boştur."
+            }
+          ]
+        }
+      ],
+      "sampleSolution": "a) $0\\text{--}2\\text{ dk}$ aralığında ortalama ürün oluşum hızları ($\\Delta[A]/\\Delta t$): Tüp K: $(20 - 0)/2 = 10\\text{ mM/dk}$; Tüp L: $(40 - 0)/2 = 20\\text{ mM/dk}$; Tüp M: $(20 - 0)/2 = 10\\text{ mM/dk}$. Tüp K ve Tüp M'de aynı miktarda ($1$ birim) enzim bulunur ve başlangıçta tüm enzim molekülleri substratla doygun olduğundan hızlar eşittir ($10\\text{ mM/dk}$). Ancak Tüp M'de substrat miktarı ($45\\text{ mmol}$) Tüp K'den ($30\\text{ mmol}$) $1,5$ kat fazla olduğu için oluşan toplam ürün platosu $90\\text{ mM}$'ye ulaşır (Tüp K ve L'de $60\\text{ mM}$). b) $1\\text{ L}$ hacimde $90\\text{ mM}$ amino asit $= 90\\text{ mmol}$ amino asittir. Her dipeptit ($S$) hidrolizinde $1$ peptit bağı kırılıp $1\\text{ H}_2\\text{O}$ tüketilir ve $2$ amino asit oluştuğu için $90/2 = 45\\text{ mmol}$ dipeptit parçalanmış, $45\\text{ mmol}$ peptit bağı kırılmış ve $45\\text{ mmol H}_2\\text{O}$ tüketilmiştir. $60\\,^\\circ\\text{C}$'de protein yapılı enzim **tersinmez denatürasyon**a uğradığından $37\\,^\\circ\\text{C}$'ye soğutulsa bile aktif bölge düzelmez ve tepkime ilerlemez (peptit bağları ise kopmaz). Tüp N'de su oranı $\\%12$ ($<\\%15$ eşiği) olduğundan enzim **tersinir olarak inaktif**tir; ortam yeniden sulandırıldığında aktifleşebilir. c) Enzimin yalnız protein kısmı (**apoenzim**) substratı tanısa da tepkimeyi tek başına katalizleyemez; inorganik **kofaktör** olan $\\text{Mg}^{2+}$ ile birleşince aktif **holoenzim** oluşur. Bir mineral kofaktör birden fazla farklı apoenzimle çalışabilir; oysa her apoenzim genellikle yalnız tek bir yardımcı grupla çalışır ve substrat özgüllüğünü protein yapılı apoenzim belirler. d) (i) Her ATP molekülü $\\text{AMP} + 2\\text{P}_i$'ye hidroliz edilirken $2$ yüksek enerjili fosfoanhidrit bağı kırıldığından $20 \\times 2 = 40\\text{ mmol}$ bağ kırılır. (ii) Her biri $60$ amino asitten oluşan $1\\text{ mmol}$ tek zincirli doğrusal polipeptit sentezinde zincir başına $60 - 1 = 59$ peptit bağı kurulacağından $59\\text{ mmol H}_2\\text{O}$ açığa çıkar. (iii) İki değer arasındaki fark: $59 - 40 = 19\\text{ mmol}$.",
+      "verifyRef": "verify_biy_02_oe1"
+    }
+  ]
+}

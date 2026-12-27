@@ -1,0 +1,1124 @@
+{
+  "meta": {
+    "bookTitle": "MAARİF 2028 · Hibrit TYT Sayısal + Türkçe Soru Bankası",
+    "subject": "Kimya",
+    "subjectKey": "kimya",
+    "gradeLevels": [
+      10
+    ],
+    "themeNumber": 6,
+    "themeId": "KIM-06",
+    "title": "Çeşitlilik II: Çözeltiler, Molarite, Koligatif Özellikler ve Temel Asit-Baz",
+    "accentColor": "#0F766E",
+    "accentDark": "#115E59",
+    "pastelBg": "#F0FDFA",
+    "borderColor": "#99F6E4",
+    "estimatedPages": 8
+  },
+  "pusula": {
+    "learningOutcomes": [
+      {
+        "code": "KİM.10.2.1 / KİM.10.2.2 / KİM.10.2.3",
+        "text": "Çözünme sürecini tanecik düzeyinde modelleyebilme, farklı maddelerin birbiri içinde çözünebilirliğini kanıtla açıklayabilme ve çözünme olayını sınıflandırabilme",
+        "processComponents": [
+          "İyonik ve moleküler çözünme süreçlerini etkileşim türleriyle (iyon-dipol, hidrojen bağı, dipol-dipol, London) ilişkilendirir.",
+          "Sulu çözeltilerin elektrolit olup olmadığını iyon oluşumuna göre ayırt eder."
+        ]
+      },
+      {
+        "code": "KİM.10.2.4 / KİM.10.2.5 / KİM.10.2.6",
+        "text": "Çözünürlük kavramını operasyonel olarak tanımlayabilme, çözünürlüğe etki eden faktörleri kanıtla belirleyebilme ve çözeltileri sınıflandırabilme",
+        "processComponents": [
+          "Çözünürlük-sıcaklık grafiklerini kullanarak doymuş/doymamış/aşırı doymuş durumları ve çökelme miktarlarını hesaplar.",
+          "Ayırma tekniklerini çözünürlük, yoğunluk, kaynama noktası ve tanecik boyutu farklarıyla eşleştirir."
+        ]
+      },
+      {
+        "code": "KİM.10.2.7",
+        "text": "Çözeltilerin derişim birimlerine (kütlece/hacimce yüzde, ppm) ve molar derişimine ilişkin matematiksel model kurabilme",
+        "processComponents": [
+          "Molarite ($M = \\frac{n}{V}$), kütlece/hacimce yüzde, ppm ve özkütle ilişkilerini ($M = \\frac{10 \\cdot d \\cdot \\%C}{M_A}$) birlikte uygular.",
+          "Seyreltme ($M_1 V_1 = M_2 V_2$), karıştırma, hidratlı tuz ve ortak iyonlu çözelti sistemlerini çözer."
+        ]
+      },
+      {
+        "code": "KİM.10.2.8 / KİM.10.1.3",
+        "text": "Çözünen tanecik sayısının koligatif özelliklere (kaynama yükselmesi, donma alçalması, buhar basıncı düşmesi) etkisini modelleyebilme ve günlük hayat temel asit-baz tepkimelerini çözümleyebilme",
+        "processComponents": [
+          "Uçucu olmayan çözünenlerde tanecik sayısı ($i$), buhar basıncı düşmesi, kaynama noktası yükselmesi ve donma noktası alçalmasını nicel olarak ilişkilendirir.",
+          "Temel asit-baz indikatör renk değişimlerini, aktif metal/karbonat gaz tepkimelerini ve tam nötralleşme ($n(\\text{H}^+) = n(\\text{OH}^-)$) stokiyometrisini hesaplar."
+        ]
+      }
+    ],
+    "tymmBadges": {
+      "kb": [
+        "KB2.4",
+        "KB2.5",
+        "KB2.7",
+        "KB2.10",
+        "KB2.14",
+        "KB2.16",
+        "KB2.19",
+        "KB2.20",
+        "KB3.2",
+        "KB3.3"
+      ],
+      "alan": [
+        "FBAB2",
+        "FBAB3",
+        "FBAB4",
+        "FBAB7",
+        "FBAB8",
+        "FBAB9",
+        "FBAB10",
+        "FBAB11",
+        "FBAB12"
+      ],
+      "egilim": [
+        "E1.3",
+        "E2.2",
+        "E3.6",
+        "E3.7",
+        "E3.8"
+      ],
+      "sdb": [
+        "SDB1.2",
+        "SDB2.2",
+        "SDB3.3"
+      ],
+      "ede": [
+        "Sorumluluk",
+        "Tasarruf",
+        "Duyarlılık",
+        "Sağlıklı Yaşam"
+      ],
+      "okuryazarlik": [
+        "Veri Okuryazarlığı",
+        "Görsel Okuryazarlık",
+        "Sürdürülebilirlik Okuryazarlığı",
+        "Bilgi Okuryazarlığı"
+      ]
+    },
+    "keyFormulas": [
+      "$M = \\frac{n}{V_{\\text{L}}}$ ve $M = \\frac{10 \\cdot d \\cdot \\%C}{M_A}$; seyreltmede $M_1 V_1 = M_2 V_2$, karıştırmada $n_{\\text{toplam}} = \\sum M_k V_k$.",
+      "Hacimce yüzde: $\\%V/V = \\frac{V_{\\text{çözünen}}}{V_{\\text{çözelti}}} \\cdot 100$ (büzülme varsa gerçek $V_{\\text{çözelti}}$ kullanılır); $\\text{ppm} = \\frac{m_{\\text{çözünen (mg)}}}{m_{\\text{çözelti (kg)}}}$.",
+      "Koligatif özellikler (uçucu olmayan çözünen): $\\Delta T_k = K_k \\cdot m \\cdot i$, $\\Delta T_d = K_d \\cdot m \\cdot i$ ($m$: molalite, mol/kg çözücü) ve ideal buhar basıncı $P_{\\text{çözelti}} = P^{\\circ}_{\\text{su}} \\cdot \\frac{n_{\\text{su}}}{n_{\\text{su}} + \\sum i_k n_k}$.",
+      "Tam nötralleşme: $n(\\text{H}^+) = n(\\text{OH}^-) \\Rightarrow z_a M_a V_a = z_b M_b V_b$; aktif metaller asitlerle $\\text{H}_2(g)$, karbonatlar $\\text{CO}_2(g)$ oluşturur (yarı soy $\\text{Cu}$, $\\text{HCl}$ ile tepkime vermez)."
+    ],
+    "trapNotes": [
+      "Çözünürlük grafiklerinde verilen kütle çoğu zaman çözücü değil **çözelti kütlesidir** ($m_{\\text{çözelti}} = 100 + S$ orantısı kurulmadan çökelme hesabı hatalı çıkar).",
+      "İyonik veya organik görünüşlü maddeleri yüzeysel ayırma: $\\text{CH}_3\\text{COOH}$ suda iyonlaşan bir asit (elektrolit) iken $\\text{C}_2\\text{H}_5\\text{OH}$ ve $\\text{C}_6\\text{H}_{12}\\text{O}_6$ moleküler çözünür (elektrolit değil); $\\text{I}_2$ ise suda pratikte çözünmez.",
+      "Doymamış sulu çözeltiler sabit dış basınçta kaynarken su buharlaştıkça derişim artacağı için sıcaklık kaynama başlangıcından itibaren bir süre yükselmeye devam eder; ayrıca yüksek rakımda dış basınç düştüğünden kaynama sıcaklığı $100\\,^{\\circ}\\text{C}$'nin altına inebilir.",
+      "Çözelti hacimleri toplamda her zaman korunsa da kütle korunur; moleküller arası güçlü çekimler hacim büzülmesine yol açabilir. Benzer şekilde $\\text{Al}_2(\\text{SO}_4)_3$, $\\text{H}_2\\text{SO}_4$ ve $\\text{Ca(OH)}_2$ gibi bileşiklerde iyon tesir katsayısını ($2$, $3$) unutmak en sık yapılan molarite/nötralleşme hatasıdır."
+    ]
+  },
+  "tests": [
+    {
+      "tier": 1,
+      "title": "Basamak 1 · Hızlı Süreç Girişi",
+      "subtitle": "Çözünme sınıflandırması ve derişim-molarite dönüşümü",
+      "questions": [
+        {
+          "id": "KIM-06-01",
+          "tier": 1,
+          "tymmCodes": [
+            "KB2.4",
+            "KB2.5",
+            "FBAB2"
+          ],
+          "contextTag": "Çözünme · Etkileşim",
+          "stem": "$25\\,^{\\circ}\\text{C}$'de aşağıda verilen beş madde ayrı ayrı saf su ($\\text{H}_2\\text{O}$) bulunan kaplara ekleniyor. Bu maddelerden hangileri saf suda belirgin ölçüde çözünerek elektrik akımını **iletmeyen (elektrolit olmayan)** sulu çözelti oluşturur?",
+          "table": {
+            "headers": [
+              "No",
+              "Madde",
+              "Tür"
+            ],
+            "rows": [
+              [
+                "I",
+                "C₂H₅OH(s) (etanol)",
+                "Polar moleküler (-OH gruplu)"
+              ],
+              [
+                "II",
+                "CH₃COOH(s) (asetik asit)",
+                "Zayıf asit (-COOH gruplu)"
+              ],
+              [
+                "III",
+                "C₆H₁₂O₆(k) (glikoz)",
+                "Polar moleküler (çoklu -OH)"
+              ],
+              [
+                "IV",
+                "I₂(k) (iyot)",
+                "Apolar moleküler"
+              ],
+              [
+                "V",
+                "CaCl₂(k) (kalsiyum klorür)",
+                "İyonik katı"
+              ]
+            ]
+          },
+          "options": {
+            "A": "Yalnız I",
+            "B": "I ve II",
+            "C": "I ve III",
+            "D": "I, III ve IV",
+            "E": "II, III ve V"
+          },
+          "answer": "C",
+          "solution": "Bir maddenin saf suda **elektrolit olmayan** çözelti oluşturması için üç ölçütü birlikte sağlaması gerekir: (1) polar su içinde belirgin çözünmesi, (2) çözünürken iyonlarına ayrışmayıp moleküler dağılması ve (3) ortamda serbest iyon bırakmaması.\n\n- **I ($\\text{C}_2\\text{H}_5\\text{OH}$):** Polar molekülü su ile hidrojen bağı kurarak moleküler çözünür; iyon oluşturmadığı için **elektrolit değildir**.\n\n- **II ($\\text{CH}_3\\text{COOH}$):** Organik görünse de karboksil grubu suda kısmen $\\text{H}^+$ ve $\\text{CH}_3\\text{COO}^-$ iyonlarına ayrışır; dolayısıyla **elektrolittir**.\n\n- **III ($\\text{C}_6\\text{H}_{12}\\text{O}_6$):** Çoklu $-\\text{OH}$ grupları sayesinde suda hidrojen bağıyla moleküler çözünür; **elektrolit değildir**.\n\n- **IV ($\\text{I}_2$):** Apolar olduğu için polar suda çözünmesi ihmal edilecek kadar azdır (apolar $\\text{CCl}_4$ gibi çözücülerde London etkileşimleriyle çözünür).\n\n- **V ($\\text{CaCl}_2$):** İyonik katıdır; suda $\\text{Ca}^{2+}$ ve $\\text{Cl}^-$ iyonlarına ayrıştığı için güçlü **elektrolittir**.\n\nHer üç ölçütü sağlayanlar yalnızca **I ve III**'tür.",
+          "trapNote": "Asetik asidin (-OH içeren yapısı nedeniyle) alkol gibi moleküler kaldığını sanmak ve suda çözünmeyen apolar iyodu (I₂) yalnızca iyonlaştırmadığı için doğru listeye almak sık yapılan iki hatadır.",
+          "verifyRef": "validators/kimya/verify_kim_06.py::verify_kim_06_01"
+        },
+        {
+          "id": "KIM-06-02",
+          "tier": 1,
+          "tymmCodes": [
+            "KB2.10",
+            "KB2.16",
+            "FBAB9"
+          ],
+          "contextTag": "Derişim · Molarite",
+          "stem": "Laboratuvardaki derişik $\\text{HCl}$ stok çözeltisi kütlece $\\%36{,}5$'lik olup özkütlesi $1{,}2\\text{ g/mL}$'dir ($M_A(\\text{HCl}) = 36{,}5\\text{ g/mol}$). Bu stok çözeltiden $100\\text{ mL}$ alınıp üzerine saf su eklenerek toplam hacim $2{,}0\\text{ L}$'ye tamamlanıyor. Oluşan yeni çözeltinin molar derişimi kaç $\\text{mol/L}$ olur?",
+          "options": {
+            "A": "0,6",
+            "B": "0,3",
+            "C": "1,2",
+            "D": "0,06",
+            "E": "2,4"
+          },
+          "answer": "A",
+          "solution": "Önce stok çözeltinin molar derişimini kütlece yüzde ve özkütle bağıntısından bulalım:\n\n$M_1 = \\frac{10 \\cdot d \\cdot \\%C}{M_A} = \\frac{10 \\cdot 1{,}2 \\cdot 36{,}5}{36{,}5} = 12\\text{ mol/L}$.\n\nSağlama: $1\\text{ L}$ ($1000\\text{ mL}$) stok çözelti $1200\\text{ g}$'dır; bunun $\\%36{,}5$'i $1200 \\cdot 0{,}365 = 438\\text{ g }\\text{HCl}$ içerir. Mol sayısı $n = \\frac{438}{36{,}5} = 12\\text{ mol}$ olduğundan $M_1 = 12\\text{ mol/L}$ doğrulanır.\n\nSeyreltme sırasında çözünen $\\text{HCl}$ mol sayısı değişmez ($V_1 = 100\\text{ mL} = 0{,}1\\text{ L}$, $V_2 = 2{,}0\\text{ L}$):\n\n$M_1 V_1 = M_2 V_2 \\Rightarrow 12 \\cdot 0{,}1 = M_2 \\cdot 2{,}0 \\Rightarrow M_2 = \\frac{1{,}2}{2{,}0} = 0{,}6\\text{ mol/L}$ bulunur.",
+          "trapNote": "100 mL değerini litreye çevirmeyi unutmak 0,06 M (veya yanlış 10 kat ölçekleme) hatasına; V₁ ve V₂ birimlerini eşitlemeden bölmek ise 1,2 veya 2,4 gibi çeldiricilere götürür.",
+          "verifyRef": "validators/kimya/verify_kim_06.py::verify_kim_06_02"
+        }
+      ]
+    },
+    {
+      "tier": 2,
+      "title": "Basamak 2 · Bağlam, Deney ve Veri",
+      "subtitle": "ppm, hacim büzülmesi, grafik okuma, ayırma ve temel nötralleşme",
+      "questions": [
+        {
+          "id": "KIM-06-03",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.7",
+            "KB2.14",
+            "FBAB8",
+            "Veri Okuryazarlığı"
+          ],
+          "contextTag": "Veri · ppm Derişimi",
+          "stem": "İki farklı içme suyu kaynağından alınan numunelerin (özkütleleri $d = 1{,}00\\text{ g/mL}$, dolayısıyla $1\\text{ ppm} = 1\\text{ mg/L}$) florür ($\\text{F}^-$, $M_A = 19\\text{ g/mol}$) analiz sonuçları tabloda verilmiştir. Bu iki numune aynı kapta karıştırıldığında oluşan yeni çözeltinin $\\text{F}^-$ derişimi **ppm** ve **mol/L** cinsinden sırasıyla aşağıdakilerden hangisidir?",
+          "table": {
+            "headers": [
+              "Numune",
+              "Hacim (L)",
+              "Florür Derişimi (ppm)"
+            ],
+            "rows": [
+              [
+                "A Kaynağı",
+                "5,0",
+                "1,52"
+              ],
+              [
+                "B Kaynağı",
+                "15,0",
+                "0,76"
+              ]
+            ]
+          },
+          "options": {
+            "A": "$1{,}14\\text{ ppm ve }6{,}0 \\cdot 10^{-5}\\text{ mol/L}$",
+            "B": "$0{,}95\\text{ ppm ve }5{,}0 \\cdot 10^{-4}\\text{ mol/L}$",
+            "C": "$1{,}90\\text{ ppm ve }1{,}0 \\cdot 10^{-4}\\text{ mol/L}$",
+            "D": "$0{,}76\\text{ ppm ve }4{,}0 \\cdot 10^{-5}\\text{ mol/L}$",
+            "E": "$0{,}95\\text{ ppm ve }5{,}0 \\cdot 10^{-5}\\text{ mol/L}$"
+          },
+          "answer": "E",
+          "solution": "Karışımlarda ppm doğrudan aritmetik ortalamayla bulunamaz; toplam çözünen kütlesi ve toplam çözelti hacmi üzerinden ağırlıklı hesap yapılmalıdır.\n\n- A kaynağındaki $\\text{F}^-$ kütlesi: $5{,}0\\text{ L} \\cdot 1{,}52\\text{ mg/L} = 7{,}6\\text{ mg}$.\n\n- B kaynağındaki $\\text{F}^-$ kütlesi: $15{,}0\\text{ L} \\cdot 0{,}76\\text{ mg/L} = 11{,}4\\text{ mg}$.\n\n- Toplam $\\text{F}^-$ kütlesi $= 7{,}6 + 11{,}4 = 19{,}0\\text{ mg}$, toplam hacim $= 5{,}0 + 15{,}0 = 20{,}0\\text{ L}$.\n\n- Yeni ppm değeri: $\\frac{19{,}0\\text{ mg}}{20{,}0\\text{ L}} = 0{,}95\\text{ ppm}$ olur (DSÖ üst sınırı olan $1{,}5\\text{ ppm}$ değerinin altına inmiştir).\n\n- Mol sayısı ($1\\text{ mg} = 10^{-3}\\text{ g}$): $n(\\text{F}^-) = \\frac{19{,}0 \\cdot 10^{-3}\\text{ g}}{19\\text{ g/mol}} = 1{,}0 \\cdot 10^{-3}\\text{ mol}$.\n\n- Molar derişim: $M = \\frac{1{,}0 \\cdot 10^{-3}\\text{ mol}}{20{,}0\\text{ L}} = 5{,}0 \\cdot 10^{-5}\\text{ mol/L}$ bulunur.",
+          "trapNote": "Hacimler eşit olmadığı hâlde (1,52 + 0,76)/2 = 1,14 ppm almak ağırlıksız ortalama hatasıdır; miligramı grama çevirirken 10⁻³ yerine 10⁻² kullanmak ise molaritede 10 kat sapma üretir.",
+          "verifyRef": "validators/kimya/verify_kim_06.py::verify_kim_06_03"
+        },
+        {
+          "id": "KIM-06-04",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.14",
+            "KB2.16",
+            "FBAB4",
+            "FBAB9"
+          ],
+          "contextTag": "Deney · Hacimce Yüzde",
+          "stem": "Bir kimya laboratuvarında $20\\,^{\\circ}\\text{C}$'de $287{,}5\\text{ mL}$ saf etanol ($d_{\\text{etanol}} = 0{,}80\\text{ g/mL}$, $M_A = 46\\text{ g/mol}$) ile $232{,}5\\text{ mL}$ saf su ($d_{\\text{su}} = 1{,}00\\text{ g/mL}$) karıştırılıyor. Hidrojen bağı ağının sıkılaşması nedeniyle son çözeltinin ölçülen hacmi $500{,}0\\text{ mL}$ olarak bulunuyor.\n\nBuna göre oluşan etanol-su çözeltisiyle ilgili:\n\nI. Etanolün molar derişimi $10{,}0\\text{ mol/L}$'dir.\n\nII. Çözeltinin özkütlesi $0{,}925\\text{ g/mL}$'dir.\n\nIII. Çözeltinin hacimce etanol yüzdesi $\\%55{,}3$'tür.\n\nyargılarından hangileri doğrudur?",
+          "options": {
+            "A": "Yalnız I",
+            "B": "I ve II",
+            "C": "I ve III",
+            "D": "II ve III",
+            "E": "I, II ve III"
+          },
+          "answer": "B",
+          "solution": "Hacim büzülmesi gerçekleşse de **kütle korunur** ve derişim hesaplarında daima ölçülen gerçek çözelti hacmi ($V_{\\text{çözelti}} = 500{,}0\\text{ mL} = 0{,}500\\text{ L}$) kullanılır.\n\n- **I. Yargı (Doğru):** Etanol kütlesi $m_{\\text{etanol}} = 287{,}5 \\cdot 0{,}80 = 230{,}0\\text{ g}$. Mol sayısı $n = \\frac{230{,}0}{46} = 5{,}0\\text{ mol}$. Molarite $M = \\frac{5{,}0\\text{ mol}}{0{,}500\\text{ L}} = 10{,}0\\text{ mol/L}$'dir.\n\n- **II. Yargı (Doğru):** Su kütlesi $232{,}5 \\cdot 1{,}00 = 232{,}5\\text{ g}$. Toplam kütle $m_{\\text{çözelti}} = 230{,}0 + 232{,}5 = 462{,}5\\text{ g}$. Özkütle $d_{\\text{çözelti}} = \\frac{462{,}5}{500{,}0} = 0{,}925\\text{ g/mL}$ bulunur.\n\n- **III. Yargı (Yanlış):** $\\%V/V = \\frac{287{,}5}{500{,}0} \\cdot 100 = \\%57{,}5$'tir. Toplam başlangıç hacmi olan $287{,}5 + 232{,}5 = 520\\text{ mL}$ paydaya yazılırsa yaklaşık $\\%55{,}3$ yanılgısına düşülür.\n\nBu nedenle yalnızca **I ve II** doğrudur.",
+          "trapNote": "Hacimce yüzde ve molarite hesaplarında ölçülen gerçek çözelti hacmi (500 mL) yerine bileşen hacimleri toplamını (520 mL) kullanmak hacim daralması sorularındaki klasik yanılgıdır.",
+          "verifyRef": "validators/kimya/verify_kim_06.py::verify_kim_06_04"
+        },
+        {
+          "id": "KIM-06-05",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.7",
+            "KB2.10",
+            "FBAB8",
+            "Görsel Okuryazarlık"
+          ],
+          "contextTag": "Grafik · Çözünürlük",
+          "stem": "Saf suda çözünmeleri verilen grafikteki gibi olan **X** (endotermik) ve **Y** (ekzotermik) katılarından; $60\\,^{\\circ}\\text{C}$'de hazırlanmış **$450\\text{ g}$ doymuş X çözeltisi** $20\\,^{\\circ}\\text{C}$'ye soğutuluyor, $20\\,^{\\circ}\\text{C}$'de hazırlanmış **$300\\text{ g}$ doymuş Y çözeltisi** ise $60\\,^{\\circ}\\text{C}$'ye ısıtılıyor. Her iki kapta çöken katı kütlelerinin **toplamı** kaç gramdır?",
+          "svgSpec": {
+            "type": "coordinatePlot",
+            "title": "X ve Y Katılarının Çözünürlük-Sıcaklık Grafiği",
+            "width": 335,
+            "height": 210,
+            "padL": 44,
+            "padR": 28,
+            "padT": 24,
+            "padB": 32,
+            "xMin": 0,
+            "xMax": 60,
+            "yMin": 0,
+            "yMax": 100,
+            "xStep": 20,
+            "yStep": 20,
+            "xTicks": [
+              0,
+              20,
+              40,
+              60
+            ],
+            "yTicks": [
+              0,
+              20,
+              40,
+              60,
+              80,
+              100
+            ],
+            "xLabel": "T (°C)",
+            "yLabel": "g / 100 g su",
+            "polylines": [
+              {
+                "points": [
+                  [
+                    0,
+                    10
+                  ],
+                  [
+                    20,
+                    25
+                  ],
+                  [
+                    40,
+                    50
+                  ],
+                  [
+                    60,
+                    80
+                  ]
+                ],
+                "color": "#0F766E",
+                "width": 2.2,
+                "label": "X",
+                "labelPos": [
+                  56,
+                  84
+                ],
+                "labelDx": -2,
+                "labelDy": -8
+              },
+              {
+                "points": [
+                  [
+                    0,
+                    70
+                  ],
+                  [
+                    20,
+                    50
+                  ],
+                  [
+                    40,
+                    35
+                  ],
+                  [
+                    60,
+                    20
+                  ]
+                ],
+                "color": "#BE123C",
+                "width": 2.2,
+                "dashed": true,
+                "label": "Y",
+                "labelPos": [
+                  56,
+                  20
+                ],
+                "labelDx": 2,
+                "labelDy": -10
+              }
+            ],
+            "points": [
+              {
+                "x": 20,
+                "y": 25,
+                "color": "#0F766E",
+                "label": "25",
+                "dx": 0,
+                "dy": 12
+              },
+              {
+                "x": 60,
+                "y": 80,
+                "color": "#0F766E",
+                "label": "80",
+                "dx": -12,
+                "dy": -5
+              },
+              {
+                "x": 20,
+                "y": 50,
+                "color": "#BE123C",
+                "label": "50",
+                "dx": 0,
+                "dy": -10
+              },
+              {
+                "x": 60,
+                "y": 20,
+                "color": "#BE123C",
+                "label": "20",
+                "dx": -12,
+                "dy": -6
+              }
+            ]
+          },
+          "options": {
+            "A": "77,5",
+            "B": "137,5",
+            "C": "227,5",
+            "D": "197,5",
+            "E": "307,5"
+          },
+          "answer": "D",
+          "solution": "Öncelikle verilen değerlerin **su kütlesi değil doymuş çözelti kütlesi** olduğuna dikkat edilir:\n\n- **X çözeltisi ($60\\,^{\\circ}\\text{C} \\to 20\\,^{\\circ}\\text{C}$):** Grafikte $60\\,^{\\circ}\\text{C}$'de çözünürlük $80\\text{ g / }100\\text{ g su}$'dur; yani $180\\text{ g}$ çözeltide $80\\text{ g X}$ ve $100\\text{ g}$ su vardır. $450\\text{ g}$ doymuş çözeltide oran $\\frac{450}{180} = 2{,}5$ katıdır: $250\\text{ g}$ su ve $200\\text{ g X}$. Sıcaklık $20\\,^{\\circ}\\text{C}$'ye indiğinde çözünürlük $25\\text{ g / }100\\text{ g su}$ olduğundan $250\\text{ g}$ su en fazla $2{,}5 \\cdot 25 = 62{,}5\\text{ g X}$ çözer. Çöken X kütlesi $= 200 - 62{,}5 = 137{,}5\\text{ g}$.\n\n- **Y çözeltisi ($20\\,^{\\circ}\\text{C} \\to 60\\,^{\\circ}\\text{C}$):** $20\\,^{\\circ}\\text{C}$'de çözünürlük $50\\text{ g / }100\\text{ g su}$ ($150\\text{ g}$ çözelti). $300\\text{ g}$ doymuş çözeltide ($2$ kat) $200\\text{ g}$ su ve $100\\text{ g Y}$ bulunur. Sıcaklık $60\\,^{\\circ}\\text{C}$'ye çıktığında Y ekzotermik çözündüğünden çözünürlük $20\\text{ g / }100\\text{ g su}$'ya düşer; $200\\text{ g}$ su yalnızca $2 \\cdot 20 = 40\\text{ g Y}$ tutabilir. Çöken Y kütlesi $= 100 - 40 = 60\\text{ g}$.\n\n- **Toplam çöken katı:** $137{,}5 + 60 = 197{,}5\\text{ g}$ bulunur.",
+          "trapNote": "450 g veya 300 g çözelti kütlesini doğrudan su kütlesi sanmak (sırasıyla 307,5 ve 227,5) ya da ısıtma sırasında ekzotermik Y katısının çökmeyeceğini düşünmek (137,5) en sık yapılan hatalardır.",
+          "verifyRef": "validators/kimya/verify_kim_06.py::verify_kim_06_05"
+        },
+        {
+          "id": "KIM-06-06",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.10",
+            "KB2.16",
+            "FBAB8",
+            "FBAB9",
+            "Görsel Okuryazarlık"
+          ],
+          "contextTag": "Grafik · İyon Derişimi",
+          "stem": "Aynı sıcaklıkta bulunan **Çözelti X** ve **Çözelti Y** içindeki iyon derişimleri (mol/L) grafikte verilmiştir. Her iki çözelti de elektriksel olarak nötrdür. Bu iki çözelti belirli hacimlerde karıştırıldığında (çökelme olmaksızın) son çözeltide $[\\text{Cl}^-] = 0{,}52\\text{ mol/L}$ olarak ölçülüyor. Buna göre son çözeltideki toplam katyon molar derişimi ($[\\text{Na}^+] + [\\text{Mg}^{2+}]$) kaç $\\text{mol/L}$'dir?",
+          "svgSpec": {
+            "type": "groupedBarChart",
+            "title": "Çözelti X ve Çözelti Y İyon Derişimleri",
+            "width": 335,
+            "height": 195,
+            "maxY": 1.0,
+            "stepY": 0.2,
+            "unit": "mol/L",
+            "categories": [
+              "Na⁺",
+              "Mg²⁺",
+              "Cl⁻",
+              "SO₄²⁻"
+            ],
+            "series": [
+              {
+                "name": "Çözelti X",
+                "values": [
+                  0.8,
+                  0,
+                  0.4,
+                  0.2
+                ],
+                "color": "#0F766E"
+              },
+              {
+                "name": "Çözelti Y",
+                "values": [
+                  0,
+                  0.3,
+                  0.6,
+                  0
+                ],
+                "color": "#D97706"
+              }
+            ]
+          },
+          "options": {
+            "A": "0,50",
+            "B": "0,32",
+            "C": "0,55",
+            "D": "0,60",
+            "E": "0,68"
+          },
+          "answer": "A",
+          "solution": "Önce grafikteki her iki çözeltinin yük denkliğini doğrulayalım: Çözelti X'te $0{,}8 = 0{,}4 + 2(0{,}2)$; Çözelti Y'de $2(0{,}3) = 0{,}6$ (her ikisi de nötr).\n\nÇözelti X'ten $V_X$, Çözelti Y'den $V_Y$ hacminde karıştırılsın. Ortak iyon olan $\\text{Cl}^-$ için derişim korunumu:\n\n$\\frac{0{,}4 V_X + 0{,}6 V_Y}{V_X + V_Y} = 0{,}52 \\Rightarrow 0{,}40 V_X + 0{,}60 V_Y = 0{,}52 V_X + 0{,}52 V_Y$\n\n$0{,}08 V_Y = 0{,}12 V_X \\Rightarrow \\frac{V_X}{V_Y} = \\frac{2}{3}$ bulunur.\n\n$V_X = 2k$ ve $V_Y = 3k$ alınırsa toplam hacim $5k$ olur:\n\n- $[\\text{Na}^+]_{\\text{son}} = \\frac{0{,}8 \\cdot 2k}{5k} = 0{,}32\\text{ mol/L}$,\n\n- $[\\text{Mg}^{2+}]_{\\text{son}} = \\frac{0{,}3 \\cdot 3k}{5k} = 0{,}18\\text{ mol/L}$,\n\n- $[\\text{SO}_4^{2-}]_{\\text{son}} = \\frac{0{,}2 \\cdot 2k}{5k} = 0{,}08\\text{ mol/L}$.\n\nSağlama (yük denkliği): $0{,}32 + 2(0{,}18) = 0{,}68 = 0{,}52 + 2(0{,}08)$. Toplam katyon **molar derişimi** ise $0{,}32 + 0{,}18 = 0{,}50\\text{ mol/L}$'dir.",
+          "trapNote": "Toplam katyon derişimini sorarken +2 yüklü Mg²⁺ derişimini 2 ile çarpmak yük denkliğini (0,68) verir, molar derişimi (0,50) değil; hacim oranını ters kurmak (3:2) ise 0,60 değerine götürür.",
+          "verifyRef": "validators/kimya/verify_kim_06.py::verify_kim_06_06"
+        },
+        {
+          "id": "KIM-06-07",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.4",
+            "KB2.14",
+            "FBAB3",
+            "FBAB11"
+          ],
+          "contextTag": "Laboratuvar · Ayırma Teknikleri",
+          "stem": "Aynı kapta bulunan dört bileşenli heterojen bir karışım; **kum ($\\text{SiO}_2$)**, **$\\text{NaCl}$**, **sıvı heksan ($\\text{C}_6\\text{H}_{14}$, $d = 0{,}66\\text{ g/mL}$, kaynama noktası $69\\,^{\\circ}\\text{C}$)** ve **saf su ($d = 1{,}00\\text{ g/mL}$, kaynama noktası $100\\,^{\\circ}\\text{C}$)** içermektedir. $\\text{NaCl}$ yalnızca suda çözünür, kum hiçbir sıvıda çözünmez, heksan ve su birbiri içinde çözünmez. **Dört bileşenin tamamını** tek tek saf hâlde (kayıp vermeden ve musluk tıkanmasına yol açmadan) ayırmak için uygulanması gereken en uygun sıralama aşağıdakilerden hangisidir?",
+          "options": {
+            "A": "Ayrımsal damıtma → Süzme → Kristallendirme",
+            "B": "Ayırma hunisi → Buharlaştırma → Süzme",
+            "C": "Süzme → Ayırma hunisi → Basit damıtma",
+            "D": "Süzme → Buharlaştırma → Ayrımsal damıtma",
+            "E": "Süzme → Ayrımsal damıtma → Ayırma hunisi"
+          },
+          "answer": "C",
+          "solution": "Her adım, bileşenlerin fiziksel özellik farkını bozmadan ve madde kaybı yaratmadan ilerlemelidir:\n\n1. **Süzme:** Çözünmeyen katı olan **kum ($\\text{SiO}_2$)** ilk adımda ayrılır. Ayırma hunisi bundan önce kullanılırsa kum musluğu tıkar.\n\n2. **Ayırma hunisi:** Süzüntüde birbiri içinde çözünmeyen iki sıvı faz vardır (üstte yoğunluğu düşük **heksan**, altta **sulu $\\text{NaCl}$**). Yoğunluk farkıyla saf heksan doğrudan ayrılır. (Ayrımsal damıtma birbiri içinde *çözünen* sıvı-sıvı karışımları içindir.)\n\n3. **Basit damıtma:** Geriye kalan sulu $\\text{NaCl}$ çözeltisinden yalnızca buharlaştırma yapılırsa **saf su** buharlaşıp kaybedilir. Basit damıtma ile su yoğuşturularak ayrı kapta toplanır ve **$\\text{NaCl}(k)$** dipte kalır.\n\nBöylece dört bileşenin tamamı **Süzme → Ayırma hunisi → Basit damıtma** sırasıyla saf hâlde kazanılır.",
+          "trapNote": "Birbiri içinde çözünmeyen heksan-su ikilisini ayrımsal damıtmayla ayırmaya çalışmak veya 'buharlaştırma' seçerek su bileşenini geri kazanmadan havaya kaybetmek temel ayırma tekniği hatalarıdır.",
+          "verifyRef": "validators/kimya/verify_kim_06.py::verify_kim_06_07"
+        },
+        {
+          "id": "KIM-06-08",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.10",
+            "KB2.16",
+            "FBAB9",
+            "FBAB10"
+          ],
+          "contextTag": "Asit-Baz · Nötralleşme",
+          "stem": "Laboratuvarda $200\\text{ mL}$, $0{,}40\\text{ M }\\text{H}_2\\text{SO}_4$ (kuvvetli asit) çözeltisinin üzerine $300\\text{ mL}$, $0{,}50\\text{ M }\\text{KOH}$ (kuvvetli baz) çözeltisi ekleniyor ve karışıma birkaç damla **fenolftalein** (asidik ve nötr ortamda renksiz, bazik ortamda pembe) damlatılıyor. Ardından karışımın **tam nötralleşmesi** ($n(\\text{H}^+) = n(\\text{OH}^-)$) için $0{,}20\\text{ M }\\text{Ca(OH)}_2$ (kuvvetli baz) çözeltisinden $V\\text{ mL}$ ekleniyor. Buna göre fenolftalein damlatıldığı andaki çözelti rengi ve tam nötralleşme için gereken $V$ değeri aşağıdakilerden hangisidir?",
+          "options": {
+            "A": "Pembe ve 25 mL",
+            "B": "Renksiz ve 50 mL",
+            "C": "Pembe ve 50 mL",
+            "D": "Renksiz ve 25 mL",
+            "E": "Renksiz ve 100 mL"
+          },
+          "answer": "D",
+          "solution": "Asit ve bazların tesir değerlikleri ($z$) iyon mol sayılarını belirler:\n\n- Başlangıçtaki $\\text{H}^+$ mol sayısı: $\\text{H}_2\\text{SO}_4$ iki değerlidir, $n(\\text{H}_2\\text{SO}_4) = 0{,}200 \\cdot 0{,}40 = 0{,}08\\text{ mol} \\Rightarrow n(\\text{H}^+) = 2 \\cdot 0{,}08 = 0{,}16\\text{ mol}$.\n\n- Eklenen $\\text{KOH}$'dan gelen $\\text{OH}^-$ mol sayısı: $n(\\text{OH}^-) = 0{,}300 \\cdot 0{,}50 = 0{,}15\\text{ mol}$.\n\n- $0{,}16 > 0{,}15$ olduğundan kapta $0{,}01\\text{ mol}$ artan $\\text{H}^+$ bulunur. Ortam **asidiktir** ve fenolftalein asidik ortamda **renksiz** kalır.\n\n- Artan $0{,}01\\text{ mol }\\text{H}^+$'yi nötralleştirmek için $0{,}01\\text{ mol }\\text{OH}^-$ gerekir. $\\text{Ca(OH)}_2$ bir formülünde $2\\text{ OH}^-$ içerdiğinden gereken mol sayısı $n(\\text{Ca(OH)}_2) = \\frac{0{,}01}{2} = 0{,}005\\text{ mol}$'dür.\n\n- Hacim: $V = \\frac{0{,}005}{0{,}20} = 0{,}025\\text{ L} = 25\\text{ mL}$ olarak bulunur.",
+          "trapNote": "Ca(OH)₂ içindeki 2 tesir değerliğini unutmak 50 mL sonucuna; fenolftaleinin asidik/bazik renklerini turnusol gibi karıştırmak ise 'pembe' seçeneğine yöneltir.",
+          "verifyRef": "validators/kimya/verify_kim_06.py::verify_kim_06_08"
+        }
+      ]
+    },
+    {
+      "tier": 3,
+      "title": "Basamak 3 · 2028 ÖSYM Tavan ve Zenginleştirme",
+      "subtitle": "Hidratlı tuzlar, van't Hoff çıkarımı, buhar basıncı ve çok adımlı sentez",
+      "questions": [
+        {
+          "id": "KIM-06-09",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.10",
+            "KB2.16",
+            "KB3.2",
+            "FBAB9",
+            "FBAB10"
+          ],
+          "contextTag": "Molarite · Hidratlı Tuz",
+          "stem": "Kristal sulu katı $\\text{CuSO}_4 \\cdot x\\text{H}_2\\text{O}$ (göztaşı; $M_A(\\text{CuSO}_4) = 160\\text{ g/mol}$, $M_A(\\text{H}_2\\text{O}) = 18\\text{ g/mol}$) örneğinden $50{,}0\\text{ g}$ tartılarak saf suda tamamen çözülüp hacmi $250\\text{ mL}$ olan **stok çözelti** hazırlanıyor. Bu stok çözeltiden $50\\text{ mL}$ alınıp üzerine saf su eklenerek hacim $400\\text{ mL}$'ye seyreltildiğinde, yeni çözeltide $[\\text{SO}_4^{2-}] = 0{,}10\\text{ mol/L}$ ölçülüyor. Buna göre formüldeki **$x$** değeri ile **stok çözeltideki toplam iyon molaritesi** ($[\\text{Cu}^{2+}] + [\\text{SO}_4^{2-}]$) aşağıdakilerden hangisidir?",
+          "options": {
+            "A": "$x = 5\\text{ ve }0{,}80\\text{ mol/L}$",
+            "B": "$x = 5\\text{ ve }1{,}60\\text{ mol/L}$",
+            "C": "$x = 4\\text{ ve }1{,}60\\text{ mol/L}$",
+            "D": "$x = 2\\text{ ve }0{,}80\\text{ mol/L}$",
+            "E": "$x = 3\\text{ ve }1{,}20\\text{ mol/L}$"
+          },
+          "answer": "B",
+          "solution": "Seyreltilmiş son çözeltiden geriye doğru giderek stok derişimini ve susuz tuz kütlesini bulalım:\n\n- Seyreltilmiş çözeltide ($V_2 = 0{,}400\\text{ L}$): $n(\\text{SO}_4^{2-}) = 0{,}10 \\cdot 0{,}400 = 0{,}040\\text{ mol}$.\n\n- Bu miktar stok çözeltinin yalnızca $V_1 = 50\\text{ mL} = 0{,}050\\text{ L}$'sinden geldiğine göre stokta $[\\text{SO}_4^{2-}]_{\\text{stok}} = \\frac{0{,}040}{0{,}050} = 0{,}80\\text{ mol/L}$'dir.\n\n- $\\text{CuSO}_4 \\to \\text{Cu}^{2+} + \\text{SO}_4^{2-}$ olduğundan $[\\text{Cu}^{2+}]_{\\text{stok}} = 0{,}80\\text{ mol/L}$ olur; **stok çözeltideki toplam iyon derişimi** $= 0{,}80 + 0{,}80 = 1{,}60\\text{ mol/L}$'dir.\n\n- $250\\text{ mL}$ ($0{,}250\\text{ L}$) stok çözeltinin tamamında $n(\\text{CuSO}_4) = 0{,}80 \\cdot 0{,}250 = 0{,}20\\text{ mol}$ susuz tuz vardır; kütlesi $0{,}20 \\cdot 160 = 32{,}0\\text{ g}$'dır.\n\n- Kristal suyunun kütlesi $50{,}0 - 32{,}0 = 18{,}0\\text{ g} \\Rightarrow n(\\text{H}_2\\text{O}) = \\frac{18{,}0}{18} = 1{,}0\\text{ mol}$.\n\n- Formül katsayısı: $x = \\frac{n(\\text{H}_2\\text{O})}{n(\\text{CuSO}_4)} = \\frac{1{,}0}{0{,}20} = 5$ ($\\text{CuSO}_4 \\cdot 5\\text{H}_2\\text{O}$).",
+          "trapNote": "Toplam iyon derişimi yerine yalnızca [SO₄²⁻] = 0,80 M yazmak veya seyreltmede alınan 50 mL'lik örneği 250 mL stok hacmiyle oranlamayı atlamak en yaygın yanılgılardır.",
+          "verifyRef": "validators/kimya/verify_kim_06.py::verify_kim_06_09"
+        },
+        {
+          "id": "KIM-06-10",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.7",
+            "KB2.14",
+            "KB2.16",
+            "KB3.2",
+            "FBAB8",
+            "Görsel Okuryazarlık"
+          ],
+          "contextTag": "Grafik · Koligatif Özellik",
+          "stem": "$1\\text{ atm}$ dış basınçta her biri **$500\\text{ g}$ saf su** kullanılarak hazırlanan iki doymamış sulu çözeltinin ve saf suyun sabit ısıtıcıyla sıcaklık-zaman eğrileri verilmiştir. **Çözelti A**, $1{,}0\\text{ mol}$ moleküler glikoz ($\\text{C}_6\\text{H}_{12}\\text{O}_6$, $i = 1$) içermektedir. **Çözelti B** ise suda $\\%100$ iyonlaşan **$66{,}75\\text{ g}$ ($0{,}50\\text{ mol}$) $\\text{XCl}_n$** tuzu içermektedir. Suyun donma noktası alçalması sabiti $K_d = 1{,}86\\,^{\\circ}\\text{C}\\cdot\\text{kg/mol}$ ve $M_A(\\text{Cl}) = 35{,}5\\text{ g/mol}$ olduğuna göre **X'in atom kütlesi** ile **Çözelti B'nin ideal donmaya başlama sıcaklığı** sırasıyla aşağıdakilerden hangisidir?",
+          "svgSpec": {
+            "type": "coordinatePlot",
+            "title": "1 atm'de Saf Su ve Sulu Çözeltilerin Isınma Eğrileri",
+            "width": 335,
+            "height": 212,
+            "padL": 48,
+            "padR": 28,
+            "padT": 24,
+            "padB": 32,
+            "xMin": 0,
+            "xMax": 12,
+            "yMin": 98,
+            "yMax": 103,
+            "xStep": 2,
+            "yStep": 1,
+            "xTicks": [
+              0,
+              2,
+              4,
+              6,
+              8,
+              10,
+              12
+            ],
+            "yTicks": [
+              98,
+              99,
+              100,
+              101,
+              102,
+              103
+            ],
+            "xLabel": "t (dk)",
+            "yLabel": "T (°C)",
+            "polylines": [
+              {
+                "points": [
+                  [
+                    0,
+                    98
+                  ],
+                  [
+                    4,
+                    100
+                  ],
+                  [
+                    11,
+                    100
+                  ]
+                ],
+                "color": "#475569",
+                "width": 2.0,
+                "dashed": true,
+                "label": "Saf su",
+                "labelPos": [
+                  8.6,
+                  100
+                ],
+                "labelDx": 0,
+                "labelDy": 11
+              },
+              {
+                "points": [
+                  [
+                    0,
+                    98
+                  ],
+                  [
+                    5.5,
+                    101.04
+                  ],
+                  [
+                    11,
+                    101.6
+                  ]
+                ],
+                "color": "#0F766E",
+                "width": 2.2,
+                "label": "Çöz. A",
+                "labelPos": [
+                  9.6,
+                  101.5
+                ],
+                "labelDx": -4,
+                "labelDy": -8
+              },
+              {
+                "points": [
+                  [
+                    0,
+                    98
+                  ],
+                  [
+                    7,
+                    102.08
+                  ],
+                  [
+                    11,
+                    102.55
+                  ]
+                ],
+                "color": "#BE123C",
+                "width": 2.2,
+                "label": "Çöz. B",
+                "labelPos": [
+                  9.4,
+                  102.45
+                ],
+                "labelDx": -4,
+                "labelDy": -9
+              }
+            ],
+            "points": [
+              {
+                "x": 4,
+                "y": 100,
+                "color": "#475569",
+                "label": "100,00",
+                "dx": -14,
+                "dy": -9
+              },
+              {
+                "x": 5.5,
+                "y": 101.04,
+                "color": "#0F766E",
+                "label": "101,04",
+                "dx": -20,
+                "dy": -7
+              },
+              {
+                "x": 7,
+                "y": 102.08,
+                "color": "#BE123C",
+                "label": "102,08",
+                "dx": -22,
+                "dy": -7
+              }
+            ]
+          },
+          "options": {
+            "A": "$27\\text{ g/mol ve }-1{,}86\\,^{\\circ}\\text{C}$",
+            "B": "$62{,}5\\text{ g/mol ve }-5{,}58\\,^{\\circ}\\text{C}$",
+            "C": "$98\\text{ g/mol ve }-3{,}72\\,^{\\circ}\\text{C}$",
+            "D": "$133{,}5\\text{ g/mol ve }-7{,}44\\,^{\\circ}\\text{C}$",
+            "E": "$27\\text{ g/mol ve }-7{,}44\\,^{\\circ}\\text{C}$"
+          },
+          "answer": "E",
+          "solution": "Önce **Çözelti A** eğrisinden suyun kaynama noktası yükselme sabiti $K_k$'yi belirleyelim ($m_{\\text{su}} = 500\\text{ g} = 0{,}500\\text{ kg}$):\n\n- Çözelti A molalitesi: $m_A = \\frac{1{,}0}{0{,}500} = 2{,}0\\text{ mol/kg}$, $i_A = 1$, $\\Delta T_{k,A} = 101{,}04 - 100{,}00 = 1{,}04\\,^{\\circ}\\text{C}$.\n\n- $K_k = \\frac{\\Delta T_{k,A}}{m_A \\cdot i_A} = \\frac{1{,}04}{2{,}0 \\cdot 1} = 0{,}52\\,^{\\circ}\\text{C}\\cdot\\text{kg/mol}$.\n\nŞimdi **Çözelti B** için: $m_B = \\frac{0{,}50}{0{,}500} = 1{,}0\\text{ mol/kg}$, $\\Delta T_{k,B} = 102{,}08 - 100{,}00 = 2{,}08\\,^{\\circ}\\text{C}$.\n\n- İyon sayısı: $i_B = \\frac{2{,}08}{0{,}52 \\cdot 1{,}0} = 4$. $\\text{XCl}_n \\to \\text{X}^{n+} + n\\text{Cl}^-$ denkleminden $1 + n = 4 \\Rightarrow n = 3$ ($\\text{XCl}_3$).\n\n- Mol kütlesi: $M_A(\\text{XCl}_3) = \\frac{66{,}75}{0{,}50} = 133{,}5\\text{ g/mol} \\Rightarrow M_A(\\text{X}) = 133{,}5 - 3 \\cdot 35{,}5 = 27\\text{ g/mol}$ ($\\text{Al}$).\n\n- İdeal donma noktası: $\\Delta T_{d,B} = K_d \\cdot m_B \\cdot i_B = 1{,}86 \\cdot 1{,}0 \\cdot 4 = 7{,}44\\,^{\\circ}\\text{C} \\Rightarrow T_d = -7{,}44\\,^{\\circ}\\text{C}$ bulunur.",
+          "trapNote": "Toplam iyon sayısı i = 4 ile formüldeki klor indisi n = 3 değerini karıştırmak ya da 133,5 g/mol bileşik kütlesinden 3·35,5 g/mol klor kütlesini çıkarmayı unutmak yaygın hatalardır. Doymamış eğrilerin kaynarken hafifçe yükselmesi buharlaşan suyla artan derişimi yansıtır.",
+          "verifyRef": "validators/kimya/verify_kim_06.py::verify_kim_06_10"
+        },
+        {
+          "id": "KIM-06-11",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.10",
+            "KB2.16",
+            "KB3.2",
+            "KB3.3",
+            "FBAB9",
+            "FBAB10"
+          ],
+          "contextTag": "Koligatif · Buhar Basıncı",
+          "stem": "$25\\,^{\\circ}\\text{C}$'de saf suyun buhar basıncı $P^{\\circ}_{\\text{su}} = 24\\text{ mmHg}$'dir. Aynı sıcaklıkta $180\\text{ g}$ saf suya ($M_A(\\text{H}_2\\text{O}) = 18\\text{ g/mol}$) $a\\text{ mol }\\text{NaCl}$ (suda $\\%100$ iyonlaşır) ve $b\\text{ mol }\\text{C}_6\\text{H}_{12}\\text{O}_6$ (moleküler çözünür) birlikte eklendiğinde çözeltinin buhar basıncı **$20\\text{ mmHg}$** ölçülüyor. Ardından bu çözeltiye katı **$1{,}00\\text{ mol }\\text{AgNO}_3$** eklendiğinde ($\\text{Ag}^+ + \\text{Cl}^- \\to \\text{AgCl}(k)$ çökelmesi tam verimle gerçekleşmekte, diğer iyonlar çözeltide kalmaktadır) son buhar basıncı **$19{,}2\\text{ mmHg}$** olarak ölçülüyor. Buna göre **$a$ ve $b$** mol sayıları sırasıyla kaçtır? ($P_{\\text{çözelti}} = P^{\\circ}_{\\text{su}} \\cdot \\frac{n_{\\text{su}}}{n_{\\text{su}} + n_{\\text{tanecik}}}$)",
+          "options": {
+            "A": "0,50 ve 1,00",
+            "B": "0,60 ve 0,80",
+            "C": "1,00 ve 0,50",
+            "D": "0,75 ve 0,50",
+            "E": "0,25 ve 1,50"
+          },
+          "answer": "D",
+          "solution": "Su mol sayısı $n_{\\text{su}} = \\frac{180}{18} = 10\\text{ mol}$'dür.\n\n- **İlk durum ($P_1 = 20\\text{ mmHg}$):** $\\frac{10}{10 + n_1} = \\frac{20}{24} = \\frac{5}{6} \\Rightarrow 10 + n_1 = 12 \\Rightarrow n_1 = 2{,}0\\text{ mol}$. $\\text{NaCl}$ iki iyon, glikoz bir tanecik verdiğinden $2a + b = 2{,}0$ elde edilir.\n\n- **İkinci durum ($P_2 = 19{,}2\\text{ mmHg}$):** $\\frac{10}{10 + n_2} = \\frac{19{,}2}{24} = \\frac{4}{5} \\Rightarrow 10 + n_2 = 12{,}5 \\Rightarrow n_2 = 2{,}5\\text{ mol}$.\n\n- **Kritik analiz:** Eğer $a \\ge 1{,}00$ olsaydı eklenen $1{,}00\\text{ mol }\\text{Ag}^+$, $1{,}00\\text{ mol }\\text{Cl}^-$ iyonunu çöktürür ve yerine $1{,}00\\text{ mol }\\text{NO}_3^-$ gelirdi; çözeltideki toplam tanecik sayısı değişmez ($n_2 = n_1 = 2{,}0$) ve basınç $20\\text{ mmHg}$ kalırdı. Basınç düştüğüne göre **$a < 1{,}00$**'dır.\n\n- $a < 1{,}00$ durumunda çözeltide $a\\text{ mol }\\text{Na}^+$, $(1{,}00 - a)\\text{ mol }$ artan $\\text{Ag}^+$, $1{,}00\\text{ mol }\\text{NO}_3^-$ ve $b\\text{ mol }\\text{C}_6\\text{H}_{12}\\text{O}_6$ kalır. Toplam tanecik: $n_2 = a + (1{,}00 - a) + 1{,}00 + b = 2{,}00 + b = 2{,}50 \\Rightarrow b = 0{,}50\\text{ mol}$.\n\n- Buradan $2a + 0{,}50 = 2{,}00 \\Rightarrow a = 0{,}75\\text{ mol}$ bulunur. Yük sağlama: $0{,}75 + 0{,}25 = 1{,}00\\,(+) = 1{,}00\\,(-)$.",
+          "trapNote": "Çöken AgCl'nin yerine NO₃⁻ iyonu geçtiği için a ≥ 1,00 aralığında tanecik sayısının değişmeyeceğini fark etmemek ve yalnızca 2a + b = 2,0 denklemine uyan şıklardan birini tahmin etmek en büyük tuzaktır.",
+          "verifyRef": "validators/kimya/verify_kim_06.py::verify_kim_06_11"
+        },
+        {
+          "id": "KIM-06-12",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.7",
+            "KB2.14",
+            "KB2.20",
+            "FBAB8",
+            "Görsel Okuryazarlık"
+          ],
+          "contextTag": "Veri · Buhar Basıncı Eğrisi",
+          "stem": "Uçucu olmayan **Y** katısının saf suda çözünmesiyle hazırlanan ideal sulu çözelti ile saf suyun $60\\,^{\\circ}\\text{C} - 100\\,^{\\circ}\\text{C}$ aralığındaki buhar basınçları grafikte gösterilmiştir. ($1\\text{ atm} = 760\\text{ mmHg}$, $M_A(\\text{H}_2\\text{O}) = 18\\text{ g/mol}$)\n\nBuna göre:\n\nI. Sulu Y çözeltisi $144\\text{ g}$ saf su ile hazırlandığına göre çözeltideki toplam çözünen tanecik sayısı $2{,}0\\text{ mol}$'dür.\n\nII. Dış basıncın $525\\text{ mmHg}$ olduğu bir yaylada saf su $90\\,^{\\circ}\\text{C}$'de kaynarken, sulu Y çözeltisi $90\\,^{\\circ}\\text{C}$ ile $100\\,^{\\circ}\\text{C}$ arasındaki bir sıcaklıkta kaynamaya başlar.\n\nIII. Deniz seviyesinde ($760\\text{ mmHg}$) $100\\,^{\\circ}\\text{C}$'de sulu Y çözeltisi kaynamakta olduğundan buhar basıncı $760\\text{ mmHg}$'dir.\n\nyargılarından hangileri doğrudur?",
+          "svgSpec": {
+            "type": "lineChart",
+            "title": "Saf Su ve Sulu Y Çözeltisinin Buhar Basıncı (mmHg)",
+            "width": 340,
+            "height": 200,
+            "minY": 0,
+            "maxY": 850,
+            "stepY": 200,
+            "unit": "mmHg",
+            "categories": [
+              "60 °C",
+              "70 °C",
+              "80 °C",
+              "90 °C",
+              "100 °C"
+            ],
+            "series": [
+              {
+                "name": "Saf Su",
+                "values": [
+                  150,
+                  235,
+                  355,
+                  525,
+                  760
+                ],
+                "color": "#0F766E"
+              },
+              {
+                "name": "Sulu Y",
+                "values": [
+                  120,
+                  188,
+                  284,
+                  420,
+                  608
+                ],
+                "color": "#BE123C",
+                "dashed": true
+              }
+            ]
+          },
+          "options": {
+            "A": "I ve II",
+            "B": "Yalnız I",
+            "C": "Yalnız II",
+            "D": "I ve III",
+            "E": "I, II ve III"
+          },
+          "answer": "A",
+          "solution": "Grafikteki beş sıcaklıkta da oran $\\frac{P_Y}{P^{\\circ}_{\\text{su}}} = \\frac{120}{150} = \\frac{188}{235} = \\frac{284}{355} = \\frac{420}{525} = \\frac{608}{760} = 0{,}80$ sabittir; yani suyun mol kesri $X_{\\text{su}} = 0{,}80$'dir.\n\n- **I. Yargı (Doğru):** $n_{\\text{su}} = \\frac{144}{18} = 8{,}0\\text{ mol}$. $\\frac{8{,}0}{8{,}0 + n_{\\text{tanecik}}} = 0{,}80 \\Rightarrow 8{,}0 + n_{\\text{tanecik}} = 10{,}0 \\Rightarrow n_{\\text{tanecik}} = 2{,}0\\text{ mol}$ bulunur.\n\n- **II. Yargı (Doğru):** Kaynama, buhar basıncının dış basınca eşitlendiği anda başlar. $525\\text{ mmHg}$ dış basınçta saf su tam $90\\,^{\\circ}\\text{C}$'de kaynar. Sulu Y çözeltisinin buhar basıncı $90\\,^{\\circ}\\text{C}$'de $420\\text{ mmHg}$ ($< 525$), $100\\,^{\\circ}\\text{C}$'de ise $608\\text{ mmHg}$ ($> 525$) olduğundan $90\\,^{\\circ}\\text{C} - 100\\,^{\\circ}\\text{C}$ arasında (yaklaşık $95{,}6\\,^{\\circ}\\text{C}$'de) kaynamaya başlar.\n\n- **III. Yargı (Yanlış):** Deniz seviyesinde ($760\\text{ mmHg}$) $100\\,^{\\circ}\\text{C}$'de sulu Y çözeltisinin buhar basıncı yalnızca $608\\text{ mmHg}$'dir ($< 760$); yani çözelti henüz kaynamamaktadır.\n\nDolayısıyla doğru cevap **I ve II**'dir.",
+          "trapNote": "Her sulu çözeltinin 100 °C'de mutlaka kaynadığını varsaymak III. yargıyı doğru sanmaya; uçucu olmayan çözünenin dış basınç düştüğünde bile kaynama noktasını 100 °C'nin üstünde tuttuğunu sanmak ise II. yargıyı elemeye yol açar.",
+          "verifyRef": "validators/kimya/verify_kim_06.py::verify_kim_06_12"
+        },
+        {
+          "id": "KIM-06-13",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.10",
+            "KB2.16",
+            "KB3.2",
+            "FBAB9"
+          ],
+          "contextTag": "Molarite · Sistem Analizi",
+          "stem": "Sabit sıcaklıkta $0{,}40\\text{ M }\\text{Al}_2(\\text{SO}_4)_3$ çözeltisinden $V_1\\text{ mL}$ ve $0{,}60\\text{ M }\\text{Na}_2\\text{SO}_4$ çözeltisinden $V_2\\text{ mL}$ alınıp karıştırılıyor; ardından üzerine **$200\\text{ mL}$ saf su** ekleniyor (çökelme yoktur ve hacimler toplanabilirdir). Son çözeltinin toplam hacmi **$1{,}00\\text{ L}$** ve sülfat iyonu derişimi **$[\\text{SO}_4^{2-}] = 0{,}78\\text{ mol/L}$** olarak ölçülüyor. Buna göre son çözeltideki **$[\\text{Al}^{3+}]$** ve **$[\\text{Na}^+]$** derişimleri sırasıyla kaç $\\text{mol/L}$'dir?",
+          "options": {
+            "A": "0,24 ve 0,84",
+            "B": "0,40 ve 0,36",
+            "C": "0,32 ve 0,48",
+            "D": "0,20 ve 0,36",
+            "E": "0,24 ve 0,60"
+          },
+          "answer": "B",
+          "solution": "Hacimleri litreye çevirelim ($V_1, V_2$ litre cinsinden): toplam $200\\text{ mL} = 0{,}20\\text{ L}$ saf su eklendiğinden,\n\n$V_1 + V_2 + 0{,}20 = 1{,}00 \\Rightarrow V_1 + V_2 = 0{,}80\\text{ L}$.\n\nOrtak $\\text{SO}_4^{2-}$ mol korunumu ($\\text{Al}_2(\\text{SO}_4)_3$'te $3$, $\\text{Na}_2\\text{SO}_4$'te $1$ sülfat vardır):\n\n$3(0{,}40 V_1) + 1(0{,}60 V_2) = 0{,}78 \\cdot 1{,}00 \\Rightarrow 1{,}20 V_1 + 0{,}60 V_2 = 0{,}78$.\n\nİlk denklemi $0{,}60$ ile çarpıp çıkaralım: $0{,}60 V_1 + 0{,}60 V_2 = 0{,}48 \\Rightarrow 0{,}60 V_1 = 0{,}30 \\Rightarrow V_1 = 0{,}50\\text{ L}$ ($500\\text{ mL}$) ve $V_2 = 0{,}30\\text{ L}$ ($300\\text{ mL}$).\n\nSon derişimler ($V_{\\text{son}} = 1{,}00\\text{ L}$):\n\n- $[\\text{Al}^{3+}] = \\frac{2 \\cdot 0{,}40 \\cdot 0{,}50}{1{,}00} = 0{,}40\\text{ mol/L}$,\n\n- $[\\text{Na}^+] = \\frac{2 \\cdot 0{,}60 \\cdot 0{,}30}{1{,}00} = 0{,}36\\text{ mol/L}$.\n\nYük denkliği sağlama: $3(0{,}40) + 1(0{,}36) = 1{,}56 = 2(0{,}78)$.",
+          "trapNote": "Eklenen 200 mL saf suyu unutarak V₁ + V₂ = 1,00 L yazmak 0,24 ve 0,84 sonucuna; hacimlerin eşit olduğunu varsaymak 0,32 ve 0,48 sonucuna; Al₂(SO₄)₃ içindeki Al alt indisini (2) atlamak ise 0,20 sonucuna götürür.",
+          "verifyRef": "validators/kimya/verify_kim_06.py::verify_kim_06_13"
+        },
+        {
+          "id": "KIM-06-14",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.10",
+            "KB2.16",
+            "KB3.2",
+            "FBAB9",
+            "FBAB10"
+          ],
+          "contextTag": "Asit-Baz · Stokiyometri",
+          "stem": "Bir kimyager, **$500\\text{ mL}$** derişimi bilinmeyen **$\\text{HCl}$** sulu çözeltisine sırayla aşağıdaki işlemleri uyguluyor (tepkimeler tam verimlidir; çözelti hacmi sabit kabul edilmektedir):\n\n1. Çözeltiye $9{,}75\\text{ g }\\text{Zn}$ ve $6{,}4\\text{ g }\\text{Cu}$ içeren alaşım tozu ekleniyor; tepkime sonunda kap dibinde bir miktar kahverengi-kırmızı katı kalıyor ($M_A(\\text{Zn}) = 65$, $M_A(\\text{Cu}) = 64\\text{ g/mol}$).\n\n2. Ardından $0{,}20\\text{ mol }\\text{CaCO}_3$ katısı eklenip tamamı çözünüyor ($\\text{CaCO}_3 + 2\\text{HCl} \\to \\text{CaCl}_2 + \\text{H}_2\\text{O} + \\text{CO}_2(g)$).\n\n3. Kalan çözeltinin tam nötralleşmesi ($n(\\text{H}^+) = n(\\text{OH}^-)$) için $0{,}50\\text{ M }\\text{NaOH}$ çözeltisinden **$600\\text{ mL}$** harcanıyor.\n\nBuna göre başlangıçtaki **$\\text{HCl}$ molar derişimi** ve ilk iki adımda açığa çıkan **toplam gazın normal koşullardaki ($0\\,^{\\circ}\\text{C}, 1\\text{ atm}$, $22{,}4\\text{ L/mol}$) hacmi** sırasıyla aşağıdakilerden hangisidir?",
+          "options": {
+            "A": "$1{,}00\\text{ mol/L ve }7{,}84\\text{ L}$",
+            "B": "$2{,}40\\text{ mol/L ve }10{,}08\\text{ L}$",
+            "C": "$2{,}00\\text{ mol/L ve }7{,}84\\text{ L}$",
+            "D": "$1{,}30\\text{ mol/L ve }7{,}84\\text{ L}$",
+            "E": "$2{,}00\\text{ mol/L ve }3{,}36\\text{ L}$"
+          },
+          "answer": "C",
+          "solution": "Her adımda harcanan $\\text{HCl}$ ve açığa çıkan gaz mol sayılarını ayrı ayrı hesaplayalım:\n\n1. **Alaşım tepkimesi:** $\\text{Zn}$ aktif/amfoter metaldir ($\\text{Zn} + 2\\text{HCl} \\to \\text{ZnCl}_2 + \\text{H}_2(g)$). $n(\\text{Zn}) = \\frac{9{,}75}{65} = 0{,}15\\text{ mol}$ olduğundan $2 \\cdot 0{,}15 = 0{,}30\\text{ mol }\\text{HCl}$ harcanır ve $0{,}15\\text{ mol }\\text{H}_2(g)$ çıkar. **$\\text{Cu}$ yarı soy metal olduğundan $\\text{HCl}$ ile tepkime vermez** ve kap dibinde kırmızı-kahverengi katı olarak kalır ($0\\text{ mol }\\text{HCl}$, $0\\text{ mol}$ gaz).\n\n2. **Karbonat tepkimesi:** $n(\\text{CaCO}_3) = 0{,}20\\text{ mol}$ için $2 \\cdot 0{,}20 = 0{,}40\\text{ mol }\\text{HCl}$ harcanır ve $0{,}20\\text{ mol }\\text{CO}_2(g)$ çıkar.\n\n3. **Tam nötralleşme:** $n(\\text{NaOH}) = 0{,}600 \\cdot 0{,}50 = 0{,}30\\text{ mol}$ olduğundan kalan $0{,}30\\text{ mol }\\text{HCl}$ nötralleşir.\n\n- **Başlangıç $\\text{HCl}$:** Toplam $n(\\text{HCl}) = 0{,}30 + 0{,}40 + 0{,}30 = 1{,}00\\text{ mol} \\Rightarrow [\\text{HCl}] = \\frac{1{,}00}{0{,}500} = 2{,}00\\text{ mol/L}$.\n\n- **Toplam gaz hacmi (NK):** $n_{\\text{gaz}} = 0{,}15 + 0{,}20 = 0{,}35\\text{ mol} \\Rightarrow V = 0{,}35 \\cdot 22{,}4 = 7{,}84\\text{ L}$.",
+          "trapNote": "Yarı soy metal Cu'nun HCl ile H₂ gazı çıkardığını varsaymak 2,40 M ve 10,08 L sonucuna; CaCO₃'ten çıkan CO₂ gazını toplam gaz hacmine eklememek 3,36 L sonucuna; 1,00 mol HCl'yi 0,50 L'ye bölmemek ise 1,00 M sonucuna götürür.",
+          "verifyRef": "validators/kimya/verify_kim_06.py::verify_kim_06_14"
+        }
+      ]
+    }
+  ],
+  "openEnded": [
+    {
+      "id": "KIM-06-OE1",
+      "title": "Kışlık Yol Tuzlaması ve Çözelti Mühendisliği: Çözünürlük, Koligatif Etki ve Molarite",
+      "tymmCodes": [
+        "KB2.7",
+        "KB2.10",
+        "KB2.14",
+        "KB2.16",
+        "KB3.2",
+        "KB3.3",
+        "FBAB8",
+        "FBAB9",
+        "FBAB10",
+        "Sürdürülebilirlik Okuryazarlığı",
+        "Görsel Okuryazarlık"
+      ],
+      "totalPoints": 12,
+      "context": "Bir belediyenin karla mücadele laboratuvarı, kışın yol buzlanmasını önlemek amacıyla **$\\text{NaCl}$** ($M_A = 58{,}5\\text{ g/mol}$) ve **$\\text{CaCl}_2$** ($M_A = 111\\text{ g/mol}$) tuzlarının sudaki çözünürlüklerini ($0\\,^{\\circ}\\text{C} - 40\\,^{\\circ}\\text{C}$ model verileri) grafikte kaydetmiştir. (Kabul: $K_d = 1{,}86\\,^{\\circ}\\text{C}\\cdot\\text{kg/mol}$, $M_A(\\text{Cl}) = 35{,}5\\text{ g/mol}$, tuzlar suda $\\%100$ iyonlaşır.)",
+      "svgSpec": {
+        "type": "coordinatePlot",
+        "title": "CaCl₂ ve NaCl Tuzlarının Çözünürlük-Sıcaklık Model Eğrileri",
+        "width": 340,
+        "height": 210,
+        "padL": 46,
+        "padR": 28,
+        "padT": 24,
+        "padB": 32,
+        "xMin": 0,
+        "xMax": 40,
+        "yMin": 0,
+        "yMax": 120,
+        "xStep": 10,
+        "yStep": 20,
+        "xTicks": [
+          0,
+          10,
+          20,
+          30,
+          40
+        ],
+        "yTicks": [
+          0,
+          20,
+          40,
+          60,
+          80,
+          100,
+          120
+        ],
+        "xLabel": "T (°C)",
+        "yLabel": "g / 100 g su",
+        "polylines": [
+          {
+            "points": [
+              [
+                0,
+                55.5
+              ],
+              [
+                20,
+                77.7
+              ],
+              [
+                40,
+                111
+              ]
+            ],
+            "color": "#0F766E",
+            "width": 2.2,
+            "label": "CaCl₂",
+            "labelPos": [
+              36,
+              106
+            ],
+            "labelDx": -28,
+            "labelDy": -8
+          },
+          {
+            "points": [
+              [
+                0,
+                35.1
+              ],
+              [
+                20,
+                35.1
+              ],
+              [
+                40,
+                36.0
+              ]
+            ],
+            "color": "#BE123C",
+            "width": 2.2,
+            "dashed": true,
+            "label": "NaCl",
+            "labelPos": [
+              35,
+              36
+            ],
+            "labelDx": -10,
+            "labelDy": -10
+          }
+        ],
+        "points": [
+          {
+            "x": 0,
+            "y": 55.5,
+            "color": "#0F766E",
+            "label": "55,5",
+            "dx": 16,
+            "dy": -4
+          },
+          {
+            "x": 20,
+            "y": 77.7,
+            "color": "#0F766E",
+            "label": "77,7",
+            "dx": -14,
+            "dy": -8
+          },
+          {
+            "x": 40,
+            "y": 111,
+            "color": "#0F766E",
+            "label": "111",
+            "dx": -14,
+            "dy": -5
+          },
+          {
+            "x": 0,
+            "y": 35.1,
+            "color": "#BE123C",
+            "label": "35,1",
+            "dx": 16,
+            "dy": -4
+          },
+          {
+            "x": 40,
+            "y": 36.0,
+            "color": "#BE123C",
+            "label": "36,0",
+            "dx": -14,
+            "dy": 12
+          }
+        ]
+      },
+      "parts": [
+        {
+          "label": "a",
+          "prompt": "Grafiğe göre $40\\,^{\\circ}\\text{C}$'de hazırlanan **$422\\text{ g}$ doymuş $\\text{CaCl}_2$ çözeltisi** $0\\,^{\\circ}\\text{C}$'ye soğutulduğunda kaç gram (ve kaç mol) $\\text{CaCl}_2$ çöker? Aynı sıcaklık aralığında soğutulan doymuş $\\text{NaCl}$ çözeltisinde neden belirgin bir kristallenme gözlenmez? Açıklayınız.",
+          "points": 3
+        },
+        {
+          "label": "b",
+          "prompt": "$0\\,^{\\circ}\\text{C}$'deki **doymuş $\\text{NaCl}$** ($35{,}1\\text{ g / }100\\text{ g su}$) ve **doymuş $\\text{CaCl}_2$** ($55{,}5\\text{ g / }100\\text{ g su}$) çözeltilerinin tuz molalitelerini, toplam tanecik molalitelerini ve **ideal donmaya başlama sıcaklıklarını** hesaplayarak kışın çok düşük sıcaklıklarda neden $\\text{CaCl}_2$'ün daha etkili olduğunu nicel olarak kanıtlayınız.",
+          "points": 3
+        },
+        {
+          "label": "c",
+          "prompt": "(a) şıkkında $0\\,^{\\circ}\\text{C}$'de çöken **$\\text{CaCl}_2$ katısının tamamı** süzülüp suda çözülerek hacmi **$500\\text{ mL}$**'ye tamamlanıyor. Oluşan bu stok çözeltiden **$150\\text{ mL}$** alınıp üzerine **$250\\text{ mL}$, $0{,}80\\text{ M }\\text{NaCl}$** çözeltisi ve **$100\\text{ mL}$ saf su** ekleniyor. Son çözeltideki $[\\text{Ca}^{2+}]$, $[\\text{Na}^+]$ ve $[\\text{Cl}^-]$ molar derişimlerini hesaplayınız (yük denkliğini kontrol ediniz).",
+          "points": 3
+        },
+        {
+          "label": "d",
+          "prompt": "(c) şıkkındaki **$500\\text{ mL}$ son çözeltide** bulunan toplam $\\text{Cl}^-$ iyon kütlesini (g) hesaplayınız. Ayrıca aynı yol drenajından alınan **$200\\text{ mL}$, $0{,}15\\text{ M }\\text{HCl}$** asidik numunesini tam nötralleştirmek için kaç mL **$0{,}10\\text{ M }\\text{Ca(OH)}_2$** gerektiğini bulunuz ve aşırı tuz kullanımının toprak/su ekosistemine etkisini kısaca belirtiniz.",
+          "points": 3
+        }
+      ],
+      "rubric": [
+        {
+          "criterion": "a) Soğutmayla çöken CaCl₂ hesabı ve NaCl eğrisi yorumu",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "422 g çözeltide 200 g su ve 222 g CaCl₂ ayırır; 0 °C'de 111 g (1,0 mol) çökelmeyi bulur ve NaCl çözünürlük değişiminin yalnızca 0,9 g/100 g su olmasını doğru yorumlar."
+            },
+            {
+              "label": "Kısmi",
+              "points": 2,
+              "descriptor": "111 g çökelmeyi doğru hesaplar ancak mol dönüşümü veya NaCl eğri yorumu eksiktir."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Çözelti kütlesini su kütlesi olarak alır veya doğru çökelme/yorum üretemez."
+            }
+          ]
+        },
+        {
+          "criterion": "b) Doymuş çözeltilerin molalite ve ideal donma noktası kıyaslaması",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "NaCl için 6,0 m (12,0 m tanecik, -22,32 °C) ve CaCl₂ için 5,0 m (15,0 m tanecik, -27,9 °C) değerlerini eksiksiz hesaplar; i=3 çarpanının düşük tuz molalitesine rağmen baskın geldiğini kanıtlar."
+            },
+            {
+              "label": "Kısmi",
+              "points": 2,
+              "descriptor": "Her iki tuzun molalitesini doğru bulur ancak iyon katsayıları veya donma noktası hesabında bir hata yapar."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Molalite kavramını ve iyonlaşma sayısını (i) doğru uygulayamaz."
+            }
+          ]
+        },
+        {
+          "criterion": "c) Stok hazırlama, karışım iyon derişimleri ve yük denkliği",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "Stok derişimini 2,0 M bulur; 500 mL son karışımda [Ca²⁺]=0,60 M, [Na⁺]=0,40 M ve [Cl⁻]=1,60 M değerlerini bulup 1,60 (+) = 1,60 (-) yük denkliğini gösterir."
+            },
+            {
+              "label": "Kısmi",
+              "points": 1,
+              "descriptor": "Stok molaritesini doğru bulur ancak karışım toplam hacmini veya ortak Cl⁻ toplamını hatalı hesaplar."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Molarite ve seyreltme bağıntılarını doğru kuramaz."
+            }
+          ]
+        },
+        {
+          "criterion": "d) Klorür kütlesi, nötralleşme hacmi ve çevresel değerlendirme",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "0,80 mol = 28,4 g Cl⁻ ve 150 mL Ca(OH)₂ sonuçlarını tam bulur; aşırı tuzun toprak/yüzey suyunda tuzluluk ve korozyon/ozmotik stres yarattığını belirtir."
+            },
+            {
+              "label": "Kısmi",
+              "points": 2,
+              "descriptor": "Nicel hesaplardan birini (28,4 g Cl⁻ veya 150 mL) doğru yapar ve çevresel etkiyi kısaca açıklar."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Ne klorür kütlesini ne nötralleşme hacmini doğru bulur, çevre yorumu sunmaz."
+            }
+          ]
+        }
+      ],
+      "sampleSolution": "**a)** Grafikte $40\\,^{\\circ}\\text{C}$'de $\\text{CaCl}_2$ çözünürlüğü $111\\text{ g / }100\\text{ g su}$'dur; yani $211\\text{ g}$ doymuş çözeltide $100\\text{ g}$ su ve $111\\text{ g }\\text{CaCl}_2$ bulunur. $422\\text{ g}$ doymuş çözelti $2$ katıdır: $200\\text{ g}$ su ve $222\\text{ g }\\text{CaCl}_2$. Sıcaklık $0\\,^{\\circ}\\text{C}$'ye indiğinde çözünürlük $55{,}5\\text{ g / }100\\text{ g su}$ olduğundan $200\\text{ g}$ su en fazla $2 \\cdot 55{,}5 = 111\\text{ g }\\text{CaCl}_2$ çözer. Çöken miktar $= 222 - 111 = 111\\text{ g}$, yani $n = \\frac{111}{111} = 1{,}0\\text{ mol }\\text{CaCl}_2$'dir. $\\text{NaCl}$ eğrisi $40\\,^{\\circ}\\text{C}$ ($36{,}0\\text{ g}$) ile $0\\,^{\\circ}\\text{C}$ ($35{,}1\\text{ g}$) arasında neredeyse yatay olduğundan yalnızca $0{,}9\\text{ g / }100\\text{ g su}$ gibi çok küçük bir azalma olur ve belirgin kristallenme gözlenmez.\n\n**b)** $100\\text{ g}$ su $= 0{,}100\\text{ kg}$ çözücüdür. **Doymuş $\\text{NaCl}$:** $n = \\frac{35{,}1}{58{,}5} = 0{,}60\\text{ mol} \\Rightarrow m = \\frac{0{,}60}{0{,}100} = 6{,}0\\text{ mol/kg}$. $\\text{NaCl}$'de $i = 2$ olduğundan toplam tanecik molalitesi $= 6{,}0 \\cdot 2 = 12{,}0\\text{ mol/kg}$; $\\Delta T_d = 1{,}86 \\cdot 12{,}0 = 22{,}32\\,^{\\circ}\\text{C} \\Rightarrow T_d = -22{,}32\\,^{\\circ}\\text{C}$. **Doymuş $\\text{CaCl}_2$:** $n = \\frac{55{,}5}{111} = 0{,}50\\text{ mol} \\Rightarrow m = \\frac{0{,}50}{0{,}100} = 5{,}0\\text{ mol/kg}$. $\\text{CaCl}_2$'de $i = 3$ ($\\text{Ca}^{2+} + 2\\text{Cl}^-$) olduğundan toplam tanecik molalitesi $= 5{,}0 \\cdot 3 = 15{,}0\\text{ mol/kg}$; $\\Delta T_d = 1{,}86 \\cdot 15{,}0 = 27{,}9\\,^{\\circ}\\text{C} \\Rightarrow T_d = -27{,}9\\,^{\\circ}\\text{C}$. Tuz molalitesi daha düşük olmasına rağmen $i = 3$ çarpanı toplam tanecik derişimini yükselterek $\\text{CaCl}_2$'yi daha etkili kılar.\n\n**c)** Çöken $1{,}0\\text{ mol }\\text{CaCl}_2$ ile $500\\text{ mL}$ ($0{,}500\\text{ L}$) stok çözelti hazırlanır: $M_{\\text{stok}} = \\frac{1{,}0}{0{,}500} = 2{,}0\\text{ mol/L}$. Karışıma alınan mol sayıları: $150\\text{ mL}$ stoktan $n(\\text{CaCl}_2) = 0{,}150 \\cdot 2{,}0 = 0{,}30\\text{ mol}$ ($0{,}30\\text{ mol }\\text{Ca}^{2+}$, $0{,}60\\text{ mol }\\text{Cl}^-$); $250\\text{ mL}$ $\\text{NaCl}$'den $n(\\text{NaCl}) = 0{,}250 \\cdot 0{,}80 = 0{,}20\\text{ mol}$ ($0{,}20\\text{ mol }\\text{Na}^+$, $0{,}20\\text{ mol }\\text{Cl}^-$). Toplam hacim $150 + 250 + 100 = 500\\text{ mL} = 0{,}500\\text{ L}$'dir. Son molariteler: $[\\text{Ca}^{2+}] = \\frac{0{,}30}{0{,}500} = 0{,}60\\text{ mol/L}$, $[\\text{Na}^+] = \\frac{0{,}20}{0{,}500} = 0{,}40\\text{ mol/L}$, $[\\text{Cl}^-] = \\frac{0{,}60 + 0{,}20}{0{,}500} = 1{,}60\\text{ mol/L}$. Yük denkliği: $2(0{,}60) + 1(0{,}40) = 1{,}60\\,(+) = 1{,}60\\,(-)$ sağlanır.\n\n**d)** $500\\text{ mL}$ son çözeltideki toplam $n(\\text{Cl}^-) = 0{,}60 + 0{,}20 = 0{,}80\\text{ mol}$; kütlesi $m(\\text{Cl}^-) = 0{,}80 \\cdot 35{,}5 = 28{,}4\\text{ g}$'dır. Drenaj suyunda $n(\\text{H}^+) = n(\\text{HCl}) = 0{,}200 \\cdot 0{,}15 = 0{,}030\\text{ mol}$. Tam nötralleşme için $0{,}030\\text{ mol }\\text{OH}^-$ gerekir; $\\text{Ca(OH)}_2$ iki değerli olduğundan $n(\\text{Ca(OH)}_2) = \\frac{0{,}030}{2} = 0{,}015\\text{ mol}$ ve $V = \\frac{0{,}015}{0{,}10} = 0{,}150\\text{ L} = 150\\text{ mL}$ gerekir. Aşırı klorür tuzu kullanımı; yol kenarı topraklarında tuzluluğu artırarak bitkilerin su alımını (ozmotik dengeyi) bozar, tatlı su kaynaklarının kalitesini düşürür ve köprü/araç metallerinde korozyonu hızlandırır.",
+      "verifyRef": "validators/kimya/verify_kim_06.py::verify_kim_06_oe1"
+    }
+  ]
+}

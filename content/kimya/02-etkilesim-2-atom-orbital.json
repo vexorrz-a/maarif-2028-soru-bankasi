@@ -1,0 +1,948 @@
+{
+  "meta": {
+    "bookTitle": "MAARİF 2028 · Hibrit TYT Sayısal + Türkçe Soru Bankası",
+    "subject": "Kimya",
+    "subjectKey": "kimya",
+    "gradeLevels": [
+      9
+    ],
+    "themeNumber": 2,
+    "themeId": "KIM-02",
+    "title": "Etkileşim II: Modern Atom Teorisi, Orbitaller ve Periyodik Sistem",
+    "accentColor": "#0F766E",
+    "accentDark": "#115E59",
+    "pastelBg": "#F0FDFA",
+    "borderColor": "#99F6E4",
+    "estimatedPages": 8
+  },
+  "pusula": {
+    "learningOutcomes": [
+      {
+        "code": "KİM.9.1.1",
+        "text": "Atom modellerinin tarihsel gelişimini ve modern atom teorisinde orbital kavramını kanıtlarla çözümleyebilme",
+        "processComponents": [
+          "Dalton, Thomson, Rutherford, Bohr ve modern atom modellerini deneysel bulgularla karşılaştırarak sınırlılıklarını belirler.",
+          "İzotop, izoton, izobar ve izoelektronik taneciklerin proton, nötron, elektron sayıları ile ortalama atom kütlesini hesaplar.",
+          "Baş kuantum ($n$), açısal momentum ($l$), manyetik ($m_l$) ve spin ($m_s$) kuantum sayılarıyla geçerli orbital tanımlarını ilişkilendirir."
+        ]
+      },
+      {
+        "code": "KİM.9.1.2",
+        "text": "Aufbau, Pauli ve Hund ilkelerini uygulayarak atom ve iyonların temel hâl elektron dizilimlerini ve küresel simetriyi çözümleyebilme",
+        "processComponents": [
+          "Madelung-Klechkowski ($n+l$) enerji sıralamasını $s, p, d, f$ alt kabukları için eksiksiz uygular.",
+          "$_{24}\\text{Cr}$ ve $_{29}\\text{Cu}$ küresel simetri istisnalarını ve geçiş metali iyonlarında önce en büyük $n$ kabuğundan ($4s$) elektron koparılma kuralını işletir.",
+          "Orbital elektron-spin kutu diyagramlarını okuyarak kural ihlallerini, tam dolu ve yarı dolu orbital sayılarını tespit eder."
+        ]
+      },
+      {
+        "code": "KİM.9.1.3",
+        "text": "Elektron diziliminden periyodik konumu belirleyerek periyodik özellik eğilimlerini ve istisnalarını veriyle yorumlayabilme",
+        "processComponents": [
+          "Nötr atomun $s, p, d, f$ blokunu, periyodunu ve IUPAC/A-B grup numarasını belirler.",
+          "Ardışık iyonlaşma enerjisi verilerindeki $3{,}5$-$4$ katlık sıçramalardan grup numarası, değerlik elektron sayısı ve çekirdek yükü sınırlarını çıkarır.",
+          "Atom/iyon yarıçapı, 1. iyonlaşma enerjisi (2A>3A, 5A>6A), elektronegatiflik ve elektron ilgisi (Cl>F) istisnalarını elektron itmesi ve küresel simetriyle gerekçelendirir."
+        ]
+      }
+    ],
+    "tymmBadges": {
+      "kb": [
+        "KB2.4",
+        "KB2.5",
+        "KB2.6",
+        "KB2.10",
+        "KB2.14",
+        "KB2.16",
+        "KB2.19",
+        "KB3.2",
+        "KB3.3"
+      ],
+      "alan": [
+        "FBAB1",
+        "FBAB2",
+        "FBAB3",
+        "FBAB5",
+        "FBAB6",
+        "FBAB7",
+        "FBAB8",
+        "FBAB10"
+      ],
+      "egilim": [
+        "E1.3",
+        "E2.2",
+        "E3.6",
+        "E3.7"
+      ],
+      "sdb": [
+        "SDB1.2",
+        "SDB2.2",
+        "SDB3.3"
+      ],
+      "ede": [
+        "Çalışkanlık",
+        "Dürüstlük",
+        "Sorumluluk"
+      ],
+      "okuryazarlik": [
+        "Bilgi Okuryazarlığı",
+        "Veri Okuryazarlığı",
+        "Görsel Okuryazarlık",
+        "OB2",
+        "OB7"
+      ]
+    },
+    "keyFormulas": [
+      "$\\text{Kütle No } (A) = p + n$, $\\text{Yük} = p - e$, $\\bar{M} = \\sum \\frac{A_i \\cdot \\%_i}{100}$",
+      "Kuantum sayıları: $n \\ge 1$, $0 \\le l \\le n - 1$ ($s=0, p=1, d=2, f=3$), $-l \\le m_l \\le +l$, $m_s = \\pm\\frac{1}{2}$",
+      "Madelung-Klechkowski: Orbitaller artan $(n + l)$ sırasıyla dolar; eşitlikte küçük $n$ önceliklidir ($3d < 4p < 5s$, $4f < 5d < 6p < 7s$).",
+      "İstisnalar: $_{24}\\text{Cr}: [\\text{Ar}]\\,4s^1 3d^5$ ($6$ yarı dolu) ve $_{29}\\text{Cu}: [\\text{Ar}]\\,4s^1 3d^{10}$ ($1$ yarı dolu). İyon oluşumunda önce en yüksek $n$ ($4s$) boşaltılır.",
+      "Aynı periyotta $\\text{İE}_1$ sırası: $1\\text{A} < 3\\text{A} < 2\\text{A} < 4\\text{A} < 6\\text{A} < 5\\text{A} < 7\\text{A} < 8\\text{A}$. İzoelektronik taneciklerde $p/e$ arttıkça yarıçap küçülür."
+    ],
+    "trapNotes": [
+      "Aynı elektron sayısına sahip olmak izoelektroniklik için tek başına yetmez: $_{20}\\text{Ca}$ ($[\\text{Ar}]4s^2$) ile $_{22}\\text{Ti}^{2+}$ ($[\\text{Ar}]3d^2$) izoelektronik değildir.",
+      "Elektronegatifliği en yüksek element $\\text{F}$ ($3{,}98$) iken, ekzotermik elektron ilgisi büyüklüğü en yüksek element $\\text{Cl}$ ($349\\text{ kJ/mol} > 328\\text{ kJ/mol}$) olur.",
+      "Soygazlar ($8\\text{A}$) kararlı bağ yapmadığı için aynı periyotta elektronegatiflik en yüksek element $7\\text{A}$ grubudur.",
+      "$_{24}\\text{Cr}$ atomunun temel hâlinde $5$ değil, $4s^1$ dâhil toplam $6$ adet yarı dolu orbital ve $9$ adet tam dolu orbital bulunur."
+    ]
+  },
+  "tests": [
+    {
+      "tier": 1,
+      "title": "Basamak 1 · Hızlı Süreç Girişi",
+      "subtitle": "Atom modelleri, orbital yerleşim kuralları ve spin diyagramı okuma",
+      "questions": [
+        {
+          "id": "KIM-02-01",
+          "tier": 1,
+          "tymmCodes": [
+            "KB2.4",
+            "KB2.10",
+            "FBAB1",
+            "E1.3"
+          ],
+          "contextTag": "Atom Modelleri · Kavramsal Karşılaştırma",
+          "stem": "Tarihsel atom modelleri ve modern atom teorisi, deneysel gözlemlerin açıklanabilme sınırlarına göre geliştirilmiştir. Buna göre aşağıdaki ifadelerden hangisi **kesinlikle doğrudur**?",
+          "options": {
+            "A": "Rutherford'un altın levha deneyinde alfa taneciklerinin çoğunun sapmadan geçmesi, atom kütlesinin neredeyse tamamının elektronlarda toplandığını kanıtlamıştır.",
+            "B": "Bohr atom modeli, çok elektronlu atomların çizgi spektrumlarını ve alt kabuk enerji bölünmelerini eksiksiz açıklamıştır.",
+            "C": "Modern atom teorisinde elektronun konumu ve momentumu aynı anda kesin belirlenemediğinden, sabit dairesel yörünge yerine bulunma olasılığının yüksek olduğu orbital bölgeleri tanımlanır.",
+            "D": "Thomson atom modeline göre pozitif yükler, atom merkezindeki çok küçük ve yoğun bir çekirdekte toplanmıştır.",
+            "E": "Dalton atom modelinde aynı elementin farklı nötron sayısına sahip izotop atomlarının kütlelerinin farklı olduğu öne sürülmüştür."
+          },
+          "answer": "C",
+          "solution": "Her seçeneği tarihsel deneysel bulgularla denetleyelim: (A) Rutherford'un altın levha deneyinde $\\alpha$ taneciklerinin büyük çoğunluğunun sapmadan geçmesi atomun büyük kısmının boşluklu yapıda olduğunu; çok azının büyük açıyla sapması ise pozitif yükün ve kütlenin küçük, yoğun bir çekirdekte toplandığını gösterir. (B) Bohr modeli yalnızca tek elektronlu taneciklerin ($\\text{H}, \\text{He}^+, \\text{Li}^{2+}$) çizgi spektrumlarını açıklar; çok elektronlu atomların ince yapısını açıklayamaz. (C) Heisenberg belirsizlik ilkesi ve dalga-tanecik ikiliği gereği elektronun konumu ve momentumu aynı anda kesin olarak ölçülemez; bu nedenle modern atom teorisi yörünge yerine üç boyutlu olasılık bölgesi olan orbital kavramını kullanır. (D) Çekirdek kavramı Thomson'da değil Rutherford'da ortaya çıkmıştır; Thomson pozitif yükü küre içinde homojen dağılmış kabul etmiştir. (E) Dalton aynı elementin tüm atomlarını kütle ve özellik bakımından özdeş varsaydığından izotop kavramını açıklayamamıştır. Dolayısıyla kesinlikle doğru olan seçenek C'dir.",
+          "trapNote": "Bohr modelinin hidrojen dışı tüm atomları da açıkladığını sanmak ve Rutherford'un çekirdek bulgusunu Thomson'a mal etmek en sık yapılan tarihsel karıştırmadır.",
+          "verifyRef": "verify_kim_02.py::KIM-02-01"
+        },
+        {
+          "id": "KIM-02-02",
+          "tier": 1,
+          "tymmCodes": [
+            "KB2.4",
+            "KB2.14",
+            "FBAB3",
+            "Görsel Okuryazarlık"
+          ],
+          "contextTag": "Orbital Diyagramı · Yerleşim İlkeleri",
+          "stem": "Nötr $_{15}X$ atomu için önerilen bir elektron-spin orbital kutu diyagramı aşağıda verilmiştir. Bu diyagram incelendiğinde hangi çıkarım **doğrudur**?",
+          "svgSpec": {
+            "type": "orbitalDiagram",
+            "title": "Nötr ₁₅X Atomu İçin Önerilen Dizilim",
+            "width": 306,
+            "height": 84,
+            "subshells": [
+              {
+                "label": "1s",
+                "boxes": 1,
+                "slots": [
+                  [
+                    1,
+                    -1
+                  ]
+                ]
+              },
+              {
+                "label": "2s",
+                "boxes": 1,
+                "slots": [
+                  [
+                    1,
+                    -1
+                  ]
+                ]
+              },
+              {
+                "label": "2p",
+                "boxes": 3,
+                "slots": [
+                  [
+                    1,
+                    -1
+                  ],
+                  [
+                    1,
+                    -1
+                  ],
+                  [
+                    1,
+                    -1
+                  ]
+                ]
+              },
+              {
+                "label": "3s",
+                "boxes": 1,
+                "slots": [
+                  [
+                    1,
+                    -1
+                  ]
+                ]
+              },
+              {
+                "label": "3p",
+                "boxes": 3,
+                "slots": [
+                  [
+                    1,
+                    -1
+                  ],
+                  [
+                    1
+                  ],
+                  []
+                ]
+              }
+            ]
+          },
+          "options": {
+            "A": "Aufbau ve Pauli ilkelerine uyar ancak Hund kuralını ihlal eder; gerçek temel hâlde eşleşmemiş elektron sayısı $3$ olmalıdır.",
+            "B": "Yalnızca Pauli dışlama ilkesini ihlal eder; çünkü $3p$ alt kabuğunda en fazla $2$ elektron bulunabilir.",
+            "C": "Aufbau ilkesini ihlal eder; çünkü elektronlar $3s$ orbitali tamamen dolmadan $3p$ orbitallerine yerleşmiştir.",
+            "D": "Hund kuralına uyar ve $3p$ alt kabuğu yarı dolu olduğu için küresel simetri özelliği gösterir.",
+            "E": "Tüm yerleşim kurallarına eksiksiz uyar ve $_{15}X$'in en düşük enerjili temel hâl dağılımını gösterir."
+          },
+          "answer": "A",
+          "solution": "Diyagramdaki toplam elektron sayısı $1s(2) + 2s(2) + 2p(6) + 3s(2) + 3p(3) = 15$ olup nötr $_{15}X$ atomuyla uyumludur. 1) Aufbau kontrolü: Alt kabuklar artan enerji sırasıyla ($1s < 2s < 2p < 3s < 3p$) doldurulmuş, $3p$'ye geçilmeden önce $1s, 2s, 2p, 3s$ alt kabukları tamamen dolmuştur; Aufbau ilkesi sağlanır. 2) Pauli kontrolü: Her kutuda en fazla $2$ elektron vardır ve aynı kutudaki elektronlar zıt spinlidir ($+1/2$ ve $-1/2$); Pauli dışlama ilkesi sağlanır. 3) Hund kontrolü: Eş enerjili üç $3p$ kutusuna elektronlar önce aynı spinli birer birer yerleştirilmelidir. Diyagramda ise ilk $3p$ kutusu iki elektronla doldurulmuş, üçüncü kutu boş bırakılmıştır. Bu durum Hund kuralını doğrudan ihlal eder. Gerçek temel hâl $3p$ dağılımı üç yarı dolu kutu ($\\uparrow\\ \\uparrow\\ \\uparrow$) olmalı ve eşleşmemiş elektron sayısı $1$ değil $3$ olmalıdır. Doğru cevap A'dır.",
+          "trapNote": "Eş enerjili p orbitallerinden birinde zıt spinli iki elektron varken diğerinin boş bırakılmasını Pauli ihlali sanmak yaygın hatadır; Pauli spin/kapasite kuralıdır, bu durum Hund ihlalidir.",
+          "verifyRef": "verify_kim_02.py::KIM-02-02"
+        }
+      ]
+    },
+    {
+      "tier": 2,
+      "title": "Basamak 2 · Bağlam, Deney ve Veri",
+      "subtitle": "Kütle spektrometresi, NIST iyonlaşma enerjileri, kuantum sayıları ve geçiş metali verisi",
+      "questions": [
+        {
+          "id": "KIM-02-03",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.6",
+            "KB2.10",
+            "FBAB6",
+            "Veri Okuryazarlığı",
+            "OB2"
+          ],
+          "contextTag": "Kütle Spektrometresi · İzotop Hesabı",
+          "stem": "Atom numarası $12$ olan magnezyum ($_{12}\\text{Mg}$) elementinin doğal örneğine uygulanan kütle spektrometresi analizinin verileri tabloda verilmiştir. Örnek için ortalama atom kütlesi $24{,}32\\text{ akb}$ olarak ölçüldüğüne göre, $1000$ atomluk doğal bir magnezyum örneğinde **yalnızca $^{26}\\text{Mg}$** izotoplarının içerdiği toplam nötron sayısı kaçtır?",
+          "table": {
+            "headers": [
+              "İzotop",
+              "Kütle (akb)",
+              "Doğadaki Bolluk (%)"
+            ],
+            "rows": [
+              [
+                "²⁴Mg",
+                "24",
+                "79"
+              ],
+              [
+                "²⁵Mg",
+                "25",
+                "x"
+              ],
+              [
+                "²⁶Mg",
+                "26",
+                "y"
+              ]
+            ]
+          },
+          "options": {
+            "A": "$1320$",
+            "B": "$1400$",
+            "C": "$1430$",
+            "D": "$1540$",
+            "E": "$2860$"
+          },
+          "answer": "D",
+          "solution": "Önce bolluk yüzdelerinin toplamı denkleminden $x + y = 100 - 79 = 21$ bulunur. Ortalama atom kütlesi bağıntısı yazıldığında: $\\frac{24 \\cdot 79 + 25x + 26y}{100} = 24{,}32 \\Rightarrow 1896 + 25x + 26y = 2432 \\Rightarrow 25x + 26y = 536$. $x = 21 - y$ yerine konursa $25(21 - y) + 26y = 536 \\Rightarrow 525 + y = 536 \\Rightarrow y = 11$ ve $x = 10$ elde edilir. Buna göre $1000$ atomluk doğal örnekte $^{26}\\text{Mg}$ atom sayısı $1000 \\cdot \\frac{11}{100} = 110$ tanedir. Bir $^{26}_{12}\\text{Mg}$ atomunun nötron sayısı $n = 26 - 12 = 14$ olduğundan, toplam nötron sayısı $110 \\cdot 14 = 1540$ olur. Doğru cevap D'dir.",
+          "trapNote": "Bolluk yüzdesi y=11 bulunduktan sonra proton sayısı (12) ile nötron sayısını (14) karıştırmak 1320'ye, kütle numarası 26 ile çarpmak ise 2860'a götürür.",
+          "verifyRef": "verify_kim_02.py::KIM-02-03"
+        },
+        {
+          "id": "KIM-02-04",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.4",
+            "KB2.14",
+            "FBAB7",
+            "Veri Okuryazarlığı",
+            "Görsel Okuryazarlık"
+          ],
+          "contextTag": "İyonlaşma Enerjisi · Periyodik Eğilim",
+          "stem": "Periyodik sistemin $2.$ periyodunda yer alan ve atom numaraları ardışık artan $X, Y, Z, T, Q, R, L$ ve $M$ başgrup elementlerinin 1. iyonlaşma enerjisi ($\\text{İE}_1$, $\\text{kJ/mol}$) değerleri grafikte verilmiştir. Buna göre aşağıdaki yargılardan hangisi **yanlıştır**?",
+          "svgSpec": {
+            "type": "lineChart",
+            "title": "2. Periyot Elementlerinin 1. İyonlaşma Enerjisi",
+            "width": 370,
+            "height": 205,
+            "minY": 400,
+            "maxY": 2200,
+            "stepY": 300,
+            "unit": "kJ/mol",
+            "categories": [
+              "X",
+              "Y",
+              "Z",
+              "T",
+              "Q",
+              "R",
+              "L",
+              "M"
+            ],
+            "series": [
+              {
+                "name": "İE₁ (kJ/mol)",
+                "values": [
+                  520,
+                  900,
+                  801,
+                  1086,
+                  1402,
+                  1314,
+                  1681,
+                  2081
+                ],
+                "color": "#0F766E"
+              }
+            ]
+          },
+          "options": {
+            "A": "$Y$ ve $Q$ elementlerinin temel hâl elektron dizilimleri küresel simetri özelliği gösterir.",
+            "B": "$M$ elementinin elektronegatifliği, aynı periyotta bulunan $L$ elementinden daha yüksektir.",
+            "C": "$Z$'nin temel hâlinde $1$ adet, $R$'nin temel hâlinde ise $2$ adet yarı dolu orbital bulunur.",
+            "D": "$Q$'nun $\\text{İE}_1$ değerinin $R$'ninkinden yüksek olması, $Q$'nun $2p$ orbitallerinin yarı dolu olmasından kaynaklanır.",
+            "E": "$X^+$ iyonu $1.$ periyot soygazı $\\text{He}$ ile, $L^-$ iyonu ise $M$ ile izoelektronik elektron dizilimine sahiptir."
+          },
+          "answer": "B",
+          "solution": "$2.$ periyotta ardışık $8$ başgrup elementi sırasıyla $1\\text{A}$'dan $8\\text{A}$'ya uzanır: $X(\\text{Li}, 1\\text{A}, 520)$, $Y(\\text{Be}, 2\\text{A}, 900)$, $Z(\\text{B}, 3\\text{A}, 801)$, $T(\\text{C}, 4\\text{A}, 1086)$, $Q(\\text{N}, 5\\text{A}, 1402)$, $R(\\text{O}, 6\\text{A}, 1314)$, $L(\\text{F}, 7\\text{A}, 1681)$ ve $M(\\text{Ne}, 8\\text{A}, 2081)$. Grafikte $Y > Z$ ($900 > 801$) ve $Q > R$ ($1402 > 1314$) düşüşleri $2\\text{A}/3\\text{A}$ ile $5\\text{A}/6\\text{A}$ küresel simetri istisnalarını doğrular. (A) $Y$ ($2s^2$) ve $Q$ ($2p^3$) küresel simetriktir; doğru. (B) $M$ bir soygazdır ($\\text{Ne}$, $8\\text{A}$) ve kararlı kovalent bağ yapmadığından Pauling elektronegatifliği tanımlanmaz; aynı periyotta elektronegatifliği en yüksek element $7\\text{A}$ grubundaki $L$ ($\\text{F}$, $3{,}98$)'dir. Bu nedenle B yanlıştır. (C) $Z$ ($2s^2 2p^1$) için $1$, $R$ ($2s^2 2p^4$) için $2$ yarı dolu orbital vardır; doğru. (D) $Q$ ($2p^3$) yarı dolu kararlılığı nedeniyle $R$ ($2p^4$)'den daha yüksek $\\text{İE}_1$'e sahiptir; doğru. (E) $X^+$ ($1s^2$, $2\\ e^-$) $\\text{He}$ ile, $L^-$ ($1s^2 2s^2 2p^6$, $10\\ e^-$) $M$ ($\\text{Ne}$) ile izoelektroniktir; doğru. Cevap B'dir.",
+          "trapNote": "Periyotta soldan sağa iyonlaşma enerjisinin en yüksek olduğu 8A soygazını, elektronegatifliği de en yüksek element sanmak klasik bir sınav tuzağıdır.",
+          "verifyRef": "verify_kim_02.py::KIM-02-04"
+        },
+        {
+          "id": "KIM-02-05",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.6",
+            "KB2.10",
+            "FBAB5",
+            "E3.6"
+          ],
+          "contextTag": "Kuantum Sayıları · Madelung-Klechkowski",
+          "stem": "Temel hâldeki nötr bir $X$ atomunda baş kuantum sayısı $n$ ve açısal momentum kuantum sayısı $l$ olmak üzere, $n + l = 5$ koşulunu sağlayan orbitallerde **toplam $13$ elektron** bulunmaktadır. Buna göre bu $X$ atomunda manyetik kuantum sayısı **$m_l = 0$** olan toplam elektron sayısı kaçtır?",
+          "options": {
+            "A": "$11$",
+            "B": "$13$",
+            "C": "$14$",
+            "D": "$16$",
+            "E": "$15$"
+          },
+          "answer": "E",
+          "solution": "$0 \\le l \\le n - 1$ şartını sağlayarak $n + l = 5$ veren alt kabuklar yalnızca $3d$ ($n=3, l=2$), $4p$ ($n=4, l=1$) ve $5s$ ($n=5, l=0$) orbitalleridir ($2f$ veya $1g$ olamaz). Madelung-Klechkowski kuralına göre eşit $n+l$ değerinde $n$'i küçük olan önce dolar: $3d < 4p < 5s$. Bu alt kabuklarda toplam $13$ elektron bulunduğundan $3d$ alt kabuğu tam dolar ($10\\ e^-$) ve kalan $3$ elektron $4p$ alt kabuğuna yerleşir ($4p^3$). Dolayısıyla $X$'in tam dizilimi ($Z = 33$, arsenik) $1s^2 2s^2 2p^6 3s^2 3p^6 4s^2 3d^{10} 4p^3$ olur. Her alt kabukta yalnızca bir adet $m_l = 0$ orbitali bulunur: $1s(2) + 2s(2) + 2p(2) + 3s(2) + 3p(2) + 4s(2) + 3d(2) = 14$ elektron tam dolu alt kabuklardan gelir. Hund kuralı gereği $4p^3$ elektronları $m_l = -1, 0, +1$ kutularına birer birer yerleşeceğinden $4p$'deki $m_l = 0$ orbitalinde de kesinlikle $1$ elektron bulunur. Toplam $m_l = 0$ elektron sayısı $14 + 1 = 15$ olur. Doğru cevap E'dir.",
+          "trapNote": "n+l=4 olan 4s² orbitalini unutmak 13 sonucuna, 4p³ yerleşiminde Hund kuralını atlayıp m_l=0 kutusuna 2 elektron koymak 16 sonucuna götürür.",
+          "verifyRef": "verify_kim_02.py::KIM-02-05"
+        },
+        {
+          "id": "KIM-02-06",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.4",
+            "KB2.16",
+            "FBAB8",
+            "Veri Okuryazarlığı",
+            "E3.7"
+          ],
+          "contextTag": "Halojen Verileri · Elektron İlgisi İstisnası",
+          "stem": "Periyodik sistemin $7\\text{A}$ grubunda bulunan dört halojen elementine ($X, Y, Z, T$) ait deneysel Pauling elektronegatifliği, 1. iyonlaşma enerjisi ($\\text{İE}_1$) ve gaz fazında ekzotermik elektron ilgisi büyüklükleri tabloda verilmiştir. Tablodaki veriler ışığında aşağıdaki çıkarımlardan hangisi **doğrudur**?",
+          "table": {
+            "headers": [
+              "Element",
+              "Elektronegatiflik",
+              "İE₁ (kJ/mol)",
+              "Elektron İlgisi (kJ/mol)"
+            ],
+            "rows": [
+              [
+                "X (2. periyot)",
+                "3,98",
+                "1681",
+                "328"
+              ],
+              [
+                "Y (3. periyot)",
+                "3,16",
+                "1251",
+                "349"
+              ],
+              [
+                "Z (4. periyot)",
+                "2,96",
+                "1140",
+                "325"
+              ],
+              [
+                "T (5. periyot)",
+                "2,66",
+                "1008",
+                "295"
+              ]
+            ]
+          },
+          "options": {
+            "A": "Aynı grupta elektronegatiflik ve elektron ilgisi yukarıdan aşağıya daima birlikte azalmalıdır; dolayısıyla $Y$'nin elektron ilgisi ölçüm hatasıdır.",
+            "B": "$X$'in atom yarıçapı en küçük olduğundan değerlik kabuğuna eklenen elektronun uğradığı elektron-elektron itmesi gruptaki en düşük değerdedir.",
+            "C": "$X$'in küçük hacimli $2p$ alt kabuğunda oluşan güçlü elektron-elektron itmesi, $Y$'nin ($3p$) elektron ilgisini $X$'ten büyük kılar; buna karşın bağ elektronlarını çekme gücü hâlâ $X$'te en yüksektir.",
+            "D": "Grupta aşağı inildikçe enerji düzeyi sayısı arttığından $\\text{İE}_1$ azalır ve buna eşlik ederek atom yarıçapı da küçülür.",
+            "E": "$T$'nin $\\text{İE}_1$ değerinin $X$'ten düşük olmasının temel sebebi çekirdeğindeki proton sayısının $X$'ten az olmasıdır."
+          },
+          "answer": "C",
+          "solution": "Tablodaki değerler $7\\text{A}$ grubunun gerçek deneysel verileridir: $X=\\text{F}$, $Y=\\text{Cl}$, $Z=\\text{Br}$, $T=\\text{I}$. Elektronegatiflik ve $\\text{İE}_1$ grupta yukarıdan aşağı düzenli azalır ($3{,}98 > 3{,}16 > 2{,}96 > 2{,}66$ ve $1681 > 1251 > 1140 > 1008$). Buna karşın elektron ilgisi $Y$ ($349\\text{ kJ/mol}$) $> X$ ($328\\text{ kJ/mol}$) $> Z$ ($325$) $> T$ ($295$) sırasındadır. Bunun fiziksel nedeni, florun ($X$) çok küçük hacimli $2p$ alt kabuğundaki $5$ elektronun yeni gelen elektrona güçlü itme kuvveti uygulamasıdır; klorun ($Y$) daha geniş hacimli $3p$ alt kabuğunda bu itme azaldığından net enerji açığa çıkışı daha fazla olur. (A) Ölçüm hatası değildir; (B) İtme en az değil en fazladır; (D) Aşağı inildikçe yarıçap küçülmez büyür; (E) $\\text{I}$ ($Z=53$)'ün proton sayısı $\\text{F}$ ($Z=9$)'dan büyüktür. Doğru cevap C'dir.",
+          "trapNote": "Elektron ilgisi ile elektronegatifliği özdeş sanmak, klorun flordan yüksek elektron ilgisini (349 > 328) kavramayı zorlaştırır.",
+          "verifyRef": "verify_kim_02.py::KIM-02-06"
+        },
+        {
+          "id": "KIM-02-07",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.4",
+            "KB2.14",
+            "FBAB3",
+            "Görsel Okuryazarlık"
+          ],
+          "contextTag": "Cr İstisnası · Küresel Simetri",
+          "stem": "Temel hâl elektron diziliminin $[\\text{Ar}]$ çekirdeğinden sonraki değerlik orbitalleri yukarıdaki spin kutu diyagramında verilen nötr $X$ atomu için aşağıdakilerden hangisi **yanlıştır**?",
+          "svgSpec": {
+            "type": "orbitalDiagram",
+            "title": "Temel Hâl: [Ar] 4s 3d",
+            "width": 192,
+            "height": 84,
+            "subshells": [
+              {
+                "label": "4s",
+                "boxes": 1,
+                "slots": [
+                  [
+                    1
+                  ]
+                ]
+              },
+              {
+                "label": "3d",
+                "boxes": 5,
+                "slots": [
+                  [
+                    1
+                  ],
+                  [
+                    1
+                  ],
+                  [
+                    1
+                  ],
+                  [
+                    1
+                  ],
+                  [
+                    1
+                  ]
+                ]
+              }
+            ]
+          },
+          "options": {
+            "A": "Atom numarası $24$'tür ve periyodik sistemin $4.$ periyot $6\\text{B}$ (IUPAC $6.$) grubunda yer alır.",
+            "B": "Temel hâldeki toplam tam dolu orbital sayısı $10$, yarı dolu orbital sayısı ise $5$'tir.",
+            "C": "Küresel simetri özelliği gösterir; $4s^2 3d^4$ dizilimi yerine kendiliğinden $4s^1 3d^5$ dizilimine sahiptir.",
+            "D": "$s$ orbitallerinde toplam $7$, $p$ orbitallerinde $12$ ve $d$ orbitallerinde $5$ elektron bulunur.",
+            "E": "$+1$ yüklü iyonunda elektron dizilimi $[\\text{Ar}]\\,3d^5$ olur ve küresel simetri özelliği korunur."
+          },
+          "answer": "B",
+          "solution": "Diyagram $[\\text{Ar}]\\,4s^1 3d^5$ dizilimini gösterir. $[\\text{Ar}]$ çekirdeği $1s^2 2s^2 2p^6 3s^2 3p^6$ ($18\\ e^-$) içerdiğinden nötr atomun toplam elektron ve proton sayısı $18 + 1 + 5 = 24$ ($_{24}\\text{Cr}$) olur. Tam dolu orbitaller $[\\text{Ar}]$ içindedir: $1s(1) + 2s(1) + 2p(3) + 3s(1) + 3p(3) = 9$ tam dolu orbital (asla $10$ değildir!). Yarı dolu orbitaller ise $4s(1) + 3d(5) = 6$ adettir (asla $5$ değildir!). Dolayısıyla B seçeneği her iki sayı bakımından da yanlıştır. Diğer seçenekler: (A) $4.$ periyot, $4s+3d = 1+5 = 6 \\Rightarrow 6\\text{B}$ (IUPAC $6.$ grup); (C) $_{24}\\text{Cr}$ istisnası; (D) $s$: $2+2+2+1=7$, $p$: $6+6=12$, $d$: $5$ ($7+12+5=24$); (E) $+1$ iyonunda elektron en dış kabuk olan $4s^1$'den kopar ve $[\\text{Ar}]\\,3d^5$ kalır. Cevap B'dir.",
+          "trapNote": "Kromun (Cr) 4s¹ elektronunu unutup yalnızca 3d⁵'teki 5 yarı dolu orbitali saymak ve 18 elektronlu Ar çekirdeğini 10 tam dolu sanmak sık yapılan çifte hatadır.",
+          "verifyRef": "verify_kim_02.py::KIM-02-07"
+        },
+        {
+          "id": "KIM-02-08",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.10",
+            "KB2.16",
+            "FBAB6",
+            "FBAB7",
+            "Veri Okuryazarlığı"
+          ],
+          "contextTag": "Ardışık İyonlaşma Enerjileri · Grup Analizi",
+          "stem": "Başgrup (A grubu) elementleri olan $X, Y, Z$ ve $T$'nin ilk beş iyonlaşma enerjisi ($\\text{kJ/mol}$) tabloda verilmiştir (`Yok`: atomda koparılabilecek elektron kalmadığını gösterir). Yalnızca bu tablo verilerine dayanılarak aşağıdaki yargılardan hangisi **kesinlikle doğrudur**?",
+          "table": {
+            "headers": [
+              "Element",
+              "İE₁",
+              "İE₂",
+              "İE₃",
+              "İE₄",
+              "İE₅"
+            ],
+            "rows": [
+              [
+                "X",
+                "520",
+                "7298",
+                "11815",
+                "Yok",
+                "Yok"
+              ],
+              [
+                "Y",
+                "496",
+                "4562",
+                "6912",
+                "9543",
+                "13354"
+              ],
+              [
+                "Z",
+                "738",
+                "1451",
+                "7733",
+                "10543",
+                "13630"
+              ],
+              [
+                "T",
+                "900",
+                "1757",
+                "14849",
+                "21007",
+                "Yok"
+              ]
+            ]
+          },
+          "options": {
+            "A": "$X$ ve $T$ elementlerinin atom numaraları toplamı $7$ olup her ikisi de $2.$ periyotta yer alır.",
+            "B": "$Y$ elementi $2.$ periyot $1\\text{A}$ grubunda yer alır ve atom yarıçapı $X$'ten küçüktür.",
+            "C": "$Z$ elementinin değerlik elektron sayısı $3$'tür ve temel hâlde $p$ blokundadır.",
+            "D": "$X$ ve $Y$'nin temel hâl elektron dizilimleri küresel simetri göstermezken $Z$ ve $T$'ninki gösterir.",
+            "E": "Yalnızca sıçrama aralıklarına ve `Yok` kayıtlarına bakılarak $Y$'nin atom numarasının kesinlikle $11$ olduğu belirlenebilir."
+          },
+          "answer": "A",
+          "solution": "Her elementin ardışık oranlarını ve toplam elektron sayısını inceleyelim: $X$'te yalnızca $3$ iyonlaşma enerjisi ölçüldüğünden atom numarası kesinlikle $Z_X = 3$ ($\\text{Li}$, $2.$ periyot $1\\text{A}$) olur; sıçrama $\\text{İE}_2/\\text{İE}_1 = 7298/520 \\approx 14{,}03$'tür. $T$'de yalnızca $4$ iyonlaşma enerjisi ölçüldüğünden atom numarası kesinlikle $Z_T = 4$ ($\\text{Be}$, $2.$ periyot $2\\text{A}$) olur; sıçrama $\\text{İE}_3/\\text{İE}_2 = 14849/1757 \\approx 8{,}45$'tir. Dolayısıyla $Z_X + Z_T = 3 + 4 = 7$ olup ikisi de $2.$ periyottadır (A kesinlikle doğru!). Diğer seçenekler: (B) $Y$'de sıçrama $\\text{İE}_2/\\text{İE}_1 = 4562/496 \\approx 9{,}20$ ($1\\text{A}$), ancak $\\text{İE}_1(Y) = 496 < 520 = \\text{İE}_1(X)$ olduğundan $Y$'nin periyodu daha büyük, yarıçapı $X$'ten büyüktür. (C) $Z$'de sıçrama $\\text{İE}_3/\\text{İE}_2 = 7733/1451 \\approx 5{,}33$ olduğundan $Z$ $2\\text{A}$ grubundadır (değerlik elektronu $2$, $s$ bloku). (D) $1\\text{A}$ ($ns^1$) ve $2\\text{A}$ ($ns^2$) gruplarının tamamı küresel simetri gösterir. (E) $Y$'de $\\text{İE}_5$ bulunduğundan yalnızca $Z_Y \\ge 5$ olduğu ve $1\\text{A}$'da $X$'ten aşağıda yer aldığı bilinir; tablo yapısı tek başına $Z_Y = 11$'i zorunlu kılmaz. Cevap A'dır.",
+          "trapNote": "Bir elementin tüm elektronları bittiğinde tablonun durması (Yok) doğrudan atom numarasını verir; ancak İE₅ mevcutsa atom numarası yalnızca alt sınır (≥ 5) olarak okunabilir.",
+          "verifyRef": "verify_kim_02.py::KIM-02-08"
+        }
+      ]
+    },
+    {
+      "tier": 3,
+      "title": "Basamak 3 · 2028 ÖSYM Tavan ve Zenginleştirme",
+      "subtitle": "Çok katmanlı izotop olasılığı, d-bloku istisnaları, 4f enerji sırası ve birleşik çıkarım",
+      "questions": [
+        {
+          "id": "KIM-02-09",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.10",
+            "KB2.16",
+            "KB3.2",
+            "FBAB6",
+            "OB2"
+          ],
+          "contextTag": "İzotop Dağılımı · BCl₃ Molekül Kütlesi",
+          "stem": "Doğada bor elementi $\\%20$ oranında $^{10}\\text{B}$ ve $\\%80$ oranında $^{11}\\text{B}$; klor elementi ise $\\%75$ oranında $^{35}\\text{Cl}$ ve $\\%25$ oranında $^{37}\\text{Cl}$ izotoplarından oluşmaktadır. İzotop kütleleri kütle numaralarına eşit kabul edildiğinde, doğal örnekten oluşan tüm $\\text{BCl}_3$ molekülleri arasında **kütlesi tam olarak $118\\text{ akb}$** olan moleküllerin yüzdesi kaçtır?",
+          "options": {
+            "A": "$\\%11{,}25$",
+            "B": "$\\%16{,}88$",
+            "C": "$\\%25{,}00$",
+            "D": "$\\%33{,}75$",
+            "E": "$\\%45{,}00$"
+          },
+          "answer": "D",
+          "solution": "Üç klor izotopunun toplamı daima tek sayıdır: $(35,35,35)\\to 105$, $(35,35,37)\\to 107$, $(35,37,37)\\to 109$, $(37,37,37)\\to 111$. Molekül kütlesinin $118\\text{ akb}$ (çift sayı) olması için bor atomunun da tek kütleli $^{11}\\text{B}$ olması gerekir ($10 + \\text{tek} = \\text{tek} \\ne 118$). Bu durumda üç klorun kütle toplamı $118 - 11 = 107\\text{ akb}$ olmalıdır. Tek çözüm iki adet $^{35}\\text{Cl}$ ve bir adet $^{37}\\text{Cl}$ seçilmesidir; bu seçim $3$ farklı dizilişte ($(35,35,37)$, $(35,37,35)$, $(37,35,35)$) gerçekleşebilir. Kesin olasılık: $P(118) = \\frac{4}{5} \\cdot 3 \\cdot \\left(\\frac{3}{4}\\right)^2 \\cdot \\frac{1}{4} = \\frac{4}{5} \\cdot 3 \\cdot \\frac{9}{64} = \\frac{27}{80} = 0{,}3375 = \\%33{,}75$. Not: Aynı sistemde $8$ farklı molekül kütlesi ($115$..$122\\text{ akb}$) oluşur ve $116\\text{ akb}$ olasılığı da $\\%33{,}75$'tir. Doğru cevap D'dir.",
+          "trapNote": "Üç klor atomunda ³⁷Cl izotopunun 3 farklı konumda bulunabileceğini (binom katsayısı 3) unutmak %11,25 tuzağına düşürür.",
+          "verifyRef": "verify_kim_02.py::KIM-02-09"
+        },
+        {
+          "id": "KIM-02-10",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.4",
+            "KB2.10",
+            "KB2.19",
+            "FBAB5",
+            "E3.6"
+          ],
+          "contextTag": "İzoelektronik Tuzağı · 4s / 3d İyonlaşması",
+          "stem": "Aşağıda verilen tanecik çiftleri incelenmektedir:\nI. $_{20}\\text{Ca}$ ve $_{22}\\text{Ti}^{2+}$\nII. $_{21}\\text{Sc}^{3+}$ ve $_{18}\\text{Ar}$\nIII. $_{24}\\text{Cr}^{+}$ ve $_{25}\\text{Mn}^{2+}$\nIV. $_{29}\\text{Cu}^{+}$ ve $_{28}\\text{Ni}$\nBu çiftlerden hangileri birbirinin **izoelektroniğidir**? (İzoelektroniklik: proton sayıları farklı olmak koşuluyla hem elektron sayısının hem de temel hâl elektron diziliminin özdeş olması.)",
+          "options": {
+            "A": "Yalnız II",
+            "B": "II ve III",
+            "C": "I, II ve III",
+            "D": "II, III ve IV",
+            "E": "I, II, III ve IV"
+          },
+          "answer": "B",
+          "solution": "Geçiş metali katyonları oluşurken elektronlar daima önce en büyük baş kuantum sayılı kabuktan ($4s$) koparılır: I. $_{20}\\text{Ca}$ ($20\\ e^-$): $[\\text{Ar}]\\,4s^2$. $_{22}\\text{Ti}$: $[\\text{Ar}]\\,4s^2 3d^2 \\Rightarrow _{22}\\text{Ti}^{2+}$ ($20\\ e^-$): $[\\text{Ar}]\\,3d^2$. Elektron sayıları eşit ($20$) olsa da dizilimleri farklıdır; izoelektronik değildir. II. $_{21}\\text{Sc}$: $[\\text{Ar}]\\,4s^2 3d^1 \\Rightarrow _{21}\\text{Sc}^{3+}$ ($18\\ e^-$): $[\\text{Ar}]$. $_{18}\\text{Ar}$ ($18\\ e^-$): $[\\text{Ar}]$. Dizilimler özdeş, proton sayıları farklı; izoelektroniktir. III. $_{24}\\text{Cr}$: $[\\text{Ar}]\\,4s^1 3d^5 \\Rightarrow _{24}\\text{Cr}^{+}$ ($23\\ e^-$): $[\\text{Ar}]\\,3d^5$. $_{25}\\text{Mn}$: $[\\text{Ar}]\\,4s^2 3d^5 \\Rightarrow _{25}\\text{Mn}^{2+}$ ($23\\ e^-$): $[\\text{Ar}]\\,3d^5$. Dizilimler özdeş, proton sayıları farklı; izoelektroniktir. IV. $_{29}\\text{Cu}$: $[\\text{Ar}]\\,4s^1 3d^{10} \\Rightarrow _{29}\\text{Cu}^{+}$ ($28\\ e^-$): $[\\text{Ar}]\\,3d^{10}$. $_{28}\\text{Ni}$ ($28\\ e^-$): $[\\text{Ar}]\\,4s^2 3d^8$. Dizilimler farklıdır; izoelektronik değildir. Doğru cevap B'dir.",
+          "trapNote": "Proton sayısı > 20 olan taneciklerde yalnızca Z - yük eşitliğine bakıp elektron dizilimini yazmamak I ve IV çiftlerini yanlışlıkla doğru saymaya yol açar.",
+          "verifyRef": "verify_kim_02.py::KIM-02-10"
+        },
+        {
+          "id": "KIM-02-11",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.10",
+            "KB2.19",
+            "KB3.2",
+            "FBAB3",
+            "Görsel Okuryazarlık"
+          ],
+          "contextTag": "Katyon Orbital Analizi · Tüm Olası Nötr Atomlar",
+          "stem": "Yükü $+n$ ($1 \\le n \\le 3$) olan bir geçiş metali katyonu $X^{n+}$'nin $[\\text{Ar}]$ çekirdeği sonrası temel hâl orbital diyagramı yukarıda verilmiştir. Buna göre nötr $X$ atomu için aşağıdakilerden hangisi **kesinlikle doğrudur**?",
+          "svgSpec": {
+            "type": "orbitalDiagram",
+            "title": "Xⁿ⁺ İyonu: [Ar] 4s 3d",
+            "width": 192,
+            "height": 84,
+            "subshells": [
+              {
+                "label": "4s",
+                "boxes": 1,
+                "slots": [
+                  []
+                ]
+              },
+              {
+                "label": "3d",
+                "boxes": 5,
+                "slots": [
+                  [
+                    1
+                  ],
+                  [
+                    1
+                  ],
+                  [
+                    1
+                  ],
+                  [
+                    1
+                  ],
+                  [
+                    1
+                  ]
+                ]
+              }
+            ]
+          },
+          "options": {
+            "A": "Temel hâlde küresel simetri özelliği gösterir.",
+            "B": "$s$ orbitallerindeki toplam elektron sayısı $8$'dir.",
+            "C": "Periyodik sistemin $4.$ periyot $8\\text{B}$ grubunda yer alır.",
+            "D": "Temel hâldeki yarı dolu orbital sayısı $5$'tir.",
+            "E": "Temel hâlde $m_s = +\\frac{1}{2}$ spin kuantum sayısına sahip elektron sayısı en fazla $15$ olabilir."
+          },
+          "answer": "E",
+          "solution": "$X^{n+}$ iyonu $[\\text{Ar}]\\,3d^5$ ($23\\ e^-$) dizilimine sahip olduğundan ve $1 \\le n \\le 3$ olduğundan, nötr $X$ atomunun üç olası kimliği vardır: 1) $n=1 \\Rightarrow Z=24$ ($\\text{Cr}$): $[\\text{Ar}]\\,4s^1 3d^5$ ($9$ tam dolu, $6$ yarı dolu, $s$ toplam $7$, $6\\text{B}$, küresel simetrik, maks. $m_s=+\\frac{1}{2}$: $9+6=15$). 2) $n=2 \\Rightarrow Z=25$ ($\\text{Mn}$): $[\\text{Ar}]\\,4s^2 3d^5$ ($10$ tam dolu, $5$ yarı dolu, $s$ toplam $8$, $7\\text{B}$, küresel simetrik, maks. $m_s=+\\frac{1}{2}$: $10+5=15$). 3) $n=3 \\Rightarrow Z=26$ ($\\text{Fe}$): $[\\text{Ar}]\\,4s^2 3d^6$ ($11$ tam dolu, $4$ yarı dolu, $s$ toplam $8$, $8\\text{B}$, küresel simetrik DEĞİL, maks. $m_s=+\\frac{1}{2}$: $11+4=15$). Görüldüğü gibi (A) $\\text{Fe}$ için, (B) $\\text{Cr}$ için, (C) $\\text{Cr}$ ve $\\text{Mn}$ için, (D) $\\text{Cr}$ ve $\\text{Fe}$ için yanlıştır. Buna karşın tüm üç aday atomda da $\\text{maks}(m_s=+\\frac{1}{2}) = 15$ değişmezidir ($1s..3p$'den $9$, $4s$'den $1$, $3d$'den $5$ yukarı spin; ek elektronlar ters spinle yerleşir). Doğru cevap E'dir.",
+          "trapNote": "Bir geçiş metali katyonunun [Ar] 3d⁵ diziliminden geriye dönüp elektron eklerken Cr (n=1, 4s¹ 3d⁵) ve Fe (n=3, 4s² 3d⁶) olasılıklarını dışlayıp yalnızca Mn'yi düşünmek en yaygın hatadır.",
+          "verifyRef": "verify_kim_02.py::KIM-02-11"
+        },
+        {
+          "id": "KIM-02-12",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.6",
+            "KB2.10",
+            "KB3.2",
+            "FBAB5",
+            "E3.7"
+          ],
+          "contextTag": "f-Bloku · Madelung-Klechkowski (n + l = 7)",
+          "stem": "Madelung-Klechkowski ($n+l$) enerji sıralamasına uyan ve $d$-terfisi istisnası göstermeyen temel hâldeki nötr bir $X$ atomunda, **$n + l = 7$** değerine sahip **en düşük enerjili** alt kabuk tam yarı doludur. Buna göre $X$ atomunun **atom numarası ($Z$) ile temel hâldeki toplam tam dolu orbital sayısının toplamı** kaçtır?",
+          "options": {
+            "A": "$76$",
+            "B": "$88$",
+            "C": "$91$",
+            "D": "$105$",
+            "E": "$110$"
+          },
+          "answer": "C",
+          "solution": "$n + l = 7$ eşitliğini sağlayan ve $0 \\le l \\le n - 1$ şartına uyan alt kabuklar $4f$ ($4+3$), $5d$ ($5+2$), $6p$ ($6+1$) ve $7s$ ($7+0$)'dir. Eşit $n+l$ durumunda baş kuantum sayısı $n$ en küçük olan alt kabuk en düşük enerjilidir; dolayısıyla sıra $4f < 5d < 6p < 7s$ olur. En düşük enerjili alt kabuk $4f$ ($l=3$, $7$ orbital, maksimum $14\\ e^-$) olup yarı dolu olduğundan $4f^7$ içerir. $4f$'ye kadar Aufbau dizilimi: $1s^2 2s^2 2p^6 3s^2 3p^6 4s^2 3d^{10} 4p^6 5s^2 4d^{10} 5p^6 6s^2 4f^7$. Atom numarası: $Z = 54\\,(\\text{Xe}) + 2\\,(6s^2) + 7\\,(4f^7) = 63$ (Evropiyum, $6.$ periyot $f$ bloku). $4f^7$ öncesindeki $56$ elektron $56/2 = 28$ tam dolu orbital oluşturur; $4f^7$'deki $7$ elektron ise $7$ yarı dolu orbital oluşturur. İstenen toplam: $Z + (\\text{tam dolu orbital}) = 63 + 28 = 91$. Doğru cevap C'dir.",
+          "trapNote": "n+l=7 olan orbitallerden 5d'yi (n=5) 4f'ten (n=4) önce doldurmak Z=75 ve 35 tam dolu (toplam 110) hatasına, 6s² kabuğunu atlamak ise 88 hatasına götürür.",
+          "verifyRef": "verify_kim_02.py::KIM-02-12"
+        },
+        {
+          "id": "KIM-02-13",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.4",
+            "KB2.16",
+            "KB3.3",
+            "FBAB7",
+            "FBAB8",
+            "Veri Okuryazarlığı"
+          ],
+          "contextTag": "Periyodik Kesit · Çoklu Eğilim Sentezi",
+          "stem": "Periyodik sistemin $2.$ ve $3.$ periyotlarında yer alan $5\\text{A}, 6\\text{A}$ ve $7\\text{A}$ gruplarına ait altı başgrup elementinin ($X, Y, Z, T, Q, R$) kesiti tabloda verilmiştir. Buna göre aşağıdaki ifadelerden hangileri **doğrudur**?\nI. 1. iyonlaşma enerjisi bakımından $X > Y$ ve $T > Q$ sıralaması gözlenir.\nII. Ekzotermik elektron ilgisi büyüklüğü en yüksek olan element $Z$ değil, $R$'dir.\nIII. Pauling elektronegatiflik sıralaması $Z > Y > Q > T$ şeklindedir.\nIV. İzoelektronik $X^{3-}, Y^{2-}$ ve $Z^-$ iyonlarının yarıçapları $Z^- > Y^{2-} > X^{3-}$ sırasındadır.",
+          "table": {
+            "headers": [
+              "Periyot",
+              "5A",
+              "6A",
+              "7A"
+            ],
+            "rows": [
+              [
+                "2. Periyot",
+                "X",
+                "Y",
+                "Z"
+              ],
+              [
+                "3. Periyot",
+                "T",
+                "Q",
+                "R"
+              ]
+            ]
+          },
+          "options": {
+            "A": "I, II ve III",
+            "B": "I ve II",
+            "C": "II ve III",
+            "D": "I, III ve IV",
+            "E": "I, II, III ve IV"
+          },
+          "answer": "A",
+          "solution": "Kesitteki elementler: $X=\\text{N}$, $Y=\\text{O}$, $Z=\\text{F}$, $T=\\text{P}$, $Q=\\text{S}$ ve $R=\\text{Cl}$'dir. I. $5\\text{A}$ grubu elementleri yarı dolu $p^3$ küresel simetrisi sayesinde $6\\text{A}$ ($p^4$) grubundan yüksek $\\text{İE}_1$ değerine sahiptir: $\\text{N}(1402) > \\text{O}(1314)$ ve $\\text{P}(1012) > \\text{S}(1000)$; I doğrudur. II. Küçük $2p$ hacmindeki elektron-elektron itmesi nedeniyle $\\text{Cl}(349\\text{ kJ/mol}) > \\text{F}(328\\text{ kJ/mol})$ olduğundan elektron ilgisi en büyük element $R$'dir; II doğrudur. III. Pauling değerleri: $\\text{F}(3{,}98) > \\text{O}(3{,}44) > \\text{S}(2{,}58) > \\text{P}(2{,}19)$, yani $Z > Y > Q > T$; III doğrudur. IV. $X^{3-}$ ($7p/10e$), $Y^{2-}$ ($8p/10e$) ve $Z^-$ ($9p/10e$) izoelektronik iyonlarında proton sayısı arttıkça çekirdek çekimi artar ve yarıçap küçülür; gerçek sıra $X^{3-} > Y^{2-} > Z^-$ olduğundan IV yanlıştır. Doğru cevap A'dır.",
+          "trapNote": "İzoelektronik anyonlarda yükün mutlak değeri büyüdükçe (7p vs 9p) elektron başına düşen çekim azaldığından yarıçapın küçüldüğünü değil büyüdüğünü gözden kaçırmayın.",
+          "verifyRef": "verify_kim_02.py::KIM-02-13"
+        },
+        {
+          "id": "KIM-02-14",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.10",
+            "KB2.19",
+            "KB3.2",
+            "FBAB5",
+            "FBAB6",
+            "E3.7"
+          ],
+          "contextTag": "Birleşik Kuantum Çıkarımı · Üçlü Atom Analizi",
+          "stem": "Temel hâldeki nötr $X, Y$ ve $Z$ elementleri hakkında şu bilgiler verilmektedir:\n- $X$: $4.$ periyot $d$ bloku elementi olup küresel simetri özelliği gösterir; $s$ orbitallerinde toplam $7$ elektronu ve $1$ adet yarı dolu orbitali vardır.\n- $Y$: Başgrup elementi olup $n = 3$ baş kuantum sayılı kabuğunda toplam $5$ elektron bulundurur.\n- $Z$: $Y$ ile aynı periyotta yer alan bir başgrup elementidir ve ardışık iyonlaşma enerjilerinde $3{,}5$ kattan büyük ilk sıçramayı $\\text{İE}_2 \\to \\text{İE}_3$ geçişinde yapar.\nBuna göre $X, Y$ ve $Z$ elementlerinin **atom numaraları toplamı** ($Z_X + Z_Y + Z_Z$) kaçtır?",
+          "options": {
+            "A": "$51$",
+            "B": "$53$",
+            "C": "$57$",
+            "D": "$56$",
+            "E": "$58$"
+          },
+          "answer": "D",
+          "solution": "Her elementi verilen kısıtlarla tekil olarak belirleyelim: 1) $X$: $4.$ periyot $d$ blokunda $s$ elektronları toplamı $7$ olan ($1s^2 2s^2 2p^6 3s^2 3p^6 4s^1$) ve küresel simetri gösteren yalnızca iki element vardır: $_{24}\\text{Cr}$ ($[\\text{Ar}]\\,4s^1 3d^5$, $6$ yarı dolu) ve $_{29}\\text{Cu}$ ($[\\text{Ar}]\\,4s^1 3d^{10}$, $1$ yarı dolu). Yarı dolu orbital sayısı $1$ olduğundan $X = _{29}\\text{Cu}$ ($Z_X = 29$) tektir. 2) $Y$: $n=3$ kabuğunda $5$ elektron ($3s^2 3p^3$) bulunduran başgrup elementi $3.$ periyot $5\\text{A}$ grubundaki $_{15}\\text{P}$ ($Z_Y = 15$)'dir. 3) $Z$: $Y$ ile aynı periyotta ($3.$ periyot) ve $\\text{İE}_2 \\to \\text{İE}_3$ sıçraması gösteren başgrup elementi $2\\text{A}$ grubundaki $_{12}\\text{Mg}$ ($Z_Z = 12$)'dir. Toplam atom numarası: $Z_X + Z_Y + Z_Z = 29 + 15 + 12 = 56$. Doğru cevap D'dir.",
+          "trapNote": "X için 6 yarı dolulu Cr'yi (24) seçmek 51'e, Y için n=3 kabuğundaki 5 elektronu 3p⁵ (Cl, 17) sanmak 58'e, Z'yi 3A (Al, 13) almak 57'ye götürür.",
+          "verifyRef": "verify_kim_02.py::KIM-02-14"
+        }
+      ]
+    }
+  ],
+  "openEnded": [
+    {
+      "id": "KIM-02-OE1",
+      "title": "Ardışık İyonlaşma Enerjisi, Küresel Simetri ve İzoelektronik Yarıçap Analizi",
+      "tymmCodes": [
+        "KB2.6",
+        "KB2.10",
+        "KB2.16",
+        "KB3.2",
+        "FBAB6",
+        "FBAB7",
+        "FBAB10",
+        "Veri Okuryazarlığı",
+        "Görsel Okuryazarlık"
+      ],
+      "totalPoints": 12,
+      "context": "Periyodik sistemin $3.$ periyodunda yer alan bir başgrup elementi $X$'in gaz fazında ölçülen ardışık ilk beş iyonlaşma enerjisi ($\\text{İE}_1$..$\\text{İE}_5$, $\\text{kJ/mol}$) aşağıdaki grafikte sunulmuştur. Bir öğrenci araştırma ekibi, grafikten yararlanarak $X$'in kimyasal davranışını ve izoelektronik seri eğilimlerini incelemektedir.",
+      "svgSpec": {
+        "type": "lineChart",
+        "title": "3. Periyot X Elementinin Ardışık İyonlaşma Enerjileri",
+        "width": 350,
+        "height": 200,
+        "minY": 0,
+        "maxY": 16000,
+        "stepY": 4000,
+        "unit": "kJ/mol",
+        "categories": [
+          "İE₁",
+          "İE₂",
+          "İE₃",
+          "İE₄",
+          "İE₅"
+        ],
+        "series": [
+          {
+            "name": "X Elementi (kJ/mol)",
+            "values": [
+              738,
+              1451,
+              7733,
+              10543,
+              13630
+            ],
+            "color": "#0F766E"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "label": "a",
+          "prompt": "Ardışık iyonlaşma enerjileri arasındaki dört oranı ($\\text{İE}_{k+1}/\\text{İE}_k$) hesaplayarak $X$'in grup numarasını, değerlik elektron sayısını, blokunu, temel hâl elektron dizilimini ve küresel simetri durumunu belirleyiniz.",
+          "points": 3
+        },
+        {
+          "label": "b",
+          "prompt": "$X$ elementinin $\\text{İE}_1$ değerini aynı periyotta kendisinden hemen önce gelen $Z-1$ ve hemen sonra gelen $Z+1$ atom numaralı elementlerin $\\text{İE}_1$ değerleriyle karşılaştırıp küçükten büyüğe sıralayınız; bu sıralamadaki düzensizliği orbital dizilimi üzerinden gerekçelendiriniz.",
+          "points": 3
+        },
+        {
+          "label": "c",
+          "prompt": "Gaz hâlindeki $2\\text{ mol}$ nötr $X$ atomundan $X^{2+}(g)$ iyonları oluşturmak için verilmesi gereken en az enerjiyi ($E_1$) ve $0{,}5\\text{ mol}$ nötr $X$ atomundan $X^{3+}(g)$ iyonları oluşturmak için verilmesi gereken en az enerjiyi ($E_2$) $\\text{kJ}$ cinsinden hesaplayınız; bu sonucun $X$'in neden $+2$ yükseltgenme durumunu tercih ettiğini açıklayınız.",
+          "points": 3
+        },
+        {
+          "label": "d",
+          "prompt": "$X^{2+}$ iyonuyla izoelektronik olan $_8\\text{O}^{2-}$, $_9\\text{F}^-$, $_{10}\\text{Ne}$ ve $_{11}\\text{Na}^+$ taneciklerini $X^{2+}$ ile birlikte $p/e$ oranlarını yazarak tanecik yarıçapı bakımından büyükten küçüğe sıralayınız ve fiziksel nedenini belirtiniz.",
+          "points": 3
+        }
+      ],
+      "rubric": [
+        {
+          "criterion": "a) Oran hesabı, grup, elektron dizilimi ve küresel simetri",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "Dört ardışık oran doğru hesaplanır; 2A grubu, s bloku, 1s² 2s² 2p⁶ 3s² dizilimi ve küresel simetri eksiksiz yazılır."
+            },
+            {
+              "label": "Kısmi",
+              "points": 2,
+              "descriptor": "Sıçrama doğru tespit edilip grup ve dizilim yazılır ancak oranlardan biri veya küresel simetri yorumu eksiktir."
+            },
+            {
+              "label": "Başlangıç",
+              "points": 1,
+              "descriptor": "Yalnızca 2A grubu veya Z=12 değeri doğru belirtilir, sayısal oran hesabı yapılmaz."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Hatalı grup belirlenmiş ya da yanıt verilmemiştir."
+            }
+          ]
+        },
+        {
+          "criterion": "b) Komşu elementlerle İE₁ kıyaslaması ve gerekçelendirme",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "Z-1 < Z+1 < X (Na < Al < Mg) sıralaması doğru kurulur ve 3s² küresel simetrisi ile 3p¹ perdelenmesi açıkça belirtilir."
+            },
+            {
+              "label": "Kısmi",
+              "points": 2,
+              "descriptor": "Sıralama doğrudur ancak gerekçe eksiktir veya yüzeyseldir."
+            },
+            {
+              "label": "Başlangıç",
+              "points": 1,
+              "descriptor": "Yalnızca Na < Mg veya Al < Mg ilişkilerinden biri doğru verilir."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Sıralama hatalıdır (ör. Na < Mg < Al) ya da boş bırakılmıştır."
+            }
+          ]
+        },
+        {
+          "criterion": "c) Çok adımlı iyonlaşma enerjisi hesabı ve kimyasal yorum",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "E₁ = 4378 kJ ve E₂ = 4961 kJ doğru bulunur; 0,5 mol için +3'e çıkmanın 2 mol için +2'ye çıkmaktan fazla enerji gerektirdiği yorumlanır."
+            },
+            {
+              "label": "Kısmi",
+              "points": 2,
+              "descriptor": "E₁ veya E₂ değerlerinden biri doğru, diğeri küçük işlem hatalıdır ya da karşılaştırmalı yorum eksiktir."
+            },
+            {
+              "label": "Başlangıç",
+              "points": 1,
+              "descriptor": "Yalnızca 1 mol başına toplam enerji (2189 kJ veya 9922 kJ) doğru kurulur, mol ölçeklemesi yapılmaz."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Toplam yerine yalnızca tekil İE değeri alınmış veya yanıt boştur."
+            }
+          ]
+        },
+        {
+          "criterion": "d) İzoelektronik p/e oranları ve yarıçap sıralaması",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "Beş p/e oranı (0,8; 0,9; 1,0; 1,1; 1,2) doğru verilir; O²⁻ > F⁻ > Ne > Na⁺ > Mg²⁺ sırası ve çekim açıklaması eksiksizdir."
+            },
+            {
+              "label": "Kısmi",
+              "points": 2,
+              "descriptor": "Yarıçap sıralaması doğrudur ancak p/e oranları veya fiziksel gerekçe eksiktir."
+            },
+            {
+              "label": "Başlangıç",
+              "points": 1,
+              "descriptor": "Yalnızca 10 elektronlu izoelektroniklik tespit edilir, sıralama hatalı ya da eksiktir."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Sıralama ters verilmiş ya da boş bırakılmıştır."
+            }
+          ]
+        }
+      ],
+      "sampleSolution": "a) Ardışık iyonlaşma enerjisi oranları: $\\text{İE}_2/\\text{İE}_1 = 1451/738 \\approx 1{,}97$; $\\text{İE}_3/\\text{İE}_2 = 7733/1451 \\approx 5{,}33$; $\\text{İE}_4/\\text{İE}_3 = 10543/7733 \\approx 1{,}36$; $\\text{İE}_5/\\text{İE}_4 = 13630/10543 \\approx 1{,}29$. İlk büyük sıçrama ($5{,}33 > 3{,}5$) $2.$ elektrondan $3.$ elektrona geçişte olduğundan $3.$ elektron soygaz çekirdeğinden koparılmaktadır. Dolayısıyla $X$, $2\\text{A}$ grubunda (IUPAC $2.$ grup), $s$ blokundadır ve değerlik elektron sayısı $2$'dir. $3.$ periyotta olduğu için atom numarası $Z = 12$ ($\\text{Mg}$), temel hâl dizilimi $1s^2 2s^2 2p^6 3s^2$ olup $6$ tam dolu orbitale sahip olduğundan küresel simetri özelliği gösterir. b) Komşu elementler $Z-1 = 11$ ($\\text{Na}$: $[\\text{Ne}]\\,3s^1$) ve $Z+1 = 13$ ($\\text{Al}$: $[\\text{Ne}]\\,3s^2 3p^1$)'tir. Doğru $\\text{İE}_1$ sırası $Z-1 < Z+1 < X$ ($\\text{Na} < \\text{Al} < \\text{Mg}$; gerçek değerlerle $496 < 578 < 738\\text{ kJ/mol}$) olur. Normalde soldan sağa artması beklenen $\\text{İE}_1$'de $\\text{Mg} > \\text{Al}$ tersliğinin nedeni, $\\text{Mg}$'deki $3s^2$ tam doluluğunun küresel simetri kararlılığı sağlaması ve $\\text{Al}$'deki tek $3p^1$ elektronunun daha yüksek enerjili olup $3s^2$ tarafından perdelenerek daha kolay koparılmasıdır. c) $1\\text{ mol}$ için $X(g) \\to X^{2+}(g) + 2e^-$ toplam enerjisi $\\text{İE}_1 + \\text{İE}_2 = 738 + 1451 = 2189\\text{ kJ/mol}$, $2\\text{ mol}$ için $E_1 = 2 \\cdot 2189 = 4378\\text{ kJ}$ olur. $1\\text{ mol}$ için $X(g) \\to X^{3+}(g) + 3e^-$ toplam enerjisi $738 + 1451 + 7733 = 9922\\text{ kJ/mol}$, $0{,}5\\text{ mol}$ için $E_2 = 0{,}5 \\cdot 9922 = 4961\\text{ kJ}$ bulunur. Yalnızca $0{,}5\\text{ mol}$ atomdan $3.$ elektronu koparmak bile ($4961\\text{ kJ}$), $4$ kat fazla madde miktarı olan $2\\text{ mol}$ atomu $+2$ hâline getirmekten ($4378\\text{ kJ}$) daha yüksek enerji gerektirir (mol başına $4{,}53$ kat). Bu durum $\\text{Mg}$'nin kimyasal tepkimelerde $+2$ değerliğini $+3$'e neden kesin olarak tercih ettiğini nicel olarak kanıtlar. d) Tüm beş taneciğin $10$ elektronu ($1s^2 2s^2 2p^6$) vardır; proton/elektron ($p/e$) oranları: $\\text{O}^{2-}$: $8/10 = 0{,}8$; $\\text{F}^-$: $9/10 = 0{,}9$; $\\text{Ne}$: $10/10 = 1{,}0$; $\\text{Na}^+$: $11/10 = 1{,}1$; $\\text{Mg}^{2+}$ ($X^{2+}$): $12/10 = 1{,}2$. Aynı elektron sayısında proton sayısı ($p/e$) arttıkça çekirdeğin elektron başına uyguladığı çekim kuvveti artar ve elektron bulutu çekirdeğe daha çok yaklaşır. Dolayısıyla yarıçap sıralaması $\\text{O}^{2-} > \\text{F}^- > \\text{Ne} > \\text{Na}^+ > \\text{Mg}^{2+}$ ($X^{2+}$) olur.",
+      "verifyRef": "verify_kim_02.py::KIM-02-OE1"
+    }
+  ]
+}

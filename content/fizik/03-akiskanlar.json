@@ -1,0 +1,1357 @@
+{
+  "meta": {
+    "bookTitle": "MAARİF 2028 · Hibrit TYT Sayısal + Türkçe Soru Bankası",
+    "subject": "Fizik",
+    "subjectKey": "fizik",
+    "gradeLevels": [
+      9
+    ],
+    "themeNumber": 3,
+    "themeId": "FIZ-03",
+    "title": "Akışkanlar: Basınç, Pascal ve Kaldırma Kuvveti",
+    "accentColor": "#0369A1",
+    "accentDark": "#0C4A6E",
+    "pastelBg": "#F0F9FF",
+    "borderColor": "#BAE6FD",
+    "estimatedPages": 7
+  },
+  "pusula": {
+    "learningOutcomes": [
+      {
+        "code": "FIZ.9.3.1",
+        "text": "Katı ve durgun sıvı basıncını (P = F/S, P = hdg), sıvı basınç kuvvetini ve Pascal prensibini günlük yaşam ile mühendislik sistemlerinde çözümleyebilme",
+        "processComponents": [
+          "Yüzey alanı ve ağırlık verilerinden SI biriminde katı basıncı değerlerini hesaplar ve karşılaştırır.",
+          "Kap geometrisi, sıvı derinliği ve yoğunluktan yararlanarak sıvı basıncını ve taban basınç kuvvetini yorumlar.",
+          "U-borusu, bileşik kap ve hidrolik cendere sistemlerinde aynı yatay seviyedeki basınç eşitliğini kurar."
+        ]
+      },
+      {
+        "code": "FIZ.9.3.2",
+        "text": "Açık hava basıncı (Torricelli), manometre düzenekleri ve Bernoulli ilkesi ile akışkan davranışını veri ve gözlemlere dayandırarak açıklayabilme",
+        "processComponents": [
+          "Torricelli düzeneğinde sıvı yoğunluğu ve boru eğim açısına bağlı düşey yükseklik değişimini hesaplar.",
+          "Açık, kapalı ve diferansiyel manometre okumalarını dış atmosfer basıncı değişimleriyle birlikte analiz eder.",
+          "Süreklilik denklemi ($A_1 v_1 = A_2 v_2$) ve Bernoulli ilişkisiyle ($P + \\frac{1}{2} d v^2 = \\text{sabit}$) hız-basınç ilişkisini kurar."
+        ]
+      },
+      {
+        "code": "FIZ.9.3.3",
+        "text": "Arşimet kaldırma kuvveti ilkesini yüzen, askıda kalan ve batan cisimler ile karışmayan sıvı arayüzlerinde nicel olarak uygulayabilme",
+        "processComponents": [
+          "Batan hacim ve sıvı yoğunluğundan kaldırma kuvvetini, ip gerilmesini ve taşma kabı ağırlaşmasını hesaplar.",
+          "Sonlu kesitli kaplarda sıvı yüksekliği ve taban basıncı değişimlerini hacim korunumuyla doğrular."
+        ]
+      }
+    ],
+    "tymmBadges": {
+      "kb": [
+        "KB2.4",
+        "KB2.7",
+        "KB2.10",
+        "KB2.14",
+        "KB2.16",
+        "KB3.2"
+      ],
+      "alan": [
+        "FBAB4",
+        "FBAB7",
+        "FBAB8",
+        "FBAB9",
+        "FBAB11",
+        "FBAB12"
+      ],
+      "egilim": [
+        "E1.1",
+        "E3.6",
+        "E3.7",
+        "E3.10"
+      ],
+      "sdb": [
+        "SDB1.2",
+        "SDB3.3"
+      ],
+      "ede": [
+        "Çalışkanlık",
+        "Sorumluluk",
+        "Tasarruf"
+      ],
+      "okuryazarlik": [
+        "Veri Okuryazarlığı",
+        "Görsel Okuryazarlık",
+        "Bilgi Okuryazarlığı"
+      ]
+    },
+    "keyFormulas": [
+      "Katı basıncı: $P = \\frac{F}{S}$ (SI: $\\text{Pa} = \\text{N/m}^2$); durgun sıvı basıncı: $P = h d g$; mutlak basınç: $P_{\\text{mutlak}} = P_0 + h d g$.",
+      "Pascal ve hidrolik cendere (aynı yatay düzeyde): $\\frac{F_1}{S_1} = \\frac{F_2}{S_2}$; seviye farkı varsa $\\frac{F_1}{S_1} + h d g = \\frac{F_2}{S_2}$.",
+      "Kaldırma kuvveti: $F_K = V_{\\text{batan}} d_{\\text{sıvı}} g$. Yüzen ve askıda kalan cisimlerde $F_K = G$; batan cisimde $F_K < G$ ve $N = G - F_K$.",
+      "İdeal yatay akış (süreklilik ve Bernoulli): $A_1 v_1 = A_2 v_2$ ve $P_1 + \\frac{1}{2} d v_1^2 = P_2 + \\frac{1}{2} d v_2^2$."
+    ],
+    "trapNotes": [
+      "Torricelli barometresinde cam borunun kesiti veya eğim açısı düşey yüksekliği ($h$) değiştirmez; boru boyunca ölçülen sıvı uzunluğu ise $L = h / \\sin \\alpha$ olur.",
+      "Bir taşma kabı taşma düzeyine kadar dolu değilse ağırlaşma hesabında yalnızca taşma borusundan dışarı çıkan sıvının ağırlığı düşülür; $F_K$ doğrudan çıkarılmaz.",
+      "Sıvı içinde bir cismin yüzmesi hâlinde $d_{\\text{cisim}} < d_{\\text{sıvı}}$ olduğundan sıvının hacmi değil, batan hacim ($V_{\\text{batan}}$) kaldırma kuvvetini belirler.",
+      "Kapalı ve üstü boşluklu manometrelerde okunan yükseklik açık hava basıncına ($P_0$) bağlı değildir; yalnızca açık uçlu manometre okuması $P_0$ ile değişir."
+    ]
+  },
+  "tests": [
+    {
+      "tier": 1,
+      "title": "BASAMAK 1 · HIZLI SÜREÇ GİRİŞİ",
+      "subtitle": "SI Birim Dönüşümleri, Katı Basıncı ve Torricelli Barometresi",
+      "questions": [
+        {
+          "id": "FIZ-03-01",
+          "tier": 1,
+          "tymmCodes": [
+            "KB2.4",
+            "FBAB11",
+            "E3.7"
+          ],
+          "contextTag": "Katı Basıncı · SI",
+          "stem": "Ölçü laboratuvarında kullanılan türdeş dikdörtgenler prizması biçimindeki bir referans bloğun kütlesi $m = 12\\text{ kg}$, ayrıt uzunlukları ise $20\\text{ cm}$, $30\\text{ cm}$ ve $50\\text{ cm}$'dir. Blok yatay ve sert bir masa üzerine farklı yüzleri temas edecek biçimde yerleştiriliyor ($g = 10\\text{ m/s}^2$). Buna göre bloğun masaya uygulayabileceği en büyük basınç ile en küçük basınç arasındaki fark $\\Delta P = P_{\\max} - P_{\\min}$ kaç $\\text{kPa}$'dır?",
+          "options": {
+            "A": "0,4",
+            "B": "0,8",
+            "C": "1,2",
+            "D": "2,0",
+            "E": "2,8"
+          },
+          "answer": "C",
+          "solution": "Bloğun ağırlığı $G = m g = 12 \\cdot 10 = 120\\text{ N}$ olarak bulunur. Ayrıtlar SI birimine çevrildiğinde $0{,}20\\text{ m}$, $0{,}30\\text{ m}$ ve $0{,}50\\text{ m}$ olur. En büyük basınç en küçük taban alanında oluşur: $S_{\\min} = 0{,}20 \\cdot 0{,}30 = 0{,}06\\text{ m}^2$ ve $P_{\\max} = \\frac{120}{0{,}06} = 2\\,000\\text{ Pa} = 2{,}0\\text{ kPa}$. En küçük basınç ise en büyük taban alanında oluşur: $S_{\\max} = 0{,}30 \\cdot 0{,}50 = 0{,}15\\text{ m}^2$ ve $P_{\\min} = \\frac{120}{0{,}15} = 800\\text{ Pa} = 0{,}8\\text{ kPa}$. Dolayısıyla basınç farkı $\\Delta P = 2{,}0 - 0{,}8 = 1{,}2\\text{ kPa}$ olur.",
+          "trapNote": "Yüzey alanını $\\text{cm}^2$ biriminden $\\text{m}^2$ birimine çevirirken $10^2$ değil $10^4$ ($100 \\times 100$) ile bölmek gerekir; ayrıca $20 \\times 50\\text{ cm}^2$ ortanca yüzdür.",
+          "verifyRef": "validators/fizik/verify_fiz_03.py::verify_fiz_03_01"
+        },
+        {
+          "id": "FIZ-03-02",
+          "tier": 1,
+          "tymmCodes": [
+            "KB2.10",
+            "FBAB8",
+            "E3.6"
+          ],
+          "contextTag": "Torricelli · Eğik Boru",
+          "stem": "Açık hava basıncının ölçüldüğü bir istasyonda cıva ($d_{\\text{Hg}} = 13\\,600\\text{ kg/m}^3$) ile kurulan Torricelli düzeneğinde cam boru içindeki cıva sütununun düşey yüksekliği $h_{\\text{Hg}} = 75\\text{ cm}$ ölçülüyor ($g = 10\\text{ m/s}^2$, boru üstü boşluk). Aynı ortamda cıva yerine yoğunluğu $d_{\\text{s}} = 1\\,700\\text{ kg/m}^3$ olan bir test sıvısı kullanılarak, yeterince uzun ve yatayla $37^\\circ$ açı yapacak biçimde eğik tutulan bir boru daldırıldığında sıvı sütununun **boru boyunca uzunluğu** $L$ kaç metre olur? ($\\sin 37^\\circ = 0{,}6$)",
+          "options": {
+            "A": "10",
+            "B": "6",
+            "C": "7,5",
+            "D": "8",
+            "E": "12"
+          },
+          "answer": "A",
+          "solution": "İstasyondaki açık hava basıncı $P_0 = h_{\\text{Hg}} d_{\\text{Hg}} g = 0{,}75 \\cdot 13\\,600 \\cdot 10 = 102\\,000\\text{ Pa} = 102\\text{ kPa}$ değerindedir. Test sıvısı kullanıldığında sıvı sütununun düşey yüksekliği $h_{\\text{s}} = \\frac{P_0}{d_{\\text{s}} g} = \\frac{102\\,000}{1\\,700 \\cdot 10} = 6\\text{ m}$ olarak bulunur (bu değer cıvanın $8$ katıdır). Boru yatayla $37^\\circ$ açı yaptığından düşey yükseklik $h_{\\text{s}} = L \\sin 37^\\circ$ bağıntısını sağlar. Buradan boru boyunca sıvı uzunluğu $L = \\frac{6}{0{,}6} = 10\\text{ m}$ bulunur.",
+          "trapNote": "Boru eğik tutulduğunda değişmeyen nicelik sıvı sütununun düşey yüksekliğidir ($6\\text{ m}$); eğik boru boyunca ölçülen uzunluk $h/\\cos\\alpha$ değil $h/\\sin\\alpha$ ile bulunur.",
+          "verifyRef": "validators/fizik/verify_fiz_03.py::verify_fiz_03_02"
+        }
+      ]
+    },
+    {
+      "tier": 2,
+      "title": "BASAMAK 2 · BAĞLAM, DENEY VE VERİ",
+      "subtitle": "U-Borusu, Kap Geometrisi, Hidrolik Sistem, Taşma Kabı ve Grafik Analizi",
+      "questions": [
+        {
+          "id": "FIZ-03-03",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.4",
+            "FBAB9",
+            "Görsel Okuryazarlık"
+          ],
+          "contextTag": "U-Borusu · Karışmayan Sıvılar",
+          "stem": "Düşey kesiti şekilde verilen her iki ucu açık U-borusunda birbiriyle karışmayan su ($d_{\\text{su}} = 1\\,000\\text{ kg/m}^3$) ile $X$, $Y$ ve $Z$ sıvıları dengededir. $X$ sıvısının yoğunluğu $d_X = 800\\text{ kg/m}^3$, $Z$ sıvısının yoğunluğu $d_Z = 750\\text{ kg/m}^3$ olup $K\\text{-}L$ yatay düzeyinin üzerindeki sıvı yükseklikleri şekilde işaretlenmiştir. Buna göre $Y$ sıvısının yoğunluğu $d_Y$ kaç $\\text{kg/m}^3$'tür?",
+          "svgSpec": {
+            "type": "fluidDiagram",
+            "title": "Üç Sıvılı U-Borusu Denge Düzeneği",
+            "width": 330,
+            "height": 235,
+            "rects": [
+              {
+                "x": 80,
+                "y": 175,
+                "w": 42,
+                "h": 42,
+                "fill": "#BAE6FD",
+                "stroke": "none"
+              },
+              {
+                "x": 80,
+                "y": 193,
+                "w": 170,
+                "h": 24,
+                "fill": "#BAE6FD",
+                "stroke": "none"
+              },
+              {
+                "x": 208,
+                "y": 124,
+                "w": 42,
+                "h": 93,
+                "fill": "#BAE6FD",
+                "stroke": "none"
+              },
+              {
+                "x": 80,
+                "y": 100,
+                "w": 42,
+                "h": 75,
+                "fill": "#FDE68A",
+                "stroke": "none",
+                "label": "X",
+                "textColor": "#78350F",
+                "fontSize": 10
+              },
+              {
+                "x": 80,
+                "y": 40,
+                "w": 42,
+                "h": 60,
+                "fill": "#FECDD3",
+                "stroke": "none",
+                "label": "Y",
+                "textColor": "#881337",
+                "fontSize": 10
+              },
+              {
+                "x": 208,
+                "y": 64,
+                "w": 42,
+                "h": 60,
+                "fill": "#BBF7D0",
+                "stroke": "none",
+                "label": "Z",
+                "textColor": "#14532D",
+                "fontSize": 10
+              }
+            ],
+            "paths": [
+              {
+                "d": "M 80 22 L 80 217 L 250 217 L 250 22",
+                "stroke": "#0F172A",
+                "width": 2.2
+              },
+              {
+                "d": "M 122 22 L 122 193 L 208 193 L 208 22",
+                "stroke": "#0F172A",
+                "width": 2.2
+              },
+              {
+                "d": "M 66 175 L 264 175",
+                "stroke": "#0369A1",
+                "width": 1.3,
+                "dashed": true
+              },
+              {
+                "d": "M 56 40 L 76 40",
+                "stroke": "#64748B",
+                "width": 1
+              },
+              {
+                "d": "M 56 100 L 76 100",
+                "stroke": "#64748B",
+                "width": 1
+              },
+              {
+                "d": "M 60 40 L 60 175",
+                "stroke": "#475569",
+                "width": 1.1
+              },
+              {
+                "d": "M 254 64 L 274 64",
+                "stroke": "#64748B",
+                "width": 1
+              },
+              {
+                "d": "M 254 124 L 274 124",
+                "stroke": "#64748B",
+                "width": 1
+              },
+              {
+                "d": "M 270 64 L 270 175",
+                "stroke": "#475569",
+                "width": 1.1
+              }
+            ],
+            "arrows": [],
+            "labels": [
+              {
+                "x": 101,
+                "y": 14,
+                "text": "P₀",
+                "size": 9,
+                "color": "#0369A1"
+              },
+              {
+                "x": 229,
+                "y": 14,
+                "text": "P₀",
+                "size": 9,
+                "color": "#0369A1"
+              },
+              {
+                "x": 36,
+                "y": 70.0,
+                "text": "20 cm",
+                "size": 8.2,
+                "color": "#881337"
+              },
+              {
+                "x": 36,
+                "y": 137.5,
+                "text": "25 cm",
+                "size": 8.2,
+                "color": "#78350F"
+              },
+              {
+                "x": 294,
+                "y": 94.0,
+                "text": "20 cm",
+                "size": 8.2,
+                "color": "#14532D"
+              },
+              {
+                "x": 294,
+                "y": 149.5,
+                "text": "17 cm",
+                "size": 8.2,
+                "color": "#0369A1"
+              },
+              {
+                "x": 74,
+                "y": 185,
+                "text": "K",
+                "size": 8.8,
+                "color": "#0369A1"
+              },
+              {
+                "x": 256,
+                "y": 185,
+                "text": "L",
+                "size": 8.8,
+                "color": "#0369A1"
+              },
+              {
+                "x": 165,
+                "y": 205,
+                "text": "Su (1000 kg/m³)",
+                "size": 8.4,
+                "color": "#0C4A6E"
+              },
+              {
+                "x": 229,
+                "y": 150,
+                "text": "Su",
+                "size": 8.6,
+                "color": "#0C4A6E"
+              }
+            ]
+          },
+          "options": {
+            "A": "430",
+            "B": "480",
+            "C": "750",
+            "D": "600",
+            "E": "850"
+          },
+          "answer": "D",
+          "solution": "Aynı kesintisiz sıvı (su) içinde ve aynı yatay düzeyde bulunan $K$ ve $L$ noktalarındaki toplam basınçlar eşittir. Her iki kol açık hava basıncı ($P_0$) etkisinde olduğundan $P_0$ sadeleşir: $h_X d_X g + h_Y d_Y g = h_{\\text{su}} d_{\\text{su}} g + h_Z d_Z g$. Ortak $g$ çarpanı sadeleştirilip değerler SI biriminde (metre ve $\\text{kg/m}^3$) yazılırsa $0{,}25 \\cdot 800 + 0{,}20 \\cdot d_Y = 0{,}17 \\cdot 1\\,000 + 0{,}20 \\cdot 750$ elde edilir. Buradan $200 + 0{,}20\\, d_Y = 170 + 150 = 320$, yani $0{,}20\\, d_Y = 120$ ve $d_Y = 600\\text{ kg/m}^3$ bulunur. Yoğunluk sıralaması da sol kolda $d_Y (600) < d_X (800) < d_{\\text{su}} (1\\,000)$ ve sağ kolda $d_Z (750) < d_{\\text{su}} (1\\,000)$ olduğundan fiziksel olarak kararlıdır.",
+          "trapNote": "Basınç eşitliği en üst sıvı düzeyine değil, alttaki ortak sıvının (su) sol koldaki en düşük arayüzeyi olan $K\\text{-}L$ yatay düzeyine göre kurulmalıdır.",
+          "verifyRef": "validators/fizik/verify_fiz_03.py::verify_fiz_03_03"
+        },
+        {
+          "id": "FIZ-03-04",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.7",
+            "FBAB4",
+            "Veri Okuryazarlığı"
+          ],
+          "contextTag": "Sıvı Basınç Kuvveti · Veri",
+          "stem": "Düzgün silindirik, yukarı doğru düzgün genişleyen ve yukarı doğru düzgün daralan üç kap ($K, L, M$; şekilleri sırasız verilmiştir), boş kütleleri $m_{\\text{kap}} = 2\\text{ kg}$ ve taban alanları $S = 0{,}04\\text{ m}^2$ eşit olacak biçimde hassas basküller üzerine yerleştiriliyor. Kaplara aynı cins sıvıdan ($d = 1\\,000\\text{ kg/m}^3$) aynı yükseklikte ($h = 0{,}5\\text{ m}$) konulduğunda elde edilen veriler tabloda verilmiştir ($g = 10\\text{ m/s}^2$, yalnızca sıvı basıncı dikkate alınacaktır).\n\nBuna göre:\nI. $M$ kabında sıvının tabana uyguladığı sıvı basınç kuvveti $200\\text{ N}$ olup baskülün gösterdiği değerden büyüktür.\nII. $L$ kabı yukarı doğru genişleyen kaptır ve yan duvarların sıvıya uyguladığı düşey yukarı yönlü tepki kuvvetlerinin bileşkesi $80\\text{ N}$'dır.\nIII. Üç kaba da taşma olmadan eşit hacimde aynı sıvıdan eklenirse tabandaki sıvı basıncı artışı en fazla $L$ kabında gerçekleşir.\n\nyargılarından hangileri kesinlikle doğrudur?",
+          "table": {
+            "headers": [
+              "Kap",
+              "Taban Alanı (m²)",
+              "Sıvı Yüksekliği (m)",
+              "Baskül Değeri (N)"
+            ],
+            "rows": [
+              [
+                "K",
+                "0,04",
+                "0,5",
+                "220"
+              ],
+              [
+                "L",
+                "0,04",
+                "0,5",
+                "300"
+              ],
+              [
+                "M",
+                "0,04",
+                "0,5",
+                "160"
+              ]
+            ]
+          },
+          "options": {
+            "A": "Yalnız I",
+            "B": "I ve II",
+            "C": "I ve III",
+            "D": "II ve III",
+            "E": "I, II ve III"
+          },
+          "answer": "B",
+          "solution": "Boş her kabın ağırlığı $G_{\\text{kap}} = 2 \\cdot 10 = 20\\text{ N}$ olduğundan kaplardaki sıvı ağırlıkları $G_K = 220 - 20 = 200\\text{ N}$, $G_L = 300 - 20 = 280\\text{ N}$ ve $G_M = 160 - 20 = 140\\text{ N}$ bulunur. Üç kabın taban alanı, sıvı yüksekliği ve sıvı yoğunluğu aynı olduğu için tabandaki sıvı basınç kuvveti hepsinde eşittir: $F_{\\text{taban}} = h d g S = 0{,}5 \\cdot 1\\,000 \\cdot 10 \\cdot 0{,}04 = 200\\text{ N}$. $M$ kabında $200\\text{ N} > 160\\text{ N}$ olduğundan I. yargı doğrudur (daralan kapta $G_M < F_{\\text{taban}}$). $L$ kabında $G_L = 280\\text{ N} > 200\\text{ N}$ olduğundan $L$ yukarı genişleyen kaptır ve yan duvarların yukarı yönlü düşey tepki bileşkesi $280 - 200 = 80\\text{ N}$'dır; II. yargı doğrudur. Eşit hacimde sıvı eklendiğinde kesiti yukarıda en büyük olan $L$ kabında yükseklik artışı $\\Delta h$ en küçük, dolayısıyla basınç artışı da en küçük olur; III. yargı yanlıştır. Doğru yanıt I ve II'dir.",
+          "trapNote": "Baskül her zaman kabın ve içindeki sıvının toplam ağırlığını ölçer; tabana etki eden sıvı basınç kuvveti ($hdgS$) ise yalnızca daralan kapta sıvı ağırlığından büyüktür.",
+          "verifyRef": "validators/fizik/verify_fiz_03.py::verify_fiz_03_04"
+        },
+        {
+          "id": "FIZ-03-05",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.16",
+            "FBAB9",
+            "FBAB11"
+          ],
+          "contextTag": "Pascal · Hidrolik Cendere",
+          "stem": "Şekildeki hidrolik cendere sisteminde ağırlıkları ve sürtünmeleri önemsiz, sızdırmaz pistonların yüzey alanları $S_1 = 200\\text{ cm}^2$ ve $S_2 = 1\\,000\\text{ cm}^2$'dir. Sistemde yoğunluğu $d = 800\\text{ kg/m}^3$ olan hidrolik yağ bulunmaktadır. Sağ piston üzerindeki $m = 180\\text{ kg}$ kütleli yük dengedeyken sol pistonun alt yüzeyi sağ pistonun alt yüzeyinden $h = 50\\text{ cm}$ daha yukarıda olduğuna göre sol pistona düşey olarak uygulanan $F_1$ kuvvetinin büyüklüğü kaç Newton'dur? ($g = 10\\text{ m/s}^2$, açık hava basıncı iki kolda da aynıdır.)",
+          "svgSpec": {
+            "type": "fluidDiagram",
+            "title": "Seviye Farklı Hidrolik Cendere Düzeneği",
+            "width": 330,
+            "height": 215,
+            "rects": [
+              {
+                "x": 58,
+                "y": 80,
+                "w": 46,
+                "h": 112,
+                "fill": "#FDE68A",
+                "stroke": "none"
+              },
+              {
+                "x": 58,
+                "y": 164,
+                "w": 210,
+                "h": 28,
+                "fill": "#FDE68A",
+                "stroke": "none"
+              },
+              {
+                "x": 172,
+                "y": 130,
+                "w": 96,
+                "h": 62,
+                "fill": "#FDE68A",
+                "stroke": "none"
+              },
+              {
+                "x": 58,
+                "y": 70,
+                "w": 46,
+                "h": 10,
+                "fill": "#334155",
+                "stroke": "#0F172A",
+                "strokeWidth": 1.2
+              },
+              {
+                "x": 172,
+                "y": 120,
+                "w": 96,
+                "h": 10,
+                "fill": "#334155",
+                "stroke": "#0F172A",
+                "strokeWidth": 1.2
+              },
+              {
+                "x": 188,
+                "y": 76,
+                "w": 64,
+                "h": 44,
+                "rx": 3,
+                "fill": "#E0F2FE",
+                "stroke": "#0369A1",
+                "strokeWidth": 1.6,
+                "label": "180 kg",
+                "textColor": "#0C4A6E",
+                "fontSize": 9.8
+              }
+            ],
+            "paths": [
+              {
+                "d": "M 58 46 L 58 192 L 268 192 L 268 82",
+                "stroke": "#0F172A",
+                "width": 2.2
+              },
+              {
+                "d": "M 104 46 L 104 164 L 172 164 L 172 82",
+                "stroke": "#0F172A",
+                "width": 2.2
+              },
+              {
+                "d": "M 104 80 L 154 80",
+                "stroke": "#0369A1",
+                "width": 1.2,
+                "dashed": true
+              },
+              {
+                "d": "M 104 130 L 172 130",
+                "stroke": "#0369A1",
+                "width": 1.2,
+                "dashed": true
+              }
+            ],
+            "arrows": [
+              {
+                "x1": 81,
+                "y1": 24,
+                "x2": 81,
+                "y2": 66,
+                "color": "#BE123C",
+                "label": "F₁ = ?",
+                "dx": 28,
+                "dy": -4
+              },
+              {
+                "x1": 118,
+                "y1": 82,
+                "x2": 118,
+                "y2": 128,
+                "color": "#0369A1"
+              },
+              {
+                "x1": 118,
+                "y1": 128,
+                "x2": 118,
+                "y2": 82,
+                "color": "#0369A1"
+              },
+              {
+                "x1": 220,
+                "y1": 40,
+                "x2": 220,
+                "y2": 72,
+                "color": "#0C4A6E",
+                "label": "G = 1800 N",
+                "dx": 42,
+                "dy": 0
+              }
+            ],
+            "labels": [
+              {
+                "x": 148,
+                "y": 105,
+                "text": "h = 50 cm",
+                "size": 7.6,
+                "color": "#0369A1"
+              },
+              {
+                "x": 81,
+                "y": 104,
+                "text": "S₁",
+                "size": 8.6,
+                "color": "#0F172A"
+              },
+              {
+                "x": 220,
+                "y": 146,
+                "text": "S₂",
+                "size": 8.6,
+                "color": "#0F172A"
+              },
+              {
+                "x": 162,
+                "y": 178,
+                "text": "Yağ (d = 800 kg/m³)",
+                "size": 8.2,
+                "color": "#78350F"
+              },
+              {
+                "x": 163,
+                "y": 205,
+                "text": "S₁ = 200 cm²  |  S₂ = 1000 cm²",
+                "size": 8.0,
+                "color": "#334155"
+              }
+            ]
+          },
+          "options": {
+            "A": "180",
+            "B": "260",
+            "C": "360",
+            "D": "440",
+            "E": "280"
+          },
+          "answer": "E",
+          "solution": "Verileri SI birimine çevirelim: $S_1 = 200\\text{ cm}^2 = 0{,}02\\text{ m}^2$, $S_2 = 1\\,000\\text{ cm}^2 = 0{,}10\\text{ m}^2$, $h = 50\\text{ cm} = 0{,}5\\text{ m}$ ve yük ağırlığı $G = m g = 180 \\cdot 10 = 1\\,800\\text{ N}$. Sağ pistonun alt yüzeyi daha aşağıda olduğundan referans yatay düzeyi bu seviye seçilir. Pascal prensibi gereği aynı yatay düzeyde basınçlar eşitlenir (iki koldaki $P_0$ sadeleşir): $\\frac{F_1}{S_1} + h d g = \\frac{G}{S_2}$. Sağ taraftaki basınç $\\frac{1\\,800}{0{,}10} = 18\\,000\\text{ Pa}$ ve hidrostatik ek basınç $h d g = 0{,}5 \\cdot 800 \\cdot 10 = 4\\,000\\text{ Pa}$'dır. Dolayısıyla $\\frac{F_1}{0{,}02} = 18\\,000 - 4\\,000 = 14\\,000\\text{ Pa}$ ve $F_1 = 14\\,000 \\cdot 0{,}02 = 280\\text{ N}$ bulunur.",
+          "trapNote": "Pistonlar farklı yükseklikteyken doğrudan $F_1/S_1 = F_2/S_2$ yazılamaz; daha yukarıda kalan koldaki $h d g$ sütunu da denkleme artı olarak eklenmelidir.",
+          "verifyRef": "validators/fizik/verify_fiz_03.py::verify_fiz_03_05"
+        },
+        {
+          "id": "FIZ-03-06",
+          "tier": 2,
+          "tymmCodes": [
+            "KB3.2",
+            "FBAB8",
+            "E3.6"
+          ],
+          "contextTag": "Arşimet · Taşma Kabı",
+          "stem": "Toplam taşma hacmi $10{,}0\\text{ L}$ olan bir taşma kabı, hassas baskül üzerine konulup içine $9{,}2\\text{ L}$ sıvı ($d_{\\text{s}} = 1\\,000\\text{ kg/m}^3$) dolduruluyor. Bu durumda taşma düzeyinin altında $0{,}8\\text{ L}$ boş hacim kalmaktadır. Ardından kütlesi $m_K = 3{,}2\\text{ kg}$ ve yoğunluğu $d_K = 1\\,600\\text{ kg/m}^3$ olan katı, suda çözünmeyen homojen bir $K$ cismi yavaşça sıvıya bırakılıp dengeye gelmesi bekleniyor ($g = 10\\text{ m/s}^2$). Buna göre taşma kabının altındaki baskülün gösterdiği değer kaç Newton **artar**?",
+          "options": {
+            "A": "8",
+            "B": "12",
+            "C": "20",
+            "D": "24",
+            "E": "32"
+          },
+          "answer": "C",
+          "solution": "Cismin hacmi $V_K = \\frac{m_K}{d_K} = \\frac{3{,}2}{1\\,600} = 0{,}002\\text{ m}^3 = 2{,}0\\text{ L}$'dir. $d_K (1\\,600) > d_{\\text{s}} (1\\,000)$ olduğundan $K$ cismi tamamen batar ve kendi hacmi kadar ($2{,}0\\text{ L}$) sıvının yerini değiştirir. İlk $0{,}8\\text{ L}$ sıvı kabın taşma düzeyine kadar olan boşluğunu doldurduğundan dışarı taşan sıvı hacmi $V_{\\text{taşan}} = 2{,}0 - 0{,}8 = 1{,}2\\text{ L} = 0{,}0012\\text{ m}^3$ olur. Taşan sıvının ağırlığı $G_{\\text{taşan}} = V_{\\text{taşan}} d_{\\text{s}} g = 0{,}0012 \\cdot 1\\,000 \\cdot 10 = 12\\text{ N}$'dır. Cismin ağırlığı $G_K = 3{,}2 \\cdot 10 = 32\\text{ N}$ olduğundan basküldeki net artış $\\Delta G = G_K - G_{\\text{taşan}} = 32 - 12 = 20\\text{ N}$ olarak bulunur.",
+          "trapNote": "Taşma kabı ağzına kadar dolu olmadığında $G_K - F_K = 32 - 20 = 12\\text{ N}$ formülü geçersizdir; net ağırlaşma her zaman kaba giren ağırlık ile dışarı taşan sıvı ağırlığının farkıdır.",
+          "verifyRef": "validators/fizik/verify_fiz_03.py::verify_fiz_03_06"
+        },
+        {
+          "id": "FIZ-03-07",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.14",
+            "FBAB4",
+            "Veri Okuryazarlığı"
+          ],
+          "contextTag": "Grafik · Kaldırma ve İvme",
+          "stem": "Üstü atmosfere açık bir depoda birbiriyle karışmayan $X$ ve $Y$ sıvıları dengededir. Sıvı yüzeyinden ($h = 0$) itibaren derinliğe bağlı **mutlak basınç** ($P$) grafiği şekilde verilmiştir ($g = 10\\text{ m/s}^2$). $Y$ sıvısı katmanında ($5\\text{ m} < h < 10\\text{ m}$) tamamen askıda dengede kalabilen türdeş bir test bloğu, üstten yalnızca $X$ sıvısı katmanının ($0 < h < 5\\text{ m}$) içine bırakılıyor. Sürtünme ve direnç kuvvetlerinin ihmal edildiği ilk anda bloğun düşey aşağı yönlü ivmesinin büyüklüğü kaç $\\text{m/s}^2$'dir?",
+          "svgSpec": {
+            "type": "coordinatePlot",
+            "title": "Basınç-Derinlik (P-h) Grafiği",
+            "width": 340,
+            "height": 220,
+            "padL": 44,
+            "padR": 28,
+            "padT": 24,
+            "padB": 32,
+            "xMin": 0,
+            "xMax": 10,
+            "yMin": 0,
+            "yMax": 200,
+            "xStep": 1,
+            "yStep": 20,
+            "xTicks": [
+              2,
+              5,
+              8,
+              10
+            ],
+            "yTicks": [
+              40,
+              80,
+              100,
+              130,
+              160,
+              180,
+              200
+            ],
+            "xLabel": "h (m)",
+            "yLabel": "P (kPa)",
+            "polylines": [
+              {
+                "points": [
+                  [
+                    0,
+                    100
+                  ],
+                  [
+                    5,
+                    130
+                  ],
+                  [
+                    10,
+                    180
+                  ]
+                ],
+                "color": "#0369A1",
+                "width": 2.4
+              }
+            ],
+            "lines": [
+              {
+                "x1": 5,
+                "y1": 0,
+                "x2": 5,
+                "y2": 130,
+                "color": "#64748B",
+                "width": 1.1,
+                "dashed": true
+              },
+              {
+                "x1": 0,
+                "y1": 130,
+                "x2": 5,
+                "y2": 130,
+                "color": "#64748B",
+                "width": 1.1,
+                "dashed": true
+              },
+              {
+                "x1": 10,
+                "y1": 0,
+                "x2": 10,
+                "y2": 180,
+                "color": "#64748B",
+                "width": 1.1,
+                "dashed": true
+              },
+              {
+                "x1": 0,
+                "y1": 180,
+                "x2": 10,
+                "y2": 180,
+                "color": "#64748B",
+                "width": 1.1,
+                "dashed": true
+              }
+            ],
+            "points": [
+              {
+                "x": 0,
+                "y": 100,
+                "color": "#0369A1",
+                "label": "P₀",
+                "dx": 10,
+                "dy": -8
+              },
+              {
+                "x": 5,
+                "y": 130,
+                "color": "#0369A1",
+                "label": "A",
+                "dx": -9,
+                "dy": -10
+              },
+              {
+                "x": 10,
+                "y": 180,
+                "color": "#0369A1",
+                "label": "B",
+                "dx": -9,
+                "dy": -10
+              }
+            ],
+            "annotations": [
+              {
+                "x": 2.5,
+                "y": 98,
+                "text": "X sıvısı",
+                "color": "#0C4A6E"
+              },
+              {
+                "x": 7.7,
+                "y": 138,
+                "text": "Y sıvısı",
+                "color": "#0C4A6E"
+              }
+            ]
+          },
+          "options": {
+            "A": "4",
+            "B": "2,5",
+            "C": "2",
+            "D": "6",
+            "E": "10"
+          },
+          "answer": "A",
+          "solution": "Grafikte $h = 0$ anındaki değer açık hava basıncıdır: $P_0 = 100\\text{ kPa}$. Üst katman $X$ için ($0 \\le h \\le 5\\text{ m}$) basınç artışı $\\Delta P_X = 130 - 100 = 30\\text{ kPa} = 30\\,000\\text{ Pa}$ olduğundan $d_X = \\frac{30\\,000}{5 \\cdot 10} = 600\\text{ kg/m}^3$ bulunur. Alt katman $Y$ için ($5 \\le h \\le 10\\text{ m}$) basınç artışı $\\Delta P_Y = 180 - 130 = 50\\text{ kPa} = 50\\,000\\text{ Pa}$ olduğundan $d_Y = \\frac{50\\,000}{5 \\cdot 10} = 1\\,000\\text{ kg/m}^3$ bulunur. Blok $Y$ içinde askıda kalabildiğine göre $d_{\\text{blok}} = d_Y = 1\\,000\\text{ kg/m}^3$'tür. $X$ sıvısında tamamen batarken $F_{\\text{net}} = G - F_K = V(d_{\\text{blok}} - d_X)g$ ve $m = V d_{\\text{blok}}$ yazıldığında ilk ivme $a = \\frac{d_{\\text{blok}} - d_X}{d_{\\text{blok}}} g = \\frac{1\\,000 - 600}{1\\,000} \\cdot 10 = 4\\text{ m/s}^2$ elde edilir.",
+          "trapNote": "İkinci sıvının yoğunluğu toplam $(180 - 100)/10$ eğiminden değil, yalnızca $h = 5\\text{ m}$ ile $h = 10\\text{ m}$ arasındaki bölümün eğiminden ($(180 - 130)/5$) hesaplanmalıdır.",
+          "verifyRef": "validators/fizik/verify_fiz_03.py::verify_fiz_03_07"
+        }
+      ]
+    },
+    {
+      "tier": 3,
+      "title": "BASAMAK 3 · 2028 ÖSYM TAVAN VE ZENGİNLEŞTİRME",
+      "subtitle": "Çok Adımlı Akışkan Sentezi, Bernoulli, Manometre ve Sonlu Kap Korunumu",
+      "questions": [
+        {
+          "id": "FIZ-03-08",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.16",
+            "KB3.2",
+            "FBAB9",
+            "Görsel Okuryazarlık"
+          ],
+          "contextTag": "İki Sıvılı Arayüz · Sonlu Kap",
+          "stem": "Düşey kesit alanı $A = 3S$ olan silindirik bir kapta birbiriyle karışmayan $X$ ($d_X = 800\\text{ kg/m}^3$) ve $Y$ ($d_Y = 1\\,600\\text{ kg/m}^3$) sıvıları bulunmaktadır. Kesit alanı $S$ ve toplam yüksekliği $H = 20\\text{ cm}$ olan türdeş prizma biçimindeki $K$ cismi, alt yüzeyi kap tabanından $10\\text{ cm}$ yukarıda ve arayüzeyde dengedeyken cismin $12\\text{ cm}$'lik bölümü $X$ sıvısında, $8\\text{ cm}$'lik bölümü $Y$ sıvısındadır. $Y$ sıvısından hiç eksiltmeden $X$ sıvısının tamamı kaptan dikkatlice çekilip uzaklaştırıldığında $K$ cisminin **alt yüzeyi kap tabanına göre** nasıl yer değiştirir? (Havanın kaldırma kuvveti önemsizdir.)",
+          "svgSpec": {
+            "type": "fluidDiagram",
+            "title": "İki Karışmayan Sıvı Arayüzünde Dengedeki K Cismi",
+            "width": 320,
+            "height": 212,
+            "rects": [
+              {
+                "x": 74,
+                "y": 132,
+                "w": 150,
+                "h": 54,
+                "fill": "#BAE6FD",
+                "stroke": "none"
+              },
+              {
+                "x": 74,
+                "y": 78,
+                "w": 150,
+                "h": 54,
+                "fill": "#FEF3C7",
+                "stroke": "none"
+              },
+              {
+                "x": 124,
+                "y": 96,
+                "w": 50,
+                "h": 60,
+                "fill": "#CBD5E1",
+                "stroke": "#0F172A",
+                "strokeWidth": 1.8,
+                "label": "K",
+                "textColor": "#0F172A",
+                "fontSize": 11
+              }
+            ],
+            "paths": [
+              {
+                "d": "M 74 44 L 74 186 L 224 186 L 224 44",
+                "stroke": "#0F172A",
+                "width": 2.4
+              },
+              {
+                "d": "M 74 132 L 224 132",
+                "stroke": "#0369A1",
+                "width": 1.2,
+                "dashed": true
+              },
+              {
+                "d": "M 174 96 L 242 96",
+                "stroke": "#475569",
+                "width": 1,
+                "dashed": true
+              },
+              {
+                "d": "M 174 156 L 242 156",
+                "stroke": "#475569",
+                "width": 1,
+                "dashed": true
+              },
+              {
+                "d": "M 238 96 L 238 156",
+                "stroke": "#0F172A",
+                "width": 1.1
+              },
+              {
+                "d": "M 238 156 L 238 186",
+                "stroke": "#475569",
+                "width": 1.1
+              }
+            ],
+            "arrows": [],
+            "labels": [
+              {
+                "x": 99,
+                "y": 106,
+                "text": "X",
+                "size": 9.5,
+                "color": "#92400E"
+              },
+              {
+                "x": 99,
+                "y": 162,
+                "text": "Y",
+                "size": 9.5,
+                "color": "#0C4A6E"
+              },
+              {
+                "x": 272,
+                "y": 114,
+                "text": "12 cm (X)",
+                "size": 8.0,
+                "color": "#92400E"
+              },
+              {
+                "x": 272,
+                "y": 144,
+                "text": "8 cm (Y)",
+                "size": 8.0,
+                "color": "#0369A1"
+              },
+              {
+                "x": 272,
+                "y": 171,
+                "text": "10 cm",
+                "size": 7.8,
+                "color": "#475569"
+              },
+              {
+                "x": 149,
+                "y": 199,
+                "text": "Kap kesiti A = 3S   |   Cisim kesiti S",
+                "size": 8.2,
+                "color": "#334155"
+              },
+              {
+                "x": 149,
+                "y": 62,
+                "text": "d_X = 800,  d_Y = 1600 kg/m³",
+                "size": 8.2,
+                "color": "#0F172A"
+              }
+            ]
+          },
+          "options": {
+            "A": "6 cm alçalır",
+            "B": "4 cm alçalır",
+            "C": "2 cm alçalır",
+            "D": "3 cm alçalır",
+            "E": "4 cm yükselir"
+          },
+          "answer": "B",
+          "solution": "Başlangıçta $K$ cismi dengede olduğundan $H d_K = h_X d_X + h_Y d_Y$ yazılır: $20 d_K = 12 \\cdot 800 + 8 \\cdot 1\\,600 = 9\\,600 + 12\\,800 = 22\\,400 \\implies d_K = 1\\,120\\text{ kg/m}^3$. $X$ sıvısı tamamen uzaklaştırıldığında $K$ cismi $Y$ sıvısı yüzeyinde yüzer ve $Y$ sıvısına batan yeni yüksekliği $h_Y' = H \\frac{d_K}{d_Y} = 20 \\cdot \\frac{1\\,120}{1\\,600} = 14\\text{ cm}$ olur. Böylece cisim $Y$ sıvısı içine ek olarak $\\Delta h_{\\text{bat}} = 14 - 8 = 6\\text{ cm}$ daha batar. Kap kesiti $A = 3S$ olduğundan $Y$ sıvısı hacim korunumundan $A y_0 - 8S = A y_1 - 14S \\implies 3S(y_1 - y_0) = 6S \\implies \\Delta y = y_1 - y_0 = 2\\text{ cm}$ yükselir. Dolayısıyla cismin alt yüzeyinin kap tabanına göre yüksekliği $z_1 - z_0 = \\Delta y - \\Delta h_{\\text{bat}} = 2 - 6 = -4\\text{ cm}$ değişir; yani tabana göre $4\\text{ cm}$ alçalır (son uzaklık $10 - 4 = 6\\text{ cm} > 0$).",
+          "trapNote": "Üstteki sıvı çekilince kaldırma katkısı kaybolduğu için cisim yukarı çıkmaz, daha çok batar; ayrıca sonlu kapta cismin yeni batan hacmi $Y$ sıvısını $2\\text{ cm}$ yükselttiğinden tabana göre alçalma $6\\text{ cm}$ değil $4\\text{ cm}$ olur.",
+          "verifyRef": "validators/fizik/verify_fiz_03.py::verify_fiz_03_08"
+        },
+        {
+          "id": "FIZ-03-09",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.10",
+            "KB2.16",
+            "FBAB8",
+            "FBAB11"
+          ],
+          "contextTag": "Bernoulli · Venturi",
+          "stem": "Yatay konumda tutulan sürtünmesiz bir Venturi borusunun geniş bölümünün kesit alanı $A_1 = 80\\text{ cm}^2$, dar boğaz bölümünün kesit alanı ise $A_2 = 20\\text{ cm}^2$'dir. Borudan sıkıştırılamaz ve sürtünmesiz ideal su ($d = 1\\,000\\text{ kg/m}^3$) ilk durumda $Q_1 = 8\\text{ L/s}$ hacimsel debiyle akmaktadır. İki bölüme bağlanan yeterince uzun, ucu açık düşey gözlem borularında ($P_1 + \\frac{1}{2} d v_1^2 = P_2 + \\frac{1}{2} d v_2^2$) su seviyeleri kararlı hâldeyken pompa gücü artırılarak debi **iki katına** ($Q_2 = 16\\text{ L/s}$) çıkarılıyor. Yeni kararlı durumda iki düşey gözlem borusundaki su seviyeleri arasındaki yükseklik farkı $\\Delta h_2$ kaç metre olur? ($g = 10\\text{ m/s}^2$, boruların üst yüzeyi atmosfere açıktır.)",
+          "options": {
+            "A": "0,75",
+            "B": "1,5",
+            "C": "1,8",
+            "D": "3,2",
+            "E": "3,0"
+          },
+          "answer": "E",
+          "solution": "Kesit alanlarını SI birimine çevirelim: $A_1 = 80\\text{ cm}^2 = 0{,}008\\text{ m}^2$ ve $A_2 = 20\\text{ cm}^2 = 0{,}002\\text{ m}^2$. İlk debide ($Q_1 = 0{,}008\\text{ m}^3/\\text{s}$) hızlar $v_1 = 1\\text{ m/s}$ ve $v_2 = 4\\text{ m/s}$ olup basınç farkı $\\Delta P_1 = \\frac{1}{2} d (v_2^2 - v_1^2) = 500 \\cdot (16 - 1) = 7\\,500\\text{ Pa}$ ve $\\Delta h_1 = \\frac{7\\,500}{10\\,000} = 0{,}75\\text{ m}$'dir. Debi iki katına çıkarıldığında ($Q_2 = 0{,}016\\text{ m}^3/\\text{s}$) süreklilikten hızlar $v_1' = \\frac{0{,}016}{0{,}008} = 2\\text{ m/s}$ ve $v_2' = \\frac{0{,}016}{0{,}002} = 8\\text{ m/s}$ olur. Bernoulli denkleminden yeni basınç farkı $\\Delta P_2 = \\frac{1}{2} \\cdot 1\\,000 \\cdot (8^2 - 2^2) = 500 \\cdot 60 = 30\\,000\\text{ Pa}$ elde edilir. Düşey borulardaki su seviyesi farkı $\\Delta h_2 = \\frac{\\Delta P_2}{d g} = \\frac{30\\,000}{1\\,000 \\cdot 10} = 3{,}0\\text{ m}$ olur (debi 2 katına çıkınca $\\Delta h$ dört katına çıkar).",
+          "trapNote": "Bernoulli denkleminde hız farkının karesi $(v_2 - v_1)^2$ değil, kareler farkı $v_2^2 - v_1^2$ kullanılır; ayrıca $\\Delta h \\propto Q^2$ olduğundan debi 2 katına çıktığında yükseklik farkı 2 değil 4 katına çıkar.",
+          "verifyRef": "validators/fizik/verify_fiz_03.py::verify_fiz_03_09"
+        },
+        {
+          "id": "FIZ-03-10",
+          "tier": 3,
+          "tymmCodes": [
+            "KB3.2",
+            "FBAB8",
+            "FBAB12",
+            "E3.7"
+          ],
+          "contextTag": "Arşimet · Seviye Değişimi",
+          "stem": "Taban alanı $S = 200\\text{ cm}^2$ olan yeterince derin ve geniş silindirik bir kapta su ($d_{\\text{su}} = 1\\,000\\text{ kg/m}^3$) bulunmaktadır. Kap içinde aynı anda şu iki cisim grubu dengededir: (1) Hacmi $V_K = 0{,}8\\text{ L}$ ve yoğunluğu $d_K = 250\\text{ kg/m}^3$ olan sert köpük blok $K$, su içinde tamamen batmış biçimde kütlesiz bir iple kabın tabanına bağlanmıştır. (2) Kütlesi $m_L = 1{,}2\\text{ kg}$, yoğunluğu $d_L = 400\\text{ kg/m}^3$ olan ahşap salın üzerinde, kütlesi $m_M = 1{,}5\\text{ kg}$ ve yoğunluğu $d_M = 5\\,000\\text{ kg/m}^3$ olan metal blok $M$ birlikte yüzmektedir. İp kesilip $K$ serbest kalırken aynı anda $M$ bloğu saldan kayarak suya düşüp tabana çöktüğünde, yeni dengede kaptaki su yüksekliği kaç $\\text{cm}$ **azalır**? ($g = 10\\text{ m/s}^2$, sal devrilmez, cisimler birbirine çarpmaz ve su taşmaz.)",
+          "options": {
+            "A": "3",
+            "B": "6",
+            "C": "10",
+            "D": "9",
+            "E": "11,5"
+          },
+          "answer": "D",
+          "solution": "Başlangıçta sal ile metalin toplam kütlesi $1{,}2 + 1{,}5 = 2{,}7\\text{ kg}$, salın hacmi ise $V_L = \\frac{1{,}2}{400} = 3{,}0\\text{ L}$ olduğundan birlikte yüzme koşulu ($2{,}7 < 3{,}0$) sağlanır. İlk olayda ip kesilince $K$ tamamen batmış $0{,}8\\text{ L}$ hacminden yüzme dengesine geçer: yeni batan hacmi $V_{K,2} = 0{,}8 \\cdot \\frac{250}{1\\,000} = 0{,}2\\text{ L}$ olduğundan batan hacim azalması $\\Delta V_1 = 0{,}2 - 0{,}8 = -0{,}6\\text{ L}$'dir. İkinci olayda $M$ sal üzerindeyken ağırlığı kadar ($1{,}5\\text{ L}$) su taşırıyordu; suya batınca kendi hacmi $V_M = \\frac{1{,}5}{5\\,000} = 0{,}3\\text{ L}$ kadar su taşırır. Dolayısıyla $\\Delta V_2 = 0{,}3 - 1{,}5 = -1{,}2\\text{ L}$ azalma olur. Toplam hacim değişimi $\\Delta V = -0{,}6 - 1{,}2 = -1{,}8\\text{ L} = -1\\,800\\text{ cm}^3$'tür. Kap kesiti $S = 200\\text{ cm}^2$ olduğundan su seviyesi $\\Delta h = \\frac{1\\,800}{200} = 9\\text{ cm}$ azalır (sağlama: kaybolan ip gerilmesi $T = 6\\text{ N}$ ile taban tepkisi $N_M = 12\\text{ N}$ toplamı $18\\text{ N}$, taban basıncı düşüşü $18/0{,}02 = 900\\text{ Pa} \\implies 9\\text{ cm}$).",
+          "trapNote": "Suya düşen metal blok tabana otursa da kendi hacmi ($0{,}3\\text{ L}$) kadar su yükseltmeye devam eder; köpük blok da serbest kalınca tamamen su dışına çıkmaz, $0{,}2\\text{ L}$ kısmı suda kalır.",
+          "verifyRef": "validators/fizik/verify_fiz_03.py::verify_fiz_03_10"
+        },
+        {
+          "id": "FIZ-03-11",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.7",
+            "KB2.16",
+            "FBAB8",
+            "FBAB11"
+          ],
+          "contextTag": "Manometre · İrtifa Analizi",
+          "stem": "Açık hava basıncının $P_0 = 76\\text{ cmHg}$ olduğu deniz seviyesindeki laboratuvarda iki esnemez çelik gaz tankından $X$ tankı ucu atmosfere açık bir cıvalı U-manometreye bağlandığında açık koldaki cıva $12\\text{ cm}$ daha yüksek; $Y$ tankı ise üst ucu tamamen boşluklu (kapalı) cıvalı U-manometreye bağlandığında kapalı koldaki cıva $50\\text{ cm}$ daha yüksek ölçülüyor. Tanklar sabit sıcaklıkta açık hava basıncının $P_0' = 64\\text{ cmHg}$ olduğu yüksek bir dağ istasyonuna taşınıyor. Burada $X$'in açık manometresindeki seviye farkı $h_X'$, $Y$'nin kapalı manometresindeki seviye farkı $h_Y'$ ve iki tank doğrudan birbirine bir cıvalı U-tüpüyle bağlandığında ölçülen seviye farkı $h_{XY}$ (tümü cm cinsinden) aşağıdakilerin hangisinde doğru sıralanmıştır? (Cıva hareketinin kap içi gaz hacmine etkisi ihmal edilecektir.)",
+          "options": {
+            "A": "(12, 50, 38)",
+            "B": "(24, 38, 38)",
+            "C": "(24, 50, 38)",
+            "D": "(0, 50, 38)",
+            "E": "(24, 62, 26)"
+          },
+          "answer": "C",
+          "solution": "Deniz seviyesinde $X$ tankındaki açık uçlu manometrede açık kol $12\\text{ cm}$ yüksek olduğundan $P_X = P_0 + 12 = 76 + 12 = 88\\text{ cmHg}$'dır. $Y$ tankındaki kapalı (üst ucu boşluklu) manometrede dış basınç etkili olmadığından $P_Y = 50\\text{ cmHg}$'dır. Esnemez çelik tanklar sabit sıcaklıkta taşındığı için $P_X$ ve $P_Y$ değişmez. Yüksek istasyonda dış basınç $P_0' = 64\\text{ cmHg}$'ya düştüğünde açık manometrede $h_X' = P_X - P_0' = 88 - 64 = 24\\text{ cm}$ okunur. Kapalı ve boşluklu manometre $P_0'$ değerinden etkilenmediği için $h_Y' = P_Y = 50\\text{ cm}$ olarak kalır. İki tank birbirine bağlandığında ise $h_{XY} = |P_X - P_Y| = 88 - 50 = 38\\text{ cm}$ ölçülür (cıva basıncı düşük olan $Y$ kolunda daha yüksektir). Bu nedenle doğru üçlü $(24, 50, 38)$ olur.",
+          "trapNote": "Dış hava basıncı düştüğünde açık uçlu manometredeki fark azalmaz, aksine artar; kapalı ve vakumlu manometre okuması ise dış hava basıncındaki değişimden hiç etkilenmez.",
+          "verifyRef": "validators/fizik/verify_fiz_03.py::verify_fiz_03_11"
+        },
+        {
+          "id": "FIZ-03-12",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.4",
+            "KB3.2",
+            "FBAB9",
+            "FBAB11"
+          ],
+          "contextTag": "U-Borusu · Farklı Kesit",
+          "stem": "Düşey ve yeterince uzun iki kollu bir U-borusunun sol kolunun kesit alanı $S_1 = 30\\text{ cm}^2$, sağ kolunun kesit alanı ise $S_2 = 10\\text{ cm}^2$'dir. Başlangıçta boruda yalnız su ($d_{\\text{su}} = 1\\,000\\text{ kg/m}^3$) bulunmakta ve her iki koldaki su seviyeleri eşittir. Ardından sağ kola suyla karışmayan $d_y = 800\\text{ kg/m}^3$ yoğunluklu yağdan $V_y = 200\\text{ cm}^3$ yavaşça dökülüp sistem dengeye getiriliyor. Buna göre son dengede sağ koldaki **yağın üst yüzeyi**, başlangıçtaki su seviyesine göre kaç cm yükselmiş olur?",
+          "options": {
+            "A": "4",
+            "B": "8",
+            "C": "12",
+            "D": "16",
+            "E": "20"
+          },
+          "answer": "B",
+          "solution": "Sağ koldaki yağ sütununun yüksekliği $h_y = \\frac{V_y}{S_2} = \\frac{200}{10} = 20\\text{ cm}$'dir. Yağ döküldüğünde sağ koldaki su–yağ arayüzeyi başlangıç düzeyine göre $x\\text{ cm}$ alçalırken sol koldaki su düzeyi $y\\text{ cm}$ yükselir. Suyun toplam hacmi korunduğundan $S_1 y = S_2 x \\implies 30 y = 10 x \\implies x = 3y$ bulunur. Böylece iki kol arasındaki su seviyesi farkı $\\Delta h_{\\text{su}} = x + y = 4y$ olur. Yağ–su arayüzeyindeki yatay basınç eşitliğinden $\\Delta h_{\\text{su}} \\cdot d_{\\text{su}} = h_y \\cdot d_y \\implies \\Delta h_{\\text{su}} \\cdot 1\\,000 = 20 \\cdot 800 = 16\\,000$ ve buradan $\\Delta h_{\\text{su}} = 16\\text{ cm}$ elde edilir. O hâlde $4y = 16 \\implies y = 4\\text{ cm}$ ve $x = 12\\text{ cm}$'dir. Sağ koldaki yağ sütunu $x = 12\\text{ cm}$ alçalan arayüzeyden itibaren $h_y = 20\\text{ cm}$ yukarı uzandığından yağın üst yüzeyi başlangıçtaki su seviyesinden $20 - 12 = 8\\text{ cm}$ yukarıda yer alır.",
+          "trapNote": "Kesit alanları farklı olduğunda sağ kolun alçalma miktarı ile sol kolun yükselme miktarı eşit alınamaz; ayrıca yağın üst düzeyi sorulduğunda $\\Delta h_{\\text{su}}$ ile değil $h_y - x$ ile hesap yapılmalıdır.",
+          "verifyRef": "validators/fizik/verify_fiz_03.py::verify_fiz_03_12"
+        }
+      ]
+    }
+  ],
+  "openEnded": [
+    {
+      "id": "FIZ-03-OE1",
+      "title": "Sualtı Kalibrasyon Tankı: Basınç, Kaldırma, Pascal ve Bernoulli Sentezi",
+      "tymmCodes": [
+        "KB2.16",
+        "KB3.2",
+        "FBAB8",
+        "FBAB9",
+        "FBAB11",
+        "Sorumluluk"
+      ],
+      "totalPoints": 12,
+      "context": "Bir mühendislik test istasyonunda üst yüzeyi açık havaya ($P_0 = 100\\text{ kPa}$) maruz, derinliği $H = 5{,}0\\text{ m}$ olan kalibrasyon tankı yoğunluğu $d = 1\\,200\\text{ kg/m}^3$ olan test sıvısıyla doludur ($g = 10\\text{ m/s}^2$). Tankın içinde hacmi $V_K = 0{,}06\\text{ m}^3$ ($60\\text{ L}$) ve yoğunluğu $d_K = 500\\text{ kg/m}^3$ olan homojen bir ölçüm şamandırası $K$, merkezi $h_K = 3{,}0\\text{ m}$ derinlikte olacak biçimde kütlesiz düşey bir halatla tabana bağlanmıştır. Tankın düşey yan duvarında merkezi $h_P = 4{,}0\\text{ m}$ derinlikte yer alan $S_1 = 0{,}04\\text{ m}^2$ alanlı sızdırmaz hidrolik kapak, aynı yatay düzeydeki sürtünmesiz yatay bir boru aracılığıyla dış atmosfere ($P_0 = 100\\text{ kPa}$) açık $S_2 = 0{,}01\\text{ m}^2$ alanlı küçük bir pistona bağlanmıştır.",
+      "svgSpec": {
+        "type": "fluidDiagram",
+        "title": "Sualtı Kalibrasyon Tankı ve Hidrolik Kapak Sistemi",
+        "width": 360,
+        "height": 225,
+        "rects": [
+          {
+            "x": 54,
+            "y": 42,
+            "w": 152,
+            "h": 150,
+            "fill": "#BAE6FD",
+            "stroke": "none"
+          },
+          {
+            "x": 106,
+            "y": 114,
+            "w": 42,
+            "h": 36,
+            "rx": 4,
+            "fill": "#FEF3C7",
+            "stroke": "#B45309",
+            "strokeWidth": 1.7,
+            "label": "K",
+            "textColor": "#78350F",
+            "fontSize": 10.5
+          },
+          {
+            "x": 206,
+            "y": 152,
+            "w": 76,
+            "h": 20,
+            "fill": "#E0F2FE",
+            "stroke": "none"
+          },
+          {
+            "x": 201,
+            "y": 146,
+            "w": 7,
+            "h": 32,
+            "fill": "#334155",
+            "stroke": "#0F172A",
+            "strokeWidth": 1
+          },
+          {
+            "x": 282,
+            "y": 152,
+            "w": 8,
+            "h": 20,
+            "fill": "#334155",
+            "stroke": "#0F172A",
+            "strokeWidth": 1
+          }
+        ],
+        "paths": [
+          {
+            "d": "M 54 24 L 54 192 L 206 192 L 206 178",
+            "stroke": "#0F172A",
+            "width": 2.3
+          },
+          {
+            "d": "M 206 24 L 206 146",
+            "stroke": "#0F172A",
+            "width": 2.3
+          },
+          {
+            "d": "M 206 152 L 298 152",
+            "stroke": "#0F172A",
+            "width": 2
+          },
+          {
+            "d": "M 206 172 L 298 172",
+            "stroke": "#0F172A",
+            "width": 2
+          },
+          {
+            "d": "M 127 150 L 127 192",
+            "stroke": "#0F172A",
+            "width": 1.7
+          },
+          {
+            "d": "M 40 42 L 52 42",
+            "stroke": "#475569",
+            "width": 1
+          },
+          {
+            "d": "M 40 132 L 106 132",
+            "stroke": "#0369A1",
+            "width": 1,
+            "dashed": true
+          },
+          {
+            "d": "M 40 162 L 201 162",
+            "stroke": "#0369A1",
+            "width": 1,
+            "dashed": true
+          },
+          {
+            "d": "M 40 192 L 52 192",
+            "stroke": "#475569",
+            "width": 1
+          },
+          {
+            "d": "M 42 42 L 42 192",
+            "stroke": "#475569",
+            "width": 1.1
+          }
+        ],
+        "arrows": [
+          {
+            "x1": 334,
+            "y1": 162,
+            "x2": 294,
+            "y2": 162,
+            "color": "#BE123C",
+            "label": "F₂",
+            "dx": 14,
+            "dy": -12
+          }
+        ],
+        "labels": [
+          {
+            "x": 130,
+            "y": 28,
+            "text": "P₀ = 100 kPa",
+            "size": 8.6,
+            "color": "#0369A1"
+          },
+          {
+            "x": 130,
+            "y": 62,
+            "text": "Test sıvısı (d = 1200 kg/m³)",
+            "size": 8.1,
+            "color": "#0C4A6E"
+          },
+          {
+            "x": 20,
+            "y": 132,
+            "text": "3,0 m",
+            "size": 7.6,
+            "color": "#0369A1"
+          },
+          {
+            "x": 20,
+            "y": 162,
+            "text": "4,0 m",
+            "size": 7.6,
+            "color": "#0369A1"
+          },
+          {
+            "x": 20,
+            "y": 192,
+            "text": "5,0 m",
+            "size": 7.6,
+            "color": "#0F172A"
+          },
+          {
+            "x": 138,
+            "y": 172,
+            "text": "T",
+            "size": 8.8,
+            "color": "#0F172A"
+          },
+          {
+            "x": 190,
+            "y": 140,
+            "text": "S₁",
+            "size": 8.3,
+            "color": "#0F172A"
+          },
+          {
+            "x": 286,
+            "y": 140,
+            "text": "S₂",
+            "size": 8.3,
+            "color": "#0F172A"
+          },
+          {
+            "x": 244,
+            "y": 182,
+            "text": "S₁=0,04 m²  |  S₂=0,01 m²",
+            "size": 7.3,
+            "color": "#334155"
+          },
+          {
+            "x": 326,
+            "y": 176,
+            "text": "P₀",
+            "size": 8.0,
+            "color": "#0369A1"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "label": "a",
+          "prompt": "Tankın tabanındaki ($H = 5{,}0\\text{ m}$) **mutlak basıncı** ve şamandıra merkezinin bulunduğu $h_K = 3{,}0\\text{ m}$ derinliğindeki **sıvı (gösterge) basıncını** $\\text{kPa}$ cinsinden hesaplayınız.",
+          "points": 3
+        },
+        {
+          "label": "b",
+          "prompt": "Şamandıra $K$'ye etki eden kaldırma kuvvetini ($F_K$) ve bağlantı halatındaki gerilme kuvvetini ($T$) Newton cinsinden bulunuz.",
+          "points": 3
+        },
+        {
+          "label": "c",
+          "prompt": "Dış yüzeyinde $P_0 = 100\\text{ kPa}$ açık hava basıncı bulunan $S_2 = 0{,}01\\text{ m}^2$ alanlı küçük pistona, hidrolik kapağı dengelemek için uygulanması gereken en küçük dış kuvvet $F_2$'yi Pascal prensibiyle hesaplayınız.",
+          "points": 3
+        },
+        {
+          "label": "d",
+          "prompt": "Bağlantı halatı kopup şamandıra sıvı yüzeyinde dengeye ulaştığında sıvı içinde kalan hacmi ($V_{\\text{batan}}$) kaç litre olur? Ayrıca tank tabanındaki bir basınç sensörünün önünden daraltılmış bir kesitle hızlandırılmış yatay sıvı akımı geçirilirse sensörün okuduğu basıncın nasıl değişeceğini Bernoulli ilkesiyle gerekçelendiriniz.",
+          "points": 3
+        }
+      ],
+      "rubric": [
+        {
+          "criterion": "a) Mutlak taban basıncı ve sıvı basıncı hesabı",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "$P_{\\text{taban}} = 160\\text{ kPa}$ ve $P_{K,\\text{sıvı}} = 36\\text{ kPa}$ değerlerini birim ve formülleriyle eksiksiz hesaplar."
+            },
+            {
+              "label": "Kısmi",
+              "points": 2,
+              "descriptor": "Yöntemi doğru kurar; iki değerden yalnızca birini doğru bulur veya kPa/Pa dönüşüm hatası yapar."
+            },
+            {
+              "label": "Geliştirilmeli",
+              "points": 1,
+              "descriptor": "$P = hdg$ bağıntısını yazar ancak $P_0$ eklemesini veya sayısal hesabı yanlış tamamlar."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Boş bırakır veya geçerli fiziksel bağıntı kuramaz."
+            }
+          ]
+        },
+        {
+          "criterion": "b) Kaldırma kuvveti ve halat gerilmesi",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "$G_K = 300\\text{ N}$, $F_K = 720\\text{ N}$ ve $T = F_K - G_K = 420\\text{ N}$ sonuçlarına eksiksiz ulaşır."
+            },
+            {
+              "label": "Kısmi",
+              "points": 2,
+              "descriptor": "$F_K = 720\\text{ N}$ ve $G_K = 300\\text{ N}$ değerlerini doğru bulur, ancak denge denklemiyle $T$'yi yanlış kurar."
+            },
+            {
+              "label": "Geliştirilmeli",
+              "points": 1,
+              "descriptor": "Yalnızca kaldırma kuvveti veya ağırlık ifadesinden birini doğru hesaplar."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Boş bırakır veya alakasız kuvvet bağıntısı yazar."
+            }
+          ]
+        },
+        {
+          "criterion": "c) Pascal prensibiyle küçük piston kuvveti",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "$h_P = 4{,}0\\text{ m}$'deki net basınç farkını $\\Delta P = 48\\text{ kPa}$ ($P_{\\text{iç}} = 148\\text{ kPa}$) bulup $F_2 = 480\\text{ N}$ olarak eksiksiz hesaplar."
+            },
+            {
+              "label": "Kısmi",
+              "points": 2,
+              "descriptor": "Basınç farkı veya $F_1 = 1\\,920\\text{ N}$ kuvvetini doğru hesaplar, fakat $S_2/S_1$ oranını ya da $P_0$ sadeleşmesini eksik uygular."
+            },
+            {
+              "label": "Geliştirilmeli",
+              "points": 1,
+              "descriptor": "$F_1/S_1 = F_2/S_2$ ilkesini yazar ancak sayısal dönüşüm veya basınç hesabında belirgin hata yapar."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Boş bırakır veya Pascal prensibini kuramaz."
+            }
+          ]
+        },
+        {
+          "criterion": "d) Yeni batan hacim ve Bernoulli gerekçelendirmesi",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "$V_{\\text{batan}} = 25\\text{ L}$ değerini doğru hesaplar ve hız artışının Bernoulli ilkesiyle statik basıncı düşürdüğünü açık gerekçeyle belirtir."
+            },
+            {
+              "label": "Kısmi",
+              "points": 2,
+              "descriptor": "$25\\text{ L}$ değerini doğru bulur ancak Bernoulli açıklamasını eksik verir veya doğru açıklama yapıp hacim hesabında hata yapar."
+            },
+            {
+              "label": "Geliştirilmeli",
+              "points": 1,
+              "descriptor": "Yalnızca yönelim belirtir (basınç düşer) fakat nicel çözüm ve fiziksel gerekçe sunmaz."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Boş bırakır veya hatalı ters ilişki (hız artarsa basınç artar) öne sürer."
+            }
+          ]
+        }
+      ],
+      "sampleSolution": "a) $H = 5{,}0\\text{ m}$ derinliğindeki sıvı basıncı $P_{\\text{sıvı}} = H d g = 5 \\cdot 1\\,200 \\cdot 10 = 60\\,000\\text{ Pa} = 60\\text{ kPa}$ olup mutlak taban basıncı $P_{\\text{taban}} = P_0 + P_{\\text{sıvı}} = 100 + 60 = 160\\text{ kPa}$ bulunur. $h_K = 3{,}0\\text{ m}$ derinliğindeki sıvı (gösterge) basıncı ise $P_{K,\\text{sıvı}} = 3 \\cdot 1\\,200 \\cdot 10 = 36\\,000\\text{ Pa} = 36\\text{ kPa}$ değerindedir. b) Şamandıra $K$'nin ağırlığı $G_K = V_K d_K g = 0{,}06 \\cdot 500 \\cdot 10 = 300\\text{ N}$, tamamen batmışken etkiyen kaldırma kuvveti $F_K = V_K d g = 0{,}06 \\cdot 1\\,200 \\cdot 10 = 720\\text{ N}$'dır. Düşey kuvvet dengesinden ($F_K = G_K + T$) halat gerilmesi $T = 720 - 300 = 420\\text{ N}$ olur. c) $h_P = 4{,}0\\text{ m}$ derinliğindeki mutlak basınç $P_{\\text{iç}} = 100 + \\frac{4 \\cdot 1\\,200 \\cdot 10}{1\\,000} = 148\\text{ kPa}$'dır. Dış ortamda da $P_0 = 100\\text{ kPa}$ açık hava basıncı etki ettiğinden küçük pistona dengelenmesi gereken net basınç farkı $\\Delta P = 148 - 100 = 48\\text{ kPa} = 48\\,000\\text{ Pa}$ olur. Pascal prensibine göre ($F_1/S_1 = F_2/S_2 = \\Delta P$; burada $F_1 = 48\\,000 \\cdot 0{,}04 = 1\\,920\\text{ N}$), küçük pistona uygulanacak kuvvet $F_2 = 48\\,000 \\cdot 0{,}01 = 480\\text{ N}$ bulunur. d) Halat koptuğunda şamandıra yüzer ($d_K < d$) ve $V_{\\text{batan}} d = V_K d_K$ eşitliğinden $V_{\\text{batan}} = 60 \\cdot \\frac{500}{1\\,200} = 25\\text{ L}$ ($0{,}025\\text{ m}^3$) bulunur. Aynı yatay düzeyde kesit daralması sıvı hızını artırır; Bernoulli ilkesi ($P + \\frac{1}{2} d v^2 = \\text{sabit}$) gereği hızın arttığı bölgede durgun (statik) basınç azalacağından sensörün okuduğu basınç değeri düşer.",
+      "verifyRef": "validators/fizik/verify_fiz_03.py::verify_fiz_03_oe1"
+    }
+  ]
+}

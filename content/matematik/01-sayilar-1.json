@@ -1,0 +1,1209 @@
+{
+  "meta": {
+    "bookTitle": "MAARİF 2028 · Hibrit TYT Sayısal + Türkçe Soru Bankası",
+    "subject": "Matematik",
+    "subjectKey": "matematik",
+    "gradeLevels": [
+      9
+    ],
+    "themeNumber": 1,
+    "themeId": "MAT-01",
+    "title": "Sayılar I: Gerçek Sayılar, Üslü-Köklü ve Kümeler",
+    "accentColor": "#1D4ED8",
+    "accentDark": "#1E3A8A",
+    "pastelBg": "#EFF6FF",
+    "borderColor": "#BFDBFE",
+    "estimatedPages": 10
+  },
+  "pusula": {
+    "learningOutcomes": [
+      {
+        "code": "MAT.9.1.1",
+        "text": "Gerçek sayıların üslü ve köklü gösterimleriyle yapılan işlemlere dair muhakeme yapabilme ve sayısal büyüklükleri karşılaştırabilme",
+        "processComponents": [
+          "Negatif üs, kesirli üs ve çift/tek dereceli kök ($\\sqrt[2n]{x^{2n}} = |x|$) dönüşümlerini hatasız uygular.",
+          "Eşlenik ile payda rasyonelleştirme ve iç içe kök ($\\sqrt{a \\pm 2\\sqrt{b}}$) indirgeme stratejilerini çok adımlı problemlerde kullanır.",
+          "Bilimsel gösterim ve yarılanma/ölçekleme verilerini tam kuvvet karşılaştırmasıyla analiz eder."
+        ]
+      },
+      {
+        "code": "MAT.9.1.2",
+        "text": "Gerçek sayı aralıklarının gösteriminde ve aralıklarla ilgili işlemlerde küme sembol ve işlemlerinden yararlanabilme",
+        "processComponents": [
+          "Açık, kapalı ve yarı açık gerçek sayı aralıklarını sayı doğrusu ve mutlak değer eşitsizlikleriyle ilişkilendirir.",
+          "Aralıkların kesişim, birleşim, fark ve tümleyen ($A'$) işlemlerinde uç nokta dahil/hariç dönüşümünü belirler."
+        ]
+      },
+      {
+        "code": "MAT.9.1.3",
+        "text": "Sayı kümelerinin özelliklerini, rasyonel-irrasyonel etkileşimini ve küme işlemlerini (De Morgan, içerme-dışlama) akıl yürütme ile çözümleyebilme",
+        "processComponents": [
+          "Rasyonel ($\\mathbb{Q}$) ve irrasyonel ($\\mathbb{R}\\setminus\\mathbb{Q}$) sayıların işlem kapalılığını kesinlik ve karşıt örnek üzerinden sınar.",
+          "İkili ve üçlü küme dağılımlarında De Morgan kuralları ile içerme-dışlama ilkesini en az / en çok optimizasyonuna uygular."
+        ]
+      },
+      {
+        "code": "MAT.9.1.4",
+        "text": "Gerçek sayıların işlem özelliklerini ve cebirsel özdeşlikleri kullanarak sayısal genellemeler yapabilme",
+        "processComponents": [
+          "İki kare farkı, tam kare, küp toplamı/farkı ($a^3 \\pm b^3$) ve üç değişkenli özdeşliklerle yüksek kuvvetli ifadeleri indirger.",
+          "Kökleri irrasyonel olan denklem sistemlerinde değişkenleri tek tek bulmadan simetrik ifadelerin kesin değerini hesaplar."
+        ]
+      }
+    ],
+    "tymmBadges": {
+      "kb": [
+        "KB2.4",
+        "KB2.10",
+        "KB2.14",
+        "KB2.16",
+        "KB2.18",
+        "KB3.2"
+      ],
+      "alan": [
+        "MAB1",
+        "MAB2",
+        "MAB3",
+        "MAB4"
+      ],
+      "egilim": [
+        "E1.3",
+        "E2.2",
+        "E3.6",
+        "E3.7"
+      ],
+      "sdb": [
+        "SDB1.2",
+        "SDB2.2",
+        "SDB3.3"
+      ],
+      "ede": [
+        "Çalışkanlık",
+        "Dürüstlük",
+        "Sorumluluk"
+      ],
+      "okuryazarlik": [
+        "Bilgi Okuryazarlığı",
+        "Veri Okuryazarlığı",
+        "Görsel Okuryazarlık"
+      ]
+    },
+    "keyFormulas": [
+      "$n \\in \\mathbb{Z}^+$ için $\\sqrt[2n]{x^{2n}} = |x|$ ve $\\sqrt[2n+1]{x^{2n+1}} = x$; $x > 0$ için $x^{-m/n} = \\frac{1}{\\sqrt[n]{x^m}}$.",
+      "$x > y > 0$ olmak üzere $\\sqrt{(x+y) \\pm 2\\sqrt{xy}} = \\sqrt{x} \\pm \\sqrt{y}$ ve $\\frac{1}{\\sqrt{a}+\\sqrt{b}} = \\frac{\\sqrt{a}-\\sqrt{b}}{a-b}$.",
+      "De Morgan ve aralık tümleyeni: $(A \\cup B)' = A' \\cap B'$, $(A \\cap B)' = A' \\cup B'$ ve $[a, b)' = (-\\infty, a) \\cup [b, \\infty)$.",
+      "Üçlü içerme-dışlama: $s(A \\cup B \\cup C) = \\sum s(A) - \\sum s(A \\cap B) + s(A \\cap B \\cap C)$; ayrıca $a + 2b + 3c = s(A)+s(B)+s(C)$.",
+      "Özdeşlikler: $x^3 + y^3 = (x+y)^3 - 3xy(x+y)$ ve $a^2+b^2+c^2 - (ab+bc+ca) = \\frac{1}{2}\\big[(a-b)^2 + (b-c)^2 + (c-a)^2\\big]$."
+    ],
+    "trapNotes": [
+      "$\\sqrt{x^2}$ ifadesi her zaman $|x|$ değerine eşittir; $x < 0$ iken $\\sqrt{x^2} = -x > 0$ olduğunu, tek dereceli kökte ise işaretin korunduğunu unutmayın.",
+      "Gerçek sayı aralığının tümleyeni veya farkı alınırken kapalı uç nokta açığa, açık uç nokta kapalıya döner; örneğin $[a, b)'$ kümesine $b$ dahildir.",
+      "İki irrasyonel sayının toplamı veya çarpımı rasyonel olabilir (ör. $\\sqrt{2} + (-\\sqrt{2}) = 0$); ancak sıfırdan farklı rasyonel ile irrasyonelin çarpımı daima irrasyoneldir.",
+      "Üçlü küme problemlerinde $s(A \\cap B \\cap C)$ en çok $\\min(s(A), s(B), s(C))$ sanılabilir; oysa birleşim kısıtı $b = S_1 - |U| - 2x \\ge 0$ eşitsizliği daha sıkı bir üst sınır koyabilir."
+    ]
+  },
+  "tests": [
+    {
+      "tier": 1,
+      "title": "BASAMAK 1 · HIZLI SÜREÇ GİRİŞİ",
+      "subtitle": "Üslü-Köklü İşaret Kuralları, Gerçek Sayı Aralıkları ve Rasyonel-İrrasyonel Özellikleri",
+      "questions": [
+        {
+          "id": "MAT-01-01",
+          "tier": 1,
+          "tymmCodes": [
+            "KB2.4",
+            "MAB1",
+            "E3.7"
+          ],
+          "contextTag": "Üslü-Köklü İşaret Analizi",
+          "stem": "$a = -\\frac{3}{2}$ ve $b = \\frac{8}{27}$ gerçek sayıları için $$T = \\sqrt{(4a + 1)^2} + \\sqrt[3]{(2a - 1)^3} + b^{-2/3}$$ ifadesinin değeri kaçtır?",
+          "options": {
+            "A": "$-\\frac{5}{4}$",
+            "B": "$\\frac{5}{2}$",
+            "C": "$\\frac{13}{4}$",
+            "D": "$\\frac{21}{4}$",
+            "E": "$\\frac{45}{4}$"
+          },
+          "answer": "C",
+          "solution": "Her bir terimi gerçek sayı kök ve üs kurallarına göre ayrı ayrı hesaplayalım. İlk terimde $4a + 1 = 4\\left(-\\frac{3}{2}\\right) + 1 = -6 + 1 = -5$ olduğundan çift dereceli kök kuralıyla $\\sqrt{(-5)^2} = |-5| = 5$ bulunur. İkinci terimde $2a - 1 = 2\\left(-\\frac{3}{2}\\right) - 1 = -3 - 1 = -4$ olup tek dereceli kök işareti koruduğundan $\\sqrt[3]{(-4)^3} = -4$ elde edilir. Üçüncü terimde negatif kesirli üs tabanı ters çevirir: $b^{-2/3} = \\left(\\frac{8}{27}\\right)^{-2/3} = \\left(\\frac{27}{8}\\right)^{2/3} = \\left(\\left(\\frac{3}{2}\\right)^3\\right)^{2/3} = \\left(\\frac{3}{2}\\right)^2 = \\frac{9}{4}$. Sonuç olarak $T = 5 + (-4) + \\frac{9}{4} = 1 + \\frac{9}{4} = \\frac{13}{4}$ olur.",
+          "trapNote": "Çift dereceli $\\sqrt{(-5)^2}$ ifadesini $-5$ diye çıkarmak veya tek dereceli $\\sqrt[3]{(-4)^3}$ ifadesine mutlak değer uygulayıp $+4$ yazmak sonucu bozar.",
+          "verifyRef": "verify_mat_01_01"
+        },
+        {
+          "id": "MAT-01-02",
+          "tier": 1,
+          "tymmCodes": [
+            "KB2.10",
+            "MAB2",
+            "E3.6"
+          ],
+          "contextTag": "Gerçek Sayı Aralıkları & De Morgan",
+          "stem": "Gerçek sayılar kümesi ($\\mathbb{R}$) evrensel küme olmak üzere $$A = [-4,\\, 5) \\quad \\text{ve} \\quad B = (-1,\\, 8]$$ aralıkları veriliyor. Buna göre $(A' \\cup B)' \\cup (B \\setminus A)$ kümesinde yer alan tam sayıların toplamı kaçtır?",
+          "options": {
+            "A": "12",
+            "B": "16",
+            "C": "17",
+            "D": "21",
+            "E": "26"
+          },
+          "answer": "B",
+          "solution": "De Morgan kuralına göre $(A' \\cup B)' = (A')' \\cap B' = A \\cap B' = A \\setminus B$ eşittir. Dolayısıyla aranan küme $(A \\setminus B) \\cup (B \\setminus A)$ olur. Şimdi her iki fark aralığını uç noktalarına dikkat ederek bulalım: $A \\setminus B = [-4,\\, 5) \\setminus (-1,\\, 8] = [-4,\\, -1]$ (çünkü $-1 \\in A$ fakat $-1 \\notin B$ olduğundan $-1$ kapalı uçtur). Benzer şekilde $B \\setminus A = (-1,\\, 8] \\setminus [-4,\\, 5) = [5,\\, 8]$ (çünkü $5 \\in B$ fakat $5 \\notin A$ olduğundan $5$ kapalı uçtur). $[-4,\\, -1]$ aralığındaki tam sayılar $\\{-4, -3, -2, -1\\}$ olup toplamları $-10$'dur. $[5,\\, 8]$ aralığındaki tam sayılar $\\{5, 6, 7, 8\\}$ olup toplamları $26$'dır. Tüm tam sayıların toplamı $-10 + 26 = 16$ bulunur.",
+          "trapNote": "$A \\setminus B$ alınırken $B$'nin açık ucu olan $-1$'in ve $B \\setminus A$ alınırken $A$'nın açık ucu olan $5$'in fark kümelerine dahil (kapalı) olduğunu gözden kaçırmayın.",
+          "verifyRef": "verify_mat_01_02"
+        },
+        {
+          "id": "MAT-01-03",
+          "tier": 1,
+          "tymmCodes": [
+            "KB2.16",
+            "MAB1",
+            "E1.3"
+          ],
+          "contextTag": "Rasyonel-İrrasyonel Kapalılık",
+          "stem": "$a \\in \\mathbb{Q} \\setminus \\{0\\}$ rasyonel sayısı ve $b, c \\in \\mathbb{R} \\setminus \\mathbb{Q}$ irrasyonel sayıları için: I. $a \\cdot b + a$ sayısı her zaman irrasyoneldir. II. $b + c$ rasyonel ise $b^2 - c^2$ sayısı kesinlikle irrasyoneldir. III. $b + c$ ve $b \\cdot c$ sayıları rasyonel ise $b^2 + c^2$ sayısı kesinlikle rasyoneldir. ifadelerinden hangileri her zaman doğrudur?",
+          "options": {
+            "A": "Yalnız I",
+            "B": "Yalnız III",
+            "C": "I ve II",
+            "D": "I ve III",
+            "E": "I, II ve III"
+          },
+          "answer": "D",
+          "solution": "Her öncülü kapalılık özellikleri ve karşıt örneklerle inceleyelim. I. Öncül: $a \\cdot b + a = q \\in \\mathbb{Q}$ olduğunu varsayalım. $a \\in \\mathbb{Q} \\setminus \\{0\\}$ olduğundan $b = \\frac{q - a}{a} \\in \\mathbb{Q}$ elde edilir; bu $b$'nin irrasyonel olmasıyla çelişir. Dolayısıyla I her zaman doğrudur. II. Öncül: $b = \\sqrt{2}$ ve $c = -\\sqrt{2}$ seçildiğinde her ikisi de irrasyoneldir, $b + c = 0 \\in \\mathbb{Q}$ olur ancak $b^2 - c^2 = 2 - 2 = 0 \\in \\mathbb{Q}$ (rasyonel) çıkar. Bu karşıt örnek II'nin her zaman doğru olmadığını gösterir. III. Öncül: $b^2 + c^2 = (b + c)^2 - 2bc$ özdeşliğine göre $b + c \\in \\mathbb{Q}$ ve $bc \\in \\mathbb{Q}$ olduğundan $\\mathbb{Q}$ kümesinin çarpma ve çıkarma altında kapalılığı gereği $b^2 + c^2 \\in \\mathbb{Q}$ kesinlikle rasyoneldir (ör. $b = 1 + \\sqrt{2}, c = 1 - \\sqrt{2}$ için $b+c=2, bc=-1, b^2+c^2=6$). Doğru öncüller I ve III'tür.",
+          "trapNote": "II. öncülde $b^2 - c^2 = (b+c)(b-c)$ çarpanına bakıp $b+c$ rasyonel olduğu için çarpımın irrasyonel kalacağını sanmak, $b + c = 0$ ($c = -b$) durumunu gözden kaçırmaktır.",
+          "verifyRef": "verify_mat_01_03"
+        }
+      ]
+    },
+    {
+      "tier": 2,
+      "title": "BASAMAK 2 · BAĞLAM, DENEY VE VERİ",
+      "subtitle": "Bilimsel Gösterim, Akış Şemaları, Küme Dağılımları ve Özdeşlik Modellemesi",
+      "questions": [
+        {
+          "id": "MAT-01-04",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.4",
+            "MAB3",
+            "Veri Okuryazarlığı"
+          ],
+          "contextTag": "Nanoteknoloji & Bilimsel Gösterim",
+          "stem": "Bir yarı iletken laboratuvarında test edilen dört farklı işlemci mimarisinin yonga alanları ve birim alandaki transistör yoğunlukları tabloda verilmiştir. Her bir transistör tek bir saat çevriminde $3,2 \\times 10^{-16}\\text{ joule}$ enerji tüketmektedir. Dört yonganın tamamı aynı anda $2,5 \\times 10^6$ saat çevrimi boyunca çalıştırıldığında tüketilen toplam enerji bilimsel gösterimle kaç joule olur?",
+          "table": {
+            "headers": [
+              "Mimari",
+              "Yonga Alanı ($\\text{m}^2$)",
+              "Transistör Yoğunluğu ($\\text{adet}/\\text{m}^2$)"
+            ],
+            "rows": [
+              [
+                "M-1",
+                "$1,6 \\times 10^{-4}$",
+                "$2,5 \\times 10^{14}$"
+              ],
+              [
+                "M-2",
+                "$2,5 \\times 10^{-4}$",
+                "$2,4 \\times 10^{14}$"
+              ],
+              [
+                "M-3",
+                "$1,25 \\times 10^{-4}$",
+                "$4,8 \\times 10^{14}$"
+              ],
+              [
+                "M-4",
+                "$5,0 \\times 10^{-5}$",
+                "$8,0 \\times 10^{14}$"
+              ]
+            ]
+          },
+          "options": {
+            "A": "$1,6 \\times 10^2$",
+            "B": "$2,4 \\times 10^2$",
+            "C": "$3,2 \\times 10^2$",
+            "D": "$4,48 \\times 10^2$",
+            "E": "$1,6 \\times 10^3$"
+          },
+          "answer": "A",
+          "solution": "Her mimarideki transistör sayısını $\\text{Alan} \\times \\text{Yoğunluk}$ çarpımıyla bulalım: M-1 için $(1,6 \\times 10^{-4})(2,5 \\times 10^{14}) = 4,0 \\times 10^{10}$; M-2 için $(2,5 \\times 10^{-4})(2,4 \\times 10^{14}) = 6,0 \\times 10^{10}$; M-3 için $(1,25 \\times 10^{-4})(4,8 \\times 10^{14}) = 6,0 \\times 10^{10}$; M-4 için $(5,0 \\times 10^{-5})(8,0 \\times 10^{14}) = 40 \\times 10^{9} = 4,0 \\times 10^{10}$ adet transistör vardır. Dört yongadaki toplam transistör sayısı $N = (4,0 + 6,0 + 6,0 + 4,0) \\times 10^{10} = 20 \\times 10^{10} = 2 \\times 10^{11}$ olur. Toplam enerji $E = (2 \\times 10^{11}) \\cdot (3,2 \\times 10^{-16}) \\cdot (2,5 \\times 10^{6}) = (2 \\cdot 3,2 \\cdot 2,5) \\times 10^{11 - 16 + 6} = 16 \\times 10^{1} = 160 = 1,6 \\times 10^2\\text{ joule}$ olarak bulunur.",
+          "trapNote": "M-4 satırındaki $10^{-5}$ kuvvetini diğer satırlar gibi $10^{-4}$ okumak, toplam transistör sayısını $5,6 \\times 10^{11}$ çıkararak $4,48 \\times 10^2$ tuzağına düşürür.",
+          "verifyRef": "verify_mat_01_04"
+        },
+        {
+          "id": "MAT-01-05",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.4",
+            "MAB4",
+            "Görsel Okuryazarlık"
+          ],
+          "contextTag": "Köklü-Üslü Hesap Akış Şeması",
+          "stem": "Aşağıdaki akış şeması, girilen gerçek sayı $x$ için üslü ve köklü işlemler uygulayarak bir $y$ çıktısı üretmektedir. Bu akış şemasına sırasıyla $x_1 = -5$ ve $x_2 = 2 - \\sqrt{7}$ değerleri girildiğinde elde edilen $y_1$ ve $y_2$ çıktılarının toplamı $y_1 + y_2$ kaçtır?",
+          "svgSpec": {
+            "type": "flowchart",
+            "width": 340,
+            "height": 325,
+            "nodes": [
+              {
+                "id": "S",
+                "kind": "start",
+                "x": 170,
+                "y": 24,
+                "w": 124,
+                "h": 28,
+                "label": "Başla: x gir"
+              },
+              {
+                "id": "P1",
+                "kind": "process",
+                "x": 170,
+                "y": 76,
+                "w": 152,
+                "h": 34,
+                "label": "a <- x² - 4x + 4"
+              },
+              {
+                "id": "P2",
+                "kind": "process",
+                "x": 170,
+                "y": 130,
+                "w": 138,
+                "h": 34,
+                "label": "b <- √a + 2"
+              },
+              {
+                "id": "D1",
+                "kind": "decision",
+                "x": 170,
+                "y": 196,
+                "w": 138,
+                "h": 54,
+                "label": "√b tam sayı mı?"
+              },
+              {
+                "id": "P3",
+                "kind": "process",
+                "x": 76,
+                "y": 254,
+                "w": 118,
+                "h": 34,
+                "label": "y <- (√b)³"
+              },
+              {
+                "id": "P4",
+                "kind": "process",
+                "x": 264,
+                "y": 254,
+                "w": 118,
+                "h": 34,
+                "label": "y <- b² - 4b"
+              },
+              {
+                "id": "E",
+                "kind": "end",
+                "x": 170,
+                "y": 302,
+                "w": 112,
+                "h": 26,
+                "label": "Yazdır y"
+              }
+            ],
+            "edges": [
+              {
+                "from": "S",
+                "to": "P1",
+                "fromSide": "bottom",
+                "toSide": "top"
+              },
+              {
+                "from": "P1",
+                "to": "P2",
+                "fromSide": "bottom",
+                "toSide": "top"
+              },
+              {
+                "from": "P2",
+                "to": "D1",
+                "fromSide": "bottom",
+                "toSide": "top"
+              },
+              {
+                "from": "D1",
+                "to": "P3",
+                "fromSide": "left",
+                "toSide": "top",
+                "route": "step-down",
+                "label": "Evet",
+                "labelDx": -8,
+                "labelDy": -8
+              },
+              {
+                "from": "D1",
+                "to": "P4",
+                "fromSide": "right",
+                "toSide": "top",
+                "route": "step-down",
+                "label": "Hayır",
+                "labelDx": 8,
+                "labelDy": -8
+              },
+              {
+                "from": "P3",
+                "to": "E",
+                "fromSide": "bottom",
+                "toSide": "left"
+              },
+              {
+                "from": "P4",
+                "to": "E",
+                "fromSide": "bottom",
+                "toSide": "right"
+              }
+            ]
+          },
+          "options": {
+            "A": "12",
+            "B": "18",
+            "C": "24",
+            "D": "26",
+            "E": "30"
+          },
+          "answer": "E",
+          "solution": "İlk kutuda $a = x^2 - 4x + 4 = (x - 2)^2$ olduğundan ikinci kutuda $b = \\sqrt{(x - 2)^2} + 2 = |x - 2| + 2$ hesaplanır. İlk girdi $x_1 = -5$ için $a = (-5 - 2)^2 = 49$, $b = \\sqrt{49} + 2 = 7 + 2 = 9$ olur. $\\sqrt{9} = 3$ tam sayı olduğu için Evet dalından $y_1 = (\\sqrt{9})^3 = 3^3 = 27$ elde edilir. İkinci girdi $x_2 = 2 - \\sqrt{7}$ için $x_2 - 2 = -\\sqrt{7} < 0$ olduğundan $a = (-\\sqrt{7})^2 = 7$ ve $b = \\sqrt{7} + 2$ bulunur. $\\sqrt{2 + \\sqrt{7}}$ tam sayı olmadığından Hayır dalına geçilir ve $y_2 = b^2 - 4b = (b - 2)^2 - 4 = (\\sqrt{7})^2 - 4 = 7 - 4 = 3$ hesaplanır. Sonuç olarak $y_1 + y_2 = 27 + 3 = 30$ olur.",
+          "trapNote": "$\\sqrt{(x-2)^2}$ ifadesini mutlak değer koymadan $x - 2$ almak, $x_1 = -5$ için $b = -5$ gibi yanlış bir sonuca götürerek doğru Evet dalını kaçırmaya yol açar.",
+          "verifyRef": "verify_mat_01_05"
+        },
+        {
+          "id": "MAT-01-06",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.10",
+            "MAB2",
+            "MAB3",
+            "E3.7"
+          ],
+          "contextTag": "Reaktör Sıcaklık Tolerans Aralıkları",
+          "stem": "Bir kimyasal sentez reaktöründe sıcaklık $T$ ($^\\circ\\text{C}$) için üç güvenlik sensörünün onay verdiği gerçek sayı aralıkları şöyle tanımlanmıştır: Sensör 1 ($A$): $|2T - 15| < 11$, Sensör 2 ($B$): $\\sqrt{T + 1} \\ge 3$ ve $T \\le 14$, Sensör 3 ($C$): $T \\notin (9,\\, 12]$. Sistemin onay verdiği güvenli çalışma kümesi $G = A \\cap B \\cap C$ olduğuna göre, $G$ kümesinin toplam aralık uzunluğu ile $G$ kümesindeki tam sayıların toplamının çarpımı kaçtır?",
+          "options": {
+            "A": "17",
+            "B": "34",
+            "C": "58",
+            "D": "60",
+            "E": "68"
+          },
+          "answer": "B",
+          "solution": "Her bir sensörün onay aralığını gerçek sayı aralığı olarak yazalım: Sensör 1 için $-11 < 2T - 15 < 11 \\Rightarrow 4 < 2T < 26 \\Rightarrow 2 < T < 13$, yani $A = (2,\\, 13)$. Sensör 2 için $\\sqrt{T + 1} \\ge 3 \\Rightarrow T + 1 \\ge 9 \\Rightarrow T \\ge 8$ ve $T \\le 14$ olduğundan $B = [8,\\, 14]$. Önce $A \\cap B = [8,\\, 13)$ bulunur. Sensör 3 koşulu $C = (9,\\, 12]' = (-\\infty,\\, 9] \\cup (12,\\, \\infty)$ verir (dikkat: $9 \\in C$ fakat $12 \\notin C$). Buradan güvenli bölge $G = [8,\\, 13) \\cap C = [8,\\, 9] \\cup (12,\\, 13)$ olarak elde edilir. $G$ kümesinin toplam aralık uzunluğu $(9 - 8) + (13 - 12) = 1 + 1 = 2$ birimdir. $G$ içindeki tam sayılar yalnızca $[8,\\, 9]$ parçasındaki $8$ ve $9$ olup toplamları $8 + 9 = 17$'dir ($(12,\\, 13)$ açık aralığında tam sayı yoktur). İstenen çarpım $2 \\times 17 = 34$ olur.",
+          "trapNote": "$(12,\\, 13)$ açık aralığında tam sayı bulunmadığı için bu parçanın uzunluğunu $0$ saymak (çarpımı $17$ bulmak) veya $12$'yi $C$'ye dahil etmek sık yapılan uç nokta hatalarıdır.",
+          "verifyRef": "verify_mat_01_06"
+        },
+        {
+          "id": "MAT-01-07",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.4",
+            "KB2.14",
+            "MAB2",
+            "Veri Okuryazarlığı"
+          ],
+          "contextTag": "Küme Dağılım Grafiği & De Morgan",
+          "stem": "Bir fen lisesinin 9. ve 10. sınıf öğrencilerinden Robotik ($R$) ve Yapay Zeka ($Y$) atölyelerine katılanların dağılımı aşağıdaki gruplanmış sütun grafiğinde verilmiştir ($E$ her sınıf düzeyinin kendi öğrenci kümesidir). İki sınıf düzeyinin tamamı birlikte değerlendirildiğinde, yalnızca bir atölyeye katılan toplam öğrenci sayısının, $R' \\cup Y'$ kümesindeki toplam öğrenci sayısına oranı kaçtır?",
+          "svgSpec": {
+            "type": "groupedBarChart",
+            "width": 340,
+            "height": 195,
+            "title": "9. ve 10. Sınıf Öğrencilerinin Atölye Katılım Dağılımı",
+            "maxY": 100,
+            "stepY": 25,
+            "unit": "öğrenci",
+            "categories": [
+              "Toplam (E)",
+              "s(R)",
+              "s(Y)",
+              "s(R' ∩ Y')"
+            ],
+            "series": [
+              {
+                "name": "9. Sınıf",
+                "color": "#1D4ED8",
+                "values": [
+                  90,
+                  54,
+                  46,
+                  14
+                ]
+              },
+              {
+                "name": "10. Sınıf",
+                "color": "#0D9488",
+                "values": [
+                  80,
+                  46,
+                  44,
+                  16
+                ]
+              }
+            ]
+          },
+          "options": {
+            "A": "$\\frac{5}{12}$",
+            "B": "$\\frac{9}{17}$",
+            "C": "$\\frac{9}{14}$",
+            "D": "$\\frac{3}{4}$",
+            "E": "$\\frac{7}{6}$"
+          },
+          "answer": "D",
+          "solution": "De Morgan kuralına göre $R' \\cap Y' = (R \\cup Y)'$ ve $R' \\cup Y' = (R \\cap Y)'$ olduğundan her sınıf için kesişim ve yalnızca bir atölyeye katılan sayısını hesaplayalım. 9. Sınıf: $s(E_9) = 90$, $s((R \\cup Y)') = 14 \\Rightarrow s(R \\cup Y) = 90 - 14 = 76$. Buradan $s(R \\cap Y) = 54 + 46 - 76 = 24$, yalnızca bir atölye $= (54 - 24) + (46 - 24) = 30 + 22 = 52$ ve $s(R' \\cup Y') = 90 - 24 = 66$ bulunur. 10. Sınıf: $s(E_{10}) = 80$, $s((R \\cup Y)') = 16 \\Rightarrow s(R \\cup Y) = 80 - 16 = 64$. Buradan $s(R \\cap Y) = 46 + 44 - 64 = 26$, yalnızca bir atölye $= (46 - 26) + (44 - 26) = 20 + 18 = 38$ ve $s(R' \\cup Y') = 80 - 26 = 54$ elde edilir. İki sınıfın toplamında yalnızca bir atölyeye katılanlar $52 + 38 = 90$, $R' \\cup Y'$ kümesindekiler ise $66 + 54 = 120$ kişidir. İstenen oran $\\frac{90}{120} = \\frac{3}{4}$ olur.",
+          "trapNote": "$R' \\cup Y'$ kümesini $R' \\cap Y'$ ile karıştırmak veya yalnızca bir atölyeye katılanları bulurken $s(R \\cap Y)$ değerini $s(R) + s(Y)$ toplamından bir kez yerine iki kez çıkarmayı unutmak hatalı orana götürür.",
+          "verifyRef": "verify_mat_01_07"
+        },
+        {
+          "id": "MAT-01-08",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.10",
+            "MAB1",
+            "MAB3",
+            "E2.2"
+          ],
+          "contextTag": "Akustik Panel & Teleskopik Köklü Toplam",
+          "stem": "Bir akustik test laboratuvarında $k = 1, 2, 3, \\dots, 64$ numaralı $64$ adet yalıtım katmanının her birinin kalınlığı $$d_k = \\frac{2}{\\sqrt{3k + 4} + \\sqrt{3k + 1}}\\text{ cm}$$ kuralına göre üretilmiştir. Bu $64$ katman aralarında boşluk kalmadan üst üste dizildiğinde oluşan toplam kalınlık kaç santimetre olur?",
+          "options": {
+            "A": "8",
+            "B": "12",
+            "C": "16",
+            "D": "20",
+            "E": "24"
+          },
+          "answer": "A",
+          "solution": "Genel terim $d_k$'nın paydasını eşleniği olan $\\sqrt{3k+4} - \\sqrt{3k+1}$ ile rasyonelleştirelim: $d_k = \\frac{2(\\sqrt{3k+4} - \\sqrt{3k+1})}{(3k+4) - (3k+1)} = \\frac{2}{3}(\\sqrt{3k+4} - \\sqrt{3k+1})$. Şimdi $k = 1$'den $k = 64$'e kadar tüm terimleri alt alta topladığımızda ardışık köklü ifadeler birbirini götürür (teleskopik toplam): $d_1 + d_2 + \\dots + d_{64} = \\frac{2}{3}\\big[(\\sqrt{7}-\\sqrt{4}) + (\\sqrt{10}-\\sqrt{7}) + \\dots + (\\sqrt{196}-\\sqrt{193})\\big] = \\frac{2}{3}(\\sqrt{196} - \\sqrt{4})$. Burada $\\sqrt{196} = 14$ ve $\\sqrt{4} = 2$ olduğundan toplam kalınlık $\\frac{2}{3}(14 - 2) = \\frac{2}{3} \\cdot 12 = 8\\text{ cm}$ olarak bulunur.",
+          "trapNote": "Eşlenik çarpımında paydada oluşan $(3k+4) - (3k+1) = 3$ çarpanını unutup $2(14 - 2) = 24$ bulmak veya paydaki $2$ çarpanını yok saymak en yaygın işlem hatalarıdır.",
+          "verifyRef": "verify_mat_01_08"
+        },
+        {
+          "id": "MAT-01-09",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.14",
+            "MAB1",
+            "MAB3",
+            "E3.7"
+          ],
+          "contextTag": "Devre Direnci & Cebirsel Özdeşlik",
+          "stem": "Bir güneş enerjisi modülünde iki elektrik devresinin pozitif gerçek sayı olan direnç değerleri $x$ ve $y$ (ohm) olmak üzere, $$x + y = 6 \\quad \\text{ve} \\quad \\frac{1}{x} + \\frac{1}{y} = \\frac{6}{7}$$ bağıntılarını sağlamaktadır. Buna göre bu modülün termal kararlılık indisi olarak tanımlanan $$M = \\frac{x^3 + y^3}{x^2 + y^2}$$ değeri kaçtır?",
+          "options": {
+            "A": "$\\frac{9}{5}$",
+            "B": "$\\frac{5}{2}$",
+            "C": "$\\frac{45}{11}$",
+            "D": "6",
+            "E": "$\\frac{87}{11}$"
+          },
+          "answer": "C",
+          "solution": "İkinci eşitlikte payda eşitlediğimizde $\\frac{x + y}{xy} = \\frac{6}{7}$ elde edilir. $x + y = 6$ yerine yazılırsa $\\frac{6}{xy} = \\frac{6}{7} \\Rightarrow xy = 7$ bulunur (not: $\\Delta = 6^2 - 28 = 8 > 0$ olduğundan $x, y = 3 \\pm \\sqrt{2} > 0$ pozitif irrasyonel gerçek sayılardır). Cebirsel özdeşliklerle $x^2 + y^2 = (x + y)^2 - 2xy = 6^2 - 2(7) = 36 - 14 = 22$ ve $x^3 + y^3 = (x + y)^3 - 3xy(x + y) = 6^3 - 3(7)(6) = 216 - 126 = 90$ hesaplanır. Buradan $M = \\frac{x^3 + y^3}{x^2 + y^2} = \\frac{90}{22} = \\frac{45}{11}$ olarak bulunur.",
+          "trapNote": "$x^3 + y^3 = (x+y)(x^2 + y^2 - xy)$ yerine ortadaki terimi $+xy$ yazmak $\\frac{87}{11}$ sonucuna, $x^2 + y^2$ yerine $(x+y)^2 = 36$ kullanmak ise $\\frac{5}{2}$ sonucuna götürür.",
+          "verifyRef": "verify_mat_01_09"
+        },
+        {
+          "id": "MAT-01-10",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.4",
+            "KB2.14",
+            "MAB3",
+            "Veri Okuryazarlığı"
+          ],
+          "contextTag": "Radyoizotop Bozunması & Kesirli Üs",
+          "stem": "Bir laboratuvarda kütlesi sabit zaman aralıklarında yarıya inen A ve B radyoizotoplarının başlangıç ($t = 0$) ve $t = 15\\text{ saat}$ sonundaki kütle ölçümleri tabloda verilmiştir. Buna göre iki izotopun kalan kütlelerinin birbirine eşitlendiği anda, bu iki izotopun toplam kalan kütlesi kaç miligramdır?",
+          "table": {
+            "headers": [
+              "İzotop",
+              "$t = 0\\text{ saat}$ Kütlesi ($\\text{mg}$)",
+              "$t = 15\\text{ saat}$ Kütlesi ($\\text{mg}$)"
+            ],
+            "rows": [
+              [
+                "İzotop A",
+                "1024",
+                "32"
+              ],
+              [
+                "İzotop B",
+                "128",
+                "16"
+              ]
+            ]
+          },
+          "options": {
+            "A": "4",
+            "B": "$4\\sqrt{2}$",
+            "C": "6",
+            "D": "8",
+            "E": "$8\\sqrt{2}$"
+          },
+          "answer": "E",
+          "solution": "Tablodaki değerleri $2$'nin kuvvetleri biçiminde yazalım. İzotop A, $15\\text{ saatte}$ $1024 = 2^{10}\\text{ mg}$ kütleden $32 = 2^5\\text{ mg}$ kütleye düşmüştür; yani $15\\text{ saatte}$ $5$ kez yarılanmıştır. Dolayısıyla A'nın yarılanma süresi $\\frac{15}{5} = 3\\text{ saat}$ ve $t$ anındaki kütlesi $m_A(t) = 2^{10 - t/3}$ olur. İzotop B, $15\\text{ saatte}$ $128 = 2^7\\text{ mg}$ kütleden $16 = 2^4\\text{ mg}$ kütleye düşerek $3$ kez yarılanmıştır; yarılanma süresi $\\frac{15}{3} = 5\\text{ saat}$ ve $m_B(t) = 2^{7 - t/5}$ olur. Kütlelerin eşitlendiği $t^*$ anı için $10 - \\frac{t^*}{3} = 7 - \\frac{t^*}{5} \\Rightarrow 3 = t^*\\left(\\frac{1}{3} - \\frac{1}{5}\\right) = \\frac{2t^*}{15} \\Rightarrow t^* = \\frac{45}{2} = 22,5\\text{ saat}$ bulunur. Bu anda her bir izotopun kalan kütlesi $2^{10 - 7,5} = 2^{5/2} = 4\\sqrt{2}\\text{ mg}$ olduğundan toplam kalan kütle $4\\sqrt{2} + 4\\sqrt{2} = 8\\sqrt{2}\\text{ mg}$ olur.",
+          "trapNote": "Kütlelerin eşitlendiği anda tek bir izotopun kütlesi olan $4\\sqrt{2}\\text{ mg}$ değerini bulup iki izotopun toplam kütlesini almayı unutmak en sık düşülen B seçeneği tuzağıdır.",
+          "verifyRef": "verify_mat_01_10"
+        }
+      ]
+    },
+    {
+      "tier": 3,
+      "title": "BASAMAK 3 · 2028 ÖSYM TAVAN VE ZENGİNLEŞTİRME",
+      "subtitle": "İç İçe Kökler, İrrasyonel Aralık Sentezi, 3'lü Küme Optimizasyonu ve İleri Özdeşlikler",
+      "questions": [
+        {
+          "id": "MAT-01-11",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.16",
+            "KB3.2",
+            "MAB1",
+            "E3.7"
+          ],
+          "contextTag": "İç İçe Kökler & Eşlenik Sentezi",
+          "stem": "$$S = \\sqrt{19 - 6\\sqrt{10}} + \\sqrt{13 - 2\\sqrt{42}} + \\sqrt{16 - 6\\sqrt{7}}$$ gerçek sayısı tanımlanıyor. Buna göre $$\\frac{16}{S^2} - S^2$$ ifadesinin değeri kaçtır?",
+          "options": {
+            "A": "$8\\sqrt{15}$",
+            "B": "32",
+            "C": "$12\\sqrt{15}$",
+            "D": "$16\\sqrt{15}$",
+            "E": "64"
+          },
+          "answer": "A",
+          "solution": "Her bir iç içe kökü $\\sqrt{(x+y) - 2\\sqrt{xy}} = \\sqrt{x} - \\sqrt{y}$ ($x > y$) özdeşliğiyle pozitif olarak çıkaralım: İlk terim $\\sqrt{19 - 2\\sqrt{90}} = \\sqrt{10} - \\sqrt{9} = \\sqrt{10} - 3$ (çünkü $\\sqrt{10} > 3$). İkinci terim $\\sqrt{13 - 2\\sqrt{42}} = \\sqrt{7} - \\sqrt{6}$ (çünkü $7+6=13, 7\\cdot 6=42$). Üçüncü terim $\\sqrt{16 - 2\\sqrt{63}} = \\sqrt{9} - \\sqrt{7} = 3 - \\sqrt{7}$ (dikkat: $9 > 7$ olduğundan $3 - \\sqrt{7} > 0$). Bu üç terim toplandığında $-3$ ile $+3$ ve $+\\sqrt{7}$ ile $-\\sqrt{7}$ birbirini sıfırlar: $S = (\\sqrt{10} - 3) + (\\sqrt{7} - \\sqrt{6}) + (3 - \\sqrt{7}) = \\sqrt{10} - \\sqrt{6}$. Eşlenikle $\\frac{4}{S} = \\frac{4}{\\sqrt{10} - \\sqrt{6}} = \\frac{4(\\sqrt{10} + \\sqrt{6})}{10 - 6} = \\sqrt{10} + \\sqrt{6}$ elde edilir. Şimdi $\\frac{16}{S^2} = (\\sqrt{10} + \\sqrt{6})^2 = 16 + 4\\sqrt{15}$ ve $S^2 = (\\sqrt{10} - \\sqrt{6})^2 = 16 - 4\\sqrt{15}$ olduğundan fark $\\frac{16}{S^2} - S^2 = (16 + 4\\sqrt{15}) - (16 - 4\\sqrt{15}) = 8\\sqrt{15}$ bulunur.",
+          "trapNote": "$\\sqrt{16 - 6\\sqrt{7}}$ ifadesini ezbere köklü terimi öne yazarak $\\sqrt{7} - 3$ biçiminde negatif çıkarmak sadeleşmeyi bozar; karekök sonucu daima pozitif ($3 - \\sqrt{7}$) olmalıdır.",
+          "verifyRef": "verify_mat_01_11"
+        },
+        {
+          "id": "MAT-01-12",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.10",
+            "KB2.18",
+            "MAB2",
+            "Görsel Okuryazarlık"
+          ],
+          "contextTag": "Aralık Grafiği & İrrasyonel Sınır Kesişimi",
+          "stem": "Aşağıdaki sayı doğrusu düzleminde $A$, $B$ ve $C$ gerçek sayı aralıkları gösterilmiştir (içi dolu noktalar sınırın aralığa dahil, içi boş noktalar hariç olduğunu göstermektedir). Ayrıca $D = \\{x \\in \\mathbb{R} : 5 \\le x^2 \\le 30\\}$ kümesi tanımlanıyor. Buna göre $\\big((A \\cap B)' \\cap C\\big) \\cap D$ kümesinde yer alan tam sayıların toplamı kaçtır?",
+          "svgSpec": {
+            "type": "coordinatePlot",
+            "width": 340,
+            "height": 195,
+            "title": "Sayı Doğrusu Üzerinde A, B ve C Gerçek Sayı Aralıkları",
+            "xMin": -6,
+            "xMax": 8,
+            "yMin": 0,
+            "yMax": 4,
+            "xStep": 1,
+            "yStep": 1,
+            "xTicks": [
+              -5,
+              -4,
+              -3,
+              -2,
+              -1,
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "showYLabels": false,
+            "xLabel": "x",
+            "yLabel": "Küme",
+            "padL": 24,
+            "padR": 24,
+            "padT": 20,
+            "padB": 28,
+            "lines": [
+              {
+                "x1": -5,
+                "y1": 3,
+                "x2": 4,
+                "y2": 3,
+                "color": "#1D4ED8",
+                "width": 3.2,
+                "label": "A",
+                "labelT": 0.5,
+                "labelDx": 0,
+                "labelDy": -10
+              },
+              {
+                "x1": -2,
+                "y1": 2,
+                "x2": 6,
+                "y2": 2,
+                "color": "#0D9488",
+                "width": 3.2,
+                "label": "B",
+                "labelT": 0.5,
+                "labelDx": 0,
+                "labelDy": -10
+              },
+              {
+                "x1": -3,
+                "y1": 1,
+                "x2": 7,
+                "y2": 1,
+                "color": "#D97706",
+                "width": 3.2,
+                "label": "C",
+                "labelT": 0.5,
+                "labelDx": 0,
+                "labelDy": -10
+              }
+            ],
+            "points": [
+              {
+                "x": -5,
+                "y": 3,
+                "color": "#1D4ED8",
+                "hollow": false
+              },
+              {
+                "x": 4,
+                "y": 3,
+                "color": "#1D4ED8",
+                "hollow": true
+              },
+              {
+                "x": -2,
+                "y": 2,
+                "color": "#0D9488",
+                "hollow": true
+              },
+              {
+                "x": 6,
+                "y": 2,
+                "color": "#0D9488",
+                "hollow": false
+              },
+              {
+                "x": -3,
+                "y": 1,
+                "color": "#D97706",
+                "hollow": false
+              },
+              {
+                "x": 7,
+                "y": 1,
+                "color": "#D97706",
+                "hollow": false
+              }
+            ]
+          },
+          "options": {
+            "A": "0",
+            "B": "2",
+            "C": "4",
+            "D": "6",
+            "E": "9"
+          },
+          "answer": "D",
+          "solution": "Grafikten uç noktaların açıklık/kapalılık durumlarına göre $A = [-5,\\, 4)$, $B = (-2,\\, 6]$ ve $C = [-3,\\, 7]$ okunur. Önce $A \\cap B = (-2,\\, 4)$ bulunur. Bunun $\\mathbb{R}$'deki tümleyeni uç noktaları kapatarak $(A \\cap B)' = (-\\infty,\\, -2] \\cup [4,\\, \\infty)$ olur. $C = [-3,\\, 7]$ ile kesiştirdiğimizde $(A \\cap B)' \\cap C = [-3,\\, -2] \\cup [4,\\, 7]$ elde edilir. Diğer yandan $5 \\le x^2 \\le 30 \\iff x \\in [-\\sqrt{30},\\, -\\sqrt{5}] \\cup [\\sqrt{5},\\, \\sqrt{30}]$ demektir. $4 < 5 < 9 \\Rightarrow 2 < \\sqrt{5} < 3$ ve $25 < 30 < 36 \\Rightarrow 5 < \\sqrt{30} < 6$ olduğundan kesişim kümesi $[-3,\\, -\\sqrt{5}] \\cup [4,\\, \\sqrt{30}]$ olarak bulunur. $-2 > -\\sqrt{5}$ olduğu için $-2$ dışarıda kalır; $4$ ise $[4,\\, \\sqrt{30}]$ içinde dahildir. Dolayısıyla bu kümedeki tam sayılar $\\{-3,\\, 4,\\, 5\\}$ olup toplamları $-3 + 4 + 5 = 6$ bulunur.",
+          "trapNote": "$4 \\notin A$ olduğu için $4$'ü $(A \\cap B)'$ kümesinden de hariç tutmak (toplamı $2$ bulmak) veya $-\\sqrt{5} < -2$ eşitsizliğini atlayıp $-2$'yi dahil etmek (toplamı $4$ bulmak) en kritik tuzaklardır.",
+          "verifyRef": "verify_mat_01_12"
+        },
+        {
+          "id": "MAT-01-13",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.14",
+            "KB3.2",
+            "MAB2",
+            "E3.6"
+          ],
+          "contextTag": "3'lü İçerme-Dışlama & En Az / En Çok",
+          "stem": "$50$ öğrencinin katıldığı bir bilim kampında Fizik ($F$), Kimya ($K$) ve Biyoloji ($B$) atölyelerine katılım verileri şöyledir: $s(F) = 38$, $s(K) = 36$, $s(B) = 32$ ve bu üç atölyenin hiçbirine katılmayan öğrenci sayısı $4$'tür. Buna göre her üç atölyeye birden katılan öğrenci sayısı $s(F \\cap K \\cap B)$ değerinin alabileceği en büyük tam sayı ile en küçük tam sayının toplamı kaçtır?",
+          "options": {
+            "A": "34",
+            "B": "38",
+            "C": "44",
+            "D": "46",
+            "E": "50"
+          },
+          "answer": "C",
+          "solution": "En az bir atölyeye katılan öğrenci sayısı $s(F \\cup K \\cup B) = 50 - 4 = 46$'dır. Yalnızca bir atölyeye katılanların sayısına $a$, yalnızca iki atölyeye katılanlara $b$ ve her üçüne katılanlara $x = s(F \\cap K \\cap B)$ diyelim. İki temel denklem yazılır: $a + b + x = 46$ ve $a + 2b + 3x = s(F) + s(K) + s(B) = 38 + 36 + 32 = 106$. İlk denklemi ikinciden çıkarırsak $b + 2x = 60 \\Rightarrow b = 60 - 2x$ bulunur. $b \\ge 0$ koşulundan $60 - 2x \\ge 0 \\Rightarrow x \\le 30$ üst sınırı gelir (gerçekten $x = 30$ için $b = 0$, yalnız $F=8$, yalnız $K=6$, yalnız $B=2$ ile $8+6+2+30 = 46$ sağlanır). Diğer yandan $a = 46 - b - x = 46 - (60 - 2x) - x = x - 14$ olup $a \\ge 0$ koşulu $x \\ge 14$ alt sınırını verir ($x = 14$ için $a=0, b=32$ ve ikili bölgeler $14, 10, 8$ seçilerek tüm küme sayıları tam sağlanır). Dolayısıyla $x_{\\max} = 30$, $x_{\\min} = 14$ ve toplamları $30 + 14 = 44$ olur.",
+          "trapNote": "$s(F \\cap K \\cap B)$ için en büyük değeri ezbere $\\min(38, 36, 32) = 32$ almak $b = -4 < 0$ çelişkisine yol açar ve $32 + 14 = 46$ seçeneğine düşürür.",
+          "verifyRef": "verify_mat_01_13"
+        },
+        {
+          "id": "MAT-01-14",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.16",
+            "KB3.2",
+            "MAB1",
+            "E3.7"
+          ],
+          "contextTag": "Cebirsel Güç İndirgeme Sentezi",
+          "stem": "Pozitif bir $x$ gerçek sayısı $$x - 2\\sqrt{x} - 1 = 0$$ denklemini sağlamaktadır. Buna göre $$\\frac{x^6 + 1}{x^3} - 5\\left(\\frac{x^4 + 1}{x^2}\\right)$$ ifadesinin değeri kaçtır?",
+          "options": {
+            "A": "18",
+            "B": "28",
+            "C": "38",
+            "D": "46",
+            "E": "64"
+          },
+          "answer": "B",
+          "solution": "$x > 0$ olduğu için verilen denklemin her iki tarafını $\\sqrt{x}$ ile bölelim: $\\sqrt{x} - 2 - \\frac{1}{\\sqrt{x}} = 0 \\Rightarrow \\sqrt{x} - \\frac{1}{\\sqrt{x}} = 2$. Her iki tarafın karesi alınırsa $x - 2 + \\frac{1}{x} = 4 \\Rightarrow x + \\frac{1}{x} = 6$ bulunur. Sorulan ifade $\\left(x^3 + \\frac{1}{x^3}\\right) - 5\\left(x^2 + \\frac{1}{x^2}\\right)$ biçiminde düzenlenebilir. Şimdi kare ve küp özdeşliklerini uygulayalım: $x^2 + \\frac{1}{x^2} = \\left(x + \\frac{1}{x}\\right)^2 - 2 = 6^2 - 2 = 34$ ve $x^3 + \\frac{1}{x^3} = \\left(x + \\frac{1}{x}\\right)^3 - 3\\left(x + \\frac{1}{x}\\right) = 6^3 - 3(6) = 216 - 18 = 198$ elde edilir. Yerine yazıldığında $198 - 5(34) = 198 - 170 = 28$ bulunur.",
+          "trapNote": "$\\left(\\sqrt{x} - \\frac{1}{\\sqrt{x}}\\right)^2$ açılımındaki $-2$ terimini sağ tarafa $-2$ diye geçirmek veya $x^3 + x^{-3}$ özdeşliğinde $-3(6)$ terimini $+3(6)$ almak yanlış sonuç üretir.",
+          "verifyRef": "verify_mat_01_14"
+        },
+        {
+          "id": "MAT-01-15",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.16",
+            "KB3.2",
+            "MAB1",
+            "MAB4"
+          ],
+          "contextTag": "Üslü Sistem & Küp Özdeşliği",
+          "stem": "$a$ ve $b$ gerçek sayıları için $$3^a + 3^b = 11 \\quad \\text{ve} \\quad 27^a + 27^b = 440$$ eşitlikleri veriliyor. Buna göre $9^a + 9^b + 2^{a + b}$ ifadesinin değeri kaçtır?",
+          "options": {
+            "A": "48",
+            "B": "67",
+            "C": "70",
+            "D": "75",
+            "E": "102"
+          },
+          "answer": "D",
+          "solution": "$u = 3^a > 0$ ve $v = 3^b > 0$ dönüşümü yapalım. Bu durumda $u + v = 11$ ve $27^a + 27^b = u^3 + v^3 = 440$ olur. Küp toplamı özdeşliğinden $(u + v)^3 - 3uv(u + v) = 440 \\Rightarrow 11^3 - 3uv(11) = 440 \\Rightarrow 1331 - 33uv = 440 \\Rightarrow 33uv = 891 \\Rightarrow uv = 27$ elde edilir. $u \\cdot v = 3^a \\cdot 3^b = 3^{a+b} = 27 = 3^3$ olduğundan tabanların eşitliği gereği $a + b = 3$ kesin olarak bulunur (dikkat: $a$ ve $b$ tek tek irrasyonel olmalarına rağmen toplamları $3$'tür). Ayrıca $9^a + 9^b = u^2 + v^2 = (u + v)^2 - 2uv = 11^2 - 2(27) = 121 - 54 = 67$ hesaplanır. Sonuç olarak $9^a + 9^b + 2^{a+b} = 67 + 2^3 = 67 + 8 = 75$ bulunur.",
+          "trapNote": "$u^2 + v^2$ hesaplanırken $2uv$ yerine tek $uv$ çıkarmak $94 + 8 = 102$ sonucuna, son adımda $2^{a+b} = 8$ yerine $a + b = 3$ eklemek ise $70$ seçeneğine düşürür.",
+          "verifyRef": "verify_mat_01_15"
+        },
+        {
+          "id": "MAT-01-16",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.14",
+            "KB2.18",
+            "MAB2",
+            "E3.6"
+          ],
+          "contextTag": "Köklü Çarpım & Alt Küme Sayma",
+          "stem": "$$A = \\left\\{\\sqrt{2},\\, \\sqrt{3},\\, \\sqrt{4},\\, \\sqrt{6},\\, \\sqrt{8},\\, \\sqrt{9},\\, \\sqrt{12},\\, \\sqrt{18}\\right\\}$$ kümesinin en az iki elemanlı alt kümelerinden kaç tanesinde, seçilen elemanların tamamının çarpımı bir tam sayı olur?",
+          "options": {
+            "A": "55",
+            "B": "61",
+            "C": "62",
+            "D": "63",
+            "E": "64"
+          },
+          "answer": "B",
+          "solution": "Önce $A$ kümesindeki elemanları en sade köklü biçimlerine göre dört sınıfa ayıralım: Rasyonel ($1$ tipi): $\\{\\sqrt{4}=2,\\, \\sqrt{9}=3\\}$ ($2$ eleman); $\\sqrt{2}$ tipi: $\\{\\sqrt{2},\\, \\sqrt{8}=2\\sqrt{2},\\, \\sqrt{18}=3\\sqrt{2}\\}$ ($3$ eleman); $\\sqrt{3}$ tipi: $\\{\\sqrt{3},\\, \\sqrt{12}=2\\sqrt{3}\\}$ ($2$ eleman); $\\sqrt{6}$ tipi: $\\{\\sqrt{6}\\}$ ($1$ eleman). Bir alt kümenin elemanları çarpımının tam sayı olması için çarpımdaki toplam $\\sqrt{2}$ ve $\\sqrt{3}$ kuvvetlerinin ikisinin de çift olması gerekir. Durum 1 ($\\sqrt{6}$ seçilmezse): $\\sqrt{2}$ tipinden çift sayıda ($\\binom{3}{0}+\\binom{3}{2} = 4$ yol), $\\sqrt{3}$ tipinden çift sayıda ($\\binom{2}{0}+\\binom{2}{2} = 2$ yol) ve rasyonel gruptan serbestçe ($2^2 = 4$ yol) seçim yapılır; toplam $4 \\times 2 \\times 4 = 32$ alt küme. Durum 2 ($\\sqrt{6}$ seçilirse): $\\sqrt{2}$ tipinden tek sayıda ($\\binom{3}{1}+\\binom{3}{3} = 4$ yol), $\\sqrt{3}$ tipinden tek sayıda ($\\binom{2}{1} = 2$ yol) ve rasyonel gruptan serbestçe ($4$ yol) seçim yapılır; yine $4 \\times 2 \\times 4 = 32$ alt küme. Toplam $32 + 32 = 64$ alt küme çarpımı tam sayı yapar. Bunların içinden en az iki elemanlı olmayanlar çıkarılmalıdır: boş küme $\\emptyset$ ($1$ adet) ve tek elemanlı tam sayı alt kümeleri $\\{\\sqrt{4}\\}$ ile $\\{\\sqrt{9}\\}$ ($2$ adet). Sonuç $64 - 1 - 2 = 61$ bulunur.",
+          "trapNote": "$64$ sayısından boş kümeyi ($1$) veya $\\{\\sqrt{4}\\}, \\{\\sqrt{9}\\}$ tek elemanlı kümelerini ($2$) çıkarmayı unutmak ya da tüm $8$ tek elemanlı kümeyi çıkarmak ($64 - 9 = 55$) sık yapılan hatalardır.",
+          "verifyRef": "verify_mat_01_16"
+        },
+        {
+          "id": "MAT-01-17",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.10",
+            "KB2.16",
+            "MAB1",
+            "E3.7"
+          ],
+          "contextTag": "Kesirli Üs Sınırları & Küme Farkı",
+          "stem": "$A = \\left\\{n \\in \\mathbb{Z} : 3^{7/3} < n < 5^{5/2}\\right\\}$ kümesi ve $B = \\{3k : k \\in \\mathbb{Z}\\}$ kümesi tanımlanıyor. Buna göre $s(A \\setminus B)$ kaçtır?",
+          "options": {
+            "A": "27",
+            "B": "28",
+            "C": "29",
+            "D": "30",
+            "E": "31"
+          },
+          "answer": "C",
+          "solution": "Yaklaşık ondalık yuvarlama hata yapabileceğinden her iki sınırı tam kuvvet alarak kesin olarak belirleyelim. Alt sınır için $n > 3^{7/3} \\iff n^3 > 3^7 = 2187$ olmalıdır. Ardışık küplere baktığımızda $12^3 = 1728 < 2187 < 2197 = 13^3$ olduğundan $12 < 3^{7/3} < 13$ bulunur; dolayısıyla $A$ kümesindeki en küçük tam sayı $n_{\\min} = 13$'tür. Üst sınır için $n < 5^{5/2} \\iff n^2 < 5^5 = 3125$ olmalıdır. Ardışık karelere baktığımızda $55^2 = 3025 < 3125 < 3136 = 56^2$ olduğundan $55 < 5^{5/2} < 56$ bulunur; dolayısıyla en büyük tam sayı $n_{\\max} = 55$'tir. Buna göre $A = \\{13, 14, \\dots, 55\\}$ olup eleman sayısı $s(A) = 55 - 13 + 1 = 43$'tür. $A$ içindeki $3$'ün katları $A \\cap B = \\{15, 18, \\dots, 54\\}$ olup eleman sayısı $\\frac{54 - 15}{3} + 1 = 14$'tür. Sonuç olarak $s(A \\setminus B) = 43 - 14 = 29$ bulunur.",
+          "trapNote": "$\\sqrt[3]{3} \\approx 1,45$ veya $\\sqrt{5} \\approx 2,24$ gibi yuvarlamalar $13$'ü dışarıda bırakmaya ya da $56$'yı içeri almaya neden olur; her zaman tam küp ($13^3=2197$) ve tam kare ($56^2=3136$) karşılaştırması yapılmalıdır.",
+          "verifyRef": "verify_mat_01_17"
+        },
+        {
+          "id": "MAT-01-18",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.16",
+            "KB3.2",
+            "MAB1",
+            "MAB4"
+          ],
+          "contextTag": "Üç Değişkenli Tam Kare Özdeşliği",
+          "stem": "$a, b, c$ gerçek sayıları için $$a^2 + b^2 + c^2 = ab + bc + ca + 21$$ ve $$a - b = 4, \\qquad a + b + c = 21$$ eşitlikleri sağlanmaktadır. Buna göre $c$ sayısının alabileceği değerlerin çarpımı kaçtır?",
+          "options": {
+            "A": "14",
+            "B": "27",
+            "C": "35",
+            "D": "40",
+            "E": "45"
+          },
+          "answer": "E",
+          "solution": "Üç değişkenli temel özdeşliğe göre $a^2 + b^2 + c^2 - (ab + bc + ca) = \\frac{1}{2}\\big[(a - b)^2 + (b - c)^2 + (c - a)^2\\big] = 21$ olduğundan $(a - b)^2 + (b - c)^2 + (c - a)^2 = 42$ elde edilir. $b - c = t$ dersek $a - b = 4$ verildiği için $a - c = (a - b) + (b - c) = t + 4$ olur. Özdeşlikte yerine yazılırsa $4^2 + t^2 + (t + 4)^2 = 42 \\Rightarrow 16 + t^2 + t^2 + 8t + 16 = 42 \\Rightarrow 2t^2 + 8t - 10 = 0 \\Rightarrow t^2 + 4t - 5 = 0 \\Rightarrow (t + 5)(t - 1) = 0$ bulunur. Buradan $t = 1$ veya $t = -5$'tir. Şimdi $b = c + t$ ve $a = c + t + 4$ ifadelerini $a + b + c = 21$ eşitliğinde kullanalım: $3c + 2t + 4 = 21 \\Rightarrow 3c = 17 - 2t$. İlk kök $t = 1$ için $3c_1 = 15 \\Rightarrow c_1 = 5$ (üçlü: $10, 6, 5$); ikinci kök $t = -5$ için $3c_2 = 27 \\Rightarrow c_2 = 9$ (üçlü: $8, 4, 9$) elde edilir. $c$'nin alabileceği değerlerin çarpımı $5 \\cdot 9 = 45$ bulunur.",
+          "trapNote": "Özdeşliğin başındaki $\\frac{1}{2}$ çarpanını unutmak ($42$ yerine $21$ almak) veya $a + b + c = 3c + 2t + 4$ eşitliğinde $2t$ yerine $t$ yazmak doğru $c$ değerlerine ulaşmayı engeller.",
+          "verifyRef": "verify_mat_01_18"
+        }
+      ]
+    }
+  ],
+  "openEnded": [
+    {
+      "id": "MAT-01-OE1",
+      "title": "Lazer Mesafe Sensörü Kalibrasyonu: Aralıklar, Kümeler ve Köklü Sentez",
+      "tymmCodes": [
+        "KB2.10",
+        "KB2.14",
+        "KB2.16",
+        "MAB1",
+        "MAB2",
+        "MAB3",
+        "Görsel Okuryazarlık"
+      ],
+      "totalPoints": 12,
+      "context": "Bir optik mühendislik laboratuvarında geliştirilen lazer mesafe sensörünün $x \\in [0,\\, 12]$ kalibrasyon indeksine bağlı çıkış gerilimi $V(x) = \\sqrt{x + 4}\\text{ volt}$ kuralıyla modellenmiştir. Aşağıdaki grafikte kalibrasyon eğrisi ile sensörün kararlı ölçüm yaptığı taralı güvenli çalışma bandı $\\left[\\frac{5}{2},\\, \\frac{7}{2}\\right]$ gösterilmektedir.",
+      "svgSpec": {
+        "type": "coordinatePlot",
+        "width": 340,
+        "height": 205,
+        "title": "Lazer Sensör Kalibrasyon Eğrisi V(x) = √(x + 4) ve Güvenli Çalışma Bandı",
+        "xMin": 0,
+        "xMax": 13,
+        "yMin": 0,
+        "yMax": 4.5,
+        "xStep": 1,
+        "yStep": 0.5,
+        "xTicks": [
+          0,
+          2,
+          4,
+          5,
+          6,
+          8,
+          10,
+          12
+        ],
+        "yTicks": [
+          1,
+          2,
+          2.5,
+          3,
+          3.5,
+          4
+        ],
+        "xLabel": "x",
+        "yLabel": "V(x)",
+        "padL": 36,
+        "padR": 22,
+        "padT": 20,
+        "padB": 28,
+        "shadedPolygons": [
+          {
+            "points": [
+              [
+                0,
+                2.5
+              ],
+              [
+                13,
+                2.5
+              ],
+              [
+                13,
+                3.5
+              ],
+              [
+                0,
+                3.5
+              ]
+            ],
+            "fill": "#DBEAFE",
+            "opacity": 0.65,
+            "stroke": "#93C5FD"
+          }
+        ],
+        "polylines": [
+          {
+            "points": [
+              [
+                0,
+                2.0
+              ],
+              [
+                0.5,
+                2.1213
+              ],
+              [
+                1,
+                2.2361
+              ],
+              [
+                1.5,
+                2.3452
+              ],
+              [
+                2,
+                2.4495
+              ],
+              [
+                2.25,
+                2.5
+              ],
+              [
+                3,
+                2.6458
+              ],
+              [
+                4,
+                2.8284
+              ],
+              [
+                5,
+                3.0
+              ],
+              [
+                6,
+                3.1623
+              ],
+              [
+                7,
+                3.3166
+              ],
+              [
+                8,
+                3.4641
+              ],
+              [
+                8.25,
+                3.5
+              ],
+              [
+                9,
+                3.6056
+              ],
+              [
+                10,
+                3.7417
+              ],
+              [
+                11,
+                3.873
+              ],
+              [
+                12,
+                4.0
+              ]
+            ],
+            "color": "#1D4ED8",
+            "width": 2.2,
+            "label": "V(x) = √(x+4)",
+            "labelPos": [
+              8.6,
+              3.95
+            ],
+            "labelDx": 0,
+            "labelDy": -4
+          }
+        ],
+        "lines": [
+          {
+            "x1": 0,
+            "y1": 2.5,
+            "x2": 13,
+            "y2": 2.5,
+            "color": "#1E3A8A",
+            "width": 1.1,
+            "dashed": true
+          },
+          {
+            "x1": 0,
+            "y1": 3.5,
+            "x2": 13,
+            "y2": 3.5,
+            "color": "#1E3A8A",
+            "width": 1.1,
+            "dashed": true
+          },
+          {
+            "x1": 2.25,
+            "y1": 0,
+            "x2": 2.25,
+            "y2": 2.5,
+            "color": "#0D9488",
+            "width": 1.2,
+            "dashed": true
+          },
+          {
+            "x1": 8.25,
+            "y1": 0,
+            "x2": 8.25,
+            "y2": 3.5,
+            "color": "#0D9488",
+            "width": 1.2,
+            "dashed": true
+          }
+        ],
+        "points": [
+          {
+            "x": 0,
+            "y": 2,
+            "color": "#1D4ED8",
+            "label": "(0, 2)",
+            "dx": 16,
+            "dy": -6
+          },
+          {
+            "x": 5,
+            "y": 3,
+            "color": "#1D4ED8",
+            "label": "(5, 3)",
+            "dx": 16,
+            "dy": 10
+          },
+          {
+            "x": 12,
+            "y": 4,
+            "color": "#1D4ED8",
+            "label": "(12, 4)",
+            "dx": -14,
+            "dy": -10
+          },
+          {
+            "x": 2.25,
+            "y": 2.5,
+            "color": "#0D9488",
+            "hollow": false
+          },
+          {
+            "x": 8.25,
+            "y": 3.5,
+            "color": "#0D9488",
+            "hollow": false
+          }
+        ],
+        "annotations": [
+          {
+            "x": 11.0,
+            "y": 3.0,
+            "text": "Güvenli Bant",
+            "color": "#1E3A8A"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "label": "a",
+          "prompt": "Sensör çıktısı $V(x) = \\sqrt{x + 4}$ değerinin güvenli çalışma bandı $\\left[\\frac{5}{2},\\, \\frac{7}{2}\\right]$ içinde kalması için $x$ gerçel sayısının ait olması gereken $A$ aralığını bulunuz ve bu aralıktaki tam sayıların kümesini liste yöntemiyle yazınız.",
+          "points": 3
+        },
+        {
+          "label": "b",
+          "prompt": "Evrensel küme $E = \\{1, 2, 3, \\dots, 12\\}$ olmak üzere; $P$: $A$ aralığındaki tam sayılar, $Q$: $V(x) = \\sqrt{x + 4}$ çıktısını rasyonel sayı yapan $E$ elemanları ve $R$: $E$ kümesindeki çift sayılar olarak tanımlanıyor. Buna göre $(P \\cup R)' \\cup (P \\cap Q)$ kümesinin elemanlarını liste yöntemiyle ve eleman sayısını bulunuz.",
+          "points": 3
+        },
+        {
+          "label": "c",
+          "prompt": "$x_1 = 3$ ve $x_2 = 8$ kalibrasyon noktalarının çıktıları $V_1 = \\sqrt{7}$ ve $V_2 = \\sqrt{12}$ olmak üzere, sapma katsayısı $D = \\frac{5}{V_2 - V_1} - 2\\sqrt{3}$ biçiminde tanımlanıyor. $D$ sayısının en sade değerini bulunuz ve $D$ irrasyonel olmasına rağmen $D^2$ sayısının neden rasyonel olduğunu gerekçelendiriniz.",
+          "points": 3
+        },
+        {
+          "label": "d",
+          "prompt": "$a, b \\in [0,\\, 12]$ kalibrasyon değerleri için $u = \\sqrt{a + 4}$ ve $v = \\sqrt{b + 4}$ çıktılarının $u - v = 1$ ve $u \\cdot v = 9$ eşitliklerini sağladığı ölçülüyor. $a$ ve $b$ değerlerini ayrı ayrı hesaplamadan $a + b$ toplamını cebirsel özdeşlik kullanarak bulunuz.",
+          "points": 3
+        }
+      ],
+      "rubric": [
+        {
+          "criterion": "1. Köklü Eşitsizlik ve Gerçek Sayı Aralığı (a şıkkı)",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "Kare alma işlemini hatasız uygular, $A = \\left[\\frac{9}{4},\\, \\frac{33}{4}\\right]$ aralığını ve $\\{3, 4, 5, 6, 7, 8\\}$ tam sayı kümesini eksiksiz yazar."
+            },
+            {
+              "label": "Kısmi",
+              "points": 1,
+              "descriptor": "$A$ aralığını doğru kurar ancak uç noktaları veya tam sayı listesini eksik/hatalı yazar."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Köklü eşitsizliği çözemez veya aralık oluşturamaz."
+            }
+          ]
+        },
+        {
+          "criterion": "2. Küme İşlemleri ve De Morgan Analizi (b şıkkı)",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "$P, Q = \\{5, 12\\}$ ve $R$ kümelerini doğru belirler; $(P \\cup R)' = \\{1, 9, 11\\}$, $P \\cap Q = \\{5\\}$ ve birleşimi $\\{1, 5, 9, 11\\}$ (eleman sayısı $4$) olarak tam bulur."
+            },
+            {
+              "label": "Kısmi",
+              "points": 1,
+              "descriptor": "Kümelerden en az ikisini doğru belirler ancak tümleyen veya birleşim işleminde hata yapar."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Kümeleri tanımlayamaz ve işlem sonucuna ulaşamaz."
+            }
+          ]
+        },
+        {
+          "criterion": "3. Eşlenik Rasyonelleştirme ve Sayı Kümesi Gerekçelendirmesi (c şıkkı)",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "$\\frac{5}{\\sqrt{12} - \\sqrt{7}} = 2\\sqrt{3} + \\sqrt{7}$ dönüşümüyle $D = \\sqrt{7}$ bulur; $D^2 = 7 = \\frac{7}{1} \\in \\mathbb{Q}$ olduğunu ve irrasyonel sayıların çarpma altında kapalı olmadığını açıklar."
+            },
+            {
+              "label": "Kısmi",
+              "points": 2,
+              "descriptor": "$D = \\sqrt{7}$ değerini doğru hesaplar fakat $D^2 = 7$'nin rasyonel olma gerekçesini eksik bırakır."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Eşlenikle payda rasyonelleştiremez."
+            }
+          ]
+        },
+        {
+          "criterion": "4. Cebirsel Özdeşlikle Genelleme (d şıkkı)",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "$u^2 + v^2 = (u - v)^2 + 2uv = 19$ özdeşliğini kurar ve $u^2 + v^2 = a + b + 8$ bağıntısından $a + b = 11$ sonucuna hatasız ulaşır."
+            },
+            {
+              "label": "Kısmi",
+              "points": 1,
+              "descriptor": "$u^2 + v^2 = 19$ değerini bulur ancak $+8$ sabitini çıkarmayı unutur veya işaret hatası yapar."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Özdeşlik bağlantısını kuramaz."
+            }
+          ]
+        }
+      ],
+      "sampleSolution": "a) Güvenli çalışma bandı için $\\frac{5}{2} \\le \\sqrt{x + 4} \\le \\frac{7}{2}$ eşitsizliğinde tüm taraflar pozitif olduğundan kare alınır: $\\frac{25}{4} \\le x + 4 \\le \\frac{49}{4} \\Rightarrow \\frac{9}{4} \\le x \\le \\frac{33}{4}$. Dolayısıyla $A = \\left[\\frac{9}{4},\\, \\frac{33}{4}\\right] = [2,25;\\, 8,25]$ aralığı elde edilir. Bu aralıktaki tam sayıların kümesi $P = \\{3, 4, 5, 6, 7, 8\\}$ (6 eleman) olur.\nb) $E = \\{1, 2, \\dots, 12\\}$ içinde $x + 4$ toplamını tam kare ($9$ veya $16$) yapan elemanlar $Q = \\{5, 12\\}$ ve çift sayılar $R = \\{2, 4, 6, 8, 10, 12\\}$ olarak bulunur. $P \\cup R = \\{2, 3, 4, 5, 6, 7, 8, 10, 12\\}$ olduğundan $(P \\cup R)' = E \\setminus (P \\cup R) = \\{1, 9, 11\\}$ (De Morgan ile $P' \\cap R'$) elde edilir. Ayrıca $P \\cap Q = \\{5\\}$ olduğundan $(P \\cup R)' \\cup (P \\cap Q) = \\{1, 5, 9, 11\\}$ ve eleman sayısı $4$'tür.\nc) $V_2 - V_1 = \\sqrt{12} - \\sqrt{7}$ olup payda eşleniğiyle çarpılırsa $\\frac{5}{\\sqrt{12} - \\sqrt{7}} = \\frac{5(\\sqrt{12} + \\sqrt{7})}{12 - 7} = \\sqrt{12} + \\sqrt{7} = 2\\sqrt{3} + \\sqrt{7}$ elde edilir. Buradan $D = (2\\sqrt{3} + \\sqrt{7}) - 2\\sqrt{3} = \\sqrt{7}$ bulunur. $7$ tam kare olmadığı için $D = \\sqrt{7}$ irrasyoneldir; ancak $D^2 = (\\sqrt{7})^2 = 7 = \\frac{7}{1} \\in \\mathbb{Q}$ olduğundan karesi rasyoneldir (irrasyonel sayılar kümesi çarpma işlemine göre kapalı değildir).\nd) $u^2 + v^2 = (u - v)^2 + 2uv = 1^2 + 2(9) = 1 + 18 = 19$ özdeşliği yazılır. Tanım gereği $u^2 = a + 4$ ve $v^2 = b + 4$ olduğundan $u^2 + v^2 = (a + 4) + (b + 4) = a + b + 8 = 19 \\Rightarrow a + b = 11$ olarak bulunur.",
+      "verifyRef": "verify_mat_01_oe1"
+    }
+  ]
+}

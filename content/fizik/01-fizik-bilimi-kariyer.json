@@ -1,0 +1,1052 @@
+{
+  "meta": {
+    "bookTitle": "MAARİF 2028 · Hibrit TYT Sayısal + Türkçe Soru Bankası",
+    "subject": "Fizik",
+    "subjectKey": "fizik",
+    "gradeLevels": [
+      9
+    ],
+    "themeNumber": 1,
+    "themeId": "FIZ-01",
+    "title": "Fizik Bilimi ve Kariyer Keşfi",
+    "accentColor": "#0369A1",
+    "accentDark": "#0C4A6E",
+    "pastelBg": "#F0F9FF",
+    "borderColor": "#BAE6FD",
+    "estimatedPages": 7
+  },
+  "pusula": {
+    "learningOutcomes": [
+      {
+        "code": "FİZ.9.1.1",
+        "text": "Fizik biliminin doğasını, tanımını ve alt alanlarını (Mekanik, Termodinamik, Katıhâl, Atom, Nükleer, Yüksek Enerji ve Plazma Fiziği) günlük yaşam ve teknoloji bağlamında ilişkilendirebilme",
+        "processComponents": [
+          "Mühendislik ve araştırma projelerini ilgili fizik alt alanlarıyla kanıta dayalı olarak eşleştirir.",
+          "Atom fiziği (elektron kabuğu, nanoyapı) ile nükleer fizik (çekirdek bozunması, radyoizotop) arasındaki kapsam sınırını ayırt eder."
+        ]
+      },
+      {
+        "code": "FİZ.9.1.2",
+        "text": "Fiziksel nicelikleri temel/türetilmiş ve skaler/vektörel olarak sınıflandırabilme; SI birim sistemi, önek dönüşümleri ve boyut analizi yapabilme",
+        "processComponents": [
+          "Türetilmiş büyüklükleri temel SI birimleriyle ($\\text{kg, m, s, A, K, mol, cd}$) ifade ederek boyutsal tutarlılığı test eder.",
+          "Akışkanlar, 1B sabit ivmeli hareket, enerji verimliliği ve topraklama bağıntılarında bilinmeyen üs ve birim dönüşümlerini hesaplar."
+        ]
+      },
+      {
+        "code": "FİZ.9.1.3",
+        "text": "Ölçme araçlarının duyarlılığını, sistematik ve rastgele hata türlerini, doğruluk ile kesinlik farkını deneysel veri ve grafikler üzerinden çözümleyebilme",
+        "processComponents": [
+          "Kalibrasyon eğrilerinden sabit ofset (sıfır kayması) ve ölçek (eğim) hatalarını ayırır.",
+          "Mutlak hata, bağıl hata ve en kötü durum belirsizlik aralığı ile ölçüm güvenilirliğini değerlendirir."
+        ]
+      },
+      {
+        "code": "FİZ.9.1.4",
+        "text": "TÜBİTAK, TENMAK, ASELSAN, TUA, CERN, ESA ve NASA gibi bilimsel araştırma merkezlerinin çalışmalarını kariyer alanlarıyla ilişkilendirebilme",
+        "processComponents": [
+          "Araştırma merkezlerinin öncelikli deney ve geliştirme verilerini okuyarak oransal performans ve hata iyileşmesini karşılaştırır."
+        ]
+      }
+    ],
+    "tymmBadges": {
+      "kb": [
+        "KB2.4",
+        "KB2.5",
+        "KB2.10",
+        "KB2.16",
+        "KB2.18",
+        "KB3.2"
+      ],
+      "alan": [
+        "FBAB1",
+        "FBAB2",
+        "FBAB8",
+        "FBAB9",
+        "FBAB11",
+        "FBAB12"
+      ],
+      "egilim": [
+        "E1.3",
+        "E2.2",
+        "E3.6",
+        "E3.7",
+        "E3.10"
+      ],
+      "sdb": [
+        "SDB1.2",
+        "SDB2.1",
+        "SDB3.3"
+      ],
+      "ede": [
+        "Dürüstlük",
+        "Sorumluluk",
+        "Çalışkanlık",
+        "Tasarruf"
+      ],
+      "okuryazarlik": [
+        "Veri Okuryazarlığı",
+        "Görsel Okuryazarlık",
+        "Bilgi Okuryazarlığı",
+        "Sürdürülebilirlik Okuryazarlığı"
+      ]
+    },
+    "keyFormulas": [
+      "SI temel birimleri: uzunluk ($\\text{m}$), kütle ($\\text{kg}$), zaman ($\\text{s}$), akım şiddeti ($\\text{A}$), sıcaklık ($\\text{K}$), madde miktarı ($\\text{mol}$), ışık şiddeti ($\\text{cd}$).",
+      "Boyut tutarlılığı: $[F] = \\text{M L T}^{-2}$, $[P_{\\text{basınç}}] = \\text{M L}^{-1}\\text{T}^{-2}$, $[P_{\\text{güç}}] = \\text{M L}^{2}\\text{T}^{-3}$, $[\\eta] = \\text{M L}^{-1}\\text{T}^{-1}$.",
+      "Mutlak hata $\\Delta x = |x_{\\text{ölç}} - x_{\\text{ger}}|$ ve bağıl hata $\\varepsilon = \\dfrac{|x_{\\text{ölç}} - x_{\\text{ger}}|}{x_{\\text{ger}}}$ (yüzde için $\\times 100$).",
+      "Küçük bağıl hata yayılımı: $Q = k \\cdot x^{p} y^{q}$ ($k$ boyutsuz sabit) ise $\\varepsilon_Q \\approx |p|\\varepsilon_x + |q|\\varepsilon_y$.",
+      "Sistematik hata grafiği: $y = m x + b$ doğrusunda $b \\neq 0$ sıfır kaymasını (ofset), $m \\neq m_{\\text{ger}}$ ölçek (eğim) hatasını gösterir."
+    ],
+    "trapNotes": [
+      "Elektrik akım şiddeti ($\\text{A}$) devrede yön gösterilse bile SI sınıflandırmasında temel ve skaler bir niceliktir.",
+      "Bağıl hata paydasında ölçülen değer değil, referans (gerçek) değer kullanılır: $(x_{\\text{ölç}} - x_{\\text{ger}})/x_{\\text{ger}}$.",
+      "Ölçüm sayısını artırmak rastgele hataların ortalamaya etkisini azaltır; ancak sıfır kayması veya dara kaynaklı sistematik hatayı yok etmez.",
+      "Oran sorularında $P = \\frac{1}{2}\\rho A v^3$ veya $P_d = \\frac{1}{2}\\rho v^2$ gibi üslü niceliklerde hız hatası/artışı üssüyle birlikte baskın büyür."
+    ]
+  },
+  "tests": [
+    {
+      "tier": 1,
+      "title": "BASAMAK 1 · HIZLI SÜREÇ GİRİŞİ",
+      "subtitle": "SI Sınıflandırması, Temel Birimler ve Fizik Alt Alanları",
+      "questions": [
+        {
+          "id": "FIZ-01-01",
+          "tier": 1,
+          "tymmCodes": [
+            "KB2.5",
+            "FBAB2",
+            "E3.7"
+          ],
+          "contextTag": "SI Temel / Türetilmiş ve Skaler / Vektörel",
+          "stem": "Bir güneş enerjili su pompalama istasyonunun teknik raporunda beş fiziksel nicelik aşağıdaki tabloda sınıflandırılmıştır. Buna göre tablodaki satırlardan hangisinin üç sütunu da SI standardına göre tamamen doğrudur?",
+          "table": {
+            "headers": [
+              "Satır",
+              "Nicelik",
+              "Sınıf",
+              "Yön Özelliği",
+              "SI Birim İfadesi"
+            ],
+            "rows": [
+              [
+                "I",
+                "İvme",
+                "Türetilmiş",
+                "Vektörel",
+                "m/s"
+              ],
+              [
+                "II",
+                "Basınç",
+                "Türetilmiş",
+                "Skaler",
+                "kg/(m·s²)"
+              ],
+              [
+                "III",
+                "Akım şiddeti",
+                "Temel",
+                "Vektörel",
+                "A"
+              ],
+              [
+                "IV",
+                "Enerji",
+                "Türetilmiş",
+                "Vektörel",
+                "J"
+              ],
+              [
+                "V",
+                "Kütle",
+                "Temel",
+                "Skaler",
+                "g"
+              ]
+            ]
+          },
+          "options": {
+            "A": "I",
+            "B": "II",
+            "C": "III",
+            "D": "IV",
+            "E": "V"
+          },
+          "answer": "B",
+          "solution": "Her satırı üç kritere göre (temel/türetilmiş, skaler/vektörel, SI birimi) denetleyelim. I. satırda ivme türetilmiş ve vektöreldir ancak SI birimi $\\text{m/s}$ değil $\\text{m/s}^2$'dir. II. satırda basınç $P = F/A$ olduğundan türetilmiştir, yön belirtmeyen skaler bir büyüklüktür ve SI birimi $\\text{N/m}^2 = (\\text{kg}\\cdot\\text{m/s}^2)/\\text{m}^2 = \\text{kg}/(\\text{m}\\cdot\\text{s}^2)$ şeklindedir; üç sütun da doğrudur. III. satırda elektrik akım şiddeti temel niceliktir fakat vektör toplama kurallarına uymadığı için skalerdir. IV. satırda enerji türetilmiş olmakla birlikte skalerdir. V. satırda kütlenin SI temel birimi gram ($\\text{g}$) değil kilogram ($\\text{kg}$)'dır. Bu nedenle yalnızca II. satır doğrudur.",
+          "trapNote": "Akım şiddetinin devre şemalarında okla gösterilmesi vektörel olduğu yanılgısına, gramın günlük kullanımı da SI birimi sanılmasına yol açar.",
+          "verifyRef": "verify_fiz_01_01"
+        },
+        {
+          "id": "FIZ-01-02",
+          "tier": 1,
+          "tymmCodes": [
+            "KB2.5",
+            "FBAB2",
+            "E1.3"
+          ],
+          "contextTag": "Fizik Alt Alanları ve Araştırma Merkezleri",
+          "stem": "Türkiye ve dünyadaki bilimsel araştırma merkezlerinde yürütülen dört farklı çalışma aşağıda verilen fizik alt alanlarıyla eşleştirilmiştir. Buna göre tablodaki eşleştirmelerden hangileri doğrudur?",
+          "table": {
+            "headers": [
+              "No",
+              "Çalışma Konusu",
+              "Kurum",
+              "Verilen Alt Alan"
+            ],
+            "rows": [
+              [
+                "I",
+                "Proton çarpıştırıcısı ve plazma itki sistemleri",
+                "CERN / ESA",
+                "Yüksek Enerji ve Plazma Fiziği"
+              ],
+              [
+                "II",
+                "Radyoizotop üretimi ve atom çekirdeğinin bozunma enerjisi",
+                "TENMAK",
+                "Atom Fiziği"
+              ],
+              [
+                "III",
+                "Boru hattı akışkan sürtünmesi ve aerodinamik kanat yükleri",
+                "TUA / TÜBİTAK",
+                "Mekanik"
+              ],
+              [
+                "IV",
+                "Yarı iletken mikroçip ve süper iletken kristal bant yapısı",
+                "ASELSAN",
+                "Termodinamik"
+              ]
+            ]
+          },
+          "options": {
+            "A": "I ve II",
+            "B": "II ve IV",
+            "C": "I, II ve III",
+            "D": "I ve III",
+            "E": "II, III ve IV"
+          },
+          "answer": "D",
+          "solution": "Çalışma konularını kapsam tanımlarına göre sınıflandıralım. I. satırda yüksek enerjili proton demetlerinin çarpıştırılması ve iyonize gaz (plazma) itki sistemleri doğrudan Yüksek Enerji ve Plazma Fiziğinin çalışma alanıdır (doğru). II. satırda radyoizotop üretimi ve atom çekirdeğinin bozunması elektron kabuğuyla değil çekirdekle ilgilidir; bu nedenle Atom Fiziği değil Nükleer Fizik olmalıdır (yanlış). III. satırda akışkan hareketi, sürtünme ve kanatlara etkiyen kuvvetler Mekanik alt alanının konusudur (doğru). IV. satırda yarı iletken mikroçip ve süper iletken kristal yapılar ısı aktarımıyla değil yoğun madde özellikleriyle ilgilidir; bu nedenle Termodinamik değil Katıhâl Fiziği olmalıdır (yanlış). Dolayısıyla yalnızca I ve III doğrudur.",
+          "trapNote": "Soru kökünde 'atom çekirdeği' geçtiğinde Atom Fiziğine gitmek en yaygın kavram yanılgısıdır; çekirdek tepkimeleri ve radyoizotoplar Nükleer Fiziğe aittir.",
+          "verifyRef": "verify_fiz_01_02"
+        }
+      ]
+    },
+    {
+      "tier": 2,
+      "title": "BASAMAK 2 · BAĞLAM, DENEY VE VERİ",
+      "subtitle": "Boyut Analizi, Akış Şeması, Kalibrasyon Eğrisi ve Verim Belirsizliği",
+      "questions": [
+        {
+          "id": "FIZ-01-03",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.4",
+            "FBAB8",
+            "E3.7"
+          ],
+          "contextTag": "Akışkanlarda Viskozite ve SI Dönüşümü",
+          "stem": "Bir hidrolik test düzeneğinde paralel iki levha arasındaki akışkanın laminer kayma direnci Newton viskozite bağıntısı olan $F = \\eta \\cdot A \\cdot \\dfrac{\\Delta v}{\\Delta y}$ ile modellenmektedir. Bir deneyde sürtünme kuvveti $F = 240\\text{ mN}$, levhalar arası uzaklık $\\Delta y = 2\\text{ mm}$, levha kesit alanı $A = 40\\text{ cm}^2$ ve hız farkı $\\Delta v = 150\\text{ cm/s}$ ölçülmüştür. Buna göre dinamik viskozite katsayısı $\\eta$'nın sayısal değeri ve temel SI birimleriyle ifadesi aşağıdakilerden hangisidir?",
+          "options": {
+            "A": "$8 \\times 10^{-2}\\text{ kg}\\cdot\\text{m}^{-1}\\cdot\\text{s}$",
+            "B": "$8 \\times 10^{-1}\\text{ kg}\\cdot\\text{m}^{-1}\\cdot\\text{s}^{-1}$",
+            "C": "$8 \\times 10^{-2}\\text{ kg}\\cdot\\text{m}^{-1}\\cdot\\text{s}^{-1}$",
+            "D": "$8 \\times 10^{-3}\\text{ kg}\\cdot\\text{m}\\cdot\\text{s}^{-2}$",
+            "E": "$8 \\times 10^{-4}\\text{ kg}\\cdot\\text{m}^{-1}\\cdot\\text{s}^{-1}$"
+          },
+          "answer": "C",
+          "solution": "Önce tüm verileri SI birimlerine dönüştürelim: $F = 240\\text{ mN} = 0{,}24\\text{ N}$, $\\Delta y = 2\\text{ mm} = 2 \\times 10^{-3}\\text{ m}$, $A = 40\\text{ cm}^2 = 40 \\times 10^{-4}\\text{ m}^2 = 4 \\times 10^{-3}\\text{ m}^2$ ve $\\Delta v = 150\\text{ cm/s} = 1{,}5\\text{ m/s}$. Bağıntıdan $\\eta$ çekildiğinde $\\eta = \\dfrac{F \\cdot \\Delta y}{A \\cdot \\Delta v} = \\dfrac{0{,}24 \\times 2 \\times 10^{-3}}{4 \\times 10^{-3} \\times 1{,}5} = \\dfrac{0{,}48}{6} = 0{,}08 = 8 \\times 10^{-2}$ bulunur. Temel SI birim analizi ise $[\\eta] = \\dfrac{(\\text{kg}\\cdot\\text{m}\\cdot\\text{s}^{-2})(\\text{m})}{(\\text{m}^2)(\\text{m}\\cdot\\text{s}^{-1})} = \\text{kg}\\cdot\\text{m}^{-1}\\cdot\\text{s}^{-1}$ ($\\text{Pa}\\cdot\\text{s}$) verir. Doğru cevap C seçeneğidir.",
+          "trapNote": "Alan dönüşümünde $1\\text{ cm}^2 = 10^{-2}\\text{ m}^2$ almak $100$ kat hata üretir; doğru dönüşüm $(10^{-2}\\text{ m})^2 = 10^{-4}\\text{ m}^2$'dir.",
+          "verifyRef": "verify_fiz_01_03"
+        },
+        {
+          "id": "FIZ-01-04",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.10",
+            "FBAB9",
+            "E3.6",
+            "Görsel Okuryazarlık"
+          ],
+          "contextTag": "Bilimsel Model Doğrulama Akış Şeması",
+          "stem": "Bir araştırma laboratuvarında aday fiziksel modeller aşağıdaki akış şemasından geçirilerek onaylanmaktadır. Üç aday test verisi şöyledir: (X) Basınç modeli $P = \\rho g h$ (yön gereksiz, referans $250\\text{ Pa}$, ölçülen $245\\text{ Pa}$); (Y) İş modeli $W = m a t$ (yön gereksiz, referans $50\\text{ J}$, ölçülen $50\\text{ J}$); (Z) Kuvvet modeli $\\vec{F} = m \\vec{a}$ (yön gerekli, referans $40{,}0\\text{ N}$, ölçülen $41{,}2\\text{ N}$). Buna göre X, Y ve Z modellerinin ulaştığı son durumlar sırasıyla aşağıdakilerden hangisidir?",
+          "svgSpec": {
+            "type": "flowchart",
+            "width": 360,
+            "height": 392,
+            "nodes": [
+              {
+                "id": "st",
+                "kind": "start",
+                "x": 136,
+                "y": 26,
+                "w": 112,
+                "h": 28,
+                "label": "Aday Model"
+              },
+              {
+                "id": "d1",
+                "kind": "decision",
+                "x": 136,
+                "y": 88,
+                "w": 132,
+                "h": 52,
+                "label": "Boyut uyumlu?"
+              },
+              {
+                "id": "rej",
+                "kind": "end",
+                "x": 294,
+                "y": 88,
+                "w": 110,
+                "h": 28,
+                "label": "Modeli Reddet"
+              },
+              {
+                "id": "d2",
+                "kind": "decision",
+                "x": 136,
+                "y": 166,
+                "w": 132,
+                "h": 52,
+                "label": "Yön gerekli?"
+              },
+              {
+                "id": "pvec",
+                "kind": "process",
+                "x": 66,
+                "y": 236,
+                "w": 114,
+                "h": 28,
+                "label": "Vektörel Kontrol"
+              },
+              {
+                "id": "psca",
+                "kind": "process",
+                "x": 238,
+                "y": 236,
+                "w": 112,
+                "h": 28,
+                "label": "Skaler Kontrol"
+              },
+              {
+                "id": "d3",
+                "kind": "decision",
+                "x": 152,
+                "y": 300,
+                "w": 146,
+                "h": 50,
+                "label": "Bağıl hata <= %2?"
+              },
+              {
+                "id": "ok",
+                "kind": "end",
+                "x": 60,
+                "y": 366,
+                "w": 100,
+                "h": 28,
+                "label": "Onaylandı"
+              },
+              {
+                "id": "cal",
+                "kind": "end",
+                "x": 274,
+                "y": 366,
+                "w": 132,
+                "h": 28,
+                "label": "Kalibrasyon Düzelt"
+              }
+            ],
+            "edges": [
+              {
+                "from": "st",
+                "to": "d1",
+                "fromSide": "bottom",
+                "toSide": "top"
+              },
+              {
+                "from": "d1",
+                "to": "rej",
+                "fromSide": "right",
+                "toSide": "left",
+                "label": "Hayır",
+                "labelDy": -14
+              },
+              {
+                "from": "d1",
+                "to": "d2",
+                "fromSide": "bottom",
+                "toSide": "top",
+                "label": "Evet",
+                "labelDx": 22
+              },
+              {
+                "from": "d2",
+                "to": "pvec",
+                "fromSide": "left",
+                "toSide": "top",
+                "route": "step-down",
+                "label": "Evet",
+                "labelDx": -18,
+                "labelDy": -10
+              },
+              {
+                "from": "d2",
+                "to": "psca",
+                "fromSide": "right",
+                "toSide": "top",
+                "route": "step-down",
+                "label": "Hayır",
+                "labelDx": 20,
+                "labelDy": -10
+              },
+              {
+                "from": "pvec",
+                "to": "d3",
+                "fromSide": "bottom",
+                "toSide": "top",
+                "route": "ortho",
+                "midY": 262
+              },
+              {
+                "from": "psca",
+                "to": "d3",
+                "fromSide": "bottom",
+                "toSide": "top",
+                "route": "ortho",
+                "midY": 262
+              },
+              {
+                "from": "d3",
+                "to": "ok",
+                "fromSide": "left",
+                "toSide": "top",
+                "route": "step-down",
+                "label": "Evet",
+                "labelDx": -18,
+                "labelDy": -6
+              },
+              {
+                "from": "d3",
+                "to": "cal",
+                "fromSide": "right",
+                "toSide": "top",
+                "route": "step-down",
+                "label": "Hayır",
+                "labelDx": 14,
+                "labelDy": -6
+              }
+            ]
+          },
+          "options": {
+            "A": "X: Onaylandı, Y: Modeli Reddet, Z: Kalibrasyon Düzelt",
+            "B": "X: Kalibrasyon Düzelt, Y: Modeli Reddet, Z: Kalibrasyon Düzelt",
+            "C": "X: Onaylandı, Y: Onaylandı, Z: Kalibrasyon Düzelt",
+            "D": "X: Onaylandı, Y: Modeli Reddet, Z: Onaylandı",
+            "E": "X: Kalibrasyon Düzelt, Y: Onaylandı, Z: Onaylandı"
+          },
+          "answer": "A",
+          "solution": "Her adayı şema boyunca izleyelim. X için $[\\rho g h] = (\\text{M L}^{-3})(\\text{L T}^{-2})(\\text{L}) = \\text{M L}^{-1}\\text{T}^{-2} = [\\text{Pa}]$ olduğundan boyut uyumludur; skaler kontrolden geçer ve bağıl hata $|245 - 250|/250 = 5/250 = \\%2$ bulunur. Koşul $\\le \\%2$ sınırını içerdiğinden X 'Onaylandı' çıktısına ulaşır. Y için $[m a t] = \\text{M L T}^{-1}$ olup iş/enerji boyutu $[W] = \\text{M L}^2\\text{T}^{-2}$ ile uyuşmaz; bu nedenle ölçülen değer referansa eşit olsa bile ilk kararda 'Modeli Reddet' dalına gider. Z için $[m a] = \\text{M L T}^{-2} = [\\text{N}]$ boyut uyumludur, vektörel kontrolden geçer ancak bağıl hata $|41{,}2 - 40{,}0|/40{,}0 = 1{,}2/40 = \\%3 > \\%2$ olduğundan 'Kalibrasyon Düzelt' çıktısına ulaşır.",
+          "trapNote": "Y adayında ölçülen değerin referansa tam eşit olması boyut hatasını örtmez; ayrıca X'te tam $\\%2$ değeri '$\\le$' eşitsizliği gereği kabul sınırındadır.",
+          "verifyRef": "verify_fiz_01_04"
+        },
+        {
+          "id": "FIZ-01-05",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.4",
+            "FBAB8",
+            "Veri Okuryazarlığı",
+            "E3.7"
+          ],
+          "contextTag": "Araştırma Merkezleri Bağıl Hata Analizi",
+          "stem": "Dört farklı bilimsel araştırma merkezinde geliştirilen ölçüm düzeneklerinin kalibrasyon öncesi (Ön Test) ve kalibrasyon sonrası (Kalibre) ortalama yüzde bağıl hata değerleri sütun grafiğinde verilmiştir. Grafikteki verilere göre;\nI. Mutlak yüzde puan düşüşü en büyük olan merkez TENMAK'tır.\nII. Oransal olarak en yüksek hata azaltımı TENMAK merkezinde sağlanmıştır.\nIII. Dört merkezin ortalama ön test ve kalibre bağıl hataları arasındaki oransal azalış %75'tir.\nyargılarından hangileri doğrudur?",
+          "svgSpec": {
+            "type": "groupedBarChart",
+            "title": "Merkezlere Göre Bağıl Hata Karşılaştırması",
+            "width": 344,
+            "height": 190,
+            "maxY": 10,
+            "stepY": 2,
+            "unit": "Bağıl Hata (%)",
+            "categories": [
+              "TÜBİTAK",
+              "TENMAK",
+              "ASELSAN",
+              "ESA"
+            ],
+            "series": [
+              {
+                "name": "Ön Test",
+                "color": "#0369A1",
+                "values": [
+                  6.0,
+                  8.0,
+                  6.0,
+                  4.0
+                ]
+              },
+              {
+                "name": "Kalibre",
+                "color": "#38BDF8",
+                "values": [
+                  1.2,
+                  2.4,
+                  1.8,
+                  0.6
+                ]
+              }
+            ]
+          },
+          "options": {
+            "A": "Yalnız I",
+            "B": "Yalnız II",
+            "C": "I ve II",
+            "D": "II ve III",
+            "E": "I ve III"
+          },
+          "answer": "E",
+          "solution": "Grafikten merkezlerin (Ön Test, Kalibre) değerlerini okuyalım: TÜBİTAK $(6{,}0;\\ 1{,}2)$, TENMAK $(8{,}0;\\ 2{,}4)$, ASELSAN $(6{,}0;\\ 1{,}8)$ ve ESA $(4{,}0;\\ 0{,}6)$. Mutlak yüzde puan düşüşleri sırasıyla $4{,}8$, $5{,}6$, $4{,}2$ ve $3{,}4$ puan olup en büyüğü $5{,}6$ puanla TENMAK'tır (I doğru). Oransal iyileşmeler ise $(\\text{Ön} - \\text{Kal})/\\text{Ön}$ ile TÜBİTAK $\\%80$, TENMAK $\\%70$, ASELSAN $\\%70$ ve ESA $3{,}4/4{,}0 = \\%85$ bulunur; en yüksek oransal azalış TENMAK değil ESA'dadır (II yanlış). Dört merkezin ortalaması ön testte $24{,}0/4 = 6{,}0$, kalibre sonrasında $6{,}0/4 = 1{,}5$ olup ortalama oransal azalış $(6{,}0 - 1{,}5)/6{,}0 = 4{,}5/6{,}0 = \\%75$'tir (III doğru). Cevap E seçeneğidir.",
+          "trapNote": "Mutlak yüzde puan düşüşü ($5{,}6$ puan) ile başlangıç değerine göre oransal iyileşmeyi ($\\%70$ ve $\\%85$) birbirine karıştırmamak gerekir.",
+          "verifyRef": "verify_fiz_01_05"
+        },
+        {
+          "id": "FIZ-01-06",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.10",
+            "FBAB8",
+            "Görsel Okuryazarlık",
+            "E3.7"
+          ],
+          "contextTag": "Kalibrasyon Eğrisi: Ofset ve Ölçek Hatası",
+          "stem": "Bir rüzgâr tünelinde kullanılan Sensör K ve Sensör L basınç ölçerleri beş farklı referans basınçta test edilmiş ve okuma değerleri grafikte verilmiştir. Her iki sensörün aynı doğrusal eğilimle çalıştığı varsayılırsa, Sensör K ve Sensör L'nin yüzde bağıl hata büyüklüklerinin birbirine eşit olduğu referans basınç değeri kaç kPa'dır?",
+          "svgSpec": {
+            "type": "lineChart",
+            "title": "Sensör K ve Sensör L Kalibrasyon Eğrileri",
+            "width": 344,
+            "height": 195,
+            "minY": 0,
+            "maxY": 120,
+            "stepY": 20,
+            "unit": "Okunan (kPa)",
+            "categories": [
+              "20",
+              "40",
+              "60",
+              "80",
+              "100"
+            ],
+            "series": [
+              {
+                "name": "Sensör K",
+                "color": "#0369A1",
+                "values": [
+                  26,
+                  46,
+                  66,
+                  86,
+                  106
+                ]
+              },
+              {
+                "name": "Sensör L",
+                "color": "#0F766E",
+                "dashed": true,
+                "values": [
+                  16,
+                  32,
+                  48,
+                  64,
+                  80
+                ]
+              }
+            ]
+          },
+          "options": {
+            "A": "24",
+            "B": "30",
+            "C": "36",
+            "D": "40",
+            "E": "48"
+          },
+          "answer": "B",
+          "solution": "Grafikten iki sensörün referans basınç $P$ ile doğrusal ilişkilerini çıkaralım. Sensör K her noktada referanstan sabit $+6\\text{ kPa}$ fazla okumaktadır ($P_K = P + 6$); yani sabit sıfır kayması (ofset) hatası vardır ve bağıl hatası $\\varepsilon_K = 6/P$'dir. Sensör L ise her noktada referansın $0{,}8$ katını okumaktadır ($P_L = 0{,}8P$); yani ölçek (eğim) hatası vardır ve bağıl hata büyüklüğü $\\varepsilon_L = |0{,}8P - P|/P = 0{,}20$ ($\\%20$) değerinde sabittir. İki bağıl hatanın eşit olması için $6/P = 0{,}20 \\Rightarrow P = 30\\text{ kPa}$ olmalıdır. Sağlama: $P = 30\\text{ kPa}$ iken $P_K = 36\\text{ kPa}$ ($6/30 = \\%20$) ve $P_L = 24\\text{ kPa}$ ($6/30 = \\%20$).",
+          "trapNote": "Doğruların kendisini eşitlemek ($P + 6 = 0{,}8P$) negatif sonuç ($-30\\text{ kPa}$) verir; sorulan şey okumaların değil, bağıl hata büyüklüklerinin eşitliğidir.",
+          "verifyRef": "verify_fiz_01_06"
+        },
+        {
+          "id": "FIZ-01-07",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.4",
+            "FBAB11",
+            "Sürdürülebilirlik Okuryazarlığı",
+            "Tasarruf"
+          ],
+          "contextTag": "Enerji Verimliliği ve Ölçüm Aralığı",
+          "stem": "Bir elektrikli su pompasının enerji verimliliği ($\\eta = P_{\\text{çıkan}} / P_{\\text{giriş}}$) kalibrasyon sertifikalı cihazlarla test ediliyor. Cihaz ekranlarında elektriksel giriş gücü $P_{\\text{giriş}} = 245 \\pm 5\\text{ W}$ ve mekanik çıkış gücü $P_{\\text{çıkan}} = 186 \\pm 6\\text{ W}$ olarak okunuyor. Buna göre pompanın gerçek yüzde verim değerinin bulunabileceği en geniş aralık $(\\eta_{\\min},\\ \\eta_{\\max})$ aşağıdakilerden hangisidir?",
+          "options": {
+            "A": "(%72, %76,8)",
+            "B": "(%75, %76,8)",
+            "C": "(%75, %80)",
+            "D": "(%72, %80)",
+            "E": "(%70, %82)"
+          },
+          "answer": "D",
+          "solution": "Ölçüm belirsizliklerinden kesin sınır aralıklarını yazalım: $240\\text{ W} \\le P_{\\text{giriş}} \\le 250\\text{ W}$ ve $180\\text{ W} \\le P_{\\text{çıkan}} \\le 192\\text{ W}$. Oran $\\eta = P_{\\text{çıkan}}/P_{\\text{giriş}}$ en küçük değerini pay en küçük ve payda en büyükken alır: $\\eta_{\\min} = 180/250 = 18/25 = \\%72$. En büyük değerini ise pay en büyük ve payda en küçükken alır: $\\eta_{\\max} = 192/240 = 4/5 = \\%80$. Dört uç nokta ($180/240 = \\%75$, $180/250 = \\%72$, $192/240 = \\%80$, $192/250 = \\%76{,}8$) karşılaştırıldığında en geniş geçerli aralık $(\\%72,\\ \\%80)$ olur. Doğru cevap D seçeneğidir.",
+          "trapNote": "En küçük çıkışı en küçük girişe ($180/240 = \\%75$) bölmek gerçek alt sınırı vermez; bölümde en kötü durum pay ile paydanın zıt uçlarını eşleştirmektir.",
+          "verifyRef": "verify_fiz_01_07"
+        }
+      ]
+    },
+    {
+      "tier": 3,
+      "title": "BASAMAK 3 · 2028 ÖSYM TAVAN VE ZENGİNLEŞTİRME",
+      "subtitle": "Çok Adımlı Boyut Modelleme, Hata Yayılımı ve Doğruluk-Kesinlik Sentezi",
+      "questions": [
+        {
+          "id": "FIZ-01-08",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.16",
+            "FBAB9",
+            "FBAB11",
+            "Sürdürülebilirlik Okuryazarlığı"
+          ],
+          "contextTag": "Akışkan Türbin Gücü ve Boyut Analizi",
+          "stem": "Bir nehir akıntısında çalışan mikro hidroelektrik türbinin ürettiği yararlı güç $P = \\eta \\cdot \\rho^{a} \\cdot A^{b} \\cdot v^{c}$ bağıntısıyla modellenmektedir. Burada $\\eta$ boyutsuz verim katsayısı, $\\rho$ suyun yoğunluğu ($\\text{kg/m}^3$), $A$ akış kesit alanı ($\\text{m}^2$) ve $v$ suyun akış hızıdır ($\\text{m/s}$). İlk durumda $\\eta_1 = \\%60$, $A_1 = 4\\text{ m}^2$, $v_1 = 2\\text{ m/s}$ iken güç $P_1$; ikinci durumda $\\eta_2 = \\%80$, $A_2 = 2\\text{ m}^2$, $v_2 = 3\\text{ m/s}$ iken güç $P_2$ olduğuna göre $P_2 / P_1$ oranı kaçtır?",
+          "options": {
+            "A": "$\\frac{9}{4}$",
+            "B": "$\\frac{27}{16}$",
+            "C": "$\\frac{3}{2}$",
+            "D": "$\\frac{3}{4}$",
+            "E": "$\\frac{9}{8}$"
+          },
+          "answer": "A",
+          "solution": "Boyut analiziyle $a, b, c$ üslerini bulalım. Güç boyutu $[P] = [\\text{W}] = \\text{M L}^2\\text{T}^{-3}$ ve sağ taraf $(\\text{M L}^{-3})^{a}(\\text{L}^2)^{b}(\\text{L T}^{-1})^{c} = \\text{M}^{a}\\text{L}^{-3a+2b+c}\\text{T}^{-c}$ olur. Üs eşitliğinden $a = 1$, $-c = -3 \\Rightarrow c = 3$ ve $-3(1) + 2b + 3 = 2 \\Rightarrow b = 1$ elde edilir; yani $P = \\eta \\rho A v^3$. Aynı yoğunlukta oran yazıldığında $\\dfrac{P_2}{P_1} = \\dfrac{\\eta_2 A_2 v_2^3}{\\eta_1 A_1 v_1^3} = \\dfrac{(4/5) \\cdot 2 \\cdot 3^3}{(3/5) \\cdot 4 \\cdot 2^3} = \\dfrac{216/5}{96/5} = \\dfrac{9}{4}$ bulunur. Doğru cevap A seçeneğidir.",
+          "trapNote": "Kinetik enerjideki $v^2$ ifadesine alışıp birim zamanda kesitten geçen kütlenin ($\\rho A v$) hızla orantılı olduğunu unutmak $c=2$ hatasına ve $3/2$ çeldiricisine götürür.",
+          "verifyRef": "verify_fiz_01_08"
+        },
+        {
+          "id": "FIZ-01-09",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.10",
+            "FBAB8",
+            "FBAB11",
+            "E3.7"
+          ],
+          "contextTag": "1B Sabit İvmeli Hareket ve Hata Bütçesi",
+          "stem": "TÜBİTAK UME destekli bir ray düzeneğinde durgun hâlden sabit ivmeyle harekete geçen arabanın aldığı yol $x = \\frac{1}{2}at^2$ bağıntısından ivme $a = 2x/t^2$ şeklinde hesaplanmaktadır. Küçük bağıl hatalarda $Q = k x^{p} t^{q}$ için $\\varepsilon_Q \\approx |p|\\varepsilon_x + |q|\\varepsilon_t$ yayılım kuralı geçerlidir. İlk deneyde $x = 2{,}50 \\pm 0{,}05\\text{ m}$ ve $t = 2{,}00\\text{ s}$ olarak ölçülmüştür. Ekip, uzaklık ölçerini 5 kat daha duyarlı bir lazerle değiştirdikten sonra ivmedeki toplam bağıl hatanın en fazla $\\%4{,}0$ olmasını istiyor. Buna göre kullanılacak yeni kronometrenin izin verilen en büyük mutlak hata sınırı $\\Delta t_{\\max}$ kaç milisaniyedir?",
+          "options": {
+            "A": "18",
+            "B": "20",
+            "C": "36",
+            "D": "40",
+            "E": "72"
+          },
+          "answer": "C",
+          "solution": "Önce yeni uzaklık ölçerin mutlak ve bağıl hatasını bulalım: 5 kat daha duyarlı olduğu için $\\Delta x_{\\text{yeni}} = 0{,}05/5 = 0{,}01\\text{ m}$ ve $\\varepsilon_x = 0{,}01/2{,}50 = 0{,}004$ ($\\%0{,}4$). İvme formülünde $a = 2 x^1 t^{-2}$ olduğundan $2$ katsayısı kesin sayıdır ve hata yayılımı $\\varepsilon_a \\approx \\varepsilon_x + 2\\varepsilon_t \\le \\%4{,}0$ olur. Buradan $2\\varepsilon_t \\le \\%4{,}0 - \\%0{,}4 = \\%3{,}6 \\Rightarrow \\varepsilon_t \\le \\%1{,}8 = 0{,}018$ elde edilir. $t = 2{,}00\\text{ s}$ için en büyük mutlak hata $\\Delta t_{\\max} = 0{,}018 \\times 2{,}00 = 0{,}036\\text{ s} = 36\\text{ ms}$ bulunur. Cevap C seçeneğidir.",
+          "trapNote": "Zamanın karesi alındığı için $\\varepsilon_t$'nin katsayısı $2$'dir; bu katsayıyı unutmak $72\\text{ ms}$'ye, yeni lazerin duyarlılık artışını atlamak $20\\text{ ms}$'ye düşürür.",
+          "verifyRef": "verify_fiz_01_09"
+        },
+        {
+          "id": "FIZ-01-10",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.10",
+            "FBAB8",
+            "FBAB12",
+            "Görsel Okuryazarlık"
+          ],
+          "contextTag": "1B Dinamik Grafiği ve Çift Sistematik Hata",
+          "stem": "Kalibre edilmiş bir terazide gerçek kütlesi $m_{\\text{ger}} = 2{,}0\\text{ kg}$ olarak ölçülen bir deney arabası yatay rayda sabit ivmelerle çekilmiş ve sensör okumalarına göre çizilen deneysel kuvvet-ivme ($F$-$a$) doğrusu ile sürtünmesiz ideal doğru grafikte verilmiştir. Grafikteki verilere göre;\nI. Düzenekte $4\\text{ N}$ büyüklüğünde sabit bir sıfır kayması (sürtünme / ofset) sistematik hatası vardır.\nII. Deneysel doğrunun eğiminden hesaplanan kütle değerinin gerçek kütleye göre bağıl hatası %20'dir.\nIII. Arabanın $a = 4\\text{ m/s}^2$ ivme ile hareket ettiği anda deneysel kuvvet okumasının ideal değere göre bağıl hatası %75'tir.\nyargılarından hangileri doğrudur?",
+          "svgSpec": {
+            "type": "coordinatePlot",
+            "title": "Deneysel ve İdeal Kuvvet-İvme Doğruları",
+            "width": 340,
+            "height": 212,
+            "xMin": 0,
+            "xMax": 6,
+            "yMin": 0,
+            "yMax": 22,
+            "xStep": 1,
+            "yStep": 2,
+            "xTicks": [
+              0,
+              2,
+              4,
+              6
+            ],
+            "yTicks": [
+              0,
+              4,
+              8,
+              12,
+              16,
+              20
+            ],
+            "xLabel": "a (m/s²)",
+            "yLabel": "F (N)",
+            "lines": [
+              {
+                "x1": 0,
+                "y1": 4,
+                "x2": 6,
+                "y2": 19,
+                "color": "#0369A1",
+                "width": 2.2,
+                "label": "Deneysel",
+                "labelT": 0.35,
+                "labelDx": -10,
+                "labelDy": -14
+              },
+              {
+                "x1": 0,
+                "y1": 0,
+                "x2": 6,
+                "y2": 12,
+                "color": "#64748B",
+                "width": 1.8,
+                "dashed": true,
+                "label": "İdeal",
+                "labelT": 0.3,
+                "labelDx": 8,
+                "labelDy": 13
+              }
+            ],
+            "points": [
+              {
+                "x": 0,
+                "y": 4,
+                "color": "#0369A1",
+                "label": "(0, 4)",
+                "dx": 18,
+                "dy": 2
+              },
+              {
+                "x": 2,
+                "y": 9,
+                "color": "#0369A1"
+              },
+              {
+                "x": 4,
+                "y": 14,
+                "color": "#0369A1",
+                "label": "(4, 14)",
+                "dx": -22,
+                "dy": -10
+              },
+              {
+                "x": 6,
+                "y": 19,
+                "color": "#0369A1"
+              },
+              {
+                "x": 4,
+                "y": 8,
+                "color": "#64748B",
+                "hollow": true,
+                "label": "(4, 8)",
+                "dx": 20,
+                "dy": 6
+              }
+            ]
+          },
+          "options": {
+            "A": "Yalnız I",
+            "B": "I ve III",
+            "C": "I ve II",
+            "D": "II ve III",
+            "E": "I, II ve III"
+          },
+          "answer": "B",
+          "solution": "Grafikten iki doğrunun denklemlerini yazalım. İdeal doğru $(0, 0)$ ve $(4, 8)$ noktalarından geçtiğinden $F_{\\text{ideal}} = 2{,}0a$ olup eğimi gerçek kütle olan $2{,}0\\text{ kg}$'dır. Deneysel doğru $(0, 4)$ ve $(4, 14)$ noktalarından geçtiğinden eğimi $m_{\\text{deney}} = (14 - 4)/(4 - 0) = 2{,}5\\text{ kg}$ ve denklemi $F_{\\text{deney}} = 2{,}5a + 4$'tür. Düşey eksen kesişimi $4\\text{ N}$ sabit bir ofset/sürtünme hatası gösterir (I doğru). Eğimin bağıl hatası paydada gerçek değer alınarak $(2{,}5 - 2{,}0)/2{,}0 = 0{,}5/2{,}0 = \\%25$ bulunur; $\\%20$ değeri paydaya yanlışlıkla $2{,}5$ yazılmasıyla elde edilir (II yanlış). $a = 4\\text{ m/s}^2$ için $|14 - 8|/8 = 6/8 = \\%75$ bağıl hata vardır (III doğru). Cevap B seçeneğidir.",
+          "trapNote": "Bağıl hata hesabında $(2{,}5 - 2{,}0)/2{,}5 = \\%20$ almak en sık yapılan payda hatasıdır; her zaman referans (gerçek) değer olan $2{,}0\\text{ kg}$'a bölünmelidir.",
+          "verifyRef": "verify_fiz_01_10"
+        },
+        {
+          "id": "FIZ-01-11",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.16",
+            "FBAB9",
+            "FBAB11",
+            "Sorumluluk"
+          ],
+          "contextTag": "Topraklama Güvenliği ve 4B SI Boyut Analizi",
+          "stem": "Bir ASELSAN radar istasyonunun topraklama koruma hattındaki iletken şeridin uzunluğu $L = 40\\text{ m}$ ve kesit alanı $A = 50\\text{ mm}^2$'dir. Güvenlik testinde hattan $I = 30\\text{ A}$ arıza akımı geçirildiğinde şerit üzerinde harcanan elektriksel güç $P = 1800\\text{ W}$ ölçülüyor. Elektriksel güç $P = I^2 R$ ve direnç $R = \\rho \\dfrac{L}{A}$ bağıntılarına göre iletken şerit malzemesinin özdirencinin ($\\rho$) sayısal değeri ve temel SI birimleriyle ($\\text{kg, m, s, A}$) ifadesi aşağıdakilerden hangisidir?",
+          "options": {
+            "A": "$2{,}5 \\times 10^{-4}\\ \\text{kg}\\cdot\\text{m}^{3}\\cdot\\text{s}^{-3}\\cdot\\text{A}^{-2}$",
+            "B": "$2{,}5 \\times 10^{-6}\\ \\text{kg}\\cdot\\text{m}^{2}\\cdot\\text{s}^{-3}\\cdot\\text{A}^{-2}$",
+            "C": "$2{,}5 \\times 10^{-6}\\ \\text{kg}\\cdot\\text{m}^{3}\\cdot\\text{s}^{-2}\\cdot\\text{A}^{-2}$",
+            "D": "$2{,}5 \\times 10^{-5}\\ \\text{kg}\\cdot\\text{m}^{3}\\cdot\\text{s}^{-3}\\cdot\\text{A}^{-2}$",
+            "E": "$2{,}5 \\times 10^{-6}\\ \\text{kg}\\cdot\\text{m}^{3}\\cdot\\text{s}^{-3}\\cdot\\text{A}^{-2}$"
+          },
+          "answer": "E",
+          "solution": "Önce topraklama şeridinin direncini bulalım: $R = P/I^2 = 1800/30^2 = 1800/900 = 2{,}0\\ \\Omega$. Kesit alanını SI birimine çevirelim: $1\\text{ mm} = 10^{-3}\\text{ m} \\Rightarrow A = 50\\text{ mm}^2 = 50 \\times 10^{-6}\\text{ m}^2 = 5 \\times 10^{-5}\\text{ m}^2$. Buradan özdirenç $\\rho = R \\cdot A / L = (2 \\times 5 \\times 10^{-5})/40 = 10^{-4}/40 = 2{,}5 \\times 10^{-6}\\ \\Omega\\cdot\\text{m}$ bulunur. Temel SI birimlerini türetelim: $[P] = \\text{kg}\\cdot\\text{m}^{2}\\cdot\\text{s}^{-3}$, $[R] = [P]/[I]^2 = \\text{kg}\\cdot\\text{m}^{2}\\cdot\\text{s}^{-3}\\cdot\\text{A}^{-2}$ ve $[\\rho] = [R]\\cdot[\\text{m}] = \\text{kg}\\cdot\\text{m}^{3}\\cdot\\text{s}^{-3}\\cdot\\text{A}^{-2}$ olur. Doğru cevap E seçeneğidir.",
+          "trapNote": "Özdirenç birimi $\\Omega\\cdot\\text{m}$ olduğundan direncin metre üssü olan $\\text{m}^2$ yerine $\\text{m}^3$ yazılır; ayrıca $1\\text{ mm}^2 = 10^{-6}\\text{ m}^2$ dönüşümüne dikkat edilmelidir.",
+          "verifyRef": "verify_fiz_01_11"
+        },
+        {
+          "id": "FIZ-01-12",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.18",
+            "FBAB8",
+            "FBAB12",
+            "Dürüstlük",
+            "Veri Okuryazarlığı"
+          ],
+          "contextTag": "Doğruluk, Kesinlik ve Tekrarlanabilirlik Sentezi",
+          "stem": "TENMAK ve CERN ortak metroloji eğitiminde dört farklı ölçüm takımı (K, L, M, N), sertifikalı gerçek kütlesi $50{,}00\\text{ g}$ olan bir referans standardını özdeş şartlarda beşer kez ölçerek aşağıdaki tabloyu elde etmiştir. Veriler analiz edildiğinde;\nI. Takım L ile Takım N'nin ortalama değerlerinin gerçek kütleye göre bağıl hata büyüklükleri birbirine eşittir ve %2,4'tür.\nII. Takım L'nin terazisindeki dara ayarı yapılmadan ölçüm sayısı 100 katına çıkarılırsa sistematik bağıl hata %2,4'ten %0,24'e iner.\nIII. Takım N'nin ölçüm açıklığı (en büyük ile en küçük ölçüm farkı), Takım L'ninkinin 90 katıdır ve Takım M'nin ortalaması doğru olsa da tekil ölçüm kesinliği Takım K'den düşüktür.\nyargılarından hangileri doğrudur?",
+          "table": {
+            "headers": [
+              "Takım",
+              "1. Ölçüm (g)",
+              "2. Ölçüm (g)",
+              "3. Ölçüm (g)",
+              "4. Ölçüm (g)",
+              "5. Ölçüm (g)"
+            ],
+            "rows": [
+              [
+                "K",
+                "49,99",
+                "50,00",
+                "50,01",
+                "50,00",
+                "50,00"
+              ],
+              [
+                "L",
+                "51,19",
+                "51,20",
+                "51,21",
+                "51,20",
+                "51,20"
+              ],
+              [
+                "M",
+                "48,80",
+                "51,20",
+                "49,40",
+                "50,60",
+                "50,00"
+              ],
+              [
+                "N",
+                "48,50",
+                "49,70",
+                "47,90",
+                "49,10",
+                "48,80"
+              ]
+            ]
+          },
+          "options": {
+            "A": "Yalnız I",
+            "B": "Yalnız III",
+            "C": "I ve II",
+            "D": "I ve III",
+            "E": "I, II ve III"
+          },
+          "answer": "D",
+          "solution": "Her takımın ortalamasını ve açıklığını ($x_{\\max} - x_{\\min}$) hesaplayalım. K: ortalama $50{,}00\\text{ g}$, açıklık $0{,}02\\text{ g}$. L: ortalama $256{,}00/5 = 51{,}20\\text{ g}$, açıklık $0{,}02\\text{ g}$, mutlak hata $1{,}20\\text{ g}$. M: ortalama $250{,}00/5 = 50{,}00\\text{ g}$, açıklık $2{,}40\\text{ g}$. N: ortalama $244{,}00/5 = 48{,}80\\text{ g}$, açıklık $49{,}70 - 47{,}90 = 1{,}80\\text{ g}$, mutlak hata $1{,}20\\text{ g}$. Bağıl hata büyüklükleri hem L hem N için $1{,}20/50{,}00 = \\%2{,}4$'tür (I doğru). Ölçüm sayısını artırmak ($\\sqrt{N}$ oranında) yalnızca rastgele hatanın ortalamaya etkisini azaltır; dara kaynaklı sistematik kayma aynı yönde tekrarlandığından $\\%2{,}4$'lük hata ortadan kalkmaz (II yanlış). Açıklık oranı $1{,}80/0{,}02 = 90$ kat olup M'nin açıklığı ($2{,}40\\text{ g}$) K'den ($0{,}02\\text{ g}$) çok daha büyüktür, yani kesinliği düşüktür (III doğru). Cevap D seçeneğidir.",
+          "trapNote": "Sistematik hatayı çok sayıda ölçüm alarak yok edebileceğini sanmak ve ortalaması tam $50{,}00\\text{ g}$ çıkan Takım M'yi kesin (tekrarlanabilir) sanmak iki temel laboratuvar hatasıdır.",
+          "verifyRef": "verify_fiz_01_12"
+        }
+      ]
+    }
+  ],
+  "openEnded": [
+    {
+      "id": "FIZ-01-OE1",
+      "title": "Ulusal Akışkan ve Enerji Test İstasyonu: Boyut, Kalibrasyon ve Kariyer Sentezi",
+      "tymmCodes": [
+        "KB2.10",
+        "KB2.16",
+        "FBAB8",
+        "FBAB9",
+        "FBAB12",
+        "Veri Okuryazarlığı",
+        "Görsel Okuryazarlık"
+      ],
+      "totalPoints": 12,
+      "context": "TÜBİTAK ve TENMAK iş birliğiyle kurulan yüksek basınçlı soğutma ve akışkan test istasyonunda üç alt proje yürütülmektedir: (i) boru hattında suyun akışından doğan dinamik basınç ($P_d = \\frac{1}{2}\\rho v^2$) ve hacimsel debi ($Q = A \\cdot v$) ölçümleri, (ii) ısı eşanjöründe sıcaklık farkıyla ısı transferi verimi incelemesi, (iii) reaktör yakıt elemanlarında çekirdek bozunma ısısının izlenmesi. Test hattındaki hız okumaları için Sensör A ve Sensör B dört farklı referans hızda karşılaştırılmış ve sonuçlar aşağıdaki sütun grafiğinde kaydedilmiştir.",
+      "svgSpec": {
+        "type": "groupedBarChart",
+        "title": "Sensör A ve Sensör B Hız Kalibrasyon Testi",
+        "width": 344,
+        "height": 190,
+        "maxY": 10,
+        "stepY": 2,
+        "unit": "Ölçülen (m/s)",
+        "categories": [
+          "Ref: 2",
+          "Ref: 4",
+          "Ref: 6",
+          "Ref: 8"
+        ],
+        "series": [
+          {
+            "name": "Sensör A",
+            "color": "#0369A1",
+            "values": [
+              2.5,
+              4.5,
+              6.5,
+              8.5
+            ]
+          },
+          {
+            "name": "Sensör B",
+            "color": "#0F766E",
+            "values": [
+              1.8,
+              3.6,
+              5.4,
+              7.2
+            ]
+          }
+        ]
+      },
+      "parts": [
+        {
+          "label": "a",
+          "prompt": "Metinde verilen (i), (ii) ve (iii) numaralı alt projeleri ilgili fizik alt alanları ve Türkiye veya dünyadaki uygun birer bilimsel araştırma merkezi ile gerekçelendirerek eşleştiriniz.",
+          "points": 3
+        },
+        {
+          "label": "b",
+          "prompt": "Dinamik basınç $P_d = \\frac{1}{2}\\rho v^2$, hacimsel debi $Q = A \\cdot v$ ve ideal akış gücü $P = Q \\cdot P_d$ niceliklerinin temel SI birimleriyle ($\\text{kg, m, s}$) ifadelerini adım adım türetiniz ve üçünün de temel/türetilmiş ile skaler/vektörel sınıflandırmasını yazınız.",
+          "points": 3
+        },
+        {
+          "label": "c",
+          "prompt": "Grafikteki dört referans hız verisini kullanarak Sensör A ve Sensör B'deki sistematik hata türünü belirleyiniz. Her iki sensör için $v_{\\text{ref}} = 2\\text{ m/s}$ ve $v_{\\text{ref}} = 8\\text{ m/s}$ noktalarındaki mutlak ve yüzde bağıl hataları hesaplayınız.",
+          "points": 3
+        },
+        {
+          "label": "d",
+          "prompt": "Referans hızı $v = 6{,}0\\text{ m/s}$ ve su yoğunluğu $\\rho = 1000\\text{ kg/m}^3$ iken gerçek dinamik basıncı ve Sensör A ile Sensör B okumaları üzerinden hesaplanan dinamik basınçların yüzde bağıl hatalarını bulunuz. Bu çalışma noktasında hangi sensörün daha doğru sonuç verdiğini belirterek her iki sensör için kalibrasyon önerinizi yazınız.",
+          "points": 3
+        }
+      ],
+      "rubric": [
+        {
+          "criterion": "a) Alt alan ve araştırma merkezi eşleştirmesi",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "Üç alt proje de doğru fizik alt alanı (Mekanik, Termodinamik, Nükleer Fizik) ve uygun araştırma merkeziyle gerekçelendirilerek eşleştirilir."
+            },
+            {
+              "label": "Kısmi",
+              "points": 2,
+              "descriptor": "İki alt proje doğru eşleştirilir veya üç alt alan doğru verilip merkez gerekçesi eksik bırakılır."
+            },
+            {
+              "label": "Sınırlı",
+              "points": 1,
+              "descriptor": "Yalnızca bir alt proje doğru eşleştirilir (ör. Nükleer Fizik yerine Atom Fiziği yazılır)."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Yanıt yok veya tüm eşleştirmeler hatalı."
+            }
+          ]
+        },
+        {
+          "criterion": "b) SI boyut türetmesi ve nicelik sınıflandırması",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "Pd, Q ve P için üç temel SI birimi türetmesi eksiksizdir ve üçünün de türetilmiş/skaler olduğu belirtilir."
+            },
+            {
+              "label": "Kısmi",
+              "points": 2,
+              "descriptor": "İki niceliğin SI türetmesi doğrudur veya sınıflandırmada bir hata vardır."
+            },
+            {
+              "label": "Sınırlı",
+              "points": 1,
+              "descriptor": "Yalnızca bir niceliğin temel SI ifadesi doğru türetilir."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Yanıt yok veya hiçbir boyut türetmesi doğru değil."
+            }
+          ]
+        },
+        {
+          "criterion": "c) Sistematik hata türü ve hız bağıl hataları",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "Sensör A (sabit +0,5 m/s ofset) ve Sensör B (0,90 ölçek hatası) doğru tanımlanır; v=2 ve v=8 için dört bağıl hata (%25, %6,25, %10, %10) doğru hesaplanır."
+            },
+            {
+              "label": "Kısmi",
+              "points": 2,
+              "descriptor": "Hata türleri doğru belirlenir ancak bağıl hatalardan biri ya da ikisi yanlış hesaplanır."
+            },
+            {
+              "label": "Sınırlı",
+              "points": 1,
+              "descriptor": "Yalnızca mutlak hatalar bulunur veya tek sensörün analizi doğrudur."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Yanıt yok veya hatalar tamamen yanlış yorumlanmış."
+            }
+          ]
+        },
+        {
+          "criterion": "d) Dinamik basınç hata yayılımı ve kalibrasyon önerisi",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "Gerçek Pd (18000 Pa), Sensör A (21125 Pa, ≈%17,36) ve Sensör B (14580 Pa, %19) doğru hesaplanır; Sensör A'nın daha doğru olduğu ve ofset/kazanç düzeltmesi açıklanır."
+            },
+            {
+              "label": "Kısmi",
+              "points": 2,
+              "descriptor": "Basınç değerleri doğru bulunur ancak bağıl hata kıyaslaması veya kalibrasyon önerisi eksik kalır."
+            },
+            {
+              "label": "Sınırlı",
+              "points": 1,
+              "descriptor": "Yalnızca gerçek dinamik basınç (18000 Pa) doğru hesaplanır."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Yanıt yok veya formül/hesap tamamen hatalı."
+            }
+          ]
+        }
+      ],
+      "sampleSolution": "a) (i) Akışkan hareketi, dinamik basınç ve debi Mekanik alt alanına girer (TÜBİTAK, ESA veya NASA akışkan/itki test laboratuvarları). (ii) Sıcaklık farkıyla ısı aktarımı ve eşanjör verimi Termodinamik alt alanıdır (TÜBİTAK enerji verimliliği ve ısıl yalıtım grupları). (iii) Çekirdek bozunma ısısının izlenmesi Atom Fiziği değil Nükleer Fizik alt alanıdır (TENMAK veya CERN yüksek enerji/nükleer tesisleri). b) Temel SI birimleriyle: $[P_d] = (\\text{kg}\\cdot\\text{m}^{-3})(\\text{m}\\cdot\\text{s}^{-1})^2 = \\text{kg}\\cdot\\text{m}^{-1}\\cdot\\text{s}^{-2}$ ($\\text{Pa}$); $[Q] = (\\text{m}^2)(\\text{m}\\cdot\\text{s}^{-1}) = \\text{m}^3\\cdot\\text{s}^{-1}$; $[P] = [Q]\\cdot[P_d] = \\text{kg}\\cdot\\text{m}^2\\cdot\\text{s}^{-3}$ ($\\text{W}$). Üçü de birden fazla temel büyüklükten oluştuğu için türetilmiş, yön bilgisi içermediği için skaler niceliklerdir. c) Grafik verilerine göre Sensör A ($2{,}5;\\ 4{,}5;\\ 6{,}5;\\ 8{,}5$) her noktada sabit $+0{,}5\\text{ m/s}$ fazla okumaktadır; bu bir sıfır kayması (ofset) sistematik hatasıdır. Sensör B ($1{,}8;\\ 3{,}6;\\ 5{,}4;\\ 7{,}2$) her noktada referansın $0{,}9$ katını okumaktadır; bu bir ölçek (eğim) sistematik hatasıdır. $v_{\\text{ref}} = 2\\text{ m/s}$ için: Sensör A mutlak hata $0{,}5\\text{ m/s}$, bağıl hata $0{,}5/2 = \\%25$; Sensör B mutlak hata $0{,}2\\text{ m/s}$, bağıl hata $0{,}2/2 = \\%10$. $v_{\\text{ref}} = 8\\text{ m/s}$ için: Sensör A mutlak hata $0{,}5\\text{ m/s}$, bağıl hata $0{,}5/8 = \\%6{,}25$; Sensör B mutlak hata $0{,}8\\text{ m/s}$, bağıl hata $0{,}8/8 = \\%10$. d) $v = 6\\text{ m/s}$ ve $\\rho = 1000\\text{ kg/m}^3$ iken $P_{d,\\text{gerçek}} = \\frac{1}{2}(1000)(6)^2 = 18000\\text{ Pa}$. Sensör A ($6{,}5\\text{ m/s}$) ile $P_{d,A} = 500 \\times 42{,}25 = 21125\\text{ Pa}$ olup mutlak hata $3125\\text{ Pa}$ ve bağıl hata $3125/18000 = 25/144 \\approx \\%17{,}36$ olur. Sensör B ($5{,}4\\text{ m/s}$) ile $P_{d,B} = 500 \\times 29{,}16 = 14580\\text{ Pa}$ olup mutlak hata $3420\\text{ Pa}$ ve bağıl hata $3420/18000 = \\%19$ olur. Bu hızda Sensör A'nın bağıl hatası daha küçüktür (daha doğrudur). Kalibrasyon için Sensör A'dan sabit $0{,}5\\text{ m/s}$ ofset çıkarılmalı (sıfırlama), Sensör B'nin okumaları ise $0{,}9$ yerine $1/0{,}9$ katsayısıyla yeniden ölçeklendirilmelidir.",
+      "verifyRef": "verify_fiz_01_oe1"
+    }
+  ]
+}

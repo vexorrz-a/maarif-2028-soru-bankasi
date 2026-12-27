@@ -1,0 +1,1276 @@
+{
+  "meta": {
+    "bookTitle": "MAARİF 2028 · Hibrit TYT Sayısal + Türkçe Soru Bankası",
+    "subject": "Biyoloji",
+    "subjectKey": "biyoloji",
+    "gradeLevels": [
+      9
+    ],
+    "themeNumber": 4,
+    "themeId": "BIY-04",
+    "title": "Organizasyon II: Canlıların Çeşitliliği ve Sınıflandırılması",
+    "accentColor": "#15803D",
+    "accentDark": "#14532D",
+    "pastelBg": "#F0FDF4",
+    "borderColor": "#BBF7D0",
+    "estimatedPages": 7
+  },
+  "pusula": {
+    "learningOutcomes": [
+      {
+        "code": "BİY.9.2.2",
+        "text": "Doğal (filogenetik) sınıflandırma ilkelerini, homolog-analog organ ayrımını, ikili adlandırmayı ve sistematik basamakları kanıt temelli çözümleyebilme",
+        "processComponents": [
+          "Embriyolojik köken ve anatomik plan üzerinden homolog ve analog organ çiftlerini ayırt eder.",
+          "İkili adlandırma (binomial nomenklatür) ve sistematik basamak hiyerarşisini kullanarak akrabalık ve en dar ortak takson çıkarımı yapar.",
+          "Filogenetik ağaç ve amino asit fark matrislerinden moleküler benzerlik ve dal uzunluğu hesabı yapar."
+        ]
+      },
+      {
+        "code": "BİY.9.2.3",
+        "text": "Üç üst âlem (Bakteri, Arke, Ökaryot), ökaryot âlemler ve virüslerin ayırt edici özelliklerini deneysel veri ve karakter matrisleriyle karşılaştırabilme",
+        "processComponents": [
+          "Hücre zarı dışı duvar maddesi, çekirdek zarı/organel varlığı ve histon proteini verilerine göre Bakteri, Arke ve Ökaryot ayrımı yapar.",
+          "Protista, Mantar, Bitki ve Hayvan (omurgasız/omurgalı) gruplarındaki istisnai türleri karakter analizi ve ikili anahtarla doğru sınıflandırır.",
+          "Virüslerin zorunlu hücre içi parazitliğini, konak özgüllüğünü ve antibiyotiklere direnç nedenini kontrollü deneylerle açıklar."
+        ]
+      }
+    ],
+    "tymmBadges": {
+      "kb": [
+        "KB2.4",
+        "KB2.5",
+        "KB2.7",
+        "KB2.10",
+        "KB2.14",
+        "KB2.16",
+        "KB2.17",
+        "KB3.2"
+      ],
+      "alan": [
+        "FBAB1",
+        "FBAB2",
+        "FBAB7",
+        "FBAB8",
+        "FBAB9",
+        "FBAB10",
+        "FBAB12"
+      ],
+      "egilim": [
+        "E1.1",
+        "E2.2",
+        "E3.6",
+        "E3.7"
+      ],
+      "sdb": [
+        "SDB1.2",
+        "SDB2.1",
+        "SDB3.3"
+      ],
+      "ede": [
+        "Duyarlılık",
+        "Dürüstlük",
+        "Sorumluluk",
+        "Sağlıklı Yaşam"
+      ],
+      "okuryazarlik": [
+        "Veri Okuryazarlığı",
+        "Görsel Okuryazarlık",
+        "Bilgi Okuryazarlığı",
+        "Sürdürülebilirlik Okuryazarlığı"
+      ]
+    },
+    "keyFormulas": [
+      "Homolog protein yüzde benzerliği: $\\% \\text{ Benzerlik} = \\frac{N - d}{N} \\times 100$ ($N$: toplam amino asit sayısı, $d$: farklı amino asit sayısı).",
+      "Üç taksonlu ağaçta $X$ ve $Y$ kardeş türler, $Z$ dış grup ise ortak atadan sonraki bağımsız dal değişimleri: $b_X = \\frac{d(X,Y)+d(X,Z)-d(Y,Z)}{2}$ ve $b_Y = \\frac{d(X,Y)+d(Y,Z)-d(X,Z)}{2}$.",
+      "Sistematik hiyerarşi (dar $\\rightarrow$ geniş): $\\text{Tür} \\subset \\text{Cins} \\subset \\text{Aile} \\subset \\text{Takım} \\subset \\text{Sınıf} \\subset \\text{Şube} \\subset \\text{Âlem} \\subset \\text{Üst Âlem}$. Aynı taksonda yer alan iki canlı, o taksonun üzerindeki tüm basamakları kesinlikle paylaşır.",
+      "İkili adlandırma: $\\text{Tür adı} = \\text{Cins adı (Baş harf büyük)} + \\text{tanımlayıcı ad (küçük harf)}$. Yakın akrabalık, ikinci kelimeye değil ilk kelimeye (cins adına) göre belirlenir."
+    ],
+    "trapNotes": [
+      "İki türün tanımlayıcı (ikinci) adının aynı olması (ör. *Pinus nigra* ve *Morus nigra*) yakın akrabalık göstermez; ortak cins adı ise aynı aile, takım, sınıf, şube ve âlemi garanti eder.",
+      "Aynı görevi yapan organlar (kuş kanadı ile böcek kanadı veya köstebek ayağı ile danaburnu ayağı) analogdur ve filogenetik akrabalık kanıtı değildir.",
+      "Arkeler prokaryot olmasına karşın DNA'larında histon proteini taşır ve hücre duvarları peptidoglikan yapılı değildir; bu nedenle peptidoglikan hedefleyen antibiyotiklerden etkilenmezler.",
+      "Virüslerde hücre yapısı, ribozom ve ATP üreten enzim sistemi yoktur; genomlarında DNA veya RNA bulunur (ikisi birden bulunmaz). Siyanobakteri ise kloroplastı olmadan klorofil ile fotosentez yapar."
+    ]
+  },
+  "tests": [
+    {
+      "tier": 1,
+      "title": "TEST 01 · BASAMAK 1 · HIZLI SÜREÇ GİRİŞİ",
+      "subtitle": "İkili Adlandırma ve Homolog-Analog Organ Ayrımı",
+      "questions": [
+        {
+          "id": "BIY-04-01",
+          "tier": 1,
+          "tymmCodes": [
+            "KB2.5",
+            "KB2.7",
+            "FBAB2",
+            "E3.7"
+          ],
+          "contextTag": "İkili Adlandırma (Binomial Nomenklatür)",
+          "stem": "Aşağıdaki tabloda beş farklı bitki türünün ikili adlandırma (binomial nomenklatür) kurallarına göre yazılmış bilimsel adları ve Türkçe karşılıkları verilmiştir.\n\nBu tablodaki verilere göre:\nI. Tablodaki beş canlı, 3 farklı cins altında toplanan 5 farklı türe aittir.\nII. *Pinus nigra*, *Morus nigra* ve *Populus nigra* türlerinin tanımlayıcı adları aynı olduğundan bu üç tür aynı cinste yer alır ve yakın akrabadır.\nIII. *Pinus nigra* ile *Pinus sylvestris* kesinlikle aynı ailede; *Morus nigra* ile *Morus alba* ise kesinlikle aynı şubede bulunur.\n\nyargılarından hangileri doğrudur?",
+          "table": {
+            "headers": [
+              "Bilimsel Ad",
+              "Türkçe Adı"
+            ],
+            "rows": [
+              [
+                "Pinus nigra",
+                "Karaçam"
+              ],
+              [
+                "Pinus sylvestris",
+                "Sarıçam"
+              ],
+              [
+                "Morus nigra",
+                "Karadut"
+              ],
+              [
+                "Populus nigra",
+                "Karakavak"
+              ],
+              [
+                "Morus alba",
+                "Akdut"
+              ]
+            ]
+          },
+          "options": {
+            "A": "Yalnız I",
+            "B": "I ve III",
+            "C": "Yalnız II",
+            "D": "II ve III",
+            "E": "I, II ve III"
+          },
+          "answer": "B",
+          "solution": "İkili adlandırmada ilk sözcük cins adını (baş harfi büyük), iki sözcüğün tamamı ise tür adını verir. Tablodaki farklı cins adları {Pinus, Morus, Populus} olmak üzere 3 tanedir; ikili adların her biri özgün olduğu için toplam 5 farklı tür vardır (I doğru). Tanımlayıcı ad olan 'nigra' yalnızca rengi (siyah) belirtir ve akrabalık kanıtı değildir; Pinus, Morus ve Populus farklı cinslerdir (II yanlış). Aynı cinste bulunan iki tür, cinsin üstündeki tüm sistematik basamakları (aile, takım, sınıf, şube, âlem, üst âlem) kesinlikle paylaşır. Bu nedenle Pinus nigra ile Pinus sylvestris aynı ailede, Morus nigra ile Morus alba aynı şubededir (III doğru). Doğru yanıt I ve III'tür.",
+          "trapNote": "Öğrenciler ikinci sözcüğün (tanımlayıcı ad) aynı olmasını akrabalık ölçütü sanarak II. öncülü doğru kabul edebilir; akrabalık ilk sözcüğe (cins) göre belirlenir.",
+          "verifyRef": "verify_biy_04_01"
+        },
+        {
+          "id": "BIY-04-02",
+          "tier": 1,
+          "tymmCodes": [
+            "KB2.5",
+            "KB2.7",
+            "FBAB2",
+            "FBAB12"
+          ],
+          "contextTag": "Homolog ve Analog Organlar",
+          "stem": "Doğal (filogenetik) sınıflandırmada embriyolojik kökenleri ve temel anatomik planları ortak olan homolog organlar esas alınırken, yalnızca görev benzerliği gösteren analog organlar yapay (ampirik) sınıflandırmada kullanılmıştır.\n\nTabloda verilen K, L, M ve N organ çiftlerinden hangileri homolog, hangileri analog olarak eşleştirilir?",
+          "table": {
+            "headers": [
+              "Kod",
+              "Organ Çifti",
+              "Ortak Özellik / Köken"
+            ],
+            "rows": [
+              [
+                "K",
+                "Yarasanın kanadı - İnsanın kolu",
+                "Benzer kemik planı, farklı işlev"
+              ],
+              [
+                "L",
+                "Kelebeğin kanadı - Güvercinin kanadı",
+                "Farklı köken, aynı işlev (uçma)"
+              ],
+              [
+                "M",
+                "Balinanın ön yüzgeci - Atın ön bacağı",
+                "Benzer kemik planı, farklı işlev"
+              ],
+              [
+                "N",
+                "Köstebeğin ön ayağı - Danaburnunun ayağı",
+                "Farklı köken, aynı işlev (kazma)"
+              ]
+            ]
+          },
+          "options": {
+            "A": "Homolog: K ve L | Analog: M ve N",
+            "B": "Homolog: L ve N | Analog: K ve M",
+            "C": "Homolog: K, L ve M | Analog: N",
+            "D": "Homolog: K ve M | Analog: L ve N",
+            "E": "Homolog: M ve N | Analog: K ve L"
+          },
+          "answer": "D",
+          "solution": "K çiftinde (yarasa kanadı ve insan kolu) ile M çiftinde (balina ön yüzgeci ve at ön bacağı) canlıların tamamı memelidir; organlar aynı embriyolojik kökenden ve beş parmaklı omurgalı ön üye kemik planından türemiştir, işlevleri farklılaşmıştır. Dolayısıyla K ve M homologdur. L çiftinde kelebek böcek (eklem bacaklı), güvercin kuş (omurgalı) sınıfındandır; kanatların embriyolojik kökenleri farklı olup yalnızca uçma görevi ortaktır. N çiftinde köstebek memeli, danaburnu böcektir; kazma işlevi aynı, köken tamamen farklıdır. Bu nedenle L ve N analogdur. Doğru eşleştirme Homolog: K ve M | Analog: L ve N şeklindedir.",
+          "trapNote": "Kanat gibi ortak işlevi olan her yapıyı homolog sanmak en yaygın hatadır; kelebek kanadı dış iskelet uzantısı, kuş/yarasa kanadı ise omurgalı ön üyesidir.",
+          "verifyRef": "verify_biy_04_02"
+        }
+      ]
+    },
+    {
+      "tier": 2,
+      "title": "TEST 02 · BASAMAK 2 · BAĞLAM, DENEY VE VERİ",
+      "subtitle": "Filogenetik Ağaç, Moleküler Grafik, Üç Üst Âlem ve Kontrollü Virüs Deneyi",
+      "questions": [
+        {
+          "id": "BIY-04-03",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.4",
+            "KB2.14",
+            "FBAB8",
+            "FBAB9",
+            "Görsel Okuryazarlık"
+          ],
+          "contextTag": "Filogenetik Ağaç (Kladogram)",
+          "stem": "Beş günümüz türüne (P, R, S, T, V) ait 100 amino asitlik homolog bir proteinin evrimsel ayrışma ağacı aşağıda verilmiştir. Her ok üzerindeki sayı, ilgili dalda biriken bağımsız amino asit değişimi sayısını göstermektedir (geri dönüş ve paralel mutasyon ihmal edilmiştir).\n\nBuna göre bu proteinde **birbirine en yakın akraba iki tür çifti** arasındaki yüzde benzerlik ile **birbirine en uzak iki tür çifti** arasındaki yüzde benzerlik farkı kaç yüzde puandır?",
+          "svgSpec": {
+            "type": "dagGraph",
+            "title": "Beş Türün Filogenetik Ayrışma Ağacı",
+            "width": 390,
+            "height": 236,
+            "nodeRadius": 14,
+            "nodes": [
+              {
+                "id": "K",
+                "label": "K",
+                "x": 36,
+                "y": 118
+              },
+              {
+                "id": "P",
+                "label": "P",
+                "x": 168,
+                "y": 32
+              },
+              {
+                "id": "M1",
+                "label": "M1",
+                "x": 122,
+                "y": 134
+              },
+              {
+                "id": "M2",
+                "label": "M2",
+                "x": 220,
+                "y": 86
+              },
+              {
+                "id": "M3",
+                "label": "M3",
+                "x": 220,
+                "y": 180
+              },
+              {
+                "id": "R",
+                "label": "R",
+                "x": 348,
+                "y": 42
+              },
+              {
+                "id": "S",
+                "label": "S",
+                "x": 348,
+                "y": 108
+              },
+              {
+                "id": "T",
+                "label": "T",
+                "x": 348,
+                "y": 156
+              },
+              {
+                "id": "V",
+                "label": "V",
+                "x": 348,
+                "y": 212
+              }
+            ],
+            "edges": [
+              {
+                "from": "K",
+                "to": "P",
+                "weight": 11
+              },
+              {
+                "from": "K",
+                "to": "M1",
+                "weight": 3
+              },
+              {
+                "from": "M1",
+                "to": "M2",
+                "weight": 4
+              },
+              {
+                "from": "M1",
+                "to": "M3",
+                "weight": 5
+              },
+              {
+                "from": "M2",
+                "to": "R",
+                "weight": 3
+              },
+              {
+                "from": "M2",
+                "to": "S",
+                "weight": 2
+              },
+              {
+                "from": "M3",
+                "to": "T",
+                "weight": 4
+              },
+              {
+                "from": "M3",
+                "to": "V",
+                "weight": 7
+              }
+            ]
+          },
+          "options": {
+            "A": "21",
+            "B": "18",
+            "C": "16",
+            "D": "24",
+            "E": "11"
+          },
+          "answer": "A",
+          "solution": "İki tür arasındaki toplam amino asit farkı, ağaç üzerinde ortak atadan geçen benzersiz yol boyunca kenar ağırlıklarının toplamına eşittir. En yakın çift için ortak ata $M_2$ üzerinden $d(R, S) = 3 + 2 = 5$ bulunur; 100 amino asitlik proteinde benzerlik $\\frac{100 - 5}{100} \\times 100 = \\%95$'tir. Tüm 10 tür çifti tarandığında en uzak çift $P$ ve $V$'dir (ortak ata $K$): $d(P, V) = 11 + 3 + 5 + 7 = 26$ olup benzerlik $\\frac{100 - 26}{100} \\times 100 = \\%74$ olur. Diğer uzak çiftlerden $d(P, T) = 23$, $d(P, R) = 21$ ve $d(P, S) = 20$'dir. İki yüzde benzerlik arasındaki fark $95 - 74 = 21$ yüzde puandır.",
+          "trapNote": "K'den M1'e inen 3 birimlik ortak gövde dalını atlamak veya T-V farkını (11) en uzak sanmak yanlış sonuca (18 veya 11) götürür.",
+          "verifyRef": "verify_biy_04_03"
+        },
+        {
+          "id": "BIY-04-04",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.10",
+            "KB2.14",
+            "FBAB8",
+            "Veri Okuryazarlığı",
+            "Görsel Okuryazarlık"
+          ],
+          "contextTag": "Ortak Gen ve Analog Benzerlik Grafiği",
+          "stem": "Bir biyolog, referans **X türü** ile dört farklı canlı türünün (K, L, M, N) ortak gen yüzdesini ve aynı dış ortam koşullarına bağlı analog benzerlik yüzdesini grafikte göstermiştir.\n\nGrafikteki verilere göre aşağıdaki çıkarımlardan hangisi kesinlikle **doğrudur**?",
+          "svgSpec": {
+            "type": "groupedBarChart",
+            "title": "X Türü ile Ortak Gen ve Analog Benzerlik Oranları",
+            "width": 370,
+            "height": 195,
+            "maxY": 100,
+            "stepY": 20,
+            "unit": "oran",
+            "categories": [
+              "K türü",
+              "L türü",
+              "M türü",
+              "N türü"
+            ],
+            "series": [
+              {
+                "name": "Ortak Gen (%)",
+                "color": "#15803D",
+                "values": [
+                  54,
+                  88,
+                  72,
+                  66
+                ]
+              },
+              {
+                "name": "Analog Benzerlik (%)",
+                "color": "#94A3B8",
+                "values": [
+                  94,
+                  42,
+                  68,
+                  78
+                ]
+              }
+            ]
+          },
+          "options": {
+            "A": "K türü, analog benzerlik oranı %94 olduğu için X türü ile kesinlikle aynı cinste yer alır.",
+            "B": "Ortak gen yüzdesine göre X türüne en uzak akraba olan tür N türüdür.",
+            "C": "Doğal sınıflandırma ölçütlerine göre X türüne en yakın akraba L türüdür; K türü ise X türüyle yakınsak uyum geçirmiş olabilir.",
+            "D": "M ile N türleri arasındaki analog benzerlik puan farkı, ortak gen yüzdesi puan farkından daha küçüktür.",
+            "E": "Dört türün X türüyle olan ortak gen yüzdelerinin aritmetik ortalaması %75'in üzerindedir."
+          },
+          "answer": "C",
+          "solution": "Doğal (filogenetik) sınıflandırmada akrabalık derecesi dış ortam adaptasyonundan kaynaklanan analog benzerliğe değil, ortak gen/protein yüzdesine göre belirlenir. Ortak gen sıralaması $L (\\%88) > M (\\%72) > N (\\%66) > K (\\%54)$ şeklindedir. Buna göre X'e en yakın akraba L, en uzak akraba K'dir (B yanlış). K türünün ortak gen yüzdesi en düşük (%54) olmasına rağmen analog benzerliğinin en yüksek (%94) çıkması, benzer ortam koşullarına bağlı yakınsak uyuma işaret eder; aynı cinste olduğunu kanıtlamaz (A yanlış, C doğru). M ile N arasında analog fark $|68 - 78| = 10$ puan, ortak gen farkı $|72 - 66| = 6$ puandır; $10 > 6$ olduğundan D yanlıştır. Ortak gen ortalaması $\\frac{54 + 88 + 72 + 66}{4} = \\frac{280}{4} = \\%70 < \\%75$ olduğundan E de yanlıştır.",
+          "trapNote": "Aynı habitatta yaşamanın doğurduğu yüksek dış görünüş (analog) benzerliğini (%94), genetik yakınlık yerine koymak doğal sınıflandırmanın temel yanılgısıdır.",
+          "verifyRef": "verify_biy_04_04"
+        },
+        {
+          "id": "BIY-04-05",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.5",
+            "KB2.7",
+            "FBAB2",
+            "FBAB8",
+            "E3.6"
+          ],
+          "contextTag": "Bakteri, Arke ve Ökaryot Özellik Matrisi",
+          "stem": "Bir araştırma laboratuvarında izole edilen X, Y, Z ve T canlı örneklerinin bazı hücresel ve fizyolojik özellikleri aşağıdaki tabloda özetlenmiştir.\n\nBu tablodaki verilere göre aşağıdaki yargılardan hangisi **yanlıştır**?",
+          "table": {
+            "headers": [
+              "Özellik",
+              "X",
+              "Y",
+              "Z",
+              "T"
+            ],
+            "rows": [
+              [
+                "Peptidoglikan hücre duvarı",
+                "Var",
+                "Yok",
+                "Yok",
+                "Yok"
+              ],
+              [
+                "DNA'da histon proteini",
+                "Yok",
+                "Var",
+                "Var",
+                "Var"
+              ],
+              [
+                "Çekirdek zarı ve zarlı organel",
+                "Yok",
+                "Yok",
+                "Var",
+                "Var"
+              ],
+              [
+                "Ekstrem sıcaklık direnci (105 °C)",
+                "Yok",
+                "Var",
+                "Yok",
+                "Yok"
+              ],
+              [
+                "Kitin yapılı hücre duvarı",
+                "Yok",
+                "Yok",
+                "Var",
+                "Yok"
+              ],
+              [
+                "Kloroplast ve selüloz duvar",
+                "Yok",
+                "Yok",
+                "Yok",
+                "Var"
+              ]
+            ]
+          },
+          "options": {
+            "A": "X ve Y canlıları çekirdek zarı ve zarlı organel bulundurmadıklarından prokaryot hücre yapısındadır.",
+            "B": "Y canlısı, DNA'sında histon proteini taşıması ve peptidoglikan duvar içermemesi bakımından X'ten ayrılır.",
+            "C": "Z ve T canlıları aynı üst âlemde (Ökaryot) yer almasına rağmen farklı âlemlere (Mantar ve Bitki) aittir.",
+            "D": "Peptidoglikan duvar sentezini engelleyen bir antibiyotiğin doğrudan hedefi yalnızca X canlısıdır.",
+            "E": "Y ve Z canlılarının her ikisi de selüloz hücre duvarına sahip olup kloroplastlarıyla fotosentez yapar."
+          },
+          "answer": "E",
+          "solution": "Tablo özellikleri incelendiğinde X: peptidoglikan duvarlı, histonsuz ve çekirdek zarsız olduğu için Bakteri; Y: çekirdek zarsız olmasına rağmen histon proteinli, peptidoglikansız ve 105 °C'ye dayanıklı olduğu için Arke; Z: ökaryot ve kitin duvarlı olduğu için Mantar; T: ökaryot, kloroplastlı ve selüloz duvarlı olduğu için Bitki grubundadır. X ve Y prokaryottur (A doğru). Y (Arke), histon varlığı ve peptidoglikan yokluğuyla X'ten ayrılır (B doğru). Z ve T aynı üst âlemde farklı âlemlere mensuptur (C doğru). Peptidoglikan yalnızca X'te bulunduğu için ilgili antibiyotiğin doğrudan hedefi X'tir (D doğru). Buna karşın selüloz duvar ve kloroplast yalnızca T'de bulunur; ne Arke (Y) ne de Mantar (Z) fotosentez yapmaz (E yanlış).",
+          "trapNote": "Arkeleri bakterilerle aynı özellikte (histonsuz, peptidoglikanlı) sanmak veya mantarları hücre duvarı taşıdıkları için bitkiler gibi fotosentetik düşünmek sık yapılan hatalardır.",
+          "verifyRef": "verify_biy_04_05"
+        },
+        {
+          "id": "BIY-04-06",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.10",
+            "KB2.14",
+            "FBAB8",
+            "Veri Okuryazarlığı",
+            "Görsel Okuryazarlık"
+          ],
+          "contextTag": "Taksonomik Benzerlik Eğrisi",
+          "stem": "Hayvanlar âlemindeki iki farklı şubeye (Omurgalı ve Eklem Bacaklı) ait sistematik basamaklarda, rastgele seçilen tür çiftleri arasındaki ortalama homolog protein benzerliği (%) türden şubeye doğru ölçülmüş ve aşağıdaki grafik elde edilmiştir.\n\nGrafikteki sayısal verilere göre aşağıdaki yargılardan hangisi **doğrudur**?",
+          "svgSpec": {
+            "type": "lineChart",
+            "title": "Sistematik Basamaklara Göre Ortalama Homolog Protein Benzerliği",
+            "width": 390,
+            "height": 202,
+            "minY": 0,
+            "maxY": 110,
+            "stepY": 20,
+            "unit": "% Benzerlik",
+            "categories": [
+              "Tür",
+              "Cins",
+              "Aile",
+              "Takım",
+              "Sınıf",
+              "Şube"
+            ],
+            "series": [
+              {
+                "name": "Omurgalı",
+                "color": "#15803D",
+                "values": [
+                  99,
+                  92,
+                  81,
+                  68,
+                  54,
+                  41
+                ]
+              },
+              {
+                "name": "Eklem Bacaklı",
+                "color": "#0369A1",
+                "dashed": true,
+                "values": [
+                  98,
+                  86,
+                  70,
+                  52,
+                  36,
+                  22
+                ]
+              }
+            ]
+          },
+          "options": {
+            "A": "Omurgalı hattında en büyük tek basamaklı benzerlik düşüşü Takım-Sınıf geçişinde (14 puan), Eklem Bacaklı hattında ise Aile-Takım geçişinde (18 puan) gerçekleşmiştir.",
+            "B": "İki hat arasındaki benzerlik farkı türden şubeye doğru tüm sistematik basamaklarda sabit kalmıştır.",
+            "C": "Tür basamağından şube basamağına geçildiğinde toplam benzerlik kaybı Omurgalı hattında daha fazladır.",
+            "D": "Aile basamağında canlıların genetik çeşitliliği, sınıf basamağındaki canlıların genetik çeşitliliğinden daha yüksektir.",
+            "E": "Eklem Bacaklı hattında basamak başına ortalama benzerlik kaybı 12 puanın altındadır."
+          },
+          "answer": "A",
+          "solution": "Ardışık basamak düşüşleri hesaplandığında Omurgalı hattı için: Tür-Cins $99-92=7$, Cins-Aile $92-81=11$, Aile-Takım $81-68=13$, Takım-Sınıf $68-54=14$, Sınıf-Şube $54-41=13$ puan bulunur; en büyük düşüş Takım-Sınıf geçişindedir (14 puan). Eklem Bacaklı hattı için: $98-86=12$, $86-70=16$, $70-52=18$, $52-36=16$, $36-22=14$ puan olup en büyük düşüş Aile-Takım geçişindedir (18 puan). Dolayısıyla A doğrudur. İki hat arasındaki fark sırasıyla $1, 6, 11, 16, 18, 19$ puan şeklinde artmıştır (B yanlış). Toplam kayıp Omurgalı'da $99-41=58$, Eklem Bacaklı'da $98-22=76$ puandır (C yanlış). Türden şubeye doğru çeşitlilik artar; ailedeki çeşitlilik sınıftakinden azdır (D yanlış). Eklem Bacaklı'da basamak başına ortalama düşüş $\\frac{76}{5} = 15.2$ puandır ve 12'den büyüktür (E yanlış).",
+          "trapNote": "Grafikte yalnızca toplam düşüşe bakıp tek basamaklı değişimi atlamak veya benzerlik azalışı ile çeşitlilik artışını ters yorumlamak sık karşılaşılan hatadır.",
+          "verifyRef": "verify_biy_04_06"
+        },
+        {
+          "id": "BIY-04-07",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.10",
+            "KB2.16",
+            "FBAB7",
+            "FBAB8",
+            "Sağlıklı Yaşam"
+          ],
+          "contextTag": "Virüsler ve Antibiyotik Deney Tüpleri",
+          "stem": "Genomu yalnızca RNA ve dış kısmı protein kılıftan (kapsit) oluşan Z virüsü ile K bakterisi kullanılarak 37 °C'de 24 saat boyunca beş özdeş steril tüpte aşağıdaki kontrollü deney yapılmıştır.\n\n**Yalnızca bu deney sonuçlarına dayanarak** aşağıdaki çıkarımlardan hangisine kesinlikle **ulaşılamaz**?",
+          "table": {
+            "headers": [
+              "Tüp",
+              "Tüp İçeriği (37 °C, 24 saat)",
+              "Gözlenen Sonuç"
+            ],
+            "rows": [
+              [
+                "I",
+                "Glikoz, amino asit, ATP, vitamin + Z virüsü",
+                "Virüs artışı yok"
+              ],
+              [
+                "II",
+                "Canlı K bakterisi + besi ortamı + Z virüsü",
+                "Virüs artışı yok"
+              ],
+              [
+                "III",
+                "Canlı memeli epitel hücresi + besi ortamı + Z virüsü",
+                "Virüs artışı var (+++)"
+              ],
+              [
+                "IV",
+                "Canlı memeli epitel hücresi + besi ortamı + Antibiyotik X + Z virüsü",
+                "Virüs artışı var (+++)"
+              ],
+              [
+                "V",
+                "Canlı K bakterisi + besi ortamı + Antibiyotik X",
+                "K bakterisi artışı yok"
+              ]
+            ]
+          },
+          "options": {
+            "A": "Z virüsünün çoğalması için amino asit ve ATP içeren cansız besi ortamı tek başına yeterli değildir.",
+            "B": "Z virüsü konak hücre özgüllüğü gösterir; canlı K bakterisini kullanarak çoğalamaz.",
+            "C": "Antibiyotik X, K bakterisinin çoğalmasını engellerken Z virüsünün epitel hücresindeki çoğalmasını durdurmaz.",
+            "D": "Z virüsü, tüm ökaryot canlıların (bitki, mantar ve protista dâhil) hücrelerinde aynı hızda çoğalabilmektedir.",
+            "E": "Deney koşullarında Antibiyotik X, memeli epitel hücrelerinin Z virüsüne konaklık yapmasını tamamen engellememiştir."
+          },
+          "answer": "D",
+          "solution": "Tüp I, ATP ve yapı taşları bulunsa da hücresel yapısı ve enzim/ribozom sistemi olmayan Z virüsünün cansız ortamda çoğalamadığını kanıtlar (A ulaşılır). Tüp II ve III karşılaştırıldığında virüsün K bakterisinde değil memeli epitel hücresinde çoğaldığı, yani konak özgüllüğüne sahip olduğu görülür (B ulaşılır). Tüp IV ve V birlikte değerlendirildiğinde Antibiyotik X'in K bakterisini durdurduğu, ancak Z virüsünün epitel hücresindeki çoğalmasını durdurmadığı ve epitel hücresinin konaklık işlevini tamamen yok etmediği anlaşılır (C ve E ulaşılır). Buna karşın deneyde bitki, mantar veya protista hücresi test edilmemiştir; üstelik virüsler belirli konak doku ve türlerine özgüdür (D ulaşılamaz).",
+          "trapNote": "Bir virüsün memeli hücresinde çoğalmasından yola çıkarak tüm ökaryotlarda çoğalabileceğini varsaymak hem deneysel aşırı genelleme hem de konak özgüllüğü ihlalidir.",
+          "verifyRef": "verify_biy_04_07"
+        }
+      ]
+    },
+    {
+      "tier": 3,
+      "title": "TEST 03 · BASAMAK 3 · 2028 ÖSYM TAVAN VE ZENGİNLEŞTİRME",
+      "subtitle": "İstisnai Taksonlar, Ultrametrik Hiyerarşi, Kladistik ve Küme Analizi",
+      "questions": [
+        {
+          "id": "BIY-04-08",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.5",
+            "KB2.16",
+            "KB3.2",
+            "FBAB2",
+            "FBAB9",
+            "Görsel Okuryazarlık"
+          ],
+          "contextTag": "İkili Sınıflandırma (Dikotomik) Anahtarı",
+          "stem": "Bir biyoloji öğrencisi, ökaryot âlemlerdeki bazı canlıları ayırt etmek amacıyla aşağıdaki ikili (dikotomik) sınıflandırma anahtarını hazırlamıştır. Bu anahtarla dört farklı saha örneği incelenmektedir:\n• **Örnek-1:** Kitin hücre duvarlı, hif oluşturan heterotrof canlı (Mantar)\n• **Örnek-2:** Uçabilen, kıllı vücut örtülü ve süt bezli omurgalı (Yarasa)\n• **Örnek-3:** Kanatları yüzmeye uyum sağlamış, tüylü ve sıcakkanlı omurgalı (Penguen)\n• **Örnek-4:** Selüloz hücre duvarlı, kloroplastsız tam parazit canlı (Küsküt otu)\n\nBu dört örnekten hangisi yukarıdaki anahtarın eksik ölçütü nedeniyle **yanlış** bir gruba yönlendirilir ve bu hatayı gidermek için **ilgili karar basamağında** hangi ölçüt kullanılmalıdır?",
+          "svgSpec": {
+            "type": "flowchart",
+            "title": "Ökaryot Canlılar İçin Dikotomik Anahtar",
+            "width": 448,
+            "height": 318,
+            "nodes": [
+              {
+                "id": "S1",
+                "kind": "decision",
+                "label": "S1: Hücre duvarı var mı?",
+                "x": 224,
+                "y": 40,
+                "w": 164,
+                "h": 54
+              },
+              {
+                "id": "S2",
+                "kind": "decision",
+                "label": "S2: Omurga var mı?",
+                "x": 110,
+                "y": 130,
+                "w": 144,
+                "h": 52
+              },
+              {
+                "id": "S3",
+                "kind": "decision",
+                "label": "S3: Kloroplast var mı?",
+                "x": 344,
+                "y": 130,
+                "w": 148,
+                "h": 52
+              },
+              {
+                "id": "R",
+                "kind": "process",
+                "label": "Omurgasız (R)",
+                "x": 52,
+                "y": 224,
+                "w": 92,
+                "h": 36
+              },
+              {
+                "id": "S4",
+                "kind": "decision",
+                "label": "S4: Kıl ve süt bezi var mı?",
+                "x": 182,
+                "y": 224,
+                "w": 144,
+                "h": 52
+              },
+              {
+                "id": "P",
+                "kind": "process",
+                "label": "Bitki (P)",
+                "x": 298,
+                "y": 224,
+                "w": 72,
+                "h": 36
+              },
+              {
+                "id": "Q",
+                "kind": "process",
+                "label": "Mantar (Q)",
+                "x": 396,
+                "y": 224,
+                "w": 78,
+                "h": 36
+              },
+              {
+                "id": "S",
+                "kind": "process",
+                "label": "Memeli (S)",
+                "x": 118,
+                "y": 292,
+                "w": 86,
+                "h": 30
+              },
+              {
+                "id": "T",
+                "kind": "process",
+                "label": "Kuş/Sürüngen (T)",
+                "x": 248,
+                "y": 292,
+                "w": 108,
+                "h": 30
+              }
+            ],
+            "edges": [
+              {
+                "from": "S1",
+                "to": "S2",
+                "fromSide": "left",
+                "toSide": "top",
+                "route": "step-down",
+                "label": "Hayır"
+              },
+              {
+                "from": "S1",
+                "to": "S3",
+                "fromSide": "right",
+                "toSide": "top",
+                "route": "step-down",
+                "label": "Evet"
+              },
+              {
+                "from": "S2",
+                "to": "R",
+                "fromSide": "bottom",
+                "toSide": "top",
+                "route": "step-mid",
+                "midY": 176,
+                "label": "Hayır",
+                "labelDx": -10
+              },
+              {
+                "from": "S2",
+                "to": "S4",
+                "fromSide": "bottom",
+                "toSide": "top",
+                "route": "step-mid",
+                "midY": 176,
+                "label": "Evet",
+                "labelDx": 10
+              },
+              {
+                "from": "S3",
+                "to": "P",
+                "fromSide": "bottom",
+                "toSide": "top",
+                "route": "step-mid",
+                "midY": 176,
+                "label": "Evet",
+                "labelDx": -16
+              },
+              {
+                "from": "S3",
+                "to": "Q",
+                "fromSide": "bottom",
+                "toSide": "top",
+                "route": "step-mid",
+                "midY": 176,
+                "label": "Hayır",
+                "labelDx": 16
+              },
+              {
+                "from": "S4",
+                "to": "S",
+                "fromSide": "bottom",
+                "toSide": "top",
+                "route": "step-mid",
+                "midY": 264,
+                "label": "Evet",
+                "labelDx": -22
+              },
+              {
+                "from": "S4",
+                "to": "T",
+                "fromSide": "bottom",
+                "toSide": "top",
+                "route": "step-mid",
+                "midY": 264,
+                "label": "Hayır",
+                "labelDx": 22
+              }
+            ]
+          },
+          "options": {
+            "A": "Örnek-2; S2 basamağında 'Uçabilir mi?' sorusu sorulmalıdır.",
+            "B": "Örnek-4; S3 basamağında 'Hücre duvarı selüloz yapılı mı?' sorusu sorulmalıdır.",
+            "C": "Örnek-3; S4 basamağında 'Suda yüzebilir mi?' sorusu sorulmalıdır.",
+            "D": "Örnek-1; S1 basamağında 'Heterotrof mu?' sorusu sorulmalıdır.",
+            "E": "Örnek-4; S1 basamağında 'Aktif hareket eder mi?' sorusu sorulmalıdır."
+          },
+          "answer": "B",
+          "solution": "Anahtar tek tek izlendiğinde: Örnek-1 (mantar) S1=Evet, S3=Hayır yoluyla doğru biçimde Mantar (Q) grubuna gider. Örnek-2 (yarasa) uçsa da omurgalıdır; S1=Hayır, S2=Evet, S4=Evet yoluyla doğru biçimde Memeli (S) grubuna ulaşır. Örnek-3 (penguen) yüzse de kıl/süt bezi taşımaz; S1=Hayır, S2=Evet, S4=Hayır yoluyla Kuş/Sürüngen (T) grubuna gider. Buna karşın Örnek-4 (küsküt otu) tam parazit bir **bitki** olduğu için selüloz duvar taşır fakat kloroplastı yoktur; bu nedenle S1=Evet, S3=Hayır yoluyla **yanlışlıkla Mantar (Q)** kutusuna düşer. S3 sorusu 'Hücre duvarı selüloz yapılı mı?' (Evet $\\rightarrow$ Bitki, Hayır $\\rightarrow$ Mantar) yapılırsa bu hata kesin olarak çözülür.",
+          "trapNote": "Tüm bitkilerin kloroplastlı olduğunu sanmak, tam parazit bitkileri (küsküt otu, canavar otu) yanlışlıkla mantarlarla aynı dalda bırakır; yarasa ve penguen ise burada doğru sınıflanır.",
+          "verifyRef": "verify_biy_04_08"
+        },
+        {
+          "id": "BIY-04-09",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.4",
+            "KB2.16",
+            "KB3.2",
+            "FBAB8",
+            "FBAB10"
+          ],
+          "contextTag": "Taksonomik Hiyerarşi ve Ortak Basamak Çözümlemesi",
+          "stem": "Hayvanlar âleminde yer alan beş farklı tür (K, L, M, N, P) için **en dar (en alt) ortak sistematik basamak** ölçümleri aşağıdaki tabloda verilmiştir (`Tür < Cins < Aile < Takım < Sınıf < Şube < Âlem`).\n\nHiçbir basamak atlanmadığına ve sistematik sınıflandırma hiyerarşik (iç içe kümeler) yapıda olduğuna göre; **(L, N) çiftinin en dar ortak basamağı**, **(M, P) çiftinin en dar ortak basamağı** ve bu beş türün **toplamda kaç farklı aile (familia) içinde** yer aldığı aşağıdakilerin hangisinde doğru verilmiştir?",
+          "table": {
+            "headers": [
+              "Tür Çifti",
+              "En Dar Ortak Sistematik Basamak"
+            ],
+            "rows": [
+              [
+                "(K, L)",
+                "Cins"
+              ],
+              [
+                "(K, M)",
+                "Takım"
+              ],
+              [
+                "(M, N)",
+                "Aile"
+              ],
+              [
+                "(K, P)",
+                "Şube"
+              ]
+            ]
+          },
+          "options": {
+            "A": "(Aile, Sınıf, 2)",
+            "B": "(Takım, Sınıf, 3)",
+            "C": "(Aile, Şube, 4)",
+            "D": "(Sınıf, Şube, 2)",
+            "E": "(Takım, Şube, 3)"
+          },
+          "answer": "E",
+          "solution": "Hiyerarşik (ultrametrik) sınıflandırmada $d(X, Y) \\neq d(Y, Z)$ olduğunda $d(X, Z) = \\max(d(X, Y), d(Y, Z))$ eşitliği zorunludur. Sıra değerleri Tür=1, Cins=2, Aile=3, Takım=4, Sınıf=5, Şube=6 olsun. $d(K, L)=2 < d(K, M)=4$ olduğu için $d(L, M)=4$ (Takım) olur. Ardından $d(L, M)=4 > d(M, N)=3$ olduğundan $d(L, N)=4$ (Takım) çıkar. Benzer şekilde $d(K, P)=6 > d(K, M)=4$ olduğundan $d(M, P)=6$ (Şube) bulunur. Aile düzeyinde ($d \\le 3$) eşdeğerlik sınıfları kurulduğunda: K ve L aynı cinste olduğu için aynı ailede ({K, L}), M ve N aynı ailede ({M, N}), P ise K ve M ile yalnızca şubede birleştiği için tek başına ayrı bir ailede ({P}) yer alır. Toplam farklı aile sayısı 3'tür; yanıt (Takım, Şube, 3) olur.",
+          "trapNote": "M ile N aynı ailede olduğu için L ile N'nin de aynı aileye düşebileceğini sanmak yanlıştır; çünkü L ile M farklı ailelerdedir (en dar ortakları Takım).",
+          "verifyRef": "verify_biy_04_09"
+        },
+        {
+          "id": "BIY-04-10",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.4",
+            "KB2.10",
+            "KB2.16",
+            "FBAB8",
+            "FBAB12",
+            "Veri Okuryazarlığı"
+          ],
+          "contextTag": "Amino Asit Fark Matrisi ve Dal Uzunluğu Analizi",
+          "stem": "Dört omurgalı türün (X, Y, Z, T) 100 amino asitlik homolog bir solunum proteinindeki **farklı amino asit sayıları** aşağıdaki matriste verilmiştir. Bilimsel kanıtlar **T'nin dış grup**, **X ve Y'nin ise en yakın kardeş tür çifti** (ortak ata $A_1$) olduğunu göstermektedir; geri dönüş ve paralel mutasyon ihmal edilmiştir.\n\nBuna göre $A_1$ ortak atasından ayrıldıktan sonra X ve Y dallarında biriken bağımsız değişim sayıları $(b_X, b_Y)$ ile matrise ilişkin doğru bilimsel çıkarım aşağıdakilerin hangisinde verilmiştir?",
+          "table": {
+            "headers": [
+              "Tür",
+              "X",
+              "Y",
+              "Z",
+              "T"
+            ],
+            "rows": [
+              [
+                "X",
+                "0",
+                "12",
+                "21",
+                "29"
+              ],
+              [
+                "Y",
+                "12",
+                "0",
+                "25",
+                "33"
+              ],
+              [
+                "Z",
+                "21",
+                "25",
+                "0",
+                "30"
+              ],
+              [
+                "T",
+                "29",
+                "33",
+                "30",
+                "0"
+              ]
+            ]
+          },
+          "options": {
+            "A": "(6, 6); X ve Y türleri ortak atadan ayrıldıktan sonra eşit hızda değişim biriktirmiştir.",
+            "B": "(8, 4); X türü Y türüne göre iki kat daha fazla amino asit değişimi geçirmiştir.",
+            "C": "(4, 8); Y dalı X dalından 2 kat fazla değişim biriktirdiği için d(Y,T) > d(Z,T) olması Z'nin T'ye daha yakın akraba olduğunu kanıtlamaz.",
+            "D": "(4, 8); d(Z,T) = 30 < d(Y,T) = 33 olduğu için Z ve T aynı cinste yer alır.",
+            "E": "(5, 7); 100 amino asitlik proteinde en yüksek yüzde benzerlik X ile Z (%79) arasındadır."
+          },
+          "answer": "C",
+          "solution": "Kardeş türler $X, Y$ ile $Z$ arasındaki üçlü ağaç denklemlerinden: $b_X + b_Y = d(X, Y) = 12$ ve $b_Y - b_X = d(Y, Z) - d(X, Z) = 25 - 21 = 4$ elde edilir. İki denklem çözülürse $b_Y = \\frac{12 + 4}{2} = 8$ ve $b_X = \\frac{12 - 4}{2} = 4$ bulunur. Sağlama için $Z$'den $A_1$'e olan toplam uzaklık $21 - 4 = 17$ ve $25 - 8 = 17$ (tutarlı!). Benzer biçimde dış grup $T$'ye olan fark $d(Y, T) - d(X, T) = 33 - 29 = 4 = b_Y - b_X$ olduğundan tüm matris aynı ağaçla uyumludur. $Y$ dalı ($8$), $X$ dalından ($4$) 2 kat hızlı değişim biriktirmiştir; bu nedenle $d(Y, T) = 33 > d(Z, T) = 30$ çıkması yalnızca $Y$'nin hızlı evrimleşmesindendir, $Z$ ve $T$'nin yakın akrabalığını göstermez (C doğru, A/B/D yanlış). En yüksek benzerlik $X$-$Y$ arasındadır: $\\%88$ (E yanlış).",
+          "trapNote": "İki kardeş tür arasındaki 12 farkı otomatik olarak 6-6 paylaşmak veya d(Z,T) < d(Y,T) bakıp Z'yi T'ye daha yakın sanmak 'sabit moleküler saat' yanılgısıdır.",
+          "verifyRef": "verify_biy_04_10"
+        },
+        {
+          "id": "BIY-04-11",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.5",
+            "KB2.7",
+            "KB2.16",
+            "FBAB2",
+            "FBAB12",
+            "E2.2"
+          ],
+          "contextTag": "Omurgalı-Omurgasız Karakter Matrisi ve İstisnai Tür",
+          "stem": "Hayvanlar âleminden seçilen beş canlı örneğinin (K, L, M, N, P) bazı sınıflandırma özellikleri aşağıdaki karakter matrisinde (`+`: Var, `-`: Yok) gösterilmiştir.\n\nBu tabloya göre:\nI. Yumurtlayarak üreme, tabloda verilen beş canlının tamamında ortak olduğundan omurgalılar içindeki sınıfları tek başına ayırmada güvenilir değildir.\nII. P canlısı yumurtladığı için kuşlar sınıfına dâhil edilmelidir; kıl ve süt bezi özellikleri ikincil (analog) karakterlerdir.\nIII. Yalnızca sabit vücut sıcaklığına sahip olmak, N ve P canlılarını aynı sınıfta toplamak için yeterlidir.\nIV. K canlısı diğer dört canlıdan farklı bir şubede yer alırken, L, M, N ve P aynı şube içinde dört farklı sınıfa dağılır.\n\nyargılarından hangileri doğrudur?",
+          "table": {
+            "headers": [
+              "Karakter",
+              "K",
+              "L",
+              "M",
+              "N",
+              "P"
+            ],
+            "rows": [
+              [
+                "Omurga / iç iskelet",
+                "-",
+                "+",
+                "+",
+                "+",
+                "+"
+              ],
+              [
+                "Kitin dış iskelet",
+                "+",
+                "-",
+                "-",
+                "-",
+                "-"
+              ],
+              [
+                "Kuru ve pullu deri",
+                "-",
+                "-",
+                "+",
+                "-",
+                "-"
+              ],
+              [
+                "Gövde örtüsü: Tüy",
+                "-",
+                "-",
+                "-",
+                "+",
+                "-"
+              ],
+              [
+                "Kıl, süt bezi ve kaslı diyafram",
+                "-",
+                "-",
+                "-",
+                "-",
+                "+"
+              ],
+              [
+                "Sabit vücut sıcaklığı",
+                "-",
+                "-",
+                "-",
+                "+",
+                "+"
+              ],
+              [
+                "Yumurtlayarak üreme",
+                "+",
+                "+",
+                "+",
+                "+",
+                "+"
+              ]
+            ]
+          },
+          "options": {
+            "A": "I ve IV",
+            "B": "I, II ve IV",
+            "C": "Yalnız I",
+            "D": "III ve IV",
+            "E": "I, III ve IV"
+          },
+          "answer": "A",
+          "solution": "Matriste K: eklem bacaklı (omurgasız), L: iki yaşamlı (nemli derili omurgalı), M: sürüngen (kuru pullu deri), N: kuş (tüy, sabit vücut sıcaklığı) ve P: yumurtlayan memelidir (ör. ornitorenk; kıl, süt bezi, kaslı diyafram, sabit sıcaklık). Yumurtlayarak üreme K, L, M, N ve P'nin tümünde `+` olduğundan sınıfları ayırmada tek başına belirleyici değildir (I doğru). P canlısı kıl, süt bezi ve kaslı diyafram gibi temel memeli ölçütlerini taşıdığı için kesinlikle memeliler sınıfındadır (II yanlış). Sabit vücut sıcaklığı kuş (N) ve memelilerde (P) birlikte görülür; bu nedenle iki farklı sınıfı aynı sınıfta toplamaz (III yanlış). K eklem bacaklılar şubesinde, L-M-N-P ise omurgalılar/kordalılar içinde dört ayrı sınıftadır (IV doğru). Yanıt I ve IV'tür.",
+          "trapNote": "Süt bezleri ve kıl gibi temel memeli karakterleri yerine yalnızca yumurtlama veya sıcakkanlılık ölçütüne bakmak, ornitorenk gibi istisnai türlerin yanlış sınıflanmasına yol açar.",
+          "verifyRef": "verify_biy_04_11"
+        },
+        {
+          "id": "BIY-04-12",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.4",
+            "KB2.5",
+            "KB2.17",
+            "FBAB2",
+            "FBAB8",
+            "E3.6"
+          ],
+          "contextTag": "Üç Üst Âlem ve Ökaryot Âlemlerde Küme Analizi",
+          "stem": "Farklı âlemlere ait beş mikroskobik/makroskobik canlı türü (1: Öglena, 2: Maya mantarı, 3: Siyanobakteri, 4: Eğrelti otu, 5: Halofil arke) için belirlenen temel hücresel özellikler tabloda verilmiştir.\n\nBu beş canlı arasından oluşturulan:\n• **$S_1$**: Klorofil ile fotosentez yaptığı hâlde kloroplast **bulundurmayan** canlı sayısı\n• **$S_2$**: **Tek hücreli ve ökaryot** hücre yapısına sahip canlı sayısı\n• **$S_3$**: **Hücre duvarı taşıdığı hâlde selüloz içermeyen** canlı sayısı\n\nsayılarının sırasıyla $(S_1, S_2, S_3)$ üçlüsü aşağıdakilerin hangisinde doğru verilmiştir?",
+          "table": {
+            "headers": [
+              "Özellik",
+              "1 (Öglena)",
+              "2 (Maya)",
+              "3 (Siyanob.)",
+              "4 (Eğrelti)",
+              "5 (Arke)"
+            ],
+            "rows": [
+              [
+                "Zarlı organel / çekirdek zarı",
+                "Var",
+                "Var",
+                "Yok",
+                "Var",
+                "Yok"
+              ],
+              [
+                "Hücre sayısı",
+                "Tek",
+                "Tek",
+                "Tek",
+                "Çok",
+                "Tek"
+              ],
+              [
+                "Hücre duvarı",
+                "Yok",
+                "Kitin",
+                "Peptidoglikan",
+                "Selüloz",
+                "Yalancı (diğer)"
+              ],
+              [
+                "Kloroplast",
+                "Var",
+                "Yok",
+                "Yok",
+                "Var",
+                "Yok"
+              ],
+              [
+                "Klorofille fotosentez",
+                "Var",
+                "Yok",
+                "Var",
+                "Var",
+                "Yok"
+              ]
+            ]
+          },
+          "options": {
+            "A": "(0, 2, 3)",
+            "B": "(1, 1, 3)",
+            "C": "(1, 2, 3)",
+            "D": "(1, 3, 2)",
+            "E": "(2, 2, 2)"
+          },
+          "answer": "C",
+          "solution": "Küme elemanları tek tek belirlendiğinde: Klorofil ile fotosentez yapanlar {1, 3, 4} olup bunlardan kloroplast bulundurmayan yalnızca {3 (Siyanobakteri)}'dir; dolayısıyla $S_1 = 1$. Tek hücreli canlılar {1, 2, 3, 5}, ökaryot canlılar {1, 2, 4} olduğundan kesişimleri {1 (Öglena), 2 (Maya mantarı)} kümesidir; dolayısıyla $S_2 = 2$. Hücre duvarı taşıyanlar {2 (Kitin), 3 (Peptidoglikan), 4 (Selüloz), 5 (Yalancı peptidoglikan/diğer)} olup selüloz içermeyenler {2, 3, 5} kümesidir; dolayısıyla $S_3 = 3$. Böylece sıralı üçlü $(S_1, S_2, S_3) = (1, 2, 3)$ bulunur.",
+          "trapNote": "Siyanobakterinin kloroplastı olmadan fotosentez yaptığını kaçırmak (S1=0) veya maya mantarının tek hücreli bir ökaryot olduğunu unutmak (S2=1) en sık yapılan hatalardır.",
+          "verifyRef": "verify_biy_04_12"
+        }
+      ]
+    }
+  ],
+  "openEnded": [
+    {
+      "id": "BIY-04-OE1",
+      "title": "Kanyon Ekosisteminde Taksonomik Çeşitlilik, Moleküler Uzaklık ve Virüs Analizi",
+      "tymmCodes": [
+        "KB2.4",
+        "KB2.5",
+        "KB2.10",
+        "KB2.14",
+        "FBAB2",
+        "FBAB8",
+        "Veri Okuryazarlığı",
+        "Duyarlılık",
+        "Sürdürülebilirlik Okuryazarlığı"
+      ],
+      "totalPoints": 12,
+      "context": "Anadolu'daki izole bir kanyon ekosisteminde yürütülen biyoçeşitlilik çalışmasında dört canlı grubuna ait tür ve cins sayıları yandaki sütun grafiğinde özetlenmiştir. Aynı çalışmada bölgede keşfedilen üç omurgalı türünün (X, Y, Z) 80 amino asitlik homolog bir proteininde ölçülen amino asit fark sayıları $d(X, Y) = 8$, $d(X, Z) = 20$ ve $d(Y, Z) = 24$ olarak belirlenmiştir (X ve Y kardeş türler, Z dış grup olup geri/paralel mutasyonlar ihmal edilmiştir). Ayrıca bir iki yaşamlı türünden izole edilen ve yalnızca RNA ile protein kılıftan (kapsit) oluşan $V_k$ etkeninin; glikoz, amino asit ve ATP içeren cansız besi ortamında çoğalamadığı, buna karşılık canlı epitel hücre kültüründe penisilin varlığında bile çoğalmaya devam ettiği gözlenmiştir.",
+      "svgSpec": {
+        "type": "groupedBarChart",
+        "title": "Kanyon Ekosisteminde Canlı Gruplarının Tür ve Cins Sayıları",
+        "width": 360,
+        "height": 195,
+        "maxY": 20,
+        "stepY": 5,
+        "unit": "adet",
+        "categories": [
+          "Mantar",
+          "Bitki",
+          "Eklem b.",
+          "Omurgalı"
+        ],
+        "series": [
+          {
+            "name": "Tür Sayısı",
+            "color": "#15803D",
+            "values": [
+              12,
+              18,
+              15,
+              6
+            ]
+          },
+          {
+            "name": "Cins Sayısı",
+            "color": "#0369A1",
+            "values": [
+              4,
+              6,
+              3,
+              3
+            ]
+          }
+        ]
+      },
+      "parts": [
+        {
+          "label": "a",
+          "prompt": "Grafiği kullanarak dört grubun toplam tür sayısını, toplam cins sayısını ve her grubun ortalama tür/cins oranını hesaplayınız; cins başına en fazla tür düşen grubu belirtiniz.",
+          "points": 3
+        },
+        {
+          "label": "b",
+          "prompt": "80 amino asitlik proteindeki fark sayılarını kullanarak $(X, Y)$, $(X, Z)$ ve $(Y, Z)$ çiftlerinin yüzde benzerliklerini hesaplayınız; ortak atadan ayrıldıktan sonra $X$, $Y$ ve $Z$ dallarında biriken bağımsız değişim sayılarını $(b_X, b_Y, b_Z)$ bularak en yakın akraba çifti gerekçelendiriniz.",
+          "points": 3
+        },
+        {
+          "label": "c",
+          "prompt": "Kanyondaki *Mantar* ve *Bitki* türlerini hücre duvarı maddesi, depo karbonhidratı ve beslenme biçimi açısından karşılaştırınız; ikili adlandırma kuralına göre aynı cinste iki farklı bitki türünün neden kesinlikle aynı şube ve âlemde bulunduğunu açıklayınız.",
+          "points": 3
+        },
+        {
+          "label": "d",
+          "prompt": "$V_k$ etkeninin cansız besi ortamında (ATP ve amino asit bulunsa bile) çoğalamamasının ve penisilin gibi antibiyotiklerden etkilenmemesinin biyolojik nedenlerini hücresel organizasyon ve zorunlu hücre içi parazitlik kavramlarıyla açıklayınız.",
+          "points": 3
+        }
+      ],
+      "rubric": [
+        {
+          "criterion": "a) Taksonomik toplamlar ve tür/cins oranı hesabı",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "Toplam tür (51), toplam cins (16), dört grubun oranları (3, 3, 5, 2) doğru hesaplanmış ve en yüksek grubun Eklem bacaklılar olduğu belirtilmiş."
+            },
+            {
+              "label": "Kısmi",
+              "points": 2,
+              "descriptor": "Toplamlar veya grup oranlarından biri hatalı hesaplanmış ancak yöntem ve Eklem bacaklılar yorumu doğru."
+            },
+            {
+              "label": "Başlangıç",
+              "points": 1,
+              "descriptor": "Yalnızca toplam tür ya da cins sayısı doğru okunmuş, oran karşılaştırması eksik."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "İlgisiz veya hatalı veri okuma / boş bırakılmış."
+            }
+          ]
+        },
+        {
+          "criterion": "b) Moleküler benzerlik yüzdesi ve dal uzunluğu hesabı",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "%90, %75, %70 benzerlikleri ile bX=2, bY=6, bZ=18 değerleri doğru hesaplanmış ve en yakın akraba çiftin (X, Y) olduğu gerekçelendirilmiş."
+            },
+            {
+              "label": "Kısmi",
+              "points": 2,
+              "descriptor": "Yüzde benzerlikler doğru ancak dal değişim sayılarında tek bir aritmetik hata yapılmış."
+            },
+            {
+              "label": "Başlangıç",
+              "points": 1,
+              "descriptor": "Yalnızca en yakın çift doğru belirlenmiş, sayısal hesap adımları eksik."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Hesaplama ve akrabalık yorumu hatalı veya boş."
+            }
+          ]
+        },
+        {
+          "criterion": "c) Mantar-Bitki karşılaştırması ve taksonomik hiyerarşi",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "Kitin-selüloz duvar, glikojen-nişasta depo, heterotrof-ototrof farkları ve aynı cinsin tüm üst basamakları paylaşma kuralı eksiksiz açıklanmış."
+            },
+            {
+              "label": "Kısmi",
+              "points": 2,
+              "descriptor": "Üç karşılaştırma ölçütünden ikisi ve hiyerarşi gerekçesi doğru verilmiş."
+            },
+            {
+              "label": "Başlangıç",
+              "points": 1,
+              "descriptor": "Yalnızca tek bir fark belirtilmiş, ikili adlandırma bağlantısı kurulmamış."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Mantar-bitki özellikleri yanlış karıştırılmış veya boş."
+            }
+          ]
+        },
+        {
+          "criterion": "d) Virüsün cansız ortam ve antibiyotik direnci gerekçesi",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "Ribozom/enzim sistemi eksikliği nedeniyle zorunlu hücre içi parazitlik ve peptidoglikan hücre duvarı yokluğu nedeniyle penisilin etkisizliği net açıklanmış."
+            },
+            {
+              "label": "Kısmi",
+              "points": 2,
+              "descriptor": "Cansız ortamda çoğalamama doğru açıklanmış, antibiyotik mekanizması kısmen eksik bırakılmış."
+            },
+            {
+              "label": "Başlangıç",
+              "points": 1,
+              "descriptor": "Virüsün hücresel yapı göstermediği belirtilmiş ancak deneyle bağ kurulmamış."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Virüsleri antibiyotiklerle tedavi edilen bakteri gibi tanımlayan hatalı yanıt veya boş."
+            }
+          ]
+        }
+      ],
+      "sampleSolution": "**a)** Grafikteki verilerden toplam tür sayısı $12 + 18 + 15 + 6 = 51$, toplam cins sayısı $4 + 6 + 3 + 3 = 16$ bulunur. Grupların ortalama tür/cins oranları: Mantar için $12 / 4 = 3$, Bitki için $18 / 6 = 3$, Eklem bacaklı için $15 / 3 = 5$ ve Omurgalı için $6 / 3 = 2$'dir. Dolayısıyla cins başına en fazla tür düşen grup **Eklem bacaklı** grubudur (5 tür/cins).\n\n**b)** $N = 80$ amino asitlik homolog proteinde yüzde benzerlikler: $X$-$Y$ çifti $\\frac{80 - 8}{80} \\times 100 = \\%90$, $X$-$Z$ çifti $\\frac{80 - 20}{80} \\times 100 = \\%75$ ve $Y$-$Z$ çifti $\\frac{80 - 24}{80} \\times 100 = \\%70$'tir. Bağımsız dal değişim sayıları: $b_X = \\frac{8 + 20 - 24}{2} = 2$, $b_Y = \\frac{8 + 24 - 20}{2} = 6$ ve $b_Z = 20 - 2 = 18$ (sağlama: $24 - 6 = 18$). En yüksek benzerliğe (%90) ve en küçük moleküler uzaklığa (8 fark) sahip olan **(X, Y)** çifti birbirine en yakın akrabadır.\n\n**c)** Mantarlarda hücre duvarı **kitin**, depo karbonhidratı **glikojen** ve beslenme biçimi **heterotrof**tur (kloroplast yoktur). Bitkilerde ise hücre duvarı **selüloz**, depo karbonhidratı **nişasta** ve beslenme biçimi genel olarak fotosentetik **ototrof**tur. İkili adlandırmada ilk kelime cins adını verir; sistematik basamaklar iç içe hiyerarşik kümeler olduğundan aynı cinste yer alan iki bitki türü, cinsin üzerindeki aile, takım, sınıf, **şube** ve **âlem** basamaklarını kesinlikle paylaşır.\n\n**d)** $V_k$ virüsü hücresel organizasyona sahip değildir; sitoplazma, **ribozom** ve metabolik **enzim** sistemi bulunmadığından ortamda hazır ATP ve amino asit olsa bile kendi başına çoğalamaz, yalnızca uygun canlı konak hücre içinde çoğalabilen **zorunlu hücre içi parazit**tir. Penisilin gibi antibiyotikler bakterilerin **peptidoglikan** yapılı hücre duvarı sentezini veya bakteriyel enzimleri hedef alır; yalnızca RNA ve protein **kapsit**ten oluşan virüste bu hedefler bulunmadığından antibiyotik etkisiz kalır.",
+      "verifyRef": "verify_biy_04_oe1"
+    }
+  ]
+}

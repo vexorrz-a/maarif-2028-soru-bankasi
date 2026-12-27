@@ -1,0 +1,1103 @@
+{
+  "meta": {
+    "bookTitle": "MAARİF 2028 · Hibrit TYT Sayısal + Türkçe Soru Bankası",
+    "subject": "Biyoloji",
+    "subjectKey": "biyoloji",
+    "gradeLevels": [
+      10
+    ],
+    "themeNumber": 7,
+    "themeId": "BIY-07",
+    "title": "Enerji III: Besin Metabolizması ve İnsanda Sindirim Sistemi",
+    "accentColor": "#15803D",
+    "accentDark": "#14532D",
+    "pastelBg": "#F0FDF4",
+    "borderColor": "#BBF7D0",
+    "estimatedPages": 7
+  },
+  "pusula": {
+    "learningOutcomes": [
+      {
+        "code": "BİY.10.3.1",
+        "text": "İnsanda sindirim sisteminin yapı, organ ve yardımcı bezlerini mekanik ve kimyasal sindirim mekanizmalarıyla birlikte çözümleyebilme",
+        "processComponents": [
+          "Ağız, mide ve ince bağırsakta karbonhidrat, protein ve yağların mekanik ve kimyasal sindirim basamaklarını ayırt eder.",
+          "Karaciğer, safra kesesi ve pankreasın salgı içeriklerini, kanallarını (koledok, Wirsung) ve proenzim aktivasyon mekanizmalarını ilişkilendirir.",
+          "Hidroliz tepkimelerinde ATP harcanmadığını ve polimer bağ sayısı, harcanan su ile açığa çıkan monomer sayıları arasındaki dengeyi hesaplar."
+        ]
+      },
+      {
+        "code": "BİY.10.3.2",
+        "text": "Sindirim enzimlerinin pH optimumlarını, hormonal düzenlemeyi ve ince bağırsak emilim yollarını deneysel veriler ve modeller üzerinden analiz edebilme",
+        "processComponents": [
+          "Pepsin, tükürük amilazı ve tripsin gibi enzimlerin pH-aktivite eğrilerini yorumlayarak deney tüpü sonuçlarını açıklar.",
+          "Gastrin, sekretin ve kolesistokinin (CCK) hormonlarının salgılandığı yer, taşınma yolu (kan) ve hedef organ geri bildirimlerini çözümler.",
+          "İnce bağırsak villus ve mikrovilluslarının yüzey alanı artışını modeller; kan kılcalları ile lenf kılcalları (şilomikron) emilim yollarını karşılaştırır."
+        ]
+      }
+    ],
+    "tymmBadges": {
+      "kb": [
+        "KB2.4",
+        "KB2.7",
+        "KB2.10",
+        "KB2.14",
+        "KB2.16",
+        "KB3.2"
+      ],
+      "alan": [
+        "FBAB1",
+        "FBAB4",
+        "FBAB6",
+        "FBAB7",
+        "FBAB8",
+        "FBAB12",
+        "FBAB13"
+      ],
+      "egilim": [
+        "E1.1",
+        "E3.2",
+        "E3.6",
+        "E3.7",
+        "E3.10"
+      ],
+      "sdb": [
+        "SDB1.2",
+        "SDB2.2",
+        "SDB3.3"
+      ],
+      "ede": [
+        "Sağlıklı Yaşam",
+        "Sorumluluk",
+        "Dürüstlük",
+        "Sabır"
+      ],
+      "okuryazarlik": [
+        "Bilgi Okuryazarlığı",
+        "Veri Okuryazarlığı",
+        "Görsel Okuryazarlık"
+      ]
+    },
+    "keyFormulas": [
+      "Hidroliz su dengesi: $n_{\\text{su}} = \\text{kırılan bağ sayısı}$ (disakkaritte $1$, trigliseritte $3$, $k$ amino asitli tek zincirli polipeptitte $k-1$).",
+      "Kütle korunumu: $m_{\\text{ürün}} = m_{\\text{substrat}} + n_{\\text{su}} \\cdot 18\\text{ g/mol}$ (sindirim boşluğundaki hidrolizde doğrudan ATP harcanmaz).",
+      "Emülsifikasyon küre modeli: $R \\to r$ için damlacık sayısı $N = (R/r)^3$, toplam yüzey alanı oranı $A_{\\text{son}}/A_{\\text{ilk}} = R/r$.",
+      "Silindirik bağırsak modeli: $A_0 = 2\\pi r L$; kıvrım ($k_1$), villus ($k_2$) ve mikrovillus ($k_3$) ile $A_{\\text{toplam}} = A_0 \\cdot k_1 \\cdot k_2 \\cdot k_3$."
+    ],
+    "trapNotes": [
+      "Safra salgısı sindirim enzimi içermez; yalnızca yağları küçük damlacıklara ayırarak (emülsifikasyon) mekanik sindirim yapar ve ester bağlarını koparmaz.",
+      "Gastrin, sekretin ve kolesistokinin hormonları sindirim boşluğuna değil kana salgılanır; kan yoluyla hedef organlara ulaşarak etki gösterir.",
+      "Karbonhidrat ve protein monomerleri ile suda çözünen vitaminler (B, C) kan kılcalına; uzun zincirli yağ asitleri, monogliseritler ve yağda çözünen vitaminler (A, D, E, K) lenf kılcalına geçer; iki yol ilk kez kalbin sağ kulakçığında buluşur.",
+      "Pepsinojen ve tripsinojen inaktif proenzimlerdir; pH optimum olsa bile aktivatör (HCl veya enterokinaz) yoksa hidroliz başlamaz."
+    ]
+  },
+  "tests": [
+    {
+      "tier": 1,
+      "title": "Basamak 1 · Hızlı Süreç Girişi",
+      "subtitle": "Hidroliz stokiyometrisi, organ-salgı eşleşmesi ve temel mekanizma kontrolleri",
+      "questions": [
+        {
+          "id": "BIY-07-01",
+          "tier": 1,
+          "tymmCodes": [
+            "KB2.4",
+            "FBAB4",
+            "Veri Okuryazarlığı"
+          ],
+          "contextTag": "Hidroliz · Termodinamik",
+          "stem": "İnsanın sindirim boşluğunda gerçekleşen tam kimyasal sindirim (hidroliz) sürecinde $2$ molekül maltoz, $1$ molekül trigliserit ve $5$ amino asitli tek zincirli $1$ molekül pentapeptit yapı taşlarına ayrılmaktadır. Buna göre bu süreçle ilgili;\n\nI. Tüketilen toplam su molekülü sayısı $9$'dur.\nII. Hücre dışı ortamda gerçekleşen bu hidroliz tepkimelerinde doğrudan ATP harcanmaz.\nIII. Açığa çıkan toplam monomer ve yapı taşı molekülü sayısı $13$'tür.\nIV. Yağların safra tuzlarıyla küçük damlacıklara ayrılması ester bağlarının sayısını azaltır.\n\nifadelerinden hangileri doğrudur?",
+          "options": {
+            "A": "Yalnız I",
+            "B": "I ve II",
+            "C": "I, II ve III",
+            "D": "II, III ve IV",
+            "E": "I, II, III ve IV"
+          },
+          "answer": "C",
+          "solution": "Her molekülün kırılan kimyasal bağ sayısı tüketilen su sayısına eşittir: $2$ maltoz için $2 \\times 1 = 2$ su ($4$ glikoz oluşur), $1$ trigliserit için $3$ ester bağı kopar ve $3$ su harcanır ($3$ yağ asidi + $1$ gliserol oluşur), $5$ amino asitli tek zincirli pentapeptit için $5 - 1 = 4$ peptit bağı kopar ve $4$ su harcanır ($5$ amino asit oluşur). Toplam su sayısı $2 + 3 + 4 = 9$ (I doğru) ve toplam yapı taşı sayısı $4 + 3 + 1 + 5 = 13$'tür (III doğru). Sindirim boşluğundaki hücre dışı hidrolizde yalnızca vücut ısısı kullanılır, doğrudan ATP harcanmaz (II doğru). Safra tuzları ile emülsifikasyon fiziksel (mekanik) bir olaydır; kimyasal bağ olan ester bağlarını koparmaz (IV yanlış). Bu nedenle doğru seçenek C'dir.",
+          "trapNote": "Safra tuzlarının mekanik sindirim yaptığını unutup ester bağı kopardığını varsaymak ve glikoz/gliserol sayımını eksik yapmak yaygın hatalardır.",
+          "verifyRef": "verify_biy_07_01"
+        },
+        {
+          "id": "BIY-07-02",
+          "tier": 1,
+          "tymmCodes": [
+            "KB2.7",
+            "FBAB1",
+            "Bilgi Okuryazarlığı"
+          ],
+          "contextTag": "Sindirim Kanalı · Yardımcı Bezler",
+          "stem": "İnsanda sindirim sistemine ait dört yapı ve işlevlerine ilişkin bilgiler aşağıdaki tabloda verilmiştir.\n\nBuna göre tablodaki hangi yapılara ait açıklamalar doğrudur?",
+          "table": {
+            "headers": [
+              "Yapı",
+              "Verilen Açıklama"
+            ],
+            "rows": [
+              [
+                "K (Tükürük bezi)",
+                "Mekanik sindirim yapmaz; nişasta ve glikojeni maltoz ve küçük dekstrinlere parçalayan amilaz salgılar."
+              ],
+              [
+                "L (Mide)",
+                "HCl ve pepsinojen salgılar; proteinlerin kimyasal sindirimini başlatır, ancak karbonhidrat ve yağların kimyasal sindirimini başlatmaz."
+              ],
+              [
+                "M (Karaciğer)",
+                "Lipaz enzimini üretir ve koledok kanalıyla doğrudan onikiparmak bağırsağına gönderir."
+              ],
+              [
+                "N (Pankreas)",
+                "Wirsung kanalıyla bikarbonat ve üç ana organik besin grubuna etki eden sindirim enzimlerini Vater kabarcığına boşaltır."
+              ]
+            ]
+          },
+          "options": {
+            "A": "K, L ve N",
+            "B": "K ve L",
+            "C": "L, M ve N",
+            "D": "K, M ve N",
+            "E": "K, L, M ve N"
+          },
+          "answer": "A",
+          "solution": "Tükürük bezleri (K) salgı organıdır; mekanik sindirimi ağızda dişler ve dil yapar, tükürük amilazı ise nişasta/glikojeni maltoz ve dekstrine hidrolize eder (K doğru). Mide (L), HCl yardımıyla pepsinojeni pepsine dönüştürerek protein sindirimini başlatır; düşük pH'ta tükürük amilazı inaktifleşir ve karbonhidrat/yağ için kimyasal sindirim başlatılmaz (L doğru). Karaciğer (M) sindirim enzimi üretmez; safra üretir ve safra, koledok kanalıyla taşınır. Lipaz enzimini pankreas üretir (M yanlış). Pankreas (N), Wirsung kanalı ile bikarbonat ve amilaz, lipaz, tripsinojen, kimotripsinojen gibi enzimleri Vater kabarcığına boşaltır (N doğru). Doğru yanıt K, L ve N olup A seçeneğidir.",
+          "trapNote": "Safranın karaciğerde üretilmesine rağmen bir enzim sanılması ve lipazın karaciğer kaynaklı düşünülmesi en sık yapılan kavram yanılgısıdır.",
+          "verifyRef": "verify_biy_07_02"
+        }
+      ]
+    },
+    {
+      "tier": 2,
+      "title": "Basamak 2 · Bağlam, Deney ve Veri",
+      "subtitle": "pH-aktivite eğrileri, deney tüpü grafikleri, emilim ağları ve hormonal geri bildirimler",
+      "questions": [
+        {
+          "id": "BIY-07-03",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.14",
+            "FBAB6",
+            "Görsel Okuryazarlık"
+          ],
+          "contextTag": "Enzim Kinetiği · pH Grafiği",
+          "stem": "İnsanda görev yapan pepsin, tükürük amilazı ve tripsin enzimlerinin farklı pH değerlerindeki bağıl aktivite (% maksimum hız) eğrileri grafikte gösterilmiştir.\n\nBir laboratuvarda pepsinin tamamen inaktif ($\\%0$) olduğu, buna karşın hem tükürük amilazının hem de tripsinin bağıl aktivitesinin en az $\\%60$ düzeyinde korunduğu bir tampon hazırlanacaktır. Bu koşulu sağlayan pH değerleri arasından **iki enzimin toplam bağıl aktivitesinin en yüksek** olduğu pH değeri kaçtır?",
+          "svgSpec": {
+            "type": "coordinatePlot",
+            "title": "Sindirim Enzimlerinin pH-Aktivite Eğrileri",
+            "width": 360,
+            "height": 205,
+            "padL": 38,
+            "padR": 30,
+            "padT": 26,
+            "padB": 30,
+            "xMin": 0,
+            "xMax": 12,
+            "yMin": 0,
+            "yMax": 110,
+            "xStep": 2,
+            "yStep": 20,
+            "xLabel": "pH",
+            "yLabel": "Aktivite (%)",
+            "polylines": [
+              {
+                "color": "#DC2626",
+                "width": 2,
+                "label": "Pepsin",
+                "labelPos": [
+                  2.0,
+                  100
+                ],
+                "labelDx": -10,
+                "labelDy": -8,
+                "points": [
+                  [
+                    0.5,
+                    10
+                  ],
+                  [
+                    1.0,
+                    45
+                  ],
+                  [
+                    1.5,
+                    85
+                  ],
+                  [
+                    2.0,
+                    100
+                  ],
+                  [
+                    2.5,
+                    85
+                  ],
+                  [
+                    3.0,
+                    50
+                  ],
+                  [
+                    3.5,
+                    22
+                  ],
+                  [
+                    4.0,
+                    8
+                  ],
+                  [
+                    4.5,
+                    0
+                  ]
+                ]
+              },
+              {
+                "color": "#15803D",
+                "width": 2,
+                "label": "Amilaz",
+                "labelPos": [
+                  7.0,
+                  100
+                ],
+                "labelDx": -14,
+                "labelDy": -8,
+                "points": [
+                  [
+                    4.5,
+                    0
+                  ],
+                  [
+                    5.0,
+                    18
+                  ],
+                  [
+                    5.5,
+                    48
+                  ],
+                  [
+                    6.0,
+                    75
+                  ],
+                  [
+                    6.5,
+                    92
+                  ],
+                  [
+                    7.0,
+                    100
+                  ],
+                  [
+                    7.5,
+                    90
+                  ],
+                  [
+                    8.0,
+                    68
+                  ],
+                  [
+                    8.5,
+                    40
+                  ],
+                  [
+                    9.0,
+                    15
+                  ],
+                  [
+                    9.5,
+                    0
+                  ]
+                ]
+              },
+              {
+                "color": "#0369A1",
+                "width": 2,
+                "dashed": true,
+                "label": "Tripsin",
+                "labelPos": [
+                  8.5,
+                  100
+                ],
+                "labelDx": 4,
+                "labelDy": -8,
+                "points": [
+                  [
+                    5.5,
+                    0
+                  ],
+                  [
+                    6.0,
+                    12
+                  ],
+                  [
+                    6.5,
+                    35
+                  ],
+                  [
+                    7.0,
+                    60
+                  ],
+                  [
+                    7.5,
+                    82
+                  ],
+                  [
+                    8.0,
+                    95
+                  ],
+                  [
+                    8.5,
+                    100
+                  ],
+                  [
+                    9.0,
+                    88
+                  ],
+                  [
+                    9.5,
+                    65
+                  ],
+                  [
+                    10.0,
+                    38
+                  ],
+                  [
+                    10.5,
+                    14
+                  ],
+                  [
+                    11.0,
+                    0
+                  ]
+                ]
+              }
+            ]
+          },
+          "options": {
+            "A": "6,5",
+            "B": "7,0",
+            "C": "7,5",
+            "D": "8,0",
+            "E": "8,5"
+          },
+          "answer": "C",
+          "solution": "Pepsin yalnızca $\\text{pH} < 4{,}5$ aralığında aktiftir; verilen tüm aday pH değerlerinde pepsin aktivitesi $0$'dır. Grafikten amilaz ve tripsin aktiviteleri ayrı ayrı okunur: $\\text{pH}=6{,}5$'te amilaz $92$, tripsin $35$ (tripsin $< 60$, elenir); $\\text{pH}=7{,}0$'da amilaz $100$, tripsin $60$ (toplam $160$); $\\text{pH}=7{,}5$'te amilaz $90$, tripsin $82$ (toplam $172$); $\\text{pH}=8{,}0$'da amilaz $68$, tripsin $95$ (toplam $163$); $\\text{pH}=8{,}5$'te amilaz $40$, tripsin $100$ (amilaz $< 60$, elenir). Her iki koşulu sağlayan değerler arasında en yüksek toplam aktivite ($172$, ortalama $\\%86$) $\\text{pH}=7{,}5$ noktasında elde edilir. Doğru seçenek C'dir.",
+          "trapNote": "Tek başına en yüksek tepeye sahip olan pH=7,0 (amilaz) veya pH=8,5 (tripsin) noktalarını seçmek yerine iki enzimin ortak toplamını karşılaştırmak gerekir.",
+          "verifyRef": "verify_biy_07_03"
+        },
+        {
+          "id": "BIY-07-04",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.10",
+            "FBAB8",
+            "Veri Okuryazarlığı"
+          ],
+          "contextTag": "Deney Tüpleri · Yağ Sindirimi",
+          "stem": "Her birinde başlangıçta $100\\text{ mg}$ zeytinyağı ve $\\text{pH}=8{,}0$ tamponu bulunan $4$ deney tüpüne farklı maddeler eklenmiş ve tüpler $37\\,^\\circ\\text{C}$'de $60\\text{ dk}$ bekletilmiştir. Süre sonunda sindirilen ve kalan trigliserit miktarları grafikte gösterilmiştir.\n\nDeney verileri ve sindirim mekanizması birlikte değerlendirildiğinde;\nI. Tüp 2'de kimyasal bağ kopması gerçekleşmediği için pH değişimi gözlenmez.\nII. Tüp 4'te birim sürede hidrolize olan trigliserit miktarı, Tüp 3'tekinin $\\frac{7}{3}$ katıdır.\nIII. Deney sonunda en yüksek pH değeri Tüp 4'te, en düşük pH değeri ise Tüp 1'de ölçülür.\nIV. Tüp 2 ve Tüp 4 karşılaştırıldığında safra tuzlarının tek başına gliserol açığa çıkardığı kanıtlanır.\n\nyargılarından hangileri doğrudur?",
+          "svgSpec": {
+            "type": "groupedBarChart",
+            "title": "Deney Tüplerinde Yağ Sindirimi Verileri",
+            "width": 380,
+            "height": 195,
+            "maxY": 120,
+            "stepY": 20,
+            "unit": "Birim: mg",
+            "categories": [
+              "Tüp 1 (Su)",
+              "Tüp 2 (Safra)",
+              "Tüp 3 (Lipaz)",
+              "Tüp 4 (S+L)"
+            ],
+            "series": [
+              {
+                "name": "Sindirilen",
+                "color": "#15803D",
+                "values": [
+                  0,
+                  0,
+                  36,
+                  84
+                ]
+              },
+              {
+                "name": "Kalan Yağ",
+                "color": "#64748B",
+                "values": [
+                  100,
+                  100,
+                  64,
+                  16
+                ]
+              }
+            ]
+          },
+          "options": {
+            "A": "Yalnız I",
+            "B": "Yalnız II",
+            "C": "I ve III",
+            "D": "I ve II",
+            "E": "I, II ve IV"
+          },
+          "answer": "D",
+          "solution": "Her tüpte başlangıçtaki $100\\text{ mg}$ trigliserit korunur ($0+100$, $0+100$, $36+64$, $84+16$). Tüp 2'de safra tuzları enzim olmadığı için ester bağlarını koparmaz; yağ asidi oluşmadığından ortam pH'ı değişmez (I doğru). Tüp 4'te $84\\text{ mg}$, Tüp 3'te $36\\text{ mg}$ trigliserit hidrolize olmuştur; oran $\\frac{84}{36} = \\frac{7}{3}$ bulunur (II doğru). Trigliserit hidrolizi yağ asidi açığa çıkararak ortamı asitleştirir ve pH'ı düşürür; bu nedenle en düşük pH en çok yağ asidi oluşan Tüp 4'te ölçülür, Tüp 1 ve Tüp 2'de pH en yüksek kalır (III yanlış). Tüp 2'de sindirilen miktar $0\\text{ mg}$ olduğu için safra tuzları tek başına gliserol açığa çıkarmaz (IV yanlış). Doğru yanıt D seçeneğidir.",
+          "trapNote": "Yağ asidi oluşumunun pH'ı yükselttiğini sanmak veya safra eklenen tüpte kimyasal sindirim ürünü aramak en sık karşılaşılan yanılgıdır.",
+          "verifyRef": "verify_biy_07_04"
+        },
+        {
+          "id": "BIY-07-05",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.16",
+            "FBAB7",
+            "Veri Okuryazarlığı"
+          ],
+          "contextTag": "Villus · Yüzey Alanı Modeli",
+          "stem": "İnce bağırsağın emilim yüzeyi silindirik bir modelde iç yarıçap $r = 2\\text{ cm}$ ve uzunluk $L = 500\\text{ cm}$ kabul edilmektedir ($\\pi = 3$ alınız). Düz iç yüzey alanı $A_0 = 2\\pi r L$ olan bu yapıda; dairesel kıvrımlar yüzey alanını $3$ katına, villuslar ek olarak $10$ katına ve mikrovilluslar ise oluşan alanı ek olarak $20$ katına çıkarmaktadır.\n\nMukoza hasarına uğrayan bir bireyde kıvrımların sayısı değişmezken, **villus sayısı $\\%40$ azalmakta** ve kalan villuslardaki **mikrovillus yoğunluğu $\\%25$ azalmaktadır**. Sadece bu silindirik modeldeki çarpanlar esas alındığında, mukoza hasarlı bireyin toplam etkin emilim yüzey alanı kaç $\\text{m}^2$ olur?",
+          "options": {
+            "A": "126",
+            "B": "162",
+            "C": "198",
+            "D": "216",
+            "E": "270"
+          },
+          "answer": "B",
+          "solution": "Önce düz silindirik yüzey alanı bulunur: $A_0 = 2 \\cdot 3 \\cdot 2 \\cdot 500 = 6000\\text{ cm}^2$. $1\\text{ m}^2 = 10\\,000\\text{ cm}^2$ olduğundan $A_0 = 0{,}6\\text{ m}^2$'dir. Sağlıklı bireyde toplam artış çarpanı $3 \\times 10 \\times 20 = 600$ ve toplam alan $A_{\\text{sağlıklı}} = 0{,}6 \\times 600 = 360\\text{ m}^2$ olur. Hasarlı bireyde villusların $\\%60$'ı ($1 - 0{,}40 = 0{,}60$) ve kalanlardaki mikrovillusların $\\%75$'i ($1 - 0{,}25 = 0{,}75$) işlevseldir. Ardışık azalmalar çarpılır: etkin alan oranı $= 0{,}60 \\times 0{,}75 = 0{,}45$ ($\\%45$). Bu nedenle $A_{\\text{hasarlı}} = 360 \\times 0{,}45 = 162\\text{ m}^2$ olarak bulunur (kayıp alan $360 - 162 = 198\\text{ m}^2$'dir). Doğru seçenek B'dir.",
+          "trapNote": "Yüzde 40 ve yüzde 25 azalmaları ardışık çarpmak yerine doğrudan toplayarak yüzde 65 kayıp (126 m²) hesaplamak veya kalan alan yerine kayıp alanı (198 m²) işaretlemek klasik tuzaktır.",
+          "verifyRef": "verify_biy_07_05"
+        },
+        {
+          "id": "BIY-07-06",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.14",
+            "FBAB12",
+            "Görsel Okuryazarlık"
+          ],
+          "contextTag": "İnce Bağırsak · Emilim Yolları",
+          "stem": "İnce bağırsak villuslarından emilen besin yapı taşlarının kalbe ulaşana kadar izlediği iki farklı taşıma yolu yönlü şemada gösterilmiştir. Şemada **Kapı TD** kapı toplardamarını, **Peke S.** peke sarnıcını ve **Göğüs L.** göğüs lenf kanalını temsil etmektedir.\n\nKarbonhidrat, protein, trigliserit, B vitamini ve K vitamini içeren bir öğün sindirilip emildiğinde;\nI. Glikoz, amino asit ve B vitamini molekülleri $X$ üzerinden geçip Karaciğer'e ulaşır; bu süreçte Peke S. düğümüne uğramaz.\nII. Uzun zincirli yağ asitleri ve monogliseritler, epitel hücresinde yeniden trigliserite çevrilip şilomikron hâlinde $Z$'ye ekzositozla verilir.\nIII. İşaretlenmiş K vitamini ile glikoz molekülleri, iki emilim kolu ayrıldıktan sonra ilk kez Kalp düğümünde (sağ kulakçık) aynı damar boşluğunda buluşur.\nIV. Kısa zincirli yağ asitleri ve suda çözünen B vitamini yalnızca Z → Peke S. → Göğüs L. yoluyla taşınır.\n\nifadelerinden hangileri doğrudur?",
+          "svgSpec": {
+            "type": "dagGraph",
+            "title": "İnce Bağırsaktan Kan ve Lenf Emilim Yolları",
+            "width": 415,
+            "height": 176,
+            "nodeRadius": 14,
+            "nodes": [
+              {
+                "id": "V",
+                "label": "Villus",
+                "x": 32,
+                "y": 88,
+                "rx": 27,
+                "pill": true
+              },
+              {
+                "id": "X",
+                "label": "X",
+                "x": 98,
+                "y": 36
+              },
+              {
+                "id": "KTD",
+                "label": "Kapı TD",
+                "x": 166,
+                "y": 36,
+                "rx": 30,
+                "pill": true
+              },
+              {
+                "id": "KC",
+                "label": "Karaciğer",
+                "x": 252,
+                "y": 36,
+                "rx": 37,
+                "pill": true
+              },
+              {
+                "id": "Y",
+                "label": "Y",
+                "x": 324,
+                "y": 36
+              },
+              {
+                "id": "Z",
+                "label": "Z",
+                "x": 98,
+                "y": 140
+              },
+              {
+                "id": "PS",
+                "label": "Peke S.",
+                "x": 166,
+                "y": 140,
+                "rx": 30,
+                "pill": true
+              },
+              {
+                "id": "GL",
+                "label": "Göğüs L.",
+                "x": 252,
+                "y": 140,
+                "rx": 33,
+                "pill": true
+              },
+              {
+                "id": "T",
+                "label": "T",
+                "x": 324,
+                "y": 140
+              },
+              {
+                "id": "K",
+                "label": "Kalp",
+                "x": 382,
+                "y": 88,
+                "rx": 23,
+                "pill": true
+              }
+            ],
+            "edges": [
+              {
+                "from": "V",
+                "to": "X"
+              },
+              {
+                "from": "X",
+                "to": "KTD"
+              },
+              {
+                "from": "KTD",
+                "to": "KC"
+              },
+              {
+                "from": "KC",
+                "to": "Y"
+              },
+              {
+                "from": "Y",
+                "to": "K"
+              },
+              {
+                "from": "V",
+                "to": "Z"
+              },
+              {
+                "from": "Z",
+                "to": "PS"
+              },
+              {
+                "from": "PS",
+                "to": "GL"
+              },
+              {
+                "from": "GL",
+                "to": "T"
+              },
+              {
+                "from": "T",
+                "to": "K"
+              }
+            ]
+          },
+          "options": {
+            "A": "I ve II",
+            "B": "II ve III",
+            "C": "I ve IV",
+            "D": "I, II ve III",
+            "E": "I, II, III ve IV"
+          },
+          "answer": "D",
+          "solution": "Şemadaki üst kol kan emilim yolunu ($X$: villus kan kılcalı, $Y$: karaciğer üstü toplardamarı üzerinden alt ana toplardamar), alt kol ise lenf emilim yolunu ($Z$: lenf kılcalı/lakteal, $T$: sol köprücük altı toplardamarı üzerinden üst ana toplardamar) temsil eder. Glikoz, amino asit ve suda çözünen B vitamini $X$ üzerinden karaciğere taşınır, Peke S.'ye uğramaz (I doğru). Uzun zincirli yağ asitleri ve monogliseritler epitelde yeniden trigliserite çevrilip kolesterol ve proteinle sarılarak şilomikron oluşturur ve $Z$'ye ekzositozla geçer (II doğru). İki emilim yolu karaciğerden geçmeden ayrı ilerler ve ilk kez kalbin sağ kulakçığında (Kalp) buluşur (III doğru). Kısa zincirli yağ asitleri ve suda çözünen B vitamini lenf değil kan kılcalı ($X$) yoluyla taşınır (IV yanlış). Doğru yanıt D seçeneğidir.",
+          "trapNote": "Kısa zincirli yağ asitlerini ve suda çözünen B-C vitaminlerini lenf yoluna yazmak veya iki yolun karaciğerde buluştuğunu sanmak sık yapılan hatalardır.",
+          "verifyRef": "verify_biy_07_06"
+        },
+        {
+          "id": "BIY-07-07",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.10",
+            "FBAB13",
+            "Bilgi Okuryazarlığı"
+          ],
+          "contextTag": "Hormonal Geri Bildirim · Deneyler",
+          "stem": "Sindirim hormonları olan gastrin, sekretin ve kolesistokinin (CCK) etkilerini araştırmak amacıyla yapılan dört deneysel uygulama (P, R, S, T) ve öne sürülen sonuç tahminleri tabloda verilmiştir.\n\nBuna göre hangi uygulamalara ait sonuç tahminleri biyolojik açıdan doğrudur?",
+          "table": {
+            "headers": [
+              "Uygulama",
+              "Öne Sürülen Sonuç Tahmini"
+            ],
+            "rows": [
+              [
+                "P: Pankreasın Wirsung kanalı bağlanan deney hayvanına yağlı besin verildi.",
+                "Duodenuma bikarbonat ve lipaz dökülemez; ancak kana geçen CCK safra kesesini kasılmaya uyarmaya devam eder."
+              ],
+              [
+                "R: Mideden onikiparmak bağırsağına asidik kimus geçişi geçici olarak engellendi.",
+                "Duodenumdan sekretin salgısı azalır ve buna bağlı olarak pankreasın bikarbonat salgısı baskılanır."
+              ],
+              [
+                "S: Deney hayvanına yağlı besin verilmeden doğrudan kana saf sekretin enjekte edildi.",
+                "Pankreastan bikarbonat salgısı ve karaciğerde safra üretimi artar; mide salgısı ise baskılanır."
+              ],
+              [
+                "T: Mide boşluğuna (lümenine) doğrudan saf gastrin hormonu enjekte edildi.",
+                "Gastrin, mide boşluğundaki yüzey reseptörlerine doğrudan bağlanarak HCl salgısını en üst düzeye çıkarır."
+              ]
+            ]
+          },
+          "options": {
+            "A": "P ve R",
+            "B": "R ve S",
+            "C": "P, S ve T",
+            "D": "P, R ve T",
+            "E": "P, R ve S"
+          },
+          "answer": "E",
+          "solution": "Wirsung kanalı yalnızca pankreas özsuyunun (bikarbonat ve enzimler) ekzokrin taşınma kanalıdır; hormonlar kan dolaşımıyla taşındığı için kana geçen CCK safra kesesini uyarmayı sürdürür (P doğru). Sekretinin temel uyaranı onikiparmak bağırsağına geçen asidik kimustur; geçiş engellenirse sekretin ve bikarbonat salgısı düşer (R doğru). Kana doğrudan sekretin verilmesi pankreastan bikarbonat ve karaciğerde safra üretimini artırırken mide salgısını baskılar (S doğru). Gastrin polipeptit yapılı bir hormondur ve yalnızca kan yoluyla taşınıp mide bezlerini uyarır; mide lümenine verildiğinde hem reseptöre kan üzerinden ulaşamaz hem de pepsinle parçalanır (T yanlış). Doğru yanıt P, R ve S olup E seçeneğidir.",
+          "trapNote": "Sindirim hormonlarının sindirim kanalının boşluğuna salgılandığını ve lümen içinden doğrudan etki ettiğini sanmak temel bir yanılgıdır.",
+          "verifyRef": "verify_biy_07_07"
+        }
+      ]
+    },
+    {
+      "tier": 3,
+      "title": "Basamak 3 · 2028 ÖSYM Tavan ve Zenginleştirme",
+      "subtitle": "Çok değişkenli deney sentezi, klinik ayırıcı tanı, kütle korunumu ve enzim doygunluğu",
+      "questions": [
+        {
+          "id": "BIY-07-08",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.16",
+            "KB3.2",
+            "FBAB8",
+            "Veri Okuryazarlığı"
+          ],
+          "contextTag": "Klinik Tanı · Kanal Tıkanıklıkları",
+          "stem": "Aynı standart test öğününü tüketen sağlıklı kontrol bireyi ile üç farklı sindirim bozukluğu bulunan X, Y ve Z bireylerinin onikiparmak bağırsağı sıvısında ölçülen nicel değerler tabloda verilmiştir.\n\nVerilere göre X, Y ve Z bireylerinde gözlenen birincil aksaklıklar sırasıyla aşağıdakilerden hangisidir?",
+          "table": {
+            "headers": [
+              "Birey",
+              "pH",
+              "Nişasta (%)",
+              "Protein (%)",
+              "Yağ (%)",
+              "Yağ Çapı (µm)"
+            ],
+            "rows": [
+              [
+                "Kontrol",
+                "8,0",
+                "95",
+                "90",
+                "92",
+                "1"
+              ],
+              [
+                "X",
+                "8,0",
+                "94",
+                "88",
+                "35",
+                "45"
+              ],
+              [
+                "Y",
+                "5,2",
+                "20",
+                "30",
+                "10",
+                "2"
+              ],
+              [
+                "Z",
+                "8,0",
+                "94",
+                "28",
+                "90",
+                "1"
+              ]
+            ]
+          },
+          "options": {
+            "A": "Koledok kanalı tıkanıklığı, Wirsung kanalı tıkanıklığı, Enterokinaz eksikliği",
+            "B": "Wirsung kanalı tıkanıklığı, Koledok kanalı tıkanıklığı, Enterokinaz eksikliği",
+            "C": "Koledok kanalı tıkanıklığı, Enterokinaz eksikliği, Wirsung kanalı tıkanıklığı",
+            "D": "Pankreatik amilaz eksikliği, Wirsung kanalı tıkanıklığı, Koledok kanalı tıkanıklığı",
+            "E": "Enterokinaz eksikliği, Koledok kanalı tıkanıklığı, Wirsung kanalı tıkanıklığı"
+          },
+          "answer": "A",
+          "solution": "X bireyinde pH ($8{,}0$), nişasta ($\\%94$) ve protein ($\\%88$) hidrolizi normale çok yakındır; ancak yağ damlacık çapı $45\\,\\mu\\text{m}$'ye çıkmış ve yağ hidrolizi $\\%35$'te kalmıştır. Bu durum pankreatik lipazın ortamda bulunduğunu, fakat safra tuzlarının ulaşamadığını gösterir: koledok kanalı tıkanıklığı. Y bireyinde pH asidik kalmış ($5{,}2$), nişasta ($\\%20$) ve yağ ($\\%10$) hidrolizi sert düşerken yağ çapı normal ($2\\,\\mu\\text{m}$, safra ulaşıyor) kalmıştır; bikarbonat, amilaz ve lipaz eksikliği birlikte Wirsung kanalı tıkanıklığına işaret eder. Z bireyinde pH, nişasta, yağ ve emülsifikasyon normal iken yalnızca protein hidrolizi $\\%28$'e düşmüştür; tripsinojeni aktifleştiren enterokinaz eksikliğinde pankreatik proteaz kaskadı başlayamaz. Doğru sıralama A seçeneğidir.",
+          "trapNote": "Yağ sindiriminin tamamen sıfır değil yüzde 35 olması lipazın mevcut olduğunu gösterir; yağ damlacık çapı artışı safra eksikliğini pankreas lipaz eksikliğinden ayırır.",
+          "verifyRef": "verify_biy_07_08"
+        },
+        {
+          "id": "BIY-07-09",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.16",
+            "FBAB7",
+            "Veri Okuryazarlığı"
+          ],
+          "contextTag": "Biyokimya · Kütle ve Emilim",
+          "stem": "Bir deneysel besin karışımı $0{,}5\\text{ mol}$ maltoz ($M_A = 342\\text{ g/mol}$), $0{,}2\\text{ mol}$ trigliserit ($M_A = 880\\text{ g/mol}$) ve $0{,}1\\text{ mol}$ tek zincirli hekzapeptit ($6$ amino asit, $M_A = 750\\text{ g/mol}$) içermektedir ($\\text{H}_2\\text{O}: 18\\text{ g/mol}$). Karışımın tamamı insan sindirim enzimleriyle monomer ve yapı taşlarına kadar hidrolize edilmiştir.\n\nOluşan ürünlerden glikoz ve amino asitlerin tamamı **kan kılcallarıyla**, trigliseritin hidroliz ürünleri ise **lenf kılcallarıyla** emildiğine göre, **kan kılcallarıyla emilen yapı taşlarının toplam kütlesi** kaç gramdır?",
+          "options": {
+            "A": "246",
+            "B": "255",
+            "C": "264",
+            "D": "274,8",
+            "E": "450,8"
+          },
+          "answer": "C",
+          "solution": "Önce başlangıç kütleleri hesaplanır: maltoz $0{,}5 \\times 342 = 171\\text{ g}$, hekzapeptit $0{,}1 \\times 750 = 75\\text{ g}$, trigliserit $0{,}2 \\times 880 = 176\\text{ g}$ (toplam $422\\text{ g}$). Kan kılcallarına geçecek ürünler yalnızca maltoz ve hekzapeptit hidrolizinden gelir: $0{,}5\\text{ mol}$ maltoz için $0{,}5\\text{ mol}$ su ($0{,}5 \\times 18 = 9\\text{ g}$) katılır ve $171 + 9 = 180\\text{ g}$ glikoz oluşur. $0{,}1\\text{ mol}$ hekzapeptitte her molekülde $6 - 1 = 5$ peptit bağı bulunduğundan $0{,}1 \\times 5 = 0{,}5\\text{ mol}$ su ($9\\text{ g}$) katılır ve $75 + 9 = 84\\text{ g}$ amino asit oluşur. Toplam kan kılcalı kütlesi $180 + 84 = 264\\text{ g}$'dır. (Not: Trigliserit için $0{,}6\\text{ mol}$ su yani $10{,}8\\text{ g}$ katılır; tüm ürünlerin toplamı $422 + 28{,}8 = 450{,}8\\text{ g}$ olur.) Doğru seçenek C'dir.",
+          "trapNote": "Hidrolizde katılan 18 g suyu hesaba katmadan 171+75=246 g bulmak veya trigliserit hidroliz suyunu da ekleyerek 274,8 g işaretlemek en yaygın hatalardır.",
+          "verifyRef": "verify_biy_07_09"
+        },
+        {
+          "id": "BIY-07-10",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.14",
+            "FBAB6",
+            "Görsel Okuryazarlık"
+          ],
+          "contextTag": "Hormon Kinetiği · Zaman Grafiği",
+          "stem": "Karbonhidrat, protein ve yağ açısından zengin bir öğün tüketildikten sonra kandaki gastrin, kolesistokinin (CCK) ve sekretin hormonlarının $0$–$150\\text{ dk}$ aralığındaki bağıl düzeyleri grafikte verilmiştir.\n\nGrafikteki sayısal veriler ve sindirim fizyolojisi birlikte değerlendirildiğinde aşağıdaki yargılardan hangisi **kesinlikle doğrudur**?",
+          "svgSpec": {
+            "type": "lineChart",
+            "title": "Öğün Sonrası Sindirim Hormonlarının Kandaki Değişimi",
+            "width": 370,
+            "height": 220,
+            "minY": 0,
+            "maxY": 100,
+            "stepY": 20,
+            "unit": "Bağıl birim",
+            "categories": [
+              "0 dk",
+              "30 dk",
+              "60 dk",
+              "90 dk",
+              "120 dk",
+              "150 dk"
+            ],
+            "series": [
+              {
+                "name": "Gastrin",
+                "color": "#15803D",
+                "values": [
+                  32,
+                  92,
+                  58,
+                  32,
+                  20,
+                  16
+                ]
+              },
+              {
+                "name": "CCK",
+                "color": "#B45309",
+                "dashed": true,
+                "values": [
+                  14,
+                  20,
+                  42,
+                  72,
+                  44,
+                  14
+                ]
+              },
+              {
+                "name": "Sekretin",
+                "color": "#0369A1",
+                "values": [
+                  22,
+                  34,
+                  78,
+                  96,
+                  62,
+                  28
+                ]
+              }
+            ]
+          },
+          "options": {
+            "A": "30. dakikada safra kesesinin kasılma uyarısı en yüksek düzeydedir.",
+            "B": "90. dakikada pankreasın bikarbonat ve sindirim enzimi salgısı en düşük düzeydedir.",
+            "C": "30. ile 90. dakikalar arasında mide boşalması hızlanır ve HCl salgısı sürekli artar.",
+            "D": "30. dakikadan 90. dakikaya gidilirken gastrinin değişimi -60 birim, sekretininki +62 birim ve CCK'nınki +52 birimdir.",
+            "E": "Grafikte izlenen üç hormon da onikiparmak bağırsağı epitelinden sindirim boşluğuna salgılanır."
+          },
+          "answer": "D",
+          "solution": "Grafikten $30.$ ve $90.$ dakika değerleri doğrudan okunur: Gastrin $92 \\to 32$ ($\\Delta = 32 - 92 = -60$ birim), Sekretin $34 \\to 96$ ($\\Delta = 96 - 34 = +62$ birim) ve CCK $20 \\to 72$ ($\\Delta = 72 - 20 = +52$ birim) değişim göstermiştir (D doğru). Safra kesesi kasılmasını CCK uyarır ve CCK $30.$ dakikada ($20$) değil $90.$ dakikada ($72$) tepe yapar (A yanlış). Bikarbonatı sekretin ($96$), enzim salgısını CCK ($72$) uyardığından $90.$ dakikada bu salgılar en yüksek düzeydedir (B yanlış). $30$–$90\\text{ dk}$ aralığında artan sekretin ve CCK, mide boşalmasını yavaşlatıp HCl salgısını baskılar (C yanlış). Gastrin mideden salgılanır ve üç hormon da sindirim boşluğuna değil kana verilir (E yanlış). Doğru seçenek D'dir.",
+          "trapNote": "Gastrin tepe yaptığı anda tüm sindirim bezlerinin de tepe yaptığını varsaymak, mide ve ince bağırsak fazlarının zamansal ayrımını kaçırmaktır.",
+          "verifyRef": "verify_biy_07_10"
+        },
+        {
+          "id": "BIY-07-11",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.16",
+            "KB3.2",
+            "FBAB8",
+            "Bilgi Okuryazarlığı"
+          ],
+          "contextTag": "Deney Tasarımı · Proenzimler",
+          "stem": "Beş ayrı deney tüpünün başlangıç içerikleri, pH değerleri ve sıcaklık koşulları tabloda verilmiştir. Her tüp yeterli süre bekletildikten sonra son ürün bileşimi kimyasal olarak analiz edilmektedir.\n\nBuna göre **(Hiç hidroliz ürünü oluşmayanlar, Yalnızca kısmi ürün oluşanlar, Monomer oluşan)** üçlüsü hangi seçenekte doğru eşleştirilmiştir?",
+          "table": {
+            "headers": [
+              "Tüp",
+              "Substrat ve Enzim",
+              "pH",
+              "Sıcaklık / Ek"
+            ],
+            "rows": [
+              [
+                "I",
+                "Nişasta + Tükürük amilazı",
+                "7,0",
+                "37 °C sabit"
+              ],
+              [
+                "II",
+                "Polipeptit + Pepsinojen",
+                "7,0",
+                "37 °C sabit"
+              ],
+              [
+                "III",
+                "Polipeptit + Tripsinojen",
+                "8,0",
+                "37 °C sabit (enterokinaz yok)"
+              ],
+              [
+                "IV",
+                "Protein + Tripsinojen",
+                "8,0",
+                "37 °C sabit + enterokinaz"
+              ],
+              [
+                "V",
+                "Nişasta + Amilaz + Maltaz",
+                "7,0",
+                "0 °C (15 dk) sonra 37 °C"
+              ]
+            ]
+          },
+          "options": {
+            "A": "({II, III}, {I, IV, V}, ∅)",
+            "B": "({II}, {I, III, IV}, {V})",
+            "C": "({II, III, V}, {I, IV}, ∅)",
+            "D": "({III}, {I, II, IV}, {V})",
+            "E": "({II, III}, {I, IV}, {V})"
+          },
+          "answer": "E",
+          "solution": "Tüp I'de amilaz optimum pH ($7{,}0$) ve $37\\,^\\circ\\text{C}$'de nişastayı maltoz ve küçük dekstrinlere kadar parçalar; maltaz olmadığı için monomer (glikoz) oluşmaz (kısmi ürün). Tüp II'de pepsinojen $\\text{pH}=7{,}0$'da aktifleşemez (HCl/asidik ortam gerekir); ürün oluşmaz. Tüp III'te pH ve sıcaklık optimum olsa da enterokinaz bulunmadığından tripsinojen aktif tripsine dönüşmez; ürün oluşmaz. Tüp IV'te enterokinaz tripsinojeni aktifleştirir; oluşan tripsin proteini küçük polipeptitlere böler, ancak aminopeptidaz/karboksipeptidaz/dipeptidaz olmadığı için serbest amino asit (monomer) oluşmaz (kısmi ürün). Tüp V'te $0\\,^\\circ\\text{C}$ enzimleri denatüre etmez; sıcaklık $37\\,^\\circ\\text{C}$'ye çıkarıldığında amilaz + maltaz birlikte çalışıp glikoz monomerini üretir. Sıralama ({II, III}, {I, IV}, {V}) olup doğru seçenek E'dir.",
+          "trapNote": "0 °C soğutmayı yüksek sıcaklık denatürasyonu gibi kalıcı hasar sanmak veya optimum pH'ta proenzimlerin aktivatörsüz çalışacağını düşünmek yaygın hatalardır.",
+          "verifyRef": "verify_biy_07_11"
+        },
+        {
+          "id": "BIY-07-12",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.16",
+            "KB3.2",
+            "FBAB7",
+            "Veri Okuryazarlığı"
+          ],
+          "contextTag": "Emülsifikasyon · Enzim Doygunluğu",
+          "stem": "Küresel bir zeytinyağı damlasının yarıçapı $R = 8\\text{ mm}$'dir. Bu damla, safra tuzları etkisiyle toplam hacim korunacak biçimde yarıçapı $r = 1\\text{ mm}$ olan $N$ adet özdeş küresel damlacığa bölünmüştür.\n\nBaşlangıçtaki ($R = 8\\text{ mm}$) koşullarda lipaz enzimi $24\\text{ mg}$ yağı $96\\text{ dakikada}$ hidrolize edebilmekte ve hidroliz hızı enzim doygunluğuna ulaşana kadar toplam yağ-su yüzey alanıyla doğru orantılı artmaktadır. Ancak deney ortamındaki lipaz miktarı sınırlı olduğundan, **enzimin ulaşabileceği en yüksek hız (doygunluk sınırı) $V_{\\max} = 1{,}5\\text{ mg/dk}$** olarak ölçülmüştür.\n\nBuna göre emülsifikasyon sonrasında toplam yüzey alanı kaç katına çıkar ve $24\\text{ mg}$ yağın hidrolizi gerçekte kaç dakikada tamamlanır?",
+          "options": {
+            "A": "8 kat, 12 dk",
+            "B": "8 kat, 16 dk",
+            "C": "8 kat, 24 dk",
+            "D": "64 kat, 1,5 dk",
+            "E": "512 kat, 16 dk"
+          },
+          "answer": "B",
+          "solution": "Hacim korunumundan damlacık sayısı: $N = \\frac{\\frac{4}{3}\\pi R^3}{\\frac{4}{3}\\pi r^3} = \\left(\\frac{8}{1}\\right)^3 = 512$ adet bulunur. Toplam yüzey alanı oranı: $\\frac{A_{\\text{son}}}{A_{\\text{ilk}}} = \\frac{N \\cdot 4\\pi r^2}{4\\pi R^2} = \\frac{512 \\cdot 1^2}{8^2} = \\frac{512}{64} = 8$ kat olur. Başlangıç hızı $v_1 = \\frac{24}{96} = 0{,}25\\text{ mg/dk}$'dır. Yüzey alanı $8$ katına çıktığında teorik hız $v_{\\text{teorik}} = 8 \\times 0{,}25 = 2{,}0\\text{ mg/dk}$ olurdu; ancak ortamda enzim doygunluk sınırı $V_{\\max} = 1{,}5\\text{ mg/dk}$ olduğundan gerçekleşen hız $v_{\\text{gerçek}} = \\min(2{,}0,\\, 1{,}5) = 1{,}5\\text{ mg/dk}$ ile sınırlanır. Dolayısıyla süre $T_2 = \\frac{24}{1{,}5} = 16\\text{ dk}$ olarak bulunur. Doğru seçenek B'dir.",
+          "trapNote": "Damlacık sayısı olan 512'yi yüzey alanı artışı sanmak veya enzim doygunluk sınırını (1,5 mg/dk) görmeyip 96/8 = 12 dk işaretlemek kritik hatadır.",
+          "verifyRef": "verify_biy_07_12"
+        }
+      ]
+    }
+  ],
+  "openEnded": [
+    {
+      "id": "BIY-07-OE1",
+      "title": "Laboratuvarda Kontrollü Sindirim ve Emilim Metabolizması Analizi",
+      "tymmCodes": [
+        "KB2.14",
+        "KB2.16",
+        "KB3.2",
+        "FBAB8",
+        "Veri Okuryazarlığı"
+      ],
+      "totalPoints": 12,
+      "context": "Bir beslenme fizyolojisi araştırmasında hazırlanan standart test öğünü; $0{,}2\\text{ mol}$ sükroz ($M_A = 342\\text{ g/mol}$), $0{,}1\\text{ mol}$ trigliserit ($M_A = 880\\text{ g/mol}$) ve $0{,}1\\text{ mol}$ tek zincirli oktapeptit ($8$ amino asit, $M_A = 970\\text{ g/mol}$) içermektedir ($\\text{H}_2\\text{O}: 18\\text{ g/mol}$). Aynı deneyde sağlıklı kontrol grubu ($\\text{pH}=8{,}0$) ile pankreas bikarbonat ($\\text{HCO}_3^-$) salgısı baskılanmış deney grubunun ($\\text{pH}=4{,}5$) onikiparmak bağırsağındaki bağıl enzim aktiviteleri grafikte verilmiştir.",
+      "svgSpec": {
+        "type": "groupedBarChart",
+        "title": "Duodenum pH Koşullarına Göre Bağıl Enzim Aktivitesi",
+        "width": 380,
+        "height": 195,
+        "maxY": 110,
+        "stepY": 20,
+        "unit": "Aktivite (%)",
+        "categories": [
+          "Amilaz(P)",
+          "Lipaz(P)",
+          "Tripsin",
+          "Maltaz"
+        ],
+        "series": [
+          {
+            "name": "pH=8,0 (Kontrol)",
+            "color": "#15803D",
+            "values": [
+              96,
+              90,
+              95,
+              92
+            ]
+          },
+          {
+            "name": "pH=4,5 (Baskılı)",
+            "color": "#DC2626",
+            "values": [
+              12,
+              9,
+              5,
+              23
+            ]
+          }
+        ]
+      },
+      "parts": [
+        {
+          "label": "a",
+          "prompt": "Test öğünündeki üç organik maddenin tam hidrolizi sırasında harcanan toplam su mol sayısını, harcanan su kütlesini (g) ve açığa çıkan toplam yapı taşı mol sayısını işlem basamaklarıyla hesaplayınız.",
+          "points": 3
+        },
+        {
+          "label": "b",
+          "prompt": "Bikarbonat salgısının baskılanması, onikiparmak bağırsağından salgılanan hangi hormonun hedef etkisindeki bir aksaklığa karşılık gelir? Grafiğe göre bu pH düşüşü pankreatik lipaz aktivitesinde yüzde kaçlık bir azalmaya yol açmıştır?",
+          "points": 3
+        },
+        {
+          "label": "c",
+          "prompt": "Tam sindirim sonucu oluşan glikoz, fruktoz, amino asit, uzun zincirli yağ asidi ve gliserol moleküllerinin ince bağırsak villuslarından kalbe kadar izledikleri iki emilim yolunu, şilomikron oluşumunu ve ilk karşılaşma noktasını belirtiniz.",
+          "points": 3
+        },
+        {
+          "label": "d",
+          "prompt": "Öğün sonrası mideden duodenuma asidik ve yağlı kimus geçtiğinde gastrin, sekretin ve kolesistokinin (CCK) hormonlarının kandaki düzeylerinin nasıl değişeceğini (artar/azalır) ve her birinin birer temel fizyolojik etkisini yazınız.",
+          "points": 3
+        }
+      ],
+      "rubric": [
+        {
+          "criterion": "a) Hidroliz su ve yapı taşı stokiyometrisi",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "1,2 mol su, 21,6 g su kütlesi ve 1,6 mol yapı taşını tüm ara adımlarla doğru hesaplar."
+            },
+            {
+              "label": "Kısmi",
+              "points": 2,
+              "descriptor": "Üç maddeden ikisinin su/ürün hesabı doğru veya tek bir küçük aritmetik hata var."
+            },
+            {
+              "label": "Başlangıç",
+              "points": 1,
+              "descriptor": "Yalnızca bağ sayısı-su ilişkisini doğru kurar, toplam mol veya kütleyi tamamlayamaz."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Boş bırakır veya biyokimyasal olarak hatalı bağ/su ilişkisi kurar."
+            }
+          ]
+        },
+        {
+          "criterion": "b) Sekretin ve lipaz yüzde değişim analizi",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "Sekretin hormonunu doğru tanımlar ve lipaz azalmasını (90-9)/90 × 100 = %90 olarak hesaplar."
+            },
+            {
+              "label": "Kısmi",
+              "points": 2,
+              "descriptor": "Hormon adı veya %90 hesabından yalnızca birini tam ve doğru verir."
+            },
+            {
+              "label": "Başlangıç",
+              "points": 1,
+              "descriptor": "pH düşüşünün enzim aktivitesini azalttığını söyler ancak hormon ve oran hesabı eksiktir."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "İlgisiz hormon yazar veya grafiği yanlış okur."
+            }
+          ]
+        },
+        {
+          "criterion": "c) Kan ve lenf emilim yolları ile şilomikron",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "İki yola giren molekülleri, şilomikronun ekzositozla lenfe geçişini ve ilk buluşma yerinin kalbin sağ kulakçığı olduğunu doğru açıklar."
+            },
+            {
+              "label": "Kısmi",
+              "points": 2,
+              "descriptor": "Kan/lenf ayrımını yapar ancak şilomikron mekanizması veya buluşma noktasından biri eksiktir."
+            },
+            {
+              "label": "Başlangıç",
+              "points": 1,
+              "descriptor": "Yalnızca besinlerin bir kısmının kana, bir kısmının lenfe geçtiğini belirtir."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Kan ve lenf emilim yollarını yanlış eşleştirir veya boş bırakır."
+            }
+          ]
+        },
+        {
+          "criterion": "d) Hormonal geri bildirim ve hedef organ etkileri",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "Gastrin (azalır), sekretin (artar) ve CCK (artar) değişim yönlerini ve her birinin hedef organ etkisini doğru belirtir."
+            },
+            {
+              "label": "Kısmi",
+              "points": 2,
+              "descriptor": "İki hormonun yönü ve etkisini eksiksiz verir veya yönlerin tamamı doğru olup bir etki eksiktir."
+            },
+            {
+              "label": "Başlangıç",
+              "points": 1,
+              "descriptor": "Yalnızca bir hormonun yönünü ve fizyolojik etkisini doğru açıklar."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Değişim yönlerini veya hedef etkileri yanlış belirtir."
+            }
+          ]
+        }
+      ],
+      "sampleSolution": "a) Sükroz (0,2 mol): 0,2 × 1 = 0,2 mol su harcar, 0,2 mol glikoz + 0,2 mol fruktoz (0,4 mol yapı taşı) oluşturur. Trigliserit (0,1 mol): 0,1 × 3 = 0,3 mol su harcar, 0,1 mol gliserol + 0,3 mol yağ asidi (0,4 mol yapı taşı) oluşturur. Oktapeptit (0,1 mol, 7 peptit bağı): 0,1 × 7 = 0,7 mol su harcar, 0,8 mol amino asit oluşturur. Toplam harcanan su = 0,2 + 0,3 + 0,7 = 1,2 mol; su kütlesi = 1,2 × 18 = 21,6 g. Başlangıç kütlesi 68,4 + 88 + 97 = 253,4 g olup toplam ürün kütlesi 275 g ve toplam yapı taşı = 0,4 + 0,4 + 0,8 = 1,6 moldür.\n\nb) Pankreastan bikarbonat salgısını uyaran hormon sekretindir; bu aksaklık sekretin etkisinin baskılanmasına karşılık gelir. Grafikte pankreatik lipaz aktivitesi pH=8,0'da 90 iken pH=4,5'te 9'a düşmüştür. Bağıl azalma = (90 - 9) / 90 × 100 = 81 / 90 × 100 = %90 olarak bulunur (amilazda %87,5 ve maltazda %75 azalma vardır).\n\nc) Glikoz, fruktoz ve amino asitler ince bağırsak villus kan kılcallarından emilerek kapı toplardamarı -> karaciğer -> karaciğer üstü toplardamarı -> alt ana toplardamar yoluyla kalbin sağ kulakçığına ulaşır. Uzun zincirli yağ asitleri ve gliserol/monogliserit epitel hücresinde yeniden trigliserite çevrilip kolesterol ve proteinle sarılarak şilomikron oluşturur, ekzositozla lenf kılcalına geçer ve peke sarnıcı -> göğüs lenf kanalı -> sol köprücük altı toplardamarı -> üst ana toplardamar yoluyla kalbin sağ kulakçığına ulaşır. İki yol ilk kez kalbin sağ kulakçığında buluşur.\n\nd) Asidik ve yağlı kimusun duodenuma geçişiyle sekretin ve kolesistokinin (CCK) düzeyleri artar, negatif geri bildirimle gastrin düzeyi azalır. Gastrinin azalması midede HCl ve pepsinojen salgısını baskılar; sekretin pankreastan bikarbonat ve karaciğerden safra üretimini uyarır; CCK safra kesesinin kasılmasını ve pankreastan sindirim enzimlerinin salgılanmasını uyarırken mide boşalmasını yavaşlatır.",
+      "verifyRef": "verify_biy_07_oe1"
+    }
+  ]
+}

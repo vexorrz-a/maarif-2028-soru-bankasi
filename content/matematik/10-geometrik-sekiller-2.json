@@ -1,0 +1,1655 @@
+{
+  "meta": {
+    "bookTitle": "MAARİF 2028 · Hibrit TYT Sayısal + Türkçe Soru Bankası",
+    "subject": "Matematik",
+    "subjectKey": "matematik",
+    "gradeLevels": [
+      10
+    ],
+    "themeNumber": 10,
+    "themeId": "MAT-10",
+    "title": "Geometrik Şekiller II: Trigonometri, Yardımcı Elemanlar, Alan, Sin-Cos Teoremleri",
+    "accentColor": "#1D4ED8",
+    "accentDark": "#1E3A8A",
+    "pastelBg": "#EFF6FF",
+    "borderColor": "#BFDBFE",
+    "estimatedPages": 10
+  },
+  "pusula": {
+    "learningOutcomes": [
+      {
+        "code": "MAT.10.4.1",
+        "text": "Dik üçgende dar açıların trigonometrik oranlarını ($\\sin, \\cos, \\tan, \\cot$) ve temel trigonometrik özdeşlikleri çözümleyerek çok adımlı problemlerde kullanabilme",
+        "processComponents": [
+          "$\\sin^2\\alpha + \\cos^2\\alpha = 1$ ve $\\tan\\alpha \\cdot \\cot\\alpha = 1$ özdeşlikleriyle simetrik cebirsel ifadeleri ve yüksek dereceli kuvvet toplamlarını indirger.",
+          "İki konumlu gözlem ve dolaylı yükseklik problemlerini ortak dik kenar üzerinden $\\cot\\alpha - \\cot\\beta$ denklemine dönüştürür."
+        ]
+      },
+      {
+        "code": "MAT.10.4.2",
+        "text": "Üçgenin yardımcı elemanlarını (yükseklik, iç ve dış açıortay, kenarortay) ve bunların kesim noktalarının (diklik, iç teğet çember ve ağırlık merkezi) özelliklerini muhakeme ederek kullanabilme",
+        "processComponents": [
+          "İç açıortay ($\\frac{|BD|}{|DC|} = \\frac{c}{b}$) ve dış açıortay ($\\frac{|BE|}{|CE|} = \\frac{c}{b}$) teoremlerini açıortay uzunluğu ve alan paylaşımıyla birleştirir.",
+          "Ağırlık merkezinin $2:1$ bölme oranını, dik kesişen kenarortayları, Kenarortay Teoremi'ni ve üç kenarortaydan alan hesabını uygular.",
+          "$h_a \\le n_a \\le V_a$ sıralamasını ve kenar uzunluğuyla yardımcı elemanların ters yönlü değişimini ($a > b \\iff V_a < V_b$) kanıtlar."
+        ]
+      },
+      {
+        "code": "MAT.10.4.3",
+        "text": "Üçgende alan bağıntılarını, sinüslü alan formülünü ($A = \\frac{1}{2}bc\\sin A$) ve alan paylaşımı ilkelerini özgün geometrik sentezlerde uygulayabilme",
+        "processComponents": [
+          "Ortak açılı üçgenlerde $\\frac{A(\\triangle ADE)}{A(\\triangle ABC)} = \\frac{|AD|\\cdot|AE|}{|AB|\\cdot|AC|}$ oranıyla iç içe üçgensel bölgelerin alanlarını hesaplar.",
+          "Üç yükseklik veya $A = u \\cdot r$ ilişkisi üzerinden kenar oranlarını, iç teğet çember yarıçapını ($r$) ve diklik koşullarını ortaya çıkarır."
+        ]
+      },
+      {
+        "code": "MAT.10.4.4",
+        "text": "Sinüs Teoremi ($\\frac{a}{\\sin A} = \\frac{b}{\\sin B} = \\frac{c}{\\sin C} = 2R$) ve Kosinüs Teoremi ($a^2 = b^2 + c^2 - 2bc\\cos A$) ile üçgen çözümleme ve mühendislik modellemesi yapabilme",
+        "processComponents": [
+          "Geniş açılarda $\\cos(180^\\circ - \\alpha) = -\\cos\\alpha$ işaret değişimini bütünler açılı çift Kosinüs Teoremi uygulamalarında hatasız kullanır.",
+          "Kosinüs Teoremi, Sinüs Teoremi ve iç açıortayı birleştirerek çevrel çember yarıçaplarını ($R, R_1, R_2$) ve alanları belirler."
+        ]
+      }
+    ],
+    "tymmBadges": {
+      "kb": [
+        "KB2.4",
+        "KB2.10",
+        "KB2.14",
+        "KB2.16",
+        "KB2.18",
+        "KB3.2"
+      ],
+      "alan": [
+        "MAB1",
+        "MAB2",
+        "MAB3",
+        "MAB4"
+      ],
+      "egilim": [
+        "E1.3",
+        "E2.2",
+        "E3.6",
+        "E3.7"
+      ],
+      "sdb": [
+        "SDB1.2",
+        "SDB2.2",
+        "SDB3.3"
+      ],
+      "ede": [
+        "Estetik",
+        "Sorumluluk",
+        "Çalışkanlık"
+      ],
+      "okuryazarlik": [
+        "Görsel Okuryazarlık",
+        "Veri Okuryazarlığı"
+      ]
+    },
+    "keyFormulas": [
+      "Temel özdeşlikler: $\\sin^2\\alpha + \\cos^2\\alpha = 1$, $\\tan\\alpha + \\cot\\alpha = \\frac{1}{\\sin\\alpha\\cos\\alpha}$, $\\sin^4\\alpha + \\cos^4\\alpha = 1 - 2\\sin^2\\alpha\\cos^2\\alpha$ ve $\\sin^6\\alpha + \\cos^6\\alpha = 1 - 3\\sin^2\\alpha\\cos^2\\alpha$.",
+      "Sinüs ve Kosinüs Teoremleri: $\\frac{a}{\\sin A} = \\frac{b}{\\sin B} = \\frac{c}{\\sin C} = 2R$, $a^2 = b^2 + c^2 - 2bc\\cos A$; bütünler açılarda $\\sin(180^\\circ - \\theta) = \\sin\\theta$ ve $\\cos(180^\\circ - \\theta) = -\\cos\\theta$.",
+      "Üçgende Alan Bağıntıları: $A = \\frac{1}{2}a h_a = \\frac{1}{2}bc\\sin A = \\sqrt{u(u-a)(u-b)(u-c)} = u \\cdot r = \\frac{abc}{4R}$ ($u = \\frac{a+b+c}{2}$).",
+      "Açıortay Bağıntıları: $[AD]$ iç açıortay ise $\\frac{|BD|}{|DC|} = \\frac{c}{b}$ ve $|AD|^2 = bc - |BD|\\cdot|DC|$; $[AE]$ dış açıortay ise $\\frac{|BE|}{|CE|} = \\frac{c}{b}$ ve $m(\\widehat{DAE}) = 90^\\circ$.",
+      "Kenarortay ve Ağırlık Merkezi: $2V_a^2 = b^2 + c^2 - \\frac{a^2}{2}$, $|GA|^2 + |GB|^2 + |GC|^2 = \\frac{1}{3}(a^2 + b^2 + c^2)$, $V_b \\perp V_c \\iff b^2 + c^2 = 5a^2$ ve $I$ iç teğet çember merkezi iken $IG \\parallel BC \\iff b + c = 2a$."
+    ],
+    "trapNotes": [
+      "Kosinüs Teoremi'nde geniş açının kosinüsü negatiftir ($\\cos\\gamma < 0$); $-2bc\\cos\\gamma$ teriminin işareti artıya döner, aksi hâlde karşı kenar kısa hesaplanır.",
+      "Sinüs Teoremi'nde $\\frac{a}{\\sin A}$ oranı çevrel çemberin yarıçapı $R$'ye değil, çapı $2R$'ye eşittir; $R$ istendiğinde $2$'ye bölmeyi unutmayın.",
+      "Bir üçgende $a^2 + b^2 > c^2$ eşitsizliği yalnızca $m(\\widehat{C}) < 90^\\circ$ olduğunu gösterir; üçgenin dar açılı olması için en uzun kenarın karesinin diğer ikisinin kareleri toplamından küçük olması gerekir.",
+      "Uzun kenara ait yardımcı eleman daha kısadır ($a > b \\iff h_a < h_b, n_a < n_b, V_a < V_b$); buna karşılık aynı köşeden çizilen yardımcı elemanlar arasında daima $h_a \\le n_a \\le V_a$ sıralaması geçerlidir."
+    ]
+  },
+  "tests": [
+    {
+      "tier": 1,
+      "title": "BASAMAK 1 · HIZLI SÜREÇ GİRİŞİ",
+      "subtitle": "Temel Trigonometrik Özdeşlikler, İç Açıortay Uzunluğu ve Sinüs-Kosinüs Teoremleri",
+      "questions": [
+        {
+          "id": "MAT-10-01",
+          "tier": 1,
+          "tymmCodes": [
+            "KB2.4",
+            "MAB1",
+            "E3.7"
+          ],
+          "contextTag": "Temel Trigonometrik Özdeşlikler",
+          "stem": "$\\alpha$ bir dar açı olmak üzere $\\tan\\alpha + \\cot\\alpha = \\frac{25}{12}$ eşitliği verilmektedir. Buna göre, $\\sin^3\\alpha + \\cos^3\\alpha$ ifadesinin değeri kaçtır?",
+          "options": {
+            "A": "$\\frac{13}{25}$",
+            "B": "$\\frac{91}{125}$",
+            "C": "$\\frac{103}{125}$",
+            "D": "$\\frac{7}{5}$",
+            "E": "$\\frac{259}{125}$"
+          },
+          "answer": "B",
+          "solution": "$\\tan\\alpha + \\cot\\alpha = \\frac{\\sin\\alpha}{\\cos\\alpha} + \\frac{\\cos\\alpha}{\\sin\\alpha} = \\frac{\\sin^2\\alpha + \\cos^2\\alpha}{\\sin\\alpha\\cos\\alpha} = \\frac{1}{\\sin\\alpha\\cos\\alpha} = \\frac{25}{12}$ olduğundan $\\sin\\alpha\\cos\\alpha = \\frac{12}{25}$ bulunur. $(\\sin\\alpha + \\cos\\alpha)^2 = \\sin^2\\alpha + \\cos^2\\alpha + 2\\sin\\alpha\\cos\\alpha = 1 + \\frac{24}{25} = \\frac{49}{25}$ olup $\\alpha$ dar açı olduğundan $\\sin\\alpha + \\cos\\alpha = \\frac{7}{5}$ elde edilir. İki küp toplamı özdeşliğinden $\\sin^3\\alpha + \\cos^3\\alpha = (\\sin\\alpha + \\cos\\alpha)(\\sin^2\\alpha - \\sin\\alpha\\cos\\alpha + \\cos^2\\alpha) = \\frac{7}{5}\\left(1 - \\frac{12}{25}\\right) = \\frac{7}{5} \\cdot \\frac{13}{25} = \\frac{91}{125}$ bulunur.",
+          "trapNote": "İki küp toplamında ikinci çarpan $(1 + \\sin\\alpha\\cos\\alpha)$ değil $(1 - \\sin\\alpha\\cos\\alpha)$ dır; artı işareti kullanmak $\\frac{259}{125}$ çeldiricisine götürür.",
+          "verifyRef": "verify_mat_10_01"
+        },
+        {
+          "id": "MAT-10-02",
+          "tier": 1,
+          "tymmCodes": [
+            "KB2.10",
+            "MAB1",
+            "E3.7"
+          ],
+          "contextTag": "İç Açıortay Teoremi ve Uzunluğu",
+          "stem": "Şekildeki $ABC$ üçgeninde $[AD]$ iç açıortay ($D \\in [BC]$), $|AB| = 14\\text{ cm}$, $|AC| = 21\\text{ cm}$ ve $|BC| = 25\\text{ cm}$ olarak verilmektedir. Buna göre, $|AD| = x$ kaç santimetredir?",
+          "svgSpec": {
+            "type": "triangleGeom",
+            "title": "ABC Üçgeninde İç Açıortay Uzunluğu",
+            "width": 320,
+            "height": 180,
+            "polygons": [
+              {
+                "vertices": [
+                  "A",
+                  "B",
+                  "C"
+                ],
+                "fill": "#EFF6FF",
+                "opacity": 0.48
+              },
+              {
+                "vertices": [
+                  "A",
+                  "B",
+                  "D"
+                ],
+                "fill": "#DBEAFE",
+                "opacity": 0.55
+              }
+            ],
+            "vertices": [
+              {
+                "id": "A",
+                "x": 110.0,
+                "y": 26.0,
+                "dx": -2,
+                "dy": -13
+              },
+              {
+                "id": "B",
+                "x": 32.4,
+                "y": 146.0,
+                "dx": -12,
+                "dy": 10
+              },
+              {
+                "id": "C",
+                "x": 287.6,
+                "y": 146.0,
+                "dx": 12,
+                "dy": 10
+              },
+              {
+                "id": "D",
+                "x": 134.5,
+                "y": 146.0,
+                "dx": 0,
+                "dy": 14
+              }
+            ],
+            "angleArcs": [
+              {
+                "vertex": "A",
+                "p1": "B",
+                "p2": "D",
+                "r": 20,
+                "label": "α"
+              },
+              {
+                "vertex": "A",
+                "p1": "D",
+                "p2": "C",
+                "r": 25,
+                "label": "α"
+              }
+            ],
+            "segments": [
+              {
+                "from": "A",
+                "to": "B",
+                "label": "14 cm",
+                "labelOffset": 17,
+                "width": 1.8
+              },
+              {
+                "from": "A",
+                "to": "C",
+                "label": "21 cm",
+                "labelOffset": -13,
+                "width": 1.8
+              },
+              {
+                "from": "B",
+                "to": "C",
+                "label": "25 cm",
+                "labelT": 0.64,
+                "labelOffset": 20,
+                "width": 1.8
+              },
+              {
+                "from": "A",
+                "to": "D",
+                "color": "#1D4ED8",
+                "label": "x",
+                "labelColor": "#1D4ED8",
+                "labelT": 0.58,
+                "labelOffset": -11,
+                "width": 1.8
+              }
+            ]
+          },
+          "options": {
+            "A": "9",
+            "B": "10",
+            "C": "11",
+            "D": "12",
+            "E": "14"
+          },
+          "answer": "D",
+          "solution": "İç açıortay teoremine göre $\\frac{|BD|}{|DC|} = \\frac{|AB|}{|AC|} = \\frac{14}{21} = \\frac{2}{3}$ olduğundan $|BD| = 2k$ ve $|DC| = 3k$ yazılır. $|BC| = 5k = 25 \\Rightarrow k = 5$ olup $|BD| = 10\\text{ cm}$ ve $|DC| = 15\\text{ cm}$ bulunur. İç açıortay uzunluğu bağıntısından $x^2 = |AB|\\cdot|AC| - |BD|\\cdot|DC| = 14 \\cdot 21 - 10 \\cdot 15 = 294 - 150 = 144$ elde edilir. Ayrıca Kosinüs Teoremi ile $\\triangle ABC$'de $\\cos B = \\frac{14^2 + 25^2 - 21^2}{2 \\cdot 14 \\cdot 25} = \\frac{380}{700} = \\frac{19}{35}$ ve $\\triangle ABD$'de $x^2 = 14^2 + 10^2 - 2 \\cdot 14 \\cdot 10 \\cdot \\frac{19}{35} = 296 - 152 = 144$ doğrulanır. Buradan $x = 12\\text{ cm}$ bulunur.",
+          "trapNote": "İç açıortay uzunluğunda $|AB|\\cdot|AC|$ ile $|BD|\\cdot|DC|$ toplanmaz, çıkarılır; ayrıca $|BD|$ ve $|DC|$ parçalarının toplamı $|BC| = 25$'e eşitlenmelidir.",
+          "verifyRef": "verify_mat_10_02"
+        },
+        {
+          "id": "MAT-10-03",
+          "tier": 1,
+          "tymmCodes": [
+            "KB2.14",
+            "MAB2",
+            "E3.6"
+          ],
+          "contextTag": "Kosinüs ve Sinüs Teoremi",
+          "stem": "Kenar uzunlukları $|AB| = 13\\text{ cm}$, $|BC| = 14\\text{ cm}$ ve $|AC| = 15\\text{ cm}$ olan bir $ABC$ üçgeninin çevrel çemberinin yarıçapı ($R$) kaç santimetredir?",
+          "options": {
+            "A": "$\\frac{65}{8}$",
+            "B": "$\\frac{65}{4}$",
+            "C": "$\\frac{35}{4}$",
+            "D": "$\\frac{56}{5}$",
+            "E": "$\\frac{33}{4}$"
+          },
+          "answer": "A",
+          "solution": "$\\triangle ABC$'de $\\widehat{BAC}$ açısı için Kosinüs Teoremi yazılırsa $\\cos A = \\frac{13^2 + 15^2 - 14^2}{2 \\cdot 13 \\cdot 15} = \\frac{169 + 225 - 196}{390} = \\frac{198}{390} = \\frac{33}{65}$ elde edilir. $\\sin^2 A + \\cos^2 A = 1$ özdeşliğinden $\\sin A = \\sqrt{1 - \\left(\\frac{33}{65}\\right)^2} = \\sqrt{\\frac{4225 - 1089}{4225}} = \\sqrt{\\frac{3136}{4225}} = \\frac{56}{65}$ bulunur. Sinüs Teoremi gereği $\\frac{|BC|}{\\sin A} = 2R$ olduğundan $2R = \\frac{14}{56/65} = \\frac{65}{4} \\Rightarrow R = \\frac{65}{8}\\text{ cm}$ olur. (Alternatif olarak $u = 21$ için $A(\\triangle ABC) = 84$ ve $R = \\frac{13 \\cdot 14 \\cdot 15}{4 \\cdot 84} = \\frac{65}{8}$ bulunur.)",
+          "trapNote": "Sinüs Teoremi'ndeki $\\frac{a}{\\sin A} = \\frac{65}{4}$ değeri yarıçap $R$ değil, çap $2R$'dir; $2$'ye bölmeyi unutmak B seçeneğine götürür.",
+          "verifyRef": "verify_mat_10_03"
+        }
+      ]
+    },
+    {
+      "tier": 2,
+      "title": "BASAMAK 2 · BAĞLAM, DENEY VE VERİ",
+      "subtitle": "Mühendislik Veri Tablosu, Dik Üçgen Ölçümü, Yükseklik, Açıortay, Ağırlık Merkezi ve Alan Paylaşımı",
+      "questions": [
+        {
+          "id": "MAT-10-04",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.10",
+            "MAB2",
+            "E3.7",
+            "Veri Okuryazarlığı"
+          ],
+          "contextTag": "Güneş Paneli Taşıyıcı Çerçeveleri",
+          "stem": "Bir güneş enerjisi laboratuvarında test edilen üç farklı üçgen taşıyıcı çerçeve ($K, L, M$) için bilinen iki kenar uzunluğu ($b, c$) ve bu kenarlar arasındaki açının trigonometrik değeri aşağıdaki tabloda verilmiştir. Her çerçevenin bilinmeyen üçüncü kenarı için metre başına $200\\text{ TL}$ çelik profil maliyeti, iç yüzey alanı için metrekare başına $50\\text{ TL}$ yalıtım maliyeti hesaplanmaktadır. Buna göre üç çerçevenin toplam maliyeti kaç TL'dir?",
+          "table": {
+            "headers": [
+              "Çerçeve",
+              "$b$ (m)",
+              "$c$ (m)",
+              "Açı Bilgisi"
+            ],
+            "rows": [
+              [
+                "$K$",
+                "$10$",
+                "$12$",
+                "Dar açı, $\\cos\\alpha = \\frac{3}{5}$"
+              ],
+              [
+                "$L$",
+                "$15$",
+                "$14$",
+                "Dar açı, $\\tan\\beta = \\frac{4}{3}$"
+              ],
+              [
+                "$M$",
+                "$13$",
+                "$11$",
+                "Geniş açı, $\\cos\\gamma = -\\frac{5}{13}$"
+              ]
+            ]
+          },
+          "options": {
+            "A": "17300",
+            "B": "17900",
+            "C": "18500",
+            "D": "19100",
+            "E": "19700"
+          },
+          "answer": "C",
+          "solution": "Her çerçeve için Kosinüs Teoremi ve sinüslü alan formülü uygulanır. Çerçeve $K$: $\\cos\\alpha = \\frac{3}{5}$ (dar) $\\Rightarrow \\sin\\alpha = \\frac{4}{5}$, $a_K = \\sqrt{10^2 + 12^2 - 2\\cdot 10\\cdot 12\\cdot \\frac{3}{5}} = \\sqrt{244 - 144} = 10\\text{ m}$ ve $A_K = \\frac{1}{2}\\cdot 10\\cdot 12\\cdot \\frac{4}{5} = 48\\text{ m}^2$. Çerçeve $L$: $\\tan\\beta = \\frac{4}{3}$ (dar) $\\Rightarrow \\sin\\beta = \\frac{4}{5}, \\cos\\beta = \\frac{3}{5}$, $a_L = \\sqrt{15^2 + 14^2 - 2\\cdot 15\\cdot 14\\cdot \\frac{3}{5}} = \\sqrt{421 - 252} = 13\\text{ m}$ ve $A_L = \\frac{1}{2}\\cdot 15\\cdot 14\\cdot \\frac{4}{5} = 84\\text{ m}^2$. Çerçeve $M$: $\\cos\\gamma = -\\frac{5}{13}$ (geniş) $\\Rightarrow \\sin\\gamma = \\frac{12}{13}$, $a_M = \\sqrt{13^2 + 11^2 - 2\\cdot 13\\cdot 11\\cdot (-\\frac{5}{13})} = \\sqrt{290 + 110} = 20\\text{ m}$ ve $A_M = \\frac{1}{2}\\cdot 13\\cdot 11\\cdot \\frac{12}{13} = 66\\text{ m}^2$. Toplam üçüncü kenar $10 + 13 + 20 = 43\\text{ m}$ ($43 \\cdot 200 = 8600\\text{ TL}$), toplam alan $48 + 84 + 66 = 198\\text{ m}^2$ ($198 \\cdot 50 = 9900\\text{ TL}$) olup toplam maliyet $8600 + 9900 = 18500\\text{ TL}$ bulunur.",
+          "trapNote": "Çerçeve $K$'de alan hesabında $\\sin\\alpha = \\frac{4}{5}$ yerine doğrudan tablodaki $\\cos\\alpha = \\frac{3}{5}$ değerini kullanmak $A_K$'yi $36$'ya düşürür ve $17900$ çeldiricisine yol açar.",
+          "verifyRef": "verify_mat_10_04"
+        },
+        {
+          "id": "MAT-10-05",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.14",
+            "MAB2",
+            "E3.7",
+            "Görsel Okuryazarlık"
+          ],
+          "contextTag": "Kıyı Gözetleme ve Lazer Ölçümü",
+          "stem": "Şekildeki doğrusal iskele üzerindeki $B$ ve $C$ lazer sensörleri, kıyıdaki dikey $[AD]$ fener kulesinin $A$ tepesine odaklanmaktadır ($[AD] \\perp [DC]$ ve $B \\in [DC]$). $|BC| = 66\\text{ m}$, $\\cos\\alpha = \\frac{3}{5}$ ve $\\sin\\beta = \\frac{5}{13}$ olduğuna göre, iki sensörden kulenin tepesine ulaşan lazer ışınlarının toplam uzunluğu $|AB| + |AC|$ kaç metredir?",
+          "svgSpec": {
+            "type": "triangleGeom",
+            "title": "İki Konumlu Kıyı Feneri Ölçümü",
+            "width": 320,
+            "height": 175,
+            "polygons": [
+              {
+                "vertices": [
+                  "A",
+                  "D",
+                  "C"
+                ],
+                "fill": "#EFF6FF",
+                "opacity": 0.45
+              },
+              {
+                "vertices": [
+                  "A",
+                  "D",
+                  "B"
+                ],
+                "fill": "#DBEAFE",
+                "opacity": 0.6
+              }
+            ],
+            "vertices": [
+              {
+                "id": "A",
+                "x": 34.0,
+                "y": 29.8,
+                "dx": -11,
+                "dy": -9
+              },
+              {
+                "id": "D",
+                "x": 34.0,
+                "y": 137.2,
+                "dx": -12,
+                "dy": 11
+              },
+              {
+                "id": "B",
+                "x": 114.6,
+                "y": 137.2,
+                "dx": 0,
+                "dy": 15
+              },
+              {
+                "id": "C",
+                "x": 292.0,
+                "y": 137.2,
+                "dx": 11,
+                "dy": 11
+              }
+            ],
+            "rightAngles": [
+              {
+                "vertex": "D",
+                "p1": "A",
+                "p2": "C",
+                "size": 10
+              }
+            ],
+            "angleArcs": [
+              {
+                "vertex": "B",
+                "p1": "D",
+                "p2": "A",
+                "r": 18,
+                "label": "α"
+              },
+              {
+                "vertex": "C",
+                "p1": "D",
+                "p2": "A",
+                "r": 26,
+                "label": "β"
+              }
+            ],
+            "segments": [
+              {
+                "from": "A",
+                "to": "D",
+                "color": "#1D4ED8",
+                "label": "h",
+                "labelColor": "#1D4ED8",
+                "labelOffset": 14,
+                "width": 2.0
+              },
+              {
+                "from": "D",
+                "to": "B",
+                "width": 1.8
+              },
+              {
+                "from": "B",
+                "to": "C",
+                "label": "66 m",
+                "labelOffset": 15,
+                "width": 1.8
+              },
+              {
+                "from": "A",
+                "to": "B",
+                "color": "#1E3A8A",
+                "width": 1.6,
+                "dashed": true
+              },
+              {
+                "from": "A",
+                "to": "C",
+                "color": "#0F172A",
+                "width": 1.7
+              }
+            ]
+          },
+          "options": {
+            "A": "120",
+            "B": "136",
+            "C": "140",
+            "D": "148",
+            "E": "154"
+          },
+          "answer": "E",
+          "solution": "$\\triangle ADB$ ve $\\triangle ADC$ dik üçgenlerinde $\\alpha$ ve $\\beta$ dar açılardır. $\\cos\\alpha = \\frac{3}{5} \\Rightarrow \\sin\\alpha = \\frac{4}{5}$ ve $\\cot\\alpha = \\frac{3}{4}$ olduğundan $|DB| = h \\cot\\alpha = \\frac{3}{4}h$ olur. $\\sin\\beta = \\frac{5}{13} \\Rightarrow \\cos\\beta = \\frac{12}{13}$ ve $\\cot\\beta = \\frac{12}{5}$ olduğundan $|DC| = h \\cot\\beta = \\frac{12}{5}h$ bulunur. $|BC| = |DC| - |DB| = \\left(\\frac{12}{5} - \\frac{3}{4}\\right)h = \\frac{48 - 15}{20}h = \\frac{33}{20}h = 66 \\Rightarrow h = 40\\text{ m}$ elde edilir. Buradan $|AB| = \\frac{h}{\\sin\\alpha} = \\frac{40}{4/5} = 50\\text{ m}$ ve $|AC| = \\frac{h}{\\sin\\beta} = \\frac{40}{5/13} = 104\\text{ m}$ olup toplam lazer ışını uzunluğu $|AB| + |AC| = 50 + 104 = 154\\text{ m}$ bulunur.",
+          "trapNote": "$|DB|$ ve $|DC|$ uzunluklarını yazarken $\\tan$ ile $\\cot$ oranlarını karıştırmak $h$ değerini bozar; hipotenüsleri bulurken $h$ değerini sırasıyla $\\sin\\alpha$ ve $\\sin\\beta$'ya bölmelisiniz.",
+          "verifyRef": "verify_mat_10_05"
+        },
+        {
+          "id": "MAT-10-06",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.16",
+            "MAB1",
+            "E3.6"
+          ],
+          "contextTag": "Üçgende Yükseklikler ve Alan",
+          "stem": "Üçgensel bir tarım araştırma parselinin $a, b, c$ kenarlarına ait yükseklikleri sırasıyla $h_a = 24\\text{ m}$, $h_b = 24\\text{ m}$ ve $h_c = 15\\text{ m}$ olarak ölçülüyor. Buna göre, bu üçgensel parselin alanı kaç metrekaredir?",
+          "options": {
+            "A": "180",
+            "B": "300",
+            "C": "360",
+            "D": "400",
+            "E": "480"
+          },
+          "answer": "B",
+          "solution": "Üçgenin alanı $2A = a \\cdot h_a = b \\cdot h_b = c \\cdot h_c$ olduğundan $24a = 24b = 15c$ eşitliği yazılır. Buradan $a = b$ (ikizkenar üçgen) ve $8a = 5c$ elde edilir; dolayısıyla $a = b = 5k$ ve $c = 8k$ ($k > 0$) alınabilir. İkizkenar üçgende $c = 8k$ tabanına indirilen $h_c$ yüksekliği tabanı $4k$ ve $4k$ olmak üzere iki eş parçaya böler. Oluşan dik üçgende $h_c = \\sqrt{(5k)^2 - (4k)^2} = 3k$ olur. $h_c = 3k = 15 \\Rightarrow k = 5$ bulunur. Dolayısıyla kenarlar $a = b = 25\\text{ m}$, $c = 40\\text{ m}$ ve alan $A = \\frac{1}{2} \\cdot c \\cdot h_c = \\frac{1}{2} \\cdot 40 \\cdot 15 = 300\\text{ m}^2$ (ayrıca $h_a = \\frac{600}{25} = 24\\text{ m}$) olarak bulunur.",
+          "trapNote": "Yükseklikleri kenar uzunluğu gibi görüp $\\frac{1}{2} \\cdot 24 \\cdot 15 = 180$ almak yaygın hatadır; önce $a h_a = b h_b = c h_c$ eşitliğinden kenar oranları kurulmalıdır.",
+          "verifyRef": "verify_mat_10_06"
+        },
+        {
+          "id": "MAT-10-07",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.14",
+            "MAB2",
+            "E3.7",
+            "Görsel Okuryazarlık"
+          ],
+          "contextTag": "İç ve Dış Açıortay Sentezi",
+          "stem": "Şekildeki $ABC$ üçgeninde $[AD]$ iç açıortay ($D \\in [BC]$) ve $[AE]$ dış açıortaydır ($B, D, C, E$ doğrusal). $|AB| = 20\\text{ cm}$, $|AC| = 15\\text{ cm}$ ve $|BC| = 7\\text{ cm}$ olduğuna göre, $A(\\triangle ADE)$ kaç santimetrekaredir?",
+          "svgSpec": {
+            "type": "triangleGeom",
+            "title": "İç ve Dış Açıortay Üçgeni",
+            "width": 330,
+            "height": 196,
+            "polygons": [
+              {
+                "vertices": [
+                  "A",
+                  "D",
+                  "E"
+                ],
+                "fill": "#EFF6FF",
+                "opacity": 0.55
+              },
+              {
+                "vertices": [
+                  "A",
+                  "B",
+                  "C"
+                ],
+                "fill": "#DBEAFE",
+                "opacity": 0.62
+              }
+            ],
+            "vertices": [
+              {
+                "id": "A",
+                "x": 182.2,
+                "y": 50.9,
+                "dx": -11,
+                "dy": -10
+              },
+              {
+                "id": "B",
+                "x": 44.7,
+                "y": 154.0,
+                "dx": -11,
+                "dy": 10
+              },
+              {
+                "id": "D",
+                "x": 79.1,
+                "y": 154.0,
+                "dx": -3,
+                "dy": 13
+              },
+              {
+                "id": "C",
+                "x": 104.9,
+                "y": 154.0,
+                "dx": 6,
+                "dy": 13
+              },
+              {
+                "id": "E",
+                "x": 285.3,
+                "y": 154.0,
+                "dx": 11,
+                "dy": 10
+              },
+              {
+                "id": "P",
+                "x": 223.4,
+                "y": 20.0,
+                "label": "",
+                "dx": 0,
+                "dy": 0
+              }
+            ],
+            "angleArcs": [
+              {
+                "vertex": "A",
+                "p1": "B",
+                "p2": "D",
+                "r": 22,
+                "label": "α"
+              },
+              {
+                "vertex": "A",
+                "p1": "D",
+                "p2": "C",
+                "r": 40,
+                "label": "α"
+              },
+              {
+                "vertex": "A",
+                "p1": "C",
+                "p2": "E",
+                "r": 20,
+                "label": "β"
+              },
+              {
+                "vertex": "A",
+                "p1": "E",
+                "p2": "P",
+                "r": 28,
+                "label": "β"
+              }
+            ],
+            "segments": [
+              {
+                "from": "A",
+                "to": "B",
+                "label": "20 cm",
+                "labelT": 0.52,
+                "labelOffset": 14,
+                "width": 1.8
+              },
+              {
+                "from": "A",
+                "to": "C",
+                "label": "15 cm",
+                "labelT": 0.62,
+                "labelOffset": -19,
+                "width": 1.8
+              },
+              {
+                "from": "B",
+                "to": "C",
+                "label": "7 cm",
+                "labelT": 0.45,
+                "labelOffset": 30,
+                "width": 1.9
+              },
+              {
+                "from": "C",
+                "to": "E",
+                "color": "#475569",
+                "width": 1.5,
+                "dashed": true
+              },
+              {
+                "from": "A",
+                "to": "D",
+                "color": "#1D4ED8",
+                "width": 1.7
+              },
+              {
+                "from": "A",
+                "to": "E",
+                "color": "#1D4ED8",
+                "width": 1.7
+              },
+              {
+                "from": "A",
+                "to": "P",
+                "color": "#64748B",
+                "width": 1.2,
+                "dashed": true
+              }
+            ]
+          },
+          "options": {
+            "A": "108",
+            "B": "120",
+            "C": "126",
+            "D": "144",
+            "E": "168"
+          },
+          "answer": "D",
+          "solution": "İç açıortay teoreminden $\\frac{|BD|}{|DC|} = \\frac{20}{15} = \\frac{4}{3}$ ve $|BD| + |DC| = 7 \\Rightarrow |BD| = 4\\text{ cm}$, $|DC| = 3\\text{ cm}$ bulunur. Dış açıortay teoreminden $\\frac{|BE|}{|CE|} = \\frac{20}{15} = \\frac{4}{3} \\Rightarrow \\frac{7 + |CE|}{|CE|} = \\frac{4}{3} \\Rightarrow |CE| = 21\\text{ cm}$ ve $|BE| = 28\\text{ cm}$ elde edilir; böylece $|DE| = |DC| + |CE| = 3 + 21 = 24\\text{ cm}$ olur. Birinci yöntem: $\\triangle ABC$'nin yarı çevresi $u = \\frac{20+15+7}{2} = 21$ olduğundan $A(\\triangle ABC) = \\sqrt{21 \\cdot 1 \\cdot 6 \\cdot 14} = \\sqrt{1764} = 42\\text{ cm}^2$ dir. $\\triangle ABC$ ve $\\triangle ADE$ aynı $A$ tepesinden $BE$ doğrusuna inen ortak yüksekliğe sahip olduğundan $A(\\triangle ADE) = A(\\triangle ABC) \\cdot \\frac{|DE|}{|BC|} = 42 \\cdot \\frac{24}{7} = 144\\text{ cm}^2$ bulunur. (İkinci yöntem: $|AD| = \\sqrt{20\\cdot 15 - 4\\cdot 3} = 12\\sqrt{2}$, $|AE| = \\sqrt{28\\cdot 21 - 20\\cdot 15} = 12\\sqrt{2}$ ve $m(\\widehat{DAE}) = 90^\\circ$ olduğundan $A(\\triangle ADE) = \\frac{1}{2}(12\\sqrt{2})^2 = 144\\text{ cm}^2$ dir.)",
+          "trapNote": "Dış açıortay oranında $|BE|$ yerine $|BC|$ yazmak $|CE|$ değerini yanlış verir; doğru oran $\\frac{|BE|}{|CE|} = \\frac{|BC|+|CE|}{|CE|} = \\frac{|AB|}{|AC|}$ biçimindedir.",
+          "verifyRef": "verify_mat_10_07"
+        },
+        {
+          "id": "MAT-10-08",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.14",
+            "MAB2",
+            "E3.6"
+          ],
+          "contextTag": "İHA Üçgenlemesi ve Sinüs Teoremi",
+          "stem": "Dar açılı bir $ABC$ üçgeninin $A$ ve $B$ köşelerindeki iki yer istasyonu, $C$ konumundaki bir insansız hava aracını takip etmektedir. $|BC| = 40\\text{ m}$, $\\sin(\\widehat{CAB}) = \\frac{12}{13}$ ve $\\sin(\\widehat{CBA}) = \\frac{3}{5}$ olduğuna göre, $ABC$ üçgeninin alanı kaç metrekaredir?",
+          "options": {
+            "A": "264",
+            "B": "420",
+            "C": "504",
+            "D": "520",
+            "E": "624"
+          },
+          "answer": "C",
+          "solution": "Sinüs Teoremi gereği $\\frac{|BC|}{\\sin(\\widehat{CAB})} = \\frac{|AC|}{\\sin(\\widehat{CBA})}$ yazılır. Verilenler yerine konursa $\\frac{40}{12/13} = \\frac{|AC|}{3/5} \\Rightarrow |AC| = 40 \\cdot \\frac{13}{12} \\cdot \\frac{3}{5} = 26\\text{ m}$ bulunur. $C$ köşesinden $[AB]$ kenarına $[CH] \\perp [AB]$ yüksekliği çizildiğinde, üçgen dar açılı olduğu için $H \\in [AB]$ olur. $\\triangle AHC$ dik üçgeninde $|CH| = |AC|\\sin(\\widehat{CAB}) = 26 \\cdot \\frac{12}{13} = 24\\text{ m}$ ve $|AH| = \\sqrt{26^2 - 24^2} = 10\\text{ m}$ dir. $\\triangle BHC$ dik üçgeninde $|BH| = \\sqrt{40^2 - 24^2} = \\sqrt{1024} = 32\\text{ m}$ olup $|AB| = |AH| + |BH| = 10 + 32 = 42\\text{ m}$ bulunur. Dolayısıyla $A(\\triangle ABC) = \\frac{1}{2} \\cdot 42 \\cdot 24 = 504\\text{ m}^2$ elde edilir.",
+          "trapNote": "Üçgenin dar açılı olduğu koşulunu göz ardı edip $|AB| = |BH| - |AH| = 22\\text{ m}$ almak $264$ çeldiricisine, $\\sin C$'yi hesaba katmadan $\\frac{1}{2}\\cdot 26 \\cdot 40$ yazmak $520$ çeldiricisine götürür.",
+          "verifyRef": "verify_mat_10_08"
+        },
+        {
+          "id": "MAT-10-09",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.16",
+            "MAB3",
+            "E3.7",
+            "Görsel Okuryazarlık"
+          ],
+          "contextTag": "Çatı Makasında Ağırlık Merkezi",
+          "stem": "Şekildeki üçgensel çatı makasında $[BD]$ ve $[CE]$ kenarortayları $G$ ağırlık merkezinde dik kesişmektedir ($[BD] \\perp [CE]$). $|AB| = 4\\sqrt{13}\\text{ m}$ ve $|AC| = 2\\sqrt{73}\\text{ m}$ olduğuna göre, $A(\\triangle ABC)$ kaç metrekaredir?",
+          "svgSpec": {
+            "type": "triangleGeom",
+            "title": "Ağırlık Merkezinde Dik Kesişen Kenarortaylar",
+            "width": 310,
+            "height": 200,
+            "polygons": [
+              {
+                "vertices": [
+                  "A",
+                  "B",
+                  "C"
+                ],
+                "fill": "#EFF6FF",
+                "opacity": 0.45
+              },
+              {
+                "vertices": [
+                  "B",
+                  "G",
+                  "C"
+                ],
+                "fill": "#DBEAFE",
+                "opacity": 0.65
+              }
+            ],
+            "vertices": [
+              {
+                "id": "A",
+                "x": 113.2,
+                "y": 22.0,
+                "dx": 0,
+                "dy": -13
+              },
+              {
+                "id": "B",
+                "x": 104.9,
+                "y": 172.0,
+                "dx": -12,
+                "dy": 10
+              },
+              {
+                "id": "C",
+                "x": 209.1,
+                "y": 172.0,
+                "dx": 12,
+                "dy": 10
+              },
+              {
+                "id": "D",
+                "x": 161.2,
+                "y": 97.0,
+                "dx": 12,
+                "dy": -5
+              },
+              {
+                "id": "E",
+                "x": 109.1,
+                "y": 97.0,
+                "dx": -13,
+                "dy": -2
+              },
+              {
+                "id": "G",
+                "x": 142.4,
+                "y": 122.0,
+                "dx": -1,
+                "dy": -13
+              }
+            ],
+            "rightAngles": [
+              {
+                "vertex": "G",
+                "p1": "B",
+                "p2": "C",
+                "size": 9
+              }
+            ],
+            "segments": [
+              {
+                "from": "A",
+                "to": "B",
+                "label": "4√13 m",
+                "labelT": 0.28,
+                "labelOffset": 24,
+                "width": 1.8
+              },
+              {
+                "from": "A",
+                "to": "C",
+                "label": "2√73 m",
+                "labelT": 0.28,
+                "labelOffset": -24,
+                "width": 1.8
+              },
+              {
+                "from": "B",
+                "to": "C",
+                "width": 1.8
+              },
+              {
+                "from": "B",
+                "to": "D",
+                "color": "#1D4ED8",
+                "width": 1.6
+              },
+              {
+                "from": "C",
+                "to": "E",
+                "color": "#1D4ED8",
+                "width": 1.6
+              }
+            ]
+          },
+          "options": {
+            "A": "72",
+            "B": "60",
+            "C": "54",
+            "D": "48",
+            "E": "36"
+          },
+          "answer": "A",
+          "solution": "$G$ ağırlık merkezi kenarortayları $2:1$ oranında böldüğünden $|GD| = p \\Rightarrow |BG| = 2p$ ve $|GE| = q \\Rightarrow |CG| = 2q$ yazılır. $E$ noktası $[AB]$'nin orta noktası olduğundan $|BE| = 2\\sqrt{13}\\text{ m}$, $D$ noktası $[AC]$'nin orta noktası olduğundan $|CD| = \\sqrt{73}\\text{ m}$ dir. $\\triangle BGE$ dik üçgeninden $(2p)^2 + q^2 = (2\\sqrt{13})^2 \\Rightarrow 4p^2 + q^2 = 52$ ve $\\triangle CGD$ dik üçgeninden $p^2 + (2q)^2 = (\\sqrt{73})^2 \\Rightarrow p^2 + 4q^2 = 73$ elde edilir. İki denklem taraf tarafa toplanırsa $5(p^2 + q^2) = 125 \\Rightarrow p^2 + q^2 = 25$; çıkarılırsa $3(q^2 - p^2) = 21 \\Rightarrow q^2 - p^2 = 7$ olur. Buradan $q^2 = 16 \\Rightarrow q = 4$ ve $p^2 = 9 \\Rightarrow p = 3$ bulunur. $|BG| = 6\\text{ m}$ ve $|CG| = 8\\text{ m}$ olduğundan $A(\\triangle BGC) = \\frac{1}{2} \\cdot 6 \\cdot 8 = 24\\text{ m}^2$ ve $A(\\triangle ABC) = 3 \\cdot A(\\triangle BGC) = 3 \\cdot 24 = 72\\text{ m}^2$ elde edilir.",
+          "trapNote": "Ağırlık merkezi $G$, üçgeni eş alanlı $3$ bölgeye ($\\triangle AGB, \\triangle BGC, \\triangle CGA$) ayırır; $A(\\triangle BGC) = 24$'ü $3$ yerine $2$ ile çarpmak $48$ hatasını üretir.",
+          "verifyRef": "verify_mat_10_09"
+        },
+        {
+          "id": "MAT-10-10",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.14",
+            "MAB2",
+            "E3.6"
+          ],
+          "contextTag": "Peyzaj Alanı ve Sinüslü Alan Oranı",
+          "stem": "Üçgensel bir $ABC$ park alanının kenarları üzerinde $D \\in [AB]$, $E \\in [BC]$ ve $F \\in [AC]$ noktaları $\\frac{|AD|}{|DB|} = \\frac{1}{3}$, $\\frac{|BE|}{|EC|} = \\frac{2}{3}$ ve $\\frac{|CF|}{|FA|} = \\frac{1}{2}$ oranlarını sağlayacak biçimde seçilerek iç bölgede bir $DEF$ botanik üçgeni oluşturuluyor. $A(\\triangle BDE) - A(\\triangle ADF) = 24\\text{ m}^2$ olduğuna göre, $A(\\triangle DEF)$ kaç metrekaredir?",
+          "options": {
+            "A": "36",
+            "B": "42",
+            "C": "48",
+            "D": "54",
+            "E": "60"
+          },
+          "answer": "E",
+          "solution": "Kenar oranlarından $\\frac{|AD|}{|AB|} = \\frac{1}{4}$, $\\frac{|DB|}{|AB|} = \\frac{3}{4}$; $\\frac{|BE|}{|BC|} = \\frac{2}{5}$, $\\frac{|EC|}{|BC|} = \\frac{3}{5}$; $\\frac{|CF|}{|CA|} = \\frac{1}{3}$, $\\frac{|FA|}{|CA|} = \\frac{2}{3}$ yazılır. Ortak açılı üçgenlerde sinüslü alan oranıyla $A(\\triangle ABC) = 60S$ seçilirse: $A(\\triangle ADF) = \\frac{1}{4} \\cdot \\frac{2}{3} \\cdot 60S = 10S$, $A(\\triangle BDE) = \\frac{3}{4} \\cdot \\frac{2}{5} \\cdot 60S = 18S$ ve $A(\\triangle CEF) = \\frac{3}{5} \\cdot \\frac{1}{3} \\cdot 60S = 12S$ bulunur. İçteki üçgenin alanı $A(\\triangle DEF) = 60S - (10S + 18S + 12S) = 20S$ olur. Verilen farktan $18S - 10S = 8S = 24 \\Rightarrow S = 3\\text{ m}^2$ elde edilir. Dolayısıyla $A(\\triangle DEF) = 20 \\cdot 3 = 60\\text{ m}^2$ bulunur.",
+          "trapNote": "Ortak açılı alan oranında parçaların birbirine oranı ($\\frac{|AD|}{|DB|}$) değil, parçanın tüm kenara oranı ($\\frac{|AD|}{|AB|}$) çarpılmalıdır.",
+          "verifyRef": "verify_mat_10_10"
+        }
+      ]
+    },
+    {
+      "tier": 3,
+      "title": "BASAMAK 3 · 2028 ÖSYM TAVAN VE ZENGİNLEŞTİRME",
+      "subtitle": "Yüksek Dereceli Trigonometrik İndirgeme, Çift Kosinüs, Ağırlık-İç Teğet Sentezi ve Çevrel Çember",
+      "questions": [
+        {
+          "id": "MAT-10-11",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.16",
+            "KB3.2",
+            "MAB1",
+            "E3.7"
+          ],
+          "contextTag": "Yüksek Dereceli Trigonometrik Özdeşlikler",
+          "stem": "$x$ bir dar açı olmak üzere $\\tan x - \\cot x = \\frac{5}{6}$ eşitliği sağlanmaktadır. Buna göre, $\\frac{\\sin^6 x + \\cos^6 x}{\\sin^4 x + \\cos^4 x}$ ifadesinin değeri kaçtır?",
+          "options": {
+            "A": "$\\frac{43}{97}$",
+            "B": "$\\frac{61}{97}$",
+            "C": "$\\frac{61}{169}$",
+            "D": "$\\frac{97}{169}$",
+            "E": "$\\frac{79}{97}$"
+          },
+          "answer": "B",
+          "solution": "$\\tan x \\cdot \\cot x = 1$ olduğundan $(\\tan x + \\cot x)^2 = (\\tan x - \\cot x)^2 + 4\\tan x\\cot x = \\left(\\frac{5}{6}\\right)^2 + 4 = \\frac{25 + 144}{36} = \\frac{169}{36}$ elde edilir. $x$ dar açı olduğu için $\\tan x + \\cot x = \\frac{13}{6}$ bulunur. $\\tan x + \\cot x = \\frac{1}{\\sin x\\cos x}$ özdeşliğinden $\\sin x\\cos x = \\frac{6}{13}$ ve $\\sin^2 x\\cos^2 x = \\frac{36}{169}$ olur. $s^2 + c^2 = 1$ kullanarak $\\sin^4 x + \\cos^4 x = 1 - 2\\sin^2 x\\cos^2 x = 1 - \\frac{72}{169} = \\frac{97}{169}$ ve $\\sin^6 x + \\cos^6 x = 1 - 3\\sin^2 x\\cos^2 x = 1 - \\frac{108}{169} = \\frac{61}{169}$ hesaplanır. Oranlandığında $\\frac{61/169}{97/169} = \\frac{61}{97}$ bulunur.",
+          "trapNote": "$(\\tan x + \\cot x)^2$ geçişinde $+2$ yerine $+4\\tan x\\cot x = +4$ eklenmelidir; ayrıca $\\sin^6 x + \\cos^6 x$ için katsayının $3$ olduğunu unutmayın.",
+          "verifyRef": "verify_mat_10_11"
+        },
+        {
+          "id": "MAT-10-12",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.14",
+            "KB2.18",
+            "MAB2",
+            "E3.7",
+            "Görsel Okuryazarlık"
+          ],
+          "contextTag": "Bütünler Açılı Çift Kosinüs Teoremi",
+          "stem": "Şekildeki $ABC$ üçgeninde $D \\in [BC]$ olmak üzere $|AB| = 11\\text{ cm}$, $|AD| = 10\\text{ cm}$, $|BD| = 3\\text{ cm}$ ve $|DC| = 12\\text{ cm}$ olarak verilmektedir. Buna göre, $\\cos(\\widehat{ACB}) = \\cos\\theta$ değeri kaçtır?",
+          "svgSpec": {
+            "type": "triangleGeom",
+            "title": "Bütünler Açılarla Çift Kosinüs Teoremi",
+            "width": 320,
+            "height": 185,
+            "polygons": [
+              {
+                "vertices": [
+                  "A",
+                  "B",
+                  "C"
+                ],
+                "fill": "#EFF6FF",
+                "opacity": 0.45
+              },
+              {
+                "vertices": [
+                  "A",
+                  "B",
+                  "D"
+                ],
+                "fill": "#DBEAFE",
+                "opacity": 0.62
+              }
+            ],
+            "vertices": [
+              {
+                "id": "A",
+                "x": 128.1,
+                "y": 24.0,
+                "dx": 0,
+                "dy": -13
+              },
+              {
+                "id": "B",
+                "x": 62.3,
+                "y": 153.0,
+                "dx": -12,
+                "dy": 10
+              },
+              {
+                "id": "D",
+                "x": 101.8,
+                "y": 153.0,
+                "dx": 0,
+                "dy": 15
+              },
+              {
+                "id": "C",
+                "x": 259.7,
+                "y": 153.0,
+                "dx": 12,
+                "dy": 10
+              }
+            ],
+            "angleArcs": [
+              {
+                "vertex": "C",
+                "p1": "D",
+                "p2": "A",
+                "r": 22,
+                "label": "θ"
+              }
+            ],
+            "segments": [
+              {
+                "from": "A",
+                "to": "B",
+                "label": "11 cm",
+                "labelT": 0.5,
+                "labelOffset": 18,
+                "width": 1.8
+              },
+              {
+                "from": "A",
+                "to": "D",
+                "color": "#1D4ED8",
+                "label": "10 cm",
+                "labelColor": "#1D4ED8",
+                "labelT": 0.52,
+                "labelOffset": -19,
+                "width": 1.8
+              },
+              {
+                "from": "A",
+                "to": "C",
+                "width": 1.8
+              },
+              {
+                "from": "B",
+                "to": "D",
+                "label": "3 cm",
+                "labelOffset": 15,
+                "width": 1.8
+              },
+              {
+                "from": "D",
+                "to": "C",
+                "label": "12 cm",
+                "labelOffset": 15,
+                "width": 1.8
+              }
+            ]
+          },
+          "options": {
+            "A": "$\\frac{3}{7}$",
+            "B": "$\\frac{4}{7}$",
+            "C": "$\\frac{9}{14}$",
+            "D": "$\\frac{5}{7}$",
+            "E": "$\\frac{11}{14}$"
+          },
+          "answer": "D",
+          "solution": "Önce $\\triangle ABD$'de $\\widehat{ADB}$ açısı için Kosinüs Teoremi uygulanır: $11^2 = 10^2 + 3^2 - 2 \\cdot 10 \\cdot 3 \\cdot \\cos(\\widehat{ADB}) \\Rightarrow 121 = 109 - 60\\cos(\\widehat{ADB}) \\Rightarrow \\cos(\\widehat{ADB}) = -\\frac{12}{60} = -\\frac{1}{5}$ bulunur. $B, D, C$ doğrusal olduğundan $m(\\widehat{ADC}) = 180^\\circ - m(\\widehat{ADB})$ olup $\\cos(\\widehat{ADC}) = -\\cos(\\widehat{ADB}) = \\frac{1}{5}$ elde edilir. Şimdi $\\triangle ADC$'de Kosinüs Teoremi yazılırsa $|AC|^2 = 10^2 + 12^2 - 2 \\cdot 10 \\cdot 12 \\cdot \\frac{1}{5} = 244 - 48 = 196 \\Rightarrow |AC| = 14\\text{ cm}$ bulunur. Son adımda $\\triangle ADC$'de (veya $|BC| = 15$ ile $\\triangle ABC$'de) Kosinüs Teoremi ile $\\cos\\theta = \\frac{14^2 + 12^2 - 10^2}{2 \\cdot 14 \\cdot 12} = \\frac{240}{336} = \\frac{5}{7}$ elde edilir.",
+          "trapNote": "$\\cos(\\widehat{ADB}) = -\\frac{1}{5}$ işaretini bütünler açıya geçerken $+\\frac{1}{5}$ olarak ters çevirmemek $|AC|$ uzunluğunu yanlış hesaplatır.",
+          "verifyRef": "verify_mat_10_12"
+        },
+        {
+          "id": "MAT-10-13",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.16",
+            "KB3.2",
+            "MAB3",
+            "E3.6"
+          ],
+          "contextTag": "Ağırlık Merkezi ve Kenarortay Teoremi",
+          "stem": "Ağırlık merkezi $G$ olan bir $ABC$ üçgeninde $|AB| = 13\\text{ cm}$, $|AC| = 11\\text{ cm}$ ve $|GA|^2 + |GB|^2 + |GC|^2 = 182\\text{ cm}^2$ olarak verilmektedir. Buna göre, $|GA|$ uzunluğu kaç santimetredir?",
+          "options": {
+            "A": "4",
+            "B": "5",
+            "C": "6",
+            "D": "8",
+            "E": "9"
+          },
+          "answer": "C",
+          "solution": "Kenarortay Teoremi üç kenar için yazılıp toplandığında $2(V_a^2 + V_b^2 + V_c^2) = \\frac{3}{2}(a^2 + b^2 + c^2) \\Rightarrow V_a^2 + V_b^2 + V_c^2 = \\frac{3}{4}(a^2 + b^2 + c^2)$ bulunur. Ağırlık merkezi özelliği gereği $|GA| = \\frac{2}{3}V_a$, $|GB| = \\frac{2}{3}V_b$ ve $|GC| = \\frac{2}{3}V_c$ olduğundan $|GA|^2 + |GB|^2 + |GC|^2 = \\frac{4}{9}(V_a^2 + V_b^2 + V_c^2) = \\frac{1}{3}(a^2 + b^2 + c^2)$ elde edilir. Verilenlerle $\\frac{1}{3}(a^2 + 11^2 + 13^2) = 182 \\Rightarrow a^2 + 121 + 169 = 546 \\Rightarrow a^2 = 256 \\Rightarrow a = |BC| = 16\\text{ cm}$ olur. $a$ kenarına ait kenarortay için $2V_a^2 = 11^2 + 13^2 - \\frac{16^2}{2} = 290 - 128 = 162 \\Rightarrow V_a^2 = 81 \\Rightarrow V_a = 9\\text{ cm}$ bulunur. Dolayısıyla $|GA| = \\frac{2}{3} \\cdot 9 = 6\\text{ cm}$ elde edilir.",
+          "trapNote": "$V_a = 9\\text{ cm}$ değerini bulup sorunun $|GA|$ uzunluğunu istediğini gözden kaçırmak E seçeneğine ($9$) düşmeye neden olur.",
+          "verifyRef": "verify_mat_10_13"
+        },
+        {
+          "id": "MAT-10-14",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.16",
+            "KB3.2",
+            "MAB2",
+            "E3.7"
+          ],
+          "contextTag": "Kosinüs, Alan ve Sinüs Teoremi Sentezi",
+          "stem": "Kenar uzunlukları $a = |BC|$, $b = |AC|$ ve $c = |AB|$ olan bir $ABC$ üçgeninde $a^2 - b^2 - c^2 = bc$, $b + c = 16\\text{ cm}$ ve $A(\\triangle ABC) = 15\\sqrt{3}\\text{ cm}^2$ eşitlikleri sağlanmaktadır. Buna göre, $ABC$ üçgeninin çevrel çemberinin yarıçapı ($R$) kaç santimetredir?",
+          "options": {
+            "A": "$7$",
+            "B": "$\\frac{7\\sqrt{3}}{3}$",
+            "C": "$7\\sqrt{3}$",
+            "D": "$\\frac{28\\sqrt{3}}{3}$",
+            "E": "$\\frac{14\\sqrt{3}}{3}$"
+          },
+          "answer": "E",
+          "solution": "$a^2 = b^2 + c^2 + bc$ eşitliği Kosinüs Teoremi ($a^2 = b^2 + c^2 - 2bc\\cos A$) ile karşılaştırıldığında $-2bc\\cos A = bc \\Rightarrow \\cos A = -\\frac{1}{2}$ ve $m(\\widehat{A}) = 120^\\circ$ bulunur. Sinüslü alan formülünden $A(\\triangle ABC) = \\frac{1}{2}bc\\sin 120^\\circ = \\frac{\\sqrt{3}}{4}bc = 15\\sqrt{3} \\Rightarrow bc = 60$ elde edilir. Cebirsel özdeşlikle $a^2 = b^2 + c^2 + bc = (b + c)^2 - bc = 16^2 - 60 = 256 - 60 = 196 \\Rightarrow a = 14\\text{ cm}$ bulunur (ayrıca $\\{b, c\\} = \\{6, 10\\}$ gerçek üçgen oluşturur). Sinüs Teoremi gereği $2R = \\frac{a}{\\sin 120^\\circ} = \\frac{14}{\\sqrt{3}/2} = \\frac{28}{\\sqrt{3}} = \\frac{28\\sqrt{3}}{3}$ olduğundan $R = \\frac{14\\sqrt{3}}{3}\\text{ cm}$ elde edilir.",
+          "trapNote": "$a^2 = (b+c)^2 - bc$ yerine $(b+c)^2 + bc$ yazmak ya da $2R = \\frac{28\\sqrt{3}}{3}$ değerini $2$'ye bölmeyi unutmak yaygın hatalardır.",
+          "verifyRef": "verify_mat_10_14"
+        },
+        {
+          "id": "MAT-10-15",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.18",
+            "KB3.2",
+            "MAB3",
+            "E3.7",
+            "Görsel Okuryazarlık"
+          ],
+          "contextTag": "İç Teğet Çember ve Ağırlık Merkezi",
+          "stem": "Şekildeki $ABC$ üçgeninde $I$ iç teğet çemberin merkezi (iç açıortayların kesim noktası), $G$ ağırlık merkezi ve $IG \\parallel BC$ dir. $|AB| = 18\\text{ cm}$ ve $|BC| = 24\\text{ cm}$ olduğuna göre, taralı $AIG$ üçgeninin alanı kaç santimetrekaredir?",
+          "svgSpec": {
+            "type": "triangleGeom",
+            "title": "İç Teğet Çember Merkezi I ve Ağırlık Merkezi G (IG // BC)",
+            "width": 320,
+            "height": 200,
+            "polygons": [
+              {
+                "vertices": [
+                  "A",
+                  "B",
+                  "C"
+                ],
+                "fill": "#EFF6FF",
+                "opacity": 0.48
+              },
+              {
+                "vertices": [
+                  "A",
+                  "I",
+                  "G"
+                ],
+                "fill": "#93C5FD",
+                "opacity": 0.65
+              }
+            ],
+            "vertices": [
+              {
+                "id": "A",
+                "x": 45.7,
+                "y": 24.0,
+                "dx": -8,
+                "dy": -12
+              },
+              {
+                "id": "B",
+                "x": 87.6,
+                "y": 170.0,
+                "dx": -12,
+                "dy": 10
+              },
+              {
+                "id": "C",
+                "x": 282.3,
+                "y": 114.2,
+                "dx": 13,
+                "dy": 4
+              },
+              {
+                "id": "I",
+                "x": 122.3,
+                "y": 107.4,
+                "dx": -10,
+                "dy": 10
+              },
+              {
+                "id": "G",
+                "x": 138.5,
+                "y": 102.7,
+                "dx": 11,
+                "dy": 8
+              }
+            ],
+            "segments": [
+              {
+                "from": "A",
+                "to": "B",
+                "label": "18 cm",
+                "labelT": 0.48,
+                "labelOffset": 20,
+                "width": 1.8
+              },
+              {
+                "from": "B",
+                "to": "C",
+                "label": "24 cm",
+                "labelT": 0.55,
+                "labelOffset": 15,
+                "width": 1.8
+              },
+              {
+                "from": "A",
+                "to": "C",
+                "width": 1.8
+              },
+              {
+                "from": "A",
+                "to": "I",
+                "color": "#1D4ED8",
+                "width": 1.4
+              },
+              {
+                "from": "A",
+                "to": "G",
+                "color": "#1D4ED8",
+                "width": 1.4
+              },
+              {
+                "from": "I",
+                "to": "G",
+                "color": "#1E3A8A",
+                "width": 2.0
+              }
+            ]
+          },
+          "options": {
+            "A": "12",
+            "B": "15",
+            "C": "18",
+            "D": "24",
+            "E": "27"
+          },
+          "answer": "A",
+          "solution": "$I$ noktasının $[BC]$ kenarına dik uzaklığı iç teğet çember yarıçapı $r = \\frac{2A}{a+b+c}$, $G$ noktasının $[BC]$ kenarına dik uzaklığı ise $\\frac{h_a}{3} = \\frac{2A}{3a}$ dır. $IG \\parallel BC$ olduğundan bu iki dik uzaklık eşittir: $\\frac{2A}{a+b+c} = \\frac{2A}{3a} \\Rightarrow a + b + c = 3a \\Rightarrow b + c = 2a$. Buradan $|AC| = 2 \\cdot 24 - 18 = 30\\text{ cm}$ bulunur. $18^2 + 24^2 = 324 + 576 = 900 = 30^2$ sağlandığından Pisagor karşıtı gereği $m(\\widehat{ABC}) = 90^\\circ$ dir. $[AI$ ışını $[BC]$'yi $D$'de (iç açıortay), $[AG$ ışını $[BC]$'yi $M$'de (kenarortay) kessin: $\\frac{|BD|}{|DC|} = \\frac{18}{30} = \\frac{3}{5} \\Rightarrow |BD| = 9\\text{ cm}$ ve $|BM| = 12\\text{ cm}$ olup $|DM| = 12 - 9 = 3\\text{ cm}$ bulunur. $A(\\triangle ADM) = \\frac{1}{2} \\cdot |DM| \\cdot |AB| = \\frac{1}{2} \\cdot 3 \\cdot 18 = 27\\text{ cm}^2$ dir. $IG \\parallel DM$ ve $\\frac{|AG|}{|AM|} = \\frac{2}{3}$ olduğundan benzerlik-alan oranıyla $A(\\triangle AIG) = \\left(\\frac{2}{3}\\right)^2 \\cdot 27 = \\frac{4}{9} \\cdot 27 = 12\\text{ cm}^2$ elde edilir.",
+          "trapNote": "$A(\\triangle ADM) = 27$'yi bulduktan sonra alan oranını $k = \\frac{2}{3}$ ile çarpıp $18$ bulmak yanlıştır; benzerlik alan oranı $k^2 = \\frac{4}{9}$ olmalıdır.",
+          "verifyRef": "verify_mat_10_15"
+        },
+        {
+          "id": "MAT-10-16",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.18",
+            "KB3.2",
+            "MAB4",
+            "E3.6"
+          ],
+          "contextTag": "Yardımcı Elemanlar ve Sin-Cos Çıkarımı",
+          "stem": "Kenar uzunlukları $a = |BC|$, $b = |AC|$, $c = |AB|$ ve karşısındaki açıları $A, B, C$ olan bir $ABC$ üçgeni hakkında aşağıdaki yargılardan hangileri her zaman doğrudur?\nI. $a$ kenarına ait yükseklik ($h_a$), iç açıortay ($n_a$) ve kenarortay ($V_a$) uzunlukları arasında $h_a \\le n_a \\le V_a$ eşitsizliği geçerlidir ve eşitlik yalnızca $b = c$ iken sağlanır.\nII. $\\sin A > \\sin B$ eşitsizliğinin sağlanması için gerek ve yeter koşul $m(\\widehat{A}) > m(\\widehat{B})$ olmasıdır.\nIII. $a > b$ eşitsizliği sağlanıyorsa kenarortaylar arasında $V_a > V_b$ ilişkisi vardır.\nIV. $a^2 + b^2 > c^2$ eşitsizliği sağlanıyorsa $ABC$ üçgeni kesinlikle dar açılıdır.",
+          "options": {
+            "A": "Yalnız I",
+            "B": "I ve III",
+            "C": "II ve IV",
+            "D": "I ve II",
+            "E": "I, II ve IV"
+          },
+          "answer": "D",
+          "solution": "I. Doğrudur: Bir köşeden karşı doğruya çizilen en kısa doğru parçası yüksekliktir ($h_a \\le n_a$). $b \\ge c$ varsayıldığında $H$ dikme ayağı, $D$ iç açıortay ayağı ve $M$ orta nokta için $|BH| \\le |BD| \\le |BM|$ sıralaması (ve $b = c$ iken çakışma) geçerli olduğundan Pisagor gereği $h_a \\le n_a \\le V_a$ elde edilir. II. Doğrudur: Sinüs Teoremi'nden $\\sin A = \\frac{a}{2R}$ ve $\\sin B = \\frac{b}{2R}$ olup $R > 0$ olduğundan $\\sin A > \\sin B \\iff a > b \\iff m(\\widehat{A}) > m(\\widehat{B})$ denkliği her üçgende (geniş açılı olanlar dahil, çünkü $A + B < 180^\\circ$) sağlanır. III. Yanlıştır: Kenarortay Teoremi'nden $4(V_a^2 - V_b^2) = 3(b^2 - a^2) < 0 \\Rightarrow V_a < V_b$ olur; uzun kenarın kenarortayı daha kısadır. IV. Yanlıştır: $a^2 + b^2 > c^2$ yalnızca $m(\\widehat{C}) < 90^\\circ$ olduğunu verir; örneğin $(a, b, c) = (10, 5, 6)$ üçgeninde $100 + 25 > 36$ iken $5^2 + 6^2 = 61 < 100$ olduğundan $\\widehat{A}$ geniştir. Dolayısıyla yalnız I ve II her zaman doğrudur.",
+          "trapNote": "II. öncülde geniş açının sinüsünün küçüldüğü düşüncesiyle yanılgıya düşülebilir; ancak bir üçgende $A + B < 180^\\circ$ olduğu için Sinüs Teoremi $\\sin A > \\sin B \\iff a > b \\iff A > B$ denkliğini garanti eder.",
+          "verifyRef": "verify_mat_10_16"
+        },
+        {
+          "id": "MAT-10-17",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.18",
+            "KB3.2",
+            "MAB3",
+            "E3.7"
+          ],
+          "contextTag": "Üç Kenarortaydan Üçgen Alanı",
+          "stem": "Bir $ABC$ üçgeninin kenarortay uzunlukları $V_a = 15\\text{ cm}$, $V_b = 21\\text{ cm}$ ve $V_c = 24\\text{ cm}$ olarak veriliyor. Buna göre, $ABC$ üçgeninin alanı kaç santimetrekaredir?",
+          "options": {
+            "A": "$90\\sqrt{3}$",
+            "B": "$120\\sqrt{3}$",
+            "C": "$140\\sqrt{3}$",
+            "D": "$160\\sqrt{3}$",
+            "E": "$180\\sqrt{3}$"
+          },
+          "answer": "B",
+          "solution": "Ağırlık merkezi $G$ ve $[BC]$'nin orta noktası $D$ olsun. $2:1$ oranından $|AG| = 10$, $|GD| = 5$, $|BG| = 14$ ve $|CG| = 16\\text{ cm}$ bulunur. $[GD]$ doğrusal olarak $D$ yönünde $|DK| = |GD| = 5\\text{ cm}$ olacak biçimde $K$ noktasına uzatılırsa $|GK| = 10\\text{ cm}$ olur. $|BD| = |DC|$, $|GD| = |DK|$ ve ters açılar eşit olduğundan KAK eşliğiyle $\\triangle BDG \\cong \\triangle CDK$ ve $|CK| = |BG| = 14\\text{ cm}$ elde edilir. Kenarları $10, 14, 16\\text{ cm}$ olan $\\triangle GCK$'de Kosinüs Teoremi yazılırsa $\\cos(\\widehat{CGK}) = \\frac{10^2 + 16^2 - 14^2}{2 \\cdot 10 \\cdot 16} = \\frac{160}{320} = \\frac{1}{2} \\Rightarrow m(\\widehat{CGK}) = 60^\\circ$ bulunur. Sinüslü alanla $A(\\triangle GCK) = \\frac{1}{2} \\cdot 10 \\cdot 16 \\cdot \\sin 60^\\circ = 40\\sqrt{3}\\text{ cm}^2$ olur. $D$ orta nokta olduğundan $A(\\triangle GDC) = 20\\sqrt{3}\\text{ cm}^2$ ve ağırlık merkezi alan paylaşımından $A(\\triangle ABC) = 6 \\cdot 20\\sqrt{3} = 120\\sqrt{3}\\text{ cm}^2$ elde edilir.",
+          "trapNote": "Kenarortay uzunluklarıyla ($15, 21, 24$) oluşturulan üçgenin alanı ($90\\sqrt{3}$) doğrudan $ABC$'nin alanına eşit değildir; asıl üçgenin alanı bunun $\\frac{4}{3}$ katıdır ($120\\sqrt{3}$).",
+          "verifyRef": "verify_mat_10_17"
+        },
+        {
+          "id": "MAT-10-18",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.18",
+            "KB3.2",
+            "MAB4",
+            "E3.7",
+            "Görsel Okuryazarlık"
+          ],
+          "contextTag": "Kosinüs, Açıortay ve Çevrel Çember Sentezi",
+          "stem": "Şekildeki $ABC$ üçgeninde $|AB| = 15\\text{ cm}$, $|AC| = 24\\text{ cm}$, $|BC| = 21\\text{ cm}$ ve $[AD]$ iç açıortaydır ($D \\in [BC]$). $ABD$ ve $ACD$ üçgenlerinin çevrel çemberlerinin yarıçapları sırasıyla $R_1$ ve $R_2$ olduğuna göre, $R_1 + R_2$ toplamı kaç santimetredir?",
+          "svgSpec": {
+            "type": "triangleGeom",
+            "title": "İç Açıortayla Bölünen Üçgenlerin Çevrel Çemberleri",
+            "width": 330,
+            "height": 210,
+            "polygons": [
+              {
+                "vertices": [
+                  "A",
+                  "B",
+                  "D"
+                ],
+                "fill": "#DBEAFE",
+                "opacity": 0.45
+              },
+              {
+                "vertices": [
+                  "A",
+                  "D",
+                  "C"
+                ],
+                "fill": "#EFF6FF",
+                "opacity": 0.55
+              }
+            ],
+            "circles": [
+              {
+                "cx": 112.8,
+                "cy": 132.6,
+                "r": 55.0,
+                "color": "#1D4ED8",
+                "dashed": true
+              },
+              {
+                "cx": 184.2,
+                "cy": 104.0,
+                "r": 88.0,
+                "color": "#475569",
+                "dashed": true
+              }
+            ],
+            "vertices": [
+              {
+                "id": "A",
+                "x": 99.8,
+                "y": 79.1,
+                "dx": -10,
+                "dy": -10
+              },
+              {
+                "id": "B",
+                "x": 85.2,
+                "y": 180.2,
+                "dx": -12,
+                "dy": 9
+              },
+              {
+                "id": "D",
+                "x": 140.2,
+                "y": 180.2,
+                "dx": -2,
+                "dy": 13
+              },
+              {
+                "id": "C",
+                "x": 228.2,
+                "y": 180.2,
+                "dx": 12,
+                "dy": 9
+              }
+            ],
+            "angleArcs": [
+              {
+                "vertex": "A",
+                "p1": "B",
+                "p2": "D",
+                "r": 18,
+                "label": "α"
+              },
+              {
+                "vertex": "A",
+                "p1": "D",
+                "p2": "C",
+                "r": 23,
+                "label": "α"
+              }
+            ],
+            "segments": [
+              {
+                "from": "A",
+                "to": "B",
+                "label": "15 cm",
+                "labelT": 0.52,
+                "labelOffset": 17,
+                "width": 1.8
+              },
+              {
+                "from": "A",
+                "to": "C",
+                "label": "24 cm",
+                "labelT": 0.52,
+                "labelOffset": -13,
+                "width": 1.8
+              },
+              {
+                "from": "B",
+                "to": "C",
+                "label": "21 cm",
+                "labelT": 0.68,
+                "labelOffset": 15,
+                "width": 1.8
+              },
+              {
+                "from": "A",
+                "to": "D",
+                "color": "#1D4ED8",
+                "width": 1.7
+              }
+            ]
+          },
+          "options": {
+            "A": "$14\\sqrt{3}$",
+            "B": "$\\frac{21\\sqrt{3}}{2}$",
+            "C": "$21$",
+            "D": "$7\\sqrt{3}$",
+            "E": "$42$"
+          },
+          "answer": "C",
+          "solution": "Önce $\\triangle ABC$'de $\\widehat{BAC}$ açısı Kosinüs Teoremi ile bulunur: $\\cos(\\widehat{BAC}) = \\frac{15^2 + 24^2 - 21^2}{2 \\cdot 15 \\cdot 24} = \\frac{225 + 576 - 441}{720} = \\frac{360}{720} = \\frac{1}{2} \\Rightarrow m(\\widehat{BAC}) = 60^\\circ$. $[AD]$ iç açıortay olduğundan $m(\\widehat{BAD}) = m(\\widehat{CAD}) = \\alpha = 30^\\circ$ olur. $\\triangle ABD$'de Sinüs Teoremi yazılırsa $\\frac{|BD|}{\\sin 30^\\circ} = 2R_1 \\Rightarrow \\frac{|BD|}{1/2} = 2R_1 \\Rightarrow R_1 = |BD|$ elde edilir. Benzer biçimde $\\triangle ACD$'de Sinüs Teoremi'nden $\\frac{|DC|}{\\sin 30^\\circ} = 2R_2 \\Rightarrow R_2 = |DC|$ bulunur. Dolayısıyla $R_1 + R_2 = |BD| + |DC| = |BC| = 21\\text{ cm}$ (ayrı ayrı $R_1 = \\frac{105}{13}$ ve $R_2 = \\frac{168}{13}$, toplam $\\frac{273}{13} = 21$) olarak hesaplanır.",
+          "trapNote": "$R_1 + R_2$ yerine $\\triangle ABC$'nin çevrel çember yarıçapı $R = 7\\sqrt{3}$ değerini bulmak D seçeneğine, $2R_1 + 2R_2 = 42$ yazmak ise E seçeneğine götürür.",
+          "verifyRef": "verify_mat_10_18"
+        }
+      ]
+    }
+  ],
+  "openEnded": [
+    {
+      "id": "MAT-10-OE1",
+      "title": "Akıllı Tarım Sensör İstasyonu Üçgen Ağı Tasarımı",
+      "tymmCodes": [
+        "KB2.14",
+        "KB2.18",
+        "KB3.2",
+        "MAB2",
+        "MAB3",
+        "MAB4",
+        "Görsel Okuryazarlık"
+      ],
+      "totalPoints": 12,
+      "context": "Bir tarım teknolojileri araştırma sahasında $A, B, C$ noktalarına üç meteoroloji sensör direği yerleştirilerek dar açılı bir $ABC$ üçgen ölçüm ağı kuruluyor. Saha ölçümlerinde $|AB| = 25\\text{ m}$, $|AC| = 40\\text{ m}$ ve $\\cos(\\widehat{ACB}) = \\cos\\theta = \\frac{4}{5}$ olduğu belirleniyor. Şekilde $[AH] \\perp [BC]$ ($H \\in [BC]$) ana sulama hattını, $[AD]$ ($D \\in [BC]$) iç açıortay sensör hattını ve $I$ noktası üç kenara da eşit dik uzaklıktaki iç teğet çember merkezini (merkezi kontrol ünitesi) göstermektedir.",
+      "svgSpec": {
+        "type": "triangleGeom",
+        "title": "Akıllı Tarım Sensör İstasyonu Üçgen Ağı",
+        "width": 330,
+        "height": 195,
+        "polygons": [
+          {
+            "vertices": [
+              "A",
+              "B",
+              "C"
+            ],
+            "fill": "#EFF6FF",
+            "opacity": 0.45
+          },
+          {
+            "vertices": [
+              "A",
+              "B",
+              "D"
+            ],
+            "fill": "#DBEAFE",
+            "opacity": 0.52
+          }
+        ],
+        "circles": [
+          {
+            "cx": 121.9,
+            "cy": 112.1,
+            "r": 52.9,
+            "color": "#64748B",
+            "dashed": true
+          }
+        ],
+        "vertices": [
+          {
+            "id": "A",
+            "x": 92.6,
+            "y": 24.0,
+            "dx": -2,
+            "dy": -13
+          },
+          {
+            "id": "B",
+            "x": 51.4,
+            "y": 165.0,
+            "dx": -12,
+            "dy": 10
+          },
+          {
+            "id": "H",
+            "x": 92.6,
+            "y": 165.0,
+            "dx": -2,
+            "dy": 14
+          },
+          {
+            "id": "D",
+            "x": 139.6,
+            "y": 165.0,
+            "dx": 4,
+            "dy": 14
+          },
+          {
+            "id": "C",
+            "x": 280.6,
+            "y": 165.0,
+            "dx": 12,
+            "dy": 10
+          },
+          {
+            "id": "I",
+            "x": 121.9,
+            "y": 112.1,
+            "dx": 11,
+            "dy": -2
+          }
+        ],
+        "rightAngles": [
+          {
+            "vertex": "H",
+            "p1": "A",
+            "p2": "C",
+            "size": 9
+          }
+        ],
+        "angleArcs": [
+          {
+            "vertex": "A",
+            "p1": "B",
+            "p2": "D",
+            "r": 18,
+            "label": "α"
+          },
+          {
+            "vertex": "A",
+            "p1": "D",
+            "p2": "C",
+            "r": 23,
+            "label": "α"
+          },
+          {
+            "vertex": "C",
+            "p1": "D",
+            "p2": "A",
+            "r": 24,
+            "label": "θ"
+          }
+        ],
+        "segments": [
+          {
+            "from": "A",
+            "to": "B",
+            "label": "25 m",
+            "labelT": 0.48,
+            "labelOffset": 17,
+            "width": 1.8
+          },
+          {
+            "from": "A",
+            "to": "C",
+            "label": "40 m",
+            "labelT": 0.48,
+            "labelOffset": -13,
+            "width": 1.8
+          },
+          {
+            "from": "B",
+            "to": "C",
+            "width": 1.8
+          },
+          {
+            "from": "A",
+            "to": "H",
+            "color": "#475569",
+            "width": 1.4,
+            "dashed": true
+          },
+          {
+            "from": "A",
+            "to": "D",
+            "color": "#1D4ED8",
+            "width": 1.8
+          }
+        ]
+      },
+      "parts": [
+        {
+          "label": "a",
+          "prompt": "$\\cos(\\widehat{ACB}) = \\frac{4}{5}$ bilgisini kullanarak önce $\\sin(\\widehat{ACB})$ değerini, ardından $[AH] \\perp [BC]$ yüksekliğini ($|AH|$), $|HC|$ ve $|BH|$ uzunluklarını bularak $|BC|$ kenarının uzunluğunu hesaplayınız; bulduğunuz $|BC|$ değerini Kosinüs Teoremi ile doğrulayınız.",
+          "points": 3
+        },
+        {
+          "label": "b",
+          "prompt": "$\\triangle ABC$ sahasının alanını sinüslü alan formülü ile hesaplayınız ve Sinüs Teoremi yardımıyla $A, B, C$ direklerinin tamamından geçen çevrel çemberin yarıçapını ($R$) bulunuz.",
+          "points": 3
+        },
+        {
+          "label": "c",
+          "prompt": "$[AD]$ iç açıortay hattı için $|BD|$ ve $|DC|$ parçalarının uzunluklarını, $\\triangle ABD$ ile $\\triangle ACD$ bölgelerinin alanlarını ve $|AD|$ hattının uzunluğunu hesaplayınız.",
+          "points": 3
+        },
+        {
+          "label": "d",
+          "prompt": "$A(\\triangle ABC) = A(\\triangle IAB) + A(\\triangle IBC) + A(\\triangle ICA)$ alan parçalamasını kullanarak merkezi kontrol ünitesi $I$'nin kenarlara olan dik uzaklığını ($r$) ve $[AD]$ iç açıortayı üzerindeki $\\frac{|AI|}{|ID|}$ oranını bulunuz.",
+          "points": 3
+        }
+      ],
+      "rubric": [
+        {
+          "criterion": "1. Trigonometrik Oranlar, Dik İzdüşüm ve Kosinüs Doğrulaması (a şıkkı)",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "$\\sin C = \\frac{3}{5}$, $|AH| = 24\\text{ m}$, $|HC| = 32\\text{ m}$, $|BH| = 7\\text{ m}$ ve $|BC| = 39\\text{ m}$ değerlerinin tamamını hesaplar; $|AB|^2 = 39^2 + 40^2 - 2\\cdot 39\\cdot 40\\cdot \\frac{4}{5} = 625 = 25^2$ Kosinüs Teoremi doğrulamasını eksiksiz gösterir."
+            },
+            {
+              "label": "Kısmi",
+              "points": 1,
+              "descriptor": "$|AH| = 24\\text{ m}$ ve $|HC| = 32\\text{ m}$ değerlerini bulur ancak $|BH|$ veya Kosinüs Teoremi doğrulama adımını eksik bırakır."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Trigonometrik oranları ve dik üçgen bağıntılarını doğru kuramaz."
+            }
+          ]
+        },
+        {
+          "criterion": "2. Sinüslü Alan ve Sinüs Teoremi ile Çevrel Çember Yarıçapı (b şıkkı)",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "$A(\\triangle ABC) = \\frac{1}{2}\\cdot 40\\cdot 39\\cdot \\frac{3}{5} = 468\\text{ m}^2$ alanını ve $2R = \\frac{25}{3/5} = \\frac{125}{3} \\Rightarrow R = \\frac{125}{6}\\text{ m}$ yarıçapını eksiksiz bulur."
+            },
+            {
+              "label": "Kısmi",
+              "points": 1,
+              "descriptor": "Alanı ($468\\text{ m}^2$) doğru hesaplar ancak Sinüs Teoremi'nde $2R$ ile $R$'yi karıştırarak $\\frac{125}{3}$ yazar."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Sinüslü alan ve Sinüs Teoremi bağıntılarını doğru uygulayamaz."
+            }
+          ]
+        },
+        {
+          "criterion": "3. İç Açıortay Teoremi, Alan Paylaşımı ve Açıortay Uzunluğu (c şıkkı)",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "$|BD| = 15\\text{ m}$, $|DC| = 24\\text{ m}$, $A(\\triangle ABD) = 180\\text{ m}^2$, $A(\\triangle ACD) = 288\\text{ m}^2$ ve $|AD| = \\sqrt{640} = 8\\sqrt{10}\\text{ m}$ sonuçlarının tamamını hatasız hesaplar."
+            },
+            {
+              "label": "Kısmi",
+              "points": 2,
+              "descriptor": "$|BD| = 15\\text{ m}$, $|DC| = 24\\text{ m}$ ve alt alanları doğru bulur ancak $|AD|$ uzunluğunu sadeleştirirken işlem hatası yapar."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "İç açıortay teoremini ve alan paylaşımı ilişkisini kuramaz."
+            }
+          ]
+        },
+        {
+          "criterion": "4. İç Teğet Çember Yarıçapı ve Açıortay Bölme Oranı (d şıkkı)",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "$468 = \\frac{25+39+40}{2}\\cdot r = 52r \\Rightarrow r = 9\\text{ m}$ değerini ve $\\frac{|AI|}{|ID|} = \\frac{|AB|}{|BD|} = \\frac{25}{15} = \\frac{5}{3}$ (veya $\\frac{h_a - r}{r} = \\frac{15}{9} = \\frac{5}{3}$) oranını gerekçesiyle gösterir."
+            },
+            {
+              "label": "Kısmi",
+              "points": 1,
+              "descriptor": "$r = 9\\text{ m}$ değerini doğru bulur ancak $\\frac{|AI|}{|ID|}$ oranını belirleyemez."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Alan parçalaması ve iç teğet çember merkezi özelliklerini kuramaz."
+            }
+          ]
+        }
+      ],
+      "sampleSolution": "a) $\\triangle ABC$ dar açılı ve $\\cos(\\widehat{ACB}) = \\frac{4}{5}$ olduğundan $\\sin(\\widehat{ACB}) = \\sqrt{1 - \\left(\\frac{4}{5}\\right)^2} = \\frac{3}{5}$ bulunur. $\\triangle AHC$ dik üçgeninde $|AH| = |AC|\\sin C = 40 \\cdot \\frac{3}{5} = 24\\text{ m}$ ve $|HC| = |AC|\\cos C = 40 \\cdot \\frac{4}{5} = 32\\text{ m}$ elde edilir. $\\triangle AHB$ dik üçgeninde Pisagor Teoremi ile $|BH| = \\sqrt{25^2 - 24^2} = \\sqrt{625 - 576} = \\sqrt{49} = 7\\text{ m}$ olur. Dar açılı üçgende $H \\in [BC]$ olduğundan $|BC| = |BH| + |HC| = 7 + 32 = 39\\text{ m}$ bulunur. Kosinüs Teoremi doğrulaması: $|AB|^2 = |BC|^2 + |AC|^2 - 2|BC|\\cdot|AC|\\cos C = 39^2 + 40^2 - 2\\cdot 39\\cdot 40\\cdot \\frac{4}{5} = 1521 + 1600 - 2496 = 625 = 25^2$ sağlanır.\nb) Sinüslü alan formülünden $A(\\triangle ABC) = \\frac{1}{2}|AC|\\cdot|BC|\\sin C = \\frac{1}{2} \\cdot 40 \\cdot 39 \\cdot \\frac{3}{5} = 468\\text{ m}^2$ bulunur (taban-yükseklik kontrolü: $\\frac{1}{2}\\cdot 39 \\cdot 24 = 468\\text{ m}^2$). Sinüs Teoremi gereği $2R = \\frac{|AB|}{\\sin C} = \\frac{25}{3/5} = \\frac{125}{3}$ olup çevrel çemberin yarıçapı $R = \\frac{125}{6}\\text{ m}$ elde edilir.\nc) $[AD]$ iç açıortay olduğundan $\\frac{|BD|}{|DC|} = \\frac{|AB|}{|AC|} = \\frac{25}{40} = \\frac{5}{8}$ yazılır. $|BD| + |DC| = 39\\text{ m}$ olduğundan $13k = 39 \\Rightarrow k = 3$ olup $|BD| = 15\\text{ m}$ ve $|DC| = 24\\text{ m}$ bulunur. Ortak yükseklikli alan paylaşımından $A(\\triangle ABD) = \\frac{5}{13} \\cdot 468 = 180\\text{ m}^2$ ve $A(\\triangle ACD) = \\frac{8}{13} \\cdot 468 = 288\\text{ m}^2$ elde edilir. Ayrıca $|HD| = |BD| - |BH| = 15 - 7 = 8\\text{ m}$ olduğundan $\\triangle AHD$ dik üçgeninde $|AD| = \\sqrt{24^2 + 8^2} = \\sqrt{576 + 64} = \\sqrt{640} = 8\\sqrt{10}\\text{ m}$ bulunur (iç açıortay uzunluk formülü kontrolü: $|AD|^2 = 25 \\cdot 40 - 15 \\cdot 24 = 1000 - 360 = 640$).\nd) $I$ iç teğet çember merkezinin üç kenara dik uzaklığı $r$ olduğundan $A(\\triangle ABC) = A(\\triangle IAB) + A(\\triangle IBC) + A(\\triangle ICA) = \\frac{25r + 39r + 40r}{2} = \\frac{104r}{2} = 52r$ yazılır. $52r = 468 \\Rightarrow r = 9\\text{ m}$ elde edilir. $[BI]$ doğru parçası $\\triangle ABD$'de $\\widehat{ABD}$ açısının iç açıortayı olduğundan $\\frac{|AI|}{|ID|} = \\frac{|AB|}{|BD|} = \\frac{25}{15} = \\frac{5}{3}$ bulunur (alternatif olarak $I$ ve $A$'nın $[BC]$'ye dik uzaklıkları $r = 9$ ve $|AH| = 24$ olduğundan $\\frac{|ID|}{|AD|} = \\frac{9}{24} = \\frac{3}{8} \\Rightarrow \\frac{|AI|}{|ID|} = \\frac{5}{3}$ doğrulanır).",
+      "verifyRef": "verify_mat_10_oe1"
+    }
+  ]
+}

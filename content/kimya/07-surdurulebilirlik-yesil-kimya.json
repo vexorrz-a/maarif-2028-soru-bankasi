@@ -1,0 +1,882 @@
+{
+  "meta": {
+    "bookTitle": "MAARİF 2028 · Hibrit TYT Sayısal + Türkçe Soru Bankası",
+    "subject": "Kimya",
+    "subjectKey": "kimya",
+    "gradeLevels": [
+      10
+    ],
+    "themeNumber": 7,
+    "themeId": "KIM-07",
+    "title": "Sürdürülebilirlik: Yeşil Kimya, Atom Ekonomisi ve Çevre",
+    "accentColor": "#0F766E",
+    "accentDark": "#115E59",
+    "pastelBg": "#F0FDFA",
+    "borderColor": "#99F6E4",
+    "estimatedPages": 8
+  },
+  "pusula": {
+    "learningOutcomes": [
+      {
+        "code": "KİM.10.3.1",
+        "text": "Kimya dersinde mikro ölçekli deney tercih etmenin sonuçlarını ekosistem açısından değerlendirebilme",
+        "processComponents": [
+          "Geleneksel (makro) ve mikro ölçekli deneyleri madde miktarı, çözücü/su sarfiyatı ve atık yükü ölçütleriyle karşılaştırır.",
+          "Yeşil kimyanın 12 ilkesini (atık önleme, güvenli çözücü, enerji verimliliği, katalitik seçicilik) laboratuvar ve sanayi ölçeğinde yorumlar.",
+          "Nanoparçacıkların yüksek yüzey alanı/hacim oranı sayesinde katalizör kütlesini azaltma avantajı ile ekosistem güvenliği arasındaki dengeyi analiz eder."
+        ]
+      },
+      {
+        "code": "KİM.10.3.2",
+        "text": "Kimyasal tepkimeler sonucunda atmosferin doğasındaki değişimin ekosisteme etkilerine yönelik problem çözebilme",
+        "processComponents": [
+          "Sera gazlarının küresel ısınma potansiyeli (GWP), atmosferik $\\text{CO}_2$ eğilimleri ve asit yağmurlarının ($\\text{SO}_2, \\text{NO}_2$) kimyasal etkilerini veri ve grafiklerden hesaplar.",
+          "Stratosferik ozon tabakasını koruyan mekanizmalarla troposferik ozon kirliliğini ve CFC/HFC dönüşümünü ayırt eder.",
+          "Karbon ve su ayak izi verileri ile sürdürülebilir geri dönüşüm enerji tasarrufunu çok adımlı nicel modellerle değerlendirir."
+        ]
+      },
+      {
+        "code": "KİM.10.1.7",
+        "text": "Çapraz bağlantı: Kimyasal tepkimelerde stokiyometrik ilişkiler ve yeşil kimya kapsamında atom ekonomisi ile atık analizi yapabilme",
+        "processComponents": [
+          "Tek ve ardışık basamaklı sentez yollarında net denklem üzerinden teorik atom ekonomisi yüzdesini hesaplar.",
+          "Atom ekonomisi, tepkime verimi ve çözücü geri kazanımını birlikte değerlendirerek E-faktör üzerinden gerçek atık yükünü belirler."
+        ]
+      }
+    ],
+    "tymmBadges": {
+      "kb": [
+        "KB2.4",
+        "KB2.7",
+        "KB2.10",
+        "KB2.14",
+        "KB2.16",
+        "KB2.19",
+        "KB3.2",
+        "KB3.3"
+      ],
+      "alan": [
+        "FBAB1",
+        "FBAB4",
+        "FBAB6",
+        "FBAB10",
+        "FBAB11"
+      ],
+      "egilim": [
+        "E1.3",
+        "E2.2",
+        "E3.6",
+        "E3.7",
+        "E3.10"
+      ],
+      "sdb": [
+        "SDB1.2",
+        "SDB2.1",
+        "SDB3.3"
+      ],
+      "ede": [
+        "Sorumluluk",
+        "Duyarlılık",
+        "Tasarruf",
+        "Temizlik"
+      ],
+      "okuryazarlik": [
+        "Sürdürülebilirlik Okuryazarlığı",
+        "Veri Okuryazarlığı",
+        "Görsel Okuryazarlık"
+      ]
+    },
+    "keyFormulas": [
+      "$\\text{Atom Ekonomisi (\\%)} = \\frac{\\sum \\text{İstenen Ürünün Mol Kütlesi (g/mol)}}{\\sum \\text{Tüm Tepkenlerin Mol Kütlesi (g/mol)}} \\times 100$ (Stokiyometrik katsayılarla çarpılır!)",
+      "$\\text{Etkin Atom Ekonomisi (\\%)} = \\frac{\\text{Atom Ekonomisi (\\%)} \\times \\text{Tepkime Verimi (\\%)}}{100}$",
+      "$\\text{E-faktör} = \\frac{\\text{Geri Kazanılmayan Toplam Atık Kütlesi}}{\\text{Elde Edilen Ürün Kütlesi}}$ (Katalizör ve çözücü geri kazanımı atığı düşürür.)",
+      "Küpte yüzey alanı / hacim oranı: $\\frac{A}{V} = \\frac{6a^2}{a^3} = \\frac{6}{a}$ (Sabit kütlede kenar $10^k$ kat küçülürse toplam yüzey $10^k$ kat büyür.)",
+      "İdeal gaz bağlantısı: $P \\cdot V = n \\cdot R \\cdot T$ ($R = 0{,}082\\ \\text{L}\\cdot\\text{atm/(mol}\\cdot\\text{K)}$, $T(\\text{K}) = t(^\\circ\\text{C}) + 273$) ve NK'da $1\\ \\text{mol gaz} = 22{,}4\\ \\text{L}$."
+    ],
+    "trapNotes": [
+      "Aynı denkleştirilmiş tepkimede deney ölçeğini küçültmek (mikro ölçek) toplam atık kütlesini ve su tüketimini azaltır; ancak teorik atom ekonomisi yüzdesini değiştirmez.",
+      "Atom ekonomisi hesabında katsayıları ihmal etmek veya paydaya yalnızca ana tepkeni yazmak hatalı yüzde verir; kütlenin korunumundan $\\sum m_{\\text{tepken}} = \\sum m_{\\text{ürün}}$ daima kontrol edilmelidir.",
+      "Küresel ısınma potansiyeli (GWP) değerleri mol başına değil kütle (kg) başına tanımlanır; bu nedenle gaz hacim veya mol verileri önce kütleye dönüştürülmelidir.",
+      "Stratosferdeki ozon ($\\text{O}_3$) zararlı UV ışınlarını tuttuğu için koruyucudur; yer yüzeyine yakın troposferik ozon ise fotokimyasal dumanın zararlı bir bileşenidir."
+    ]
+  },
+  "tests": [
+    {
+      "tier": 1,
+      "title": "BASAMAK 1 · HIZLI SÜREÇ GİRİŞİ",
+      "subtitle": "Atom Ekonomisi Temel Hesabı ve Yeşil Kimyanın 12 İlkesi",
+      "questions": [
+        {
+          "id": "KIM-07-01",
+          "tier": 1,
+          "tymmCodes": [
+            "KB2.4",
+            "KB2.10",
+            "FBAB4",
+            "Sürdürülebilirlik Okuryazarlığı"
+          ],
+          "contextTag": "Atom Ekonomisi",
+          "stem": "Geleneksel demir üretiminde demir(III) oksit cevheri aşağıdaki denkleme göre karbon monoksit ile indirgenir:$$\\text{Fe}_2\\text{O}_3(k) + 3\\text{CO}(g) \\longrightarrow 2\\text{Fe}(k) + 3\\text{CO}_2(g)$$İstenen ürün metalik demir ($\\text{Fe}$) olduğuna göre, bu tepkimenin teorik atom ekonomisi yaklaşık yüzde kaçtır? ($\\text{Fe}: 56,\\ \\text{C}: 12,\\ \\text{O}: 16\\ \\text{g/mol}$; sonuç onda birliğe yuvarlanmıştır.)",
+          "options": {
+            "A": "%23,0",
+            "B": "%45,9",
+            "C": "%54,1",
+            "D": "%59,6",
+            "E": "%70,0"
+          },
+          "answer": "B",
+          "solution": "Stokiyometrik katsayıları dikkate alarak tepkenlerin toplam kütlesini ve istenen ürünün kütlesini hesaplayalım: $M(\\text{Fe}_2\\text{O}_3) = 2(56) + 3(16) = 160\\ \\text{g/mol}$, $3M(\\text{CO}) = 3(12+16) = 84\\ \\text{g/mol}$. Toplam tepken kütlesi $160 + 84 = 244\\ \\text{g}$ olur. İstenen ürün $2\\text{Fe}$ kütlesi $2(56) = 112\\ \\text{g}$ olup yan ürün $3\\text{CO}_2 = 3(44) = 132\\ \\text{g}$ ($112+132=244$ kütlenin korunumu sağlanır). Buradan $\\text{Atom Ekonomisi} = \\frac{112}{244} \\times 100 = \\frac{2800}{61} \\approx 45{,}9$ bulunur (yani yaklaşık %45,9). Doğru yanıt B seçeneğidir.",
+          "trapNote": "Payda yerine yalnızca $\\text{Fe}_2\\text{O}_3$ kütlesini (160 g) almak %70,0; $\\text{CO}$'nun 3 katsayısını unutmak %59,6; $\\text{Fe}$'nin 2 katsayısını unutmak %23,0; yan ürün $\\text{CO}_2$'yi esas almak ise %54,1 sonucunu üretir.",
+          "verifyRef": "verify_kim_07_01"
+        },
+        {
+          "id": "KIM-07-02",
+          "tier": 1,
+          "tymmCodes": [
+            "KB2.7",
+            "KB2.14",
+            "FBAB1",
+            "Sürdürülebilirlik Okuryazarlığı",
+            "Tasarruf"
+          ],
+          "contextTag": "Yeşil Kimya İlkeleri",
+          "stem": "Bir kimya öğretmeni aynı denkleştirilmiş sentez tepkimesini klasik makro ölçek yerine (50 mL tepken, uçucu organik çözücü, 2 saat ısıtma) mikro ölçekte (0,1 mL damla plakası, su ortamı, oda sıcaklığı, geri kazanılabilen katalizör) gerçekleştiriyor. Bu geçişle ilgili aşağıdaki yargılardan hangileri doğrudur? I. Atık oluşumunu kaynağında önleme ve daha güvenli çözücü kullanımı ilkeleri desteklenir. II. Aynı tepkime denkleminin teorik atom ekonomisi yüzdesi, ölçek küçültüldüğü için artar. III. Isıtma yerine oda sıcaklığında çalışılması enerji verimliliği ilkesine katkı sağlar. IV. Laboratuvar kaza riski ve atık su kirlilik yükü azalır.",
+          "options": {
+            "A": "I ve II",
+            "B": "II ve III",
+            "C": "I, II ve IV",
+            "D": "I, III ve IV",
+            "E": "I, II, III ve IV"
+          },
+          "answer": "D",
+          "solution": "Yeşil kimyanın 12 ilkesi açısından her yargıyı ayrı ayrı inceleyelim: I. Madde miktarını 50 mL'den 0,1 mL'ye indirmek atık oluşumunu kaynağında önler; uçucu organik çözücü yerine su kullanmak daha güvenli çözücü ilkesini destekler (Doğru). II. Teorik atom ekonomisi yalnızca denkleştirilmiş tepkimedeki mol kütlelerinin oranına bağlı yoğun bir büyüklüktür; deney ölçeği küçülse bile aynı tepkime denklemi için atom ekonomisi yüzdesi değişmez (Yanlış). III. Oda sıcaklığında yürütme dış ısı enerjisi gereksinimini düşürerek enerji verimliliği sağlar (Doğru). IV. Uçucu/yanıcı çözücünün ve toplam reaktif kütlesinin azalması laboratuvar kaza riskini ve ekosisteme gidecek atık yükünü düşürür (Doğru). Bu nedenle doğru yargılar I, III ve IV olup yanıt D seçeneğidir.",
+          "trapNote": "Öğrenciler atık kütlesinin azalmasını atom ekonomisi yüzdesinin artmasıyla karıştırır; atık miktarı ölçeğe bağlıdır, teorik atom ekonomisi ise yalnızca seçilen sentez yolunun stokiyometrisine bağlıdır.",
+          "verifyRef": "verify_kim_07_02"
+        }
+      ]
+    },
+    {
+      "tier": 2,
+      "title": "BASAMAK 2 · BAĞLAM, DENEY VE VERİ",
+      "subtitle": "Sentez Yolu Karşılaştırması, Grafik Analizi, Asit Yağmuru, Ozon ve Ayak İzi",
+      "questions": [
+        {
+          "id": "KIM-07-03",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.10",
+            "KB2.16",
+            "FBAB4",
+            "Sürdürülebilirlik Okuryazarlığı"
+          ],
+          "contextTag": "Sentez Yolu Karşılaştırması",
+          "stem": "Sanayide $\\text{C}_2\\text{H}_4\\text{O}$ bileşiğini üretmek için geliştirilen iki farklı net sentez yolu aşağıda verilmiştir:$$\\text{Yol I: } \\text{C}_2\\text{H}_4 + \\text{Cl}_2 + \\text{Ca(OH)}_2 \\longrightarrow \\text{C}_2\\text{H}_4\\text{O} + \\text{CaCl}_2 + \\text{H}_2\\text{O}$$$$\\text{Yol II: } 2\\text{C}_2\\text{H}_4 + \\text{O}_2 \\xrightarrow{\\text{Ag katalizör}} 2\\text{C}_2\\text{H}_4\\text{O}$$Her iki yolun %100 verimle çalıştığı varsayıldığında, **440 kg** $\\text{C}_2\\text{H}_4\\text{O}$ üretimi için Yol I yerine Yol II tercih edilirse önlenen toplam yan ürün (atık) kütlesi ve iki yol arasındaki teorik atom ekonomisi farkı yaklaşık kaç yüzde puandır? ($\\text{C}: 12,\\ \\text{H}: 1,\\ \\text{O}: 16,\\ \\text{Cl}: 35{,}5,\\ \\text{Ca}: 40\\ \\text{g/mol}$)",
+          "options": {
+            "A": "1290 kg ve 74,6 puan",
+            "B": "1110 kg ve 74,6 puan",
+            "C": "1290 kg ve 25,4 puan",
+            "D": "710 kg ve 64,2 puan",
+            "E": "180 kg ve 74,6 puan"
+          },
+          "answer": "A",
+          "solution": "Mol kütlelerini hesaplayalım: $M(\\text{C}_2\\text{H}_4) = 28$, $M(\\text{Cl}_2) = 71$, $M(\\text{Ca(OH)}_2) = 40 + 34 = 74\\ \\text{g/mol}$. Yol I'de toplam tepken kütlesi $28 + 71 + 74 = 173\\ \\text{g}$; istenen ürün $M(\\text{C}_2\\text{H}_4\\text{O}) = 44\\ \\text{g}$; yan ürünler $M(\\text{CaCl}_2) = 111\\ \\text{g}$ ve $M(\\text{H}_2\\text{O}) = 18\\ \\text{g}$ olup toplam yan ürün $111 + 18 = 129\\ \\text{g}$'dır ($44 + 129 = 173$). Yol I atom ekonomisi $\\frac{44}{173} \\times 100 \\approx 25{,}4$ olur (%25,4). Yol II'de yan ürün yoktur; toplam tepken $2(28) + 32 = 88\\ \\text{g}$, ürün $2(44) = 88\\ \\text{g}$ olduğundan atom ekonomisi %100'dür. Atom ekonomisi farkı $100 - 25{,}4 = 74{,}6$ yüzde puandır. Üretilen $440\\ \\text{kg}$ $\\text{C}_2\\text{H}_4\\text{O}$ tam $10\\ \\text{kmol}$'dür; Yol I'de oluşan toplam yan ürün $10 \\times 129 = 1290\\ \\text{kg}$ iken Yol II'de $0\\ \\text{kg}$ olduğundan 1290 kg atık önlenir. Doğru yanıt A seçeneğidir.",
+          "trapNote": "Yalnızca katı tuz yan ürün olan $\\text{CaCl}_2$'yi sayıp $\\text{H}_2\\text{O}$'yu atlamak 1110 kg hatasına; iki yolun farkı yerine doğrudan Yol I atom ekonomisini yazmak ise 25,4 puan hatasına yol açar.",
+          "verifyRef": "verify_kim_07_03"
+        },
+        {
+          "id": "KIM-07-04",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.4",
+            "KB2.10",
+            "FBAB6",
+            "Görsel Okuryazarlık",
+            "Veri Okuryazarlığı"
+          ],
+          "contextTag": "Deneysel Veri Grafiği",
+          "stem": "Bir araştırma grubu aynı hedef ürünü sentezleyen üç aday yolun (Yol A, Yol B, Yol C) teorik atom ekonomisi (%) ve deneysel tepkime verimi (%) değerlerini aşağıdaki sütun grafiğinde karşılaştırmıştır. Etkin atom ekonomisi $\\text{EAE} = \\frac{\\text{Atom Ekonomisi} \\times \\text{Tepkime Verimi}}{100}$ bağıntısıyla tanımlanmaktadır. Her aday yolda başlangıçta stokiyometrik oranda **200 g** toplam tepken kullanıldığında, **en yüksek** etkin atom ekonomisine sahip yol ve bu yolda ürün dışındaki toplam atık/tepkimeye girmemiş madde kütlesi aşağıdakilerden hangisidir?",
+          "svgSpec": {
+            "type": "groupedBarChart",
+            "title": "Sentez Yollarının Atom Ekonomisi ve Tepkime Verimi",
+            "width": 340,
+            "height": 195,
+            "maxY": 100,
+            "stepY": 20,
+            "unit": "%",
+            "categories": [
+              "Yol A",
+              "Yol B",
+              "Yol C"
+            ],
+            "series": [
+              {
+                "name": "Atom Ekonomisi (%)",
+                "color": "#0F766E",
+                "values": [
+                  90,
+                  60,
+                  75
+                ]
+              },
+              {
+                "name": "Tepkime Verimi (%)",
+                "color": "#0369A1",
+                "values": [
+                  50,
+                  80,
+                  68
+                ]
+              }
+            ]
+          },
+          "options": {
+            "A": "Yol A ve 110 g",
+            "B": "Yol B ve 104 g",
+            "C": "Yol C ve 98 g",
+            "D": "Yol C ve 102 g",
+            "E": "Yol A ve 90 g"
+          },
+          "answer": "C",
+          "solution": "Grafikten okunan değerlerle her yolun etkin atom ekonomisini (EAE) hesaplayalım: Yol A için $\\text{EAE}_A = \\frac{90 \\times 50}{100} = 45$ (%45), elde edilen ürün $200 \\times 0{,}45 = 90\\ \\text{g}$ ve atık $110\\ \\text{g}$ olur. Yol B için $\\text{EAE}_B = \\frac{60 \\times 80}{100} = 48$ (%48), elde edilen ürün $200 \\times 0{,}48 = 96\\ \\text{g}$ ve atık $104\\ \\text{g}$ olur. Yol C için $\\text{EAE}_C = \\frac{75 \\times 68}{100} = 51$ (%51), elde edilen ürün $200 \\times 0{,}51 = 102\\ \\text{g}$ olur. En yüksek etkin atom ekonomisi Yol C'dedir ve ürün dışındaki toplam atık/dönüşmemiş kütle $200 - 102 = 98\\ \\text{g}$ bulunur. Doğru yanıt C seçeneğidir.",
+          "trapNote": "En yüksek atom ekonomisine (Yol A) veya en yüksek tepkime verimine (Yol B) tek başına bakıp karar vermek yanıltıcıdır; ayrıca 102 g ürün kütlesini atık kütlesi sanmamak gerekir.",
+          "verifyRef": "verify_kim_07_04"
+        },
+        {
+          "id": "KIM-07-05",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.10",
+            "KB2.16",
+            "FBAB4",
+            "Sürdürülebilirlik Okuryazarlığı"
+          ],
+          "contextTag": "Asit Yağmurları",
+          "stem": "Baca gazı arıtma ünitesi bulunmayan bir tesisten atmosfere salınan, normal koşullarda (NK: $0\\,^\\circ\\text{C},\\ 1\\ \\text{atm}$) **448 L** $\\text{SO}_2(g)$ gazının tamamı atmosferde asit yağmuruna dönüşmektedir:$$2\\text{SO}_2(g) + \\text{O}_2(g) + 2\\text{H}_2\\text{O}(s) \\longrightarrow 2\\text{H}_2\\text{SO}_4(aq)$$Oluşan $\\text{H}_2\\text{SO}_4(aq)$'nın yalnızca **%25**'i açık alandaki bir mermer ($\\text{CaCO}_3$) anıt üzerine yağarak aşağıdaki tepkimeyi tam verimle gerçekleştiriyor:$$\\text{CaCO}_3(k) + \\text{H}_2\\text{SO}_4(aq) \\longrightarrow \\text{CaSO}_4(k) + \\text{CO}_2(g) + \\text{H}_2\\text{O}(s)$$Buna göre anıttan aşınan $\\text{CaCO}_3$ kütlesi ve açığa çıkan $\\text{CO}_2$ gazının NK'daki hacmi sırasıyla nedir? ($\\text{Ca}: 40,\\ \\text{C}: 12,\\ \\text{O}: 16\\ \\text{g/mol}$; NK'da $1\\ \\text{mol gaz} = 22{,}4\\ \\text{L}$)",
+          "options": {
+            "A": "2000 g ve 448 L",
+            "B": "1000 g ve 224 L",
+            "C": "500 g ve 224 L",
+            "D": "250 g ve 56 L",
+            "E": "500 g ve 112 L"
+          },
+          "answer": "E",
+          "solution": "Başlangıçtaki $\\text{SO}_2$ gazının mol sayısını bulalım: $n(\\text{SO}_2) = \\frac{448}{22{,}4} = 20\\ \\text{mol}$. İlk denklemde $\\text{SO}_2$ ile $\\text{H}_2\\text{SO}_4$ katsayıları eşit ($2:2$) olduğundan toplam $20\\ \\text{mol}$ $\\text{H}_2\\text{SO}_4$ oluşur. Bunun yalnızca %25'i mermer anıta ulaştığından tepkimeye giren asit $20 \\times 0{,}25 = 5\\ \\text{mol}$ $\\text{H}_2\\text{SO}_4$'tür. İkinci denklemde $1:1:1$ stokiyometrisi geçerlidir: $5\\ \\text{mol}$ $\\text{CaCO}_3$ aşınır ve $5\\ \\text{mol}$ $\\text{CO}_2$ gazı açığa çıkar. $M(\\text{CaCO}_3) = 40 + 12 + 3(16) = 100\\ \\text{g/mol}$ olduğundan aşınan kütle $5 \\times 100 = 500\\ \\text{g}$; $\\text{CO}_2$'nin NK'daki hacmi ise $5 \\times 22{,}4 = 112\\ \\text{L}$ olur. Doğru yanıt E seçeneğidir.",
+          "trapNote": "%25 ulaşma oranını uygulamamak 2000 g ve 448 L sonucuna, ilk denklemdeki 2:2 katsayı oranını 2:1 sanmak ise 250 g ve 56 L hatasına sürükler.",
+          "verifyRef": "verify_kim_07_05"
+        },
+        {
+          "id": "KIM-07-06",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.7",
+            "KB2.10",
+            "FBAB6",
+            "Görsel Okuryazarlık",
+            "Veri Okuryazarlığı"
+          ],
+          "contextTag": "Atmosfer Kimyası Veri",
+          "stem": "Aşağıdaki çizgi grafik, 1990-2030* yılları arasındaki atmosferik $\\text{CO}_2$ derişimini (ppm) **Mevcut Eğilim** ve 2010 yılında uygulamaya konulan **Yeşil Senaryo** (2030* öngörü değeridir) için göstermektedir. Grafiğe göre, **2020-2030*** dönemindeki yıllık ortalama artış hızları arasındaki mutlak fark (ppm/yıl) ve **2010-2030*** dönemindeki toplam derişim artışında Yeşil Senaryo'nun sağladığı yüzde azalma aşağıdakilerden hangisidir?",
+          "svgSpec": {
+            "type": "lineChart",
+            "title": "Atmosferik CO2 Derişim Trendleri (ppm)",
+            "width": 340,
+            "height": 195,
+            "minY": 340,
+            "maxY": 460,
+            "stepY": 20,
+            "unit": "ppm",
+            "categories": [
+              "1990",
+              "2000",
+              "2010",
+              "2020",
+              "2030*"
+            ],
+            "series": [
+              {
+                "name": "Mevcut Eğilim",
+                "color": "#BE123C",
+                "values": [
+                  354,
+                  370,
+                  390,
+                  414,
+                  442
+                ]
+              },
+              {
+                "name": "Yeşil Senaryo",
+                "color": "#0F766E",
+                "dashed": true,
+                "values": [
+                  354,
+                  370,
+                  390,
+                  406,
+                  416
+                ]
+              }
+            ]
+          },
+          "options": {
+            "A": "1,3 ppm/yıl ve %50",
+            "B": "1,8 ppm/yıl ve %50",
+            "C": "1,8 ppm/yıl ve %26",
+            "D": "1,6 ppm/yıl ve %50",
+            "E": "2,6 ppm/yıl ve %40"
+          },
+          "answer": "B",
+          "solution": "İlk olarak 2020-2030* (10 yıl) dönemindeki yıllık ortalama artış hızlarını okuyalım: Mevcut Eğilim'de derişim $414$'ten $442\\ \\text{ppm}$'e yükselir; hız $\\frac{442 - 414}{10} = \\frac{28}{10} = 2{,}8\\ \\text{ppm/yıl}$. Yeşil Senaryo'da derişim $406$'dan $416\\ \\text{ppm}$'e yükselir; hız $\\frac{416 - 406}{10} = \\frac{10}{10} = 1{,}0\\ \\text{ppm/yıl}$. İki hız arasındaki mutlak fark $2{,}8 - 1{,}0 = 1{,}8\\ \\text{ppm/yıl}$ olur. İkinci olarak 2010-2030* (20 yıl) dönemindeki toplam artışları karşılaştıralım: Mevcut Eğilim artışı $442 - 390 = 52\\ \\text{ppm}$, Yeşil Senaryo artışı $416 - 390 = 26\\ \\text{ppm}$'dir. Artıştaki yüzde azalma $\\frac{52 - 26}{52} \\times 100 = 50$ (%50) bulunur. Doğru yanıt B seçeneğidir.",
+          "trapNote": "İlk nicelikte 2010-2030* aralığını kullanmak 1,3 ppm/yıl sonucuna; ikinci nicelikte yüzde azalma yerine mutlak ppm farkını yazmak ise %26 seçeneğine götürür.",
+          "verifyRef": "verify_kim_07_06"
+        },
+        {
+          "id": "KIM-07-07",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.14",
+            "KB2.19",
+            "FBAB1",
+            "Sürdürülebilirlik Okuryazarlığı"
+          ],
+          "contextTag": "Ozon Tabakası Kimyası",
+          "stem": "Stratosferde kloroflorokarbon (CFC) bileşiklerinin UV ışığıyla parçalanması sonucu açığa çıkan klor radikali ($\\cdot\\text{Cl}$), ozon ($\\text{O}_3$) tüketiminde aşağıdaki basamaklarda yer alır:$$1.\\ \\text{CF}_2\\text{Cl}_2 \\xrightarrow{\\text{UV}} \\cdot\\text{CF}_2\\text{Cl} + \\cdot\\text{Cl}$$$$2.\\ \\cdot\\text{Cl} + \\text{O}_3 \\longrightarrow \\cdot\\text{ClO} + \\text{O}_2$$$$3.\\ \\cdot\\text{ClO} + \\text{O} \\longrightarrow \\cdot\\text{Cl} + \\text{O}_2$$Bu tepkimeler ve atmosfer katmanlarındaki ozonun etkisi dikkate alındığında aşağıdaki ifadelerden hangisi **kesinlikle doğrudur**?",
+          "options": {
+            "A": "Net ozon yıkım denkleminde $\\cdot\\text{Cl}$ radikali tepken olarak 1:1 oranında kalıcı biçimde tükenir.",
+            "B": "Yer yüzeyine yakın troposferik ozon ile stratosferik ozonun her ikisi de canlı sağlığı için yalnızca koruyucudur.",
+            "C": "2. ve 3. basamaklarda oluşan ve harcanan $\\cdot\\text{ClO}$ türü net denklemde yer alan ana üründür.",
+            "D": "2. ve 3. basamaklar toplandığında net tepkime $\\text{O}_3 + \\text{O} \\to 2\\text{O}_2$ olur; $\\cdot\\text{Cl}$ katalizör gibi geri kazanıldığı için tek bir radikal binlerce $\\text{O}_3$ molekülünün parçalanmasına aracılık edebilir.",
+            "E": "Klor içermeyen HFC gazlarının CFC yerine kullanılması ozon tabakasını koruduğu gibi küresel ısınma etkisini de sıfırlar."
+          },
+          "answer": "D",
+          "solution": "2. ve 3. basamakları taraf tarafa toplarsak: $\\cdot\\text{Cl} + \\text{O}_3 + \\cdot\\text{ClO} + \\text{O} \\longrightarrow \\cdot\\text{ClO} + \\text{O}_2 + \\cdot\\text{Cl} + \\text{O}_2$. Her iki tarafta yer alan $\\cdot\\text{Cl}$ ve $\\cdot\\text{ClO}$ türleri sadeleşir ve net denklem $\\text{O}_3 + \\text{O} \\longrightarrow 2\\text{O}_2$ olarak elde edilir. Burada $\\cdot\\text{Cl}$ ilk adımda girip son adımda değişmeden geri kazanıldığı için katalitik bir etki gösterir ve tek bir radikal çok sayıda $\\text{O}_3$ molekülünü yok edebilir (D doğru). $\\cdot\\text{Cl}$ kalıcı olarak tükenmez (A yanlış); troposferik ozon fotokimyasal dumanın solunum açısından zararlı bir kirleticisidir (B yanlış); $\\cdot\\text{ClO}$ bir basamakta oluşup sonraki basamakta harcanan ara üründür, net ürün değildir (C yanlış); HFC gazları klor içermediği için ozonu inceltmez ancak güçlü sera gazları olduğundan küresel ısınma etkisi sıfır değildir (E yanlış).",
+          "trapNote": "Ozon tabakasına zarar vermeyen her soğutucu gazın (ör. HFC) aynı zamanda sıfır sera etkisine sahip olduğunu varsaymak ve ara ürün $\\cdot\\text{ClO}$ ile yeniden üretilen katalitik tür $\\cdot\\text{Cl}$'yi karıştırmak yaygın yanılgılardır.",
+          "verifyRef": "verify_kim_07_07"
+        },
+        {
+          "id": "KIM-07-08",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.10",
+            "KB2.16",
+            "FBAB6",
+            "Veri Okuryazarlığı",
+            "Sürdürülebilirlik Okuryazarlığı"
+          ],
+          "contextTag": "Karbon ve Su Ayak İzi",
+          "stem": "Bir tekstil atölyesi yılda **1000 kg** kumaş üretmektedir. Aşağıdaki tabloda dört farklı lif türünün 1 kg üretimi için ortalama karbon ve su ayak izleri verilmiştir. Atölye mevcut üretim karışımını (**%60 geleneksel pamuk + %40 birincil polyester**), yeni sürdürülebilir karışımla (**%40 geri dön. pamuk + %60 geri dön. polyester**) değiştiriyor. Bu dönüşümle yıllık karbon ayak izindeki azalma (kg $\\text{CO}_2\\text{e}$) ve su ayak izindeki azalma ($\\text{m}^3$) sırasıyla kaçtır? ($1\\ \\text{m}^3 = 1000\\ \\text{L}$)",
+          "table": {
+            "headers": [
+              "Lif Türü",
+              "Karbon Ayak İzi (kg CO2e / kg)",
+              "Su Ayak İzi (L / kg)"
+            ],
+            "rows": [
+              [
+                "Geleneksel pamuk",
+                "6,0",
+                "10 000"
+              ],
+              [
+                "Geri dön. pamuk",
+                "2,5",
+                "1 200"
+              ],
+              [
+                "Birincil polyester",
+                "5,5",
+                "60"
+              ],
+              [
+                "Geri dön. polyester",
+                "2,0",
+                "20"
+              ]
+            ]
+          },
+          "options": {
+            "A": "3600 ve 5532",
+            "B": "3600 ve 5520",
+            "C": "2200 ve 5532",
+            "D": "3800 ve 492",
+            "E": "5800 ve 6024"
+          },
+          "answer": "A",
+          "solution": "Mevcut karışım (600 kg geleneksel pamuk + 400 kg birincil polyester): Karbon ayak izi $600(6{,}0) + 400(5{,}5) = 3600 + 2200 = 5800\\ \\text{kg CO}_2\\text{e}$. Su ayak izi $600(10\\,000) + 400(60) = 6\\,000\\,000 + 24\\,000 = 6\\,024\\,000\\ \\text{L} = 6024\\ \\text{m}^3$. Yeni karışım (400 kg geri dön. pamuk + 600 kg geri dön. polyester): Karbon ayak izi $400(2{,}5) + 600(2{,}0) = 1000 + 1200 = 2200\\ \\text{kg CO}_2\\text{e}$. Su ayak izi $400(1200) + 600(20) = 480\\,000 + 12\\,000 = 492\\,000\\ \\text{L} = 492\\ \\text{m}^3$. Yıllık azalmalar: Karbon $5800 - 2200 = 3600\\ \\text{kg CO}_2\\text{e}$; su $6024 - 492 = 5532\\ \\text{m}^3$ olarak hesaplanır. Doğru yanıt A seçeneğidir.",
+          "trapNote": "Polyesterin düşük su ayak izini ihmal ederek yalnızca pamuk farkını (6000 - 480 = 5520) almak 12 m³ sapmaya yol açar; 2200 ve 492 ise tasarruf değil yeni toplam değerlerdir.",
+          "verifyRef": "verify_kim_07_08"
+        }
+      ]
+    },
+    {
+      "tier": 3,
+      "title": "BASAMAK 3 · 2028 ÖSYM TAVAN VE ZENGİNLEŞTİRME",
+      "subtitle": "GWP, Ardışık Sentez, Geri Dönüşüm Enerjisi, Nanoparçacık, E-Faktör ve Yeşil Hidrojen",
+      "questions": [
+        {
+          "id": "KIM-07-09",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.10",
+            "KB2.16",
+            "KB3.2",
+            "FBAB4",
+            "Veri Okuryazarlığı",
+            "Sürdürülebilirlik Okuryazarlığı"
+          ],
+          "contextTag": "Sera Gazları ve GWP",
+          "stem": "Küresel Isınma Potansiyeli (GWP), **1 kg** sera gazının 100 yıllık ısı tutma etkisinin 1 kg $\\text{CO}_2$'ye göre kaç kat olduğunu gösterir ($\\text{CO}_2: 1,\\ \\text{CH}_4: 28,\\ \\text{N}_2\\text{O}: 265$). Bir tarım-biyoenerji tesisi tek bir üretim döneminde atmosfere **440 kg** $\\text{CO}_2$, NK'da **$112\\ \\text{m}^3$** $\\text{CH}_4$ ve NK'da **$44{,}8\\ \\text{m}^3$** $\\text{N}_2\\text{O}$ gazı salmaktadır. Buna göre tesisin toplam $\\text{CO}_2$ eşdeğeri ($\\text{CO}_2\\text{e}$) emisyonu kaç **ton**dur ve bu toplam etkinin yaklaşık yüzde kaçı yalnızca $\\text{N}_2\\text{O}$ gazından kaynaklanır? ($\\text{C}: 12,\\ \\text{H}: 1,\\ \\text{N}: 14,\\ \\text{O}: 16\\ \\text{g/mol}$; NK'da $1\\ \\text{kmol gaz} = 22{,}4\\ \\text{m}^3$; $1\\ \\text{ton} = 1000\\ \\text{kg}$)",
+          "options": {
+            "A": "10,6 ton ve %50,0",
+            "B": "26,0 ton ve %14,5",
+            "C": "26,0 ton ve %89,7",
+            "D": "34,2 ton ve %87,1",
+            "E": "23,3 ton ve %89,7"
+          },
+          "answer": "C",
+          "solution": "GWP katsayıları kütle (kg) üzerinden uygulandığı için önce her gazın kütlesini bulalım. $M(\\text{CO}_2) = 44$, $M(\\text{CH}_4) = 16$, $M(\\text{N}_2\\text{O}) = 2(14)+16 = 44\\ \\text{g/mol}$ ($1\\ \\text{kmol} = 1000\\ \\text{mol}$ olduğundan $1\\ \\text{kmol}$ kütlesi sayısal olarak kg değerine eşittir). $\\text{CO}_2$: $440\\ \\text{kg} \\implies 440 \\times 1 = 440\\ \\text{kg CO}_2\\text{e}$. $\\text{CH}_4$: $\\frac{112}{22{,}4} = 5\\ \\text{kmol} \\implies 5 \\times 16 = 80\\ \\text{kg} \\implies 80 \\times 28 = 2240\\ \\text{kg CO}_2\\text{e}$. $\\text{N}_2\\text{O}$: $\\frac{44{,}8}{22{,}4} = 2\\ \\text{kmol} \\implies 2 \\times 44 = 88\\ \\text{kg} \\implies 88 \\times 265 = 23\\,320\\ \\text{kg CO}_2\\text{e}$. Toplam $\\text{CO}_2\\text{e} = 440 + 2240 + 23\\,320 = 26\\,000\\ \\text{kg} = 26{,}0\\ \\text{ton}$ olur. $\\text{N}_2\\text{O}$'nun payı $\\frac{23\\,320}{26\\,000} \\times 100 \\approx 89{,}7$ (%89,7) bulunur (kütlece yalnızca $\\frac{88}{608} \\approx 14{,}5$ olmasına rağmen!). Doğru yanıt C seçeneğidir.",
+          "trapNote": "GWP değerini kütle yerine doğrudan hacimle ($\\text{m}^3$) çarpmak veya 26,0 tonluk doğru toplamı bulduktan sonra $\\text{N}_2\\text{O}$'nun ısı tutma payı yerine kütle payını (%14,5) seçmek en kritik tuzaklardır.",
+          "verifyRef": "verify_kim_07_09"
+        },
+        {
+          "id": "KIM-07-10",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.10",
+            "KB2.16",
+            "KB3.2",
+            "FBAB4",
+            "Sürdürülebilirlik Okuryazarlığı"
+          ],
+          "contextTag": "Ardışık Yeşil Sentez",
+          "stem": "Baca gazındaki $\\text{SO}_2$ kirliliğini kireç taşı ile tutup katı $\\text{CaSO}_3$'e (hedef ürün) dönüştüren üç basamaklı bir süreç aşağıda verilmiştir:$$\\text{1. Basamak (\\%80 verim): } \\text{CaCO}_3(k) \\longrightarrow \\text{CaO}(k) + \\text{CO}_2(g)$$$$\\text{2. Basamak (\\%100 verim): } \\text{CaO}(k) + \\text{H}_2\\text{O}(s) \\longrightarrow \\text{Ca(OH)}_2(k)$$$$\\text{3. Basamak (\\%75 verim): } \\text{Ca(OH)}_2(k) + \\text{SO}_2(g) \\longrightarrow \\text{CaSO}_3(k) + \\text{H}_2\\text{O}(s)$$Sisteme başlangıçta **500 kg** $\\text{CaCO}_3$ ve **288 kg** $\\text{SO}_2$ beslendiğine göre, ara ürünler ve su sadeleştirildikten sonra elde edilen **net denklemin teorik atom ekonomisi** yaklaşık yüzde kaçtır ve süreç sonunda fiilen elde edilen $\\text{CaSO}_3$ kütlesi kaç kg'dır? ($\\text{Ca}: 40,\\ \\text{S}: 32,\\ \\text{C}: 12,\\ \\text{O}: 16,\\ \\text{H}: 1\\ \\text{g/mol}$)",
+          "options": {
+            "A": "%65,9 ve 360 kg",
+            "B": "%73,2 ve 405 kg",
+            "C": "%73,2 ve 480 kg",
+            "D": "%73,2 ve 360 kg",
+            "E": "%73,2 ve 450 kg"
+          },
+          "answer": "D",
+          "solution": "Üç denklemi taraf tarafa topladığımızda $\\text{CaO}$, $\\text{Ca(OH)}_2$ ve $\\text{H}_2\\text{O}$ türleri sadeleşir; net denklem $\\text{CaCO}_3(k) + \\text{SO}_2(g) \\longrightarrow \\text{CaSO}_3(k) + \\text{CO}_2(g)$ olur. Mol kütleleri: $M(\\text{CaCO}_3)=100$, $M(\\text{SO}_2)=64$, $M(\\text{CaSO}_3)=120$, $M(\\text{CO}_2)=44\\ \\text{g/mol}$. Toplam tepken $100+64=164\\ \\text{g}$ olduğundan net teorik atom ekonomisi $\\frac{120}{164} \\times 100 \\approx 73{,}2$ (%73,2) bulunur. Şimdi molleri izleyelim: Başlangıçta $n(\\text{CaCO}_3) = \\frac{500}{100} = 5{,}0\\ \\text{kmol}$ ve $n(\\text{SO}_2) = \\frac{288}{64} = 4{,}5\\ \\text{kmol}$ vardır. 1. basamak %80 verimle çalıştığından $5{,}0 \\times 0{,}80 = 4{,}0\\ \\text{kmol}$ $\\text{CaO}$ oluşur. 2. basamak %100 verimle $4{,}0\\ \\text{kmol}$ $\\text{Ca(OH)}_2$ üretir. 3. basamakta $4{,}0 < 4{,}5$ olduğundan sınırlayıcı bileşen artık $\\text{SO}_2$ değil $\\text{Ca(OH)}_2$'dir ($0{,}5\\ \\text{kmol}$ $\\text{SO}_2$ artar). %75 verimle $4{,}0 \\times 0{,}75 = 3{,}0\\ \\text{kmol}$ $\\text{CaSO}_3$ elde edilir; kütlesi $3{,}0 \\times 120 = 360\\ \\text{kg}$'dır. Doğru yanıt D seçeneğidir.",
+          "trapNote": "1. basamağın %80 verimini dikkate almadan başlangıçtaki mol sayısına bakıp $\\text{SO}_2$'yi sınırlayıcı bileşen seçmek 405 kg sonucuna; net denklemde sadeleşen $\\text{H}_2\\text{O}$'yu paydaya eklemek ise %65,9 hatasına götürür.",
+          "verifyRef": "verify_kim_07_10"
+        },
+        {
+          "id": "KIM-07-11",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.10",
+            "KB2.16",
+            "FBAB6",
+            "Görsel Okuryazarlık",
+            "Sürdürülebilirlik Okuryazarlığı",
+            "Tasarruf"
+          ],
+          "contextTag": "Sürdürülebilir Geri Dönüşüm",
+          "stem": "Aşağıdaki sütun grafiği üç farklı malzemenin birincil (cevher/ham petrolden) üretimi ile geri dönüşüm yoluyla üretimi için gereken enerji yoğunluğunu (MJ/kg) göstermektedir. Bir belediye sıfır atık programı kapsamında birincil üretim yerine **500 kg alüminyum**, **1000 kg plastik (PET)** ve **1500 kg cam** atığı geri dönüştürüyor. Buna göre sağlanan **toplam enerji tasarrufu** kaç **GJ**'dir ve bu toplam tasarrufun yaklaşık **yüzde kaçı** yalnızca alüminyum geri dönüşümünden gelir? ($1\\ \\text{GJ} = 1000\\ \\text{MJ}$)",
+          "svgSpec": {
+            "type": "groupedBarChart",
+            "title": "Birincil Üretim ve Geri Dönüşüm Enerji Yoğunluğu",
+            "width": 340,
+            "height": 195,
+            "maxY": 240,
+            "stepY": 40,
+            "unit": "MJ/kg",
+            "categories": [
+              "Alüminyum",
+              "Plastik (PET)",
+              "Cam"
+            ],
+            "series": [
+              {
+                "name": "Birincil Üretim",
+                "color": "#475569",
+                "values": [
+                  200,
+                  80,
+                  20
+                ]
+              },
+              {
+                "name": "Geri Dönüşüm",
+                "color": "#0F766E",
+                "values": [
+                  10,
+                  24,
+                  14
+                ]
+              }
+            ]
+          },
+          "options": {
+            "A": "210 GJ ve %47,6",
+            "B": "50 GJ ve %10,0",
+            "C": "160 GJ ve %75,4",
+            "D": "150 GJ ve %50,7",
+            "E": "160 GJ ve %59,4"
+          },
+          "answer": "E",
+          "solution": "Her malzeme için birim enerji tasarrufu (Birincil - Geri Dönüşüm) ile geri dönüştürülen kütleyi çarpalım: Alüminyum: $500 \\times (200 - 10) = 500 \\times 190 = 95\\,000\\ \\text{MJ}$. Plastik (PET): $1000 \\times (80 - 24) = 1000 \\times 56 = 56\\,000\\ \\text{MJ}$. Cam: $1500 \\times (20 - 14) = 1500 \\times 6 = 9000\\ \\text{MJ}$. Toplam tasarruf: $95\\,000 + 56\\,000 + 9000 = 160\\,000\\ \\text{MJ} = 160\\ \\text{GJ}$ olur. Alüminyumun tasarruftaki payı $\\frac{95\\,000}{160\\,000} \\times 100 = 59{,}375 \\approx 59{,}4$ (%59,4) bulunur. Dikkat edilirse alüminyum toplam atık kütlesinin yalnızca altıda birini (%16,7) oluşturduğu hâlde toplam enerji tasarrufunun yarısından fazlasını sağlar. Doğru yanıt E seçeneğidir.",
+          "trapNote": "Malzeme kütlelerini göz ardı edip birim tasarruf oranıyla (%190 / %252) yüzdelik almak %75,4 hatasına; geri dönüşüm enerjisini çıkarmadan birincil toplamı hesaplamak ise 210 GJ hatasına sürükler.",
+          "verifyRef": "verify_kim_07_11"
+        },
+        {
+          "id": "KIM-07-12",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.10",
+            "KB3.2",
+            "FBAB4",
+            "Sürdürülebilirlik Okuryazarlığı"
+          ],
+          "contextTag": "Nanoteknoloji ve Yüzey",
+          "stem": "Atık su arıtma sistemlerinde kullanılan özdeş kübik $\\text{TiO}_2$ katalizör taneciklerinin etkinliği toplam geometrik yüzey alanıyla orantılıdır. Bir reaktörde toplam **$3000\\ \\text{m}^2$** geometrik yüzey alanı elde etmek için kenar uzunluğu **10 nm** olan nanoküpler kullanılıyor. Özkütlesi $\\rho = 4{,}0\\ \\text{g/cm}^3$ olan bu **10 nm** kenarlı $\\text{TiO}_2$ nanoküplerin toplam kütlesi ve aynı yüzey alanını sağlamak için gereken **1 mm** kenarlı mikroküp kütlesine göre oranı ($m_{\\text{nano}} / m_{\\text{mikro}}$) aşağıdakilerden hangisidir? ($1\\ \\text{nm} = 10^{-9}\\ \\text{m}$, $1\\ \\text{m}^3 = 10^6\\ \\text{cm}^3$; küp yüzey alanı $= 6a^2$)",
+          "options": {
+            "A": "$20\\ \\text{g}$ ve $10^{-5}$",
+            "B": "$20\\ \\text{g}$ ve $10^{-6}$",
+            "C": "$200\\ \\text{g}$ ve $10^{-5}$",
+            "D": "$2\\ \\text{g}$ ve $10^{-4}$",
+            "E": "$2000\\ \\text{g}$ ve $10^{-3}$"
+          },
+          "answer": "A",
+          "solution": "Bir kenarı $a$ olan küpte yüzey alanı/hacim oranı $\\frac{A}{V} = \\frac{6a^2}{a^3} = \\frac{6}{a}$ olduğundan toplam yüzey alanı $S = \\frac{6V}{a}$ ve gereken toplam hacim $V = \\frac{S \\cdot a}{6}$ olur. 10 nm kenar için $a_{\\text{nano}} = 10 \\times 10^{-9}\\ \\text{m} = 10^{-8}\\ \\text{m}$ yazarsak: $V_{\\text{nano}} = \\frac{3000 \\times 10^{-8}}{6} = 5 \\times 10^{-6}\\ \\text{m}^3 = 5\\ \\text{cm}^3$ bulunur. Buradan gereken kütle $m_{\\text{nano}} = \\rho \\cdot V_{\\text{nano}} = 4{,}0 \\times 5 = 20\\ \\text{g}$ olur. Sabit $S$ ve sabit $\\rho$ için $m \\propto a$ olduğundan kütle oranı doğrudan kenar uzunlukları oranına eşittir: $a_{\\text{mikro}} = 1\\ \\text{mm} = 10^{-3}\\ \\text{m}$ için $\\frac{m_{\\text{nano}}}{m_{\\text{mikro}}} = \\frac{10^{-8}}{10^{-3}} = 10^{-5}$ bulunur (aynı yüzey alanı için 2000 kg mikroküp gerekirdi). Doğru yanıt A seçeneğidir.",
+          "trapNote": "1 mm yerine 1 cm referans almak $10^{-6}$ oranına; $\\text{m}^3$'ten $\\text{cm}^3$'e geçişte $10^6$ çarpanını şaşırmak ise 200 g veya 2 g gibi hatalı kütlelere yol açar. Ayrıca nanoparçacıkların su ortamına sızmaması için sabitlenmesi gerekir.",
+          "verifyRef": "verify_kim_07_12"
+        },
+        {
+          "id": "KIM-07-13",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.7",
+            "KB2.14",
+            "KB3.3",
+            "FBAB10",
+            "Veri Okuryazarlığı",
+            "Sürdürülebilirlik Okuryazarlığı"
+          ],
+          "contextTag": "E-Faktör Analizi",
+          "stem": "Bir kimya tesisi aynı üründen **100 g** üretmek için geliştirdiği X ve Y süreçlerinin kütle dengesini aşağıdaki tabloda karşılaştırmaktadır. Bu tesiste su dahil geri kazanılmayıp dışarı atılan tüm maddeler (yan ürün/artık tepken, kayıp çözücü, kayıp katalizör) atık kabul edilmekte ve $\\text{E-faktör} = \\frac{\\text{Toplam Atık Kütlesi (g)}}{\\text{Ürün Kütlesi (g)}}$ olarak tanımlanmaktadır. Buna göre **yalnızca** tepken verimine ($\\frac{100}{\\text{Tepken Girişi}}$) bakıldığında daha yeşil görünen süreç, **E-faktöre** göre gerçekte daha yeşil olan süreç ve iki sürecin E-faktörleri arasındaki mutlak fark aşağıdakilerden hangisidir?",
+          "table": {
+            "headers": [
+              "Girdi Kalemi (100 g Ürün İçin)",
+              "Süreç X",
+              "Süreç Y"
+            ],
+            "rows": [
+              [
+                "Tepken girişi (ürün dışındaki kısım atık)",
+                "125 g",
+                "200 g"
+              ],
+              [
+                "Çözücü girişi (geri kazanım %)",
+                "900 g (%40)",
+                "1000 g (%92)"
+              ],
+              [
+                "Katalizör girişi (geri kazanım %)",
+                "15 g (%0)",
+                "20 g (%100)"
+              ]
+            ]
+          },
+          "options": {
+            "A": "Tepken: X; E-faktör: X; Fark: 4,00",
+            "B": "Tepken: X; E-faktör: Y; Fark: 4,00",
+            "C": "Tepken: Y; E-faktör: X; Fark: 3,20",
+            "D": "Tepken: X; E-faktör: Y; Fark: 4,80",
+            "E": "Tepken: X; E-faktör: Y; Fark: 0,75"
+          },
+          "answer": "B",
+          "solution": "Önce yalnızca tepken verimini hesaplayalım: Süreç X için $\\frac{100}{125} = 0{,}80$ (%80), Süreç Y için $\\frac{100}{200} = 0{,}50$ (%50). Bu dar ölçüte göre X daha yeşil görünür. Şimdi tüm geri kazanım oranlarını dikkate alarak gerçek dış atık kütlelerini hesaplayalım: Süreç X'te yan ürün/artık tepken $125 - 100 = 25\\ \\text{g}$; kayıp çözücü $900 \\times (1 - 0{,}40) = 540\\ \\text{g}$; kayıp katalizör $15 \\times (1 - 0) = 15\\ \\text{g}$. Toplam atık $25 + 540 + 15 = 580\\ \\text{g}$ olup $\\text{E-faktör}_X = \\frac{580}{100} = 5{,}80$'dir. Süreç Y'de yan ürün/artık tepken $200 - 100 = 100\\ \\text{g}$; kayıp çözücü $1000 \\times (1 - 0{,}92) = 80\\ \\text{g}$; kayıp katalizör $20 \\times (1 - 1{,}00) = 0\\ \\text{g}$. Toplam atık $100 + 80 + 0 = 180\\ \\text{g}$ olup $\\text{E-faktör}_Y = \\frac{180}{100} = 1{,}80$'dir. Düşük E-faktör daha az atık anlamına geldiğinden gerçekte Y çok daha yeşildir ve aradaki fark $5{,}80 - 1{,}80 = 4{,}00$ bulunur. Doğru yanıt B seçeneğidir.",
+          "trapNote": "Yalnızca tepken kütlesine veya başlangıçtaki çözücü hacmine bakmak yanıltır; sanayide atığın en büyük kaynağı çoğu kez geri kazanılmayan çözücüdür. 0,75 ise yalnızca tepken kaynaklı E-faktör farkıdır (1,00 - 0,25).",
+          "verifyRef": "verify_kim_07_13"
+        },
+        {
+          "id": "KIM-07-14",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.10",
+            "KB2.16",
+            "KB3.2",
+            "FBAB4",
+            "Sürdürülebilirlik Okuryazarlığı"
+          ],
+          "contextTag": "Gazlar ve Karbon Sıfırlama",
+          "stem": "Bir belediye otobüsü yakıt olarak yenilenebilir enerjiyle üretilmiş yeşil hidrojen ($\\text{H}_2$) kullanmaktadır. Otobüsün **$82\\ \\text{L}$** hacimli basınçlı tankında **$27\\,^\\circ\\text{C}$** sıcaklıkta ve **$300\\ \\text{atm}$** basınçta ideal gaz varsayımıyla $\\text{H}_2(g)$ depolanmaktadır. Deneysel verilere göre **1 kg $\\text{H}_2$**, eşit menzil için **2,5 kg** $\\text{C}_7\\text{H}_{16}$ (heptan) yakıtın yerini almaktadır. Tam dolu **1 tank** $\\text{H}_2$'nin $\\text{C}_7\\text{H}_{16}$ yerine kullanılmasıyla önlenen $\\text{CO}_2$ kütlesi ve **yalnızca $\\text{H}_2$'nin yanması sonucu oluşan** $\\text{H}_2\\text{O}$ kütlesi sırasıyla kaç kg'dır? (Üretim kaynaklı emisyonlar ihmal edilecektir; $\\text{C}: 12,\\ \\text{H}: 1,\\ \\text{O}: 16\\ \\text{g/mol}$; $R = 0{,}082\\ \\text{L}\\cdot\\text{atm/(mol}\\cdot\\text{K)}$)",
+          "options": {
+            "A": "7,7 ve 9,0",
+            "B": "15,4 ve 10,8",
+            "C": "15,4 ve 18,0",
+            "D": "2,2 ve 18,0",
+            "E": "30,8 ve 36,0"
+          },
+          "answer": "C",
+          "solution": "Sıcaklığı Kelvin'e çevirelim: $T = 27 + 273 = 300\\ \\text{K}$. İdeal gaz denkleminden tanktaki $\\text{H}_2$ mol sayısı: $n(\\text{H}_2) = \\frac{P \\cdot V}{R \\cdot T} = \\frac{300 \\times 82}{0{,}082 \\times 300} = 1000\\ \\text{mol}$ bulunur. $M(\\text{H}_2) = 2\\ \\text{g/mol}$ olduğundan kütlesi $m(\\text{H}_2) = 1000 \\times 2 = 2000\\ \\text{g} = 2{,}0\\ \\text{kg}$'dır. Bu yakıt $2\\text{H}_2 + \\text{O}_2 \\longrightarrow 2\\text{H}_2\\text{O}$ denklemine göre yandığında $1000\\ \\text{mol}$ $\\text{H}_2\\text{O}$ oluşturur; kütlesi $1000 \\times 18 = 18\\,000\\ \\text{g} = 18{,}0\\ \\text{kg}$ olur. Öte yandan $2{,}0\\ \\text{kg}$ $\\text{H}_2$, $2{,}0 \\times 2{,}5 = 5{,}0\\ \\text{kg}$ $\\text{C}_7\\text{H}_{16}$'nın yerini alır. $M(\\text{C}_7\\text{H}_{16}) = 7(12) + 16 = 100\\ \\text{g/mol}$ olduğundan $n(\\text{C}_7\\text{H}_{16}) = \\frac{5000}{100} = 50\\ \\text{mol}$. Yanma denklemi $\\text{C}_7\\text{H}_{16} + 11\\text{O}_2 \\longrightarrow 7\\text{CO}_2 + 8\\text{H}_2\\text{O}$ uyarınca önlenen $\\text{CO}_2$ miktarı $50 \\times 7 = 350\\ \\text{mol}$, kütlesi ise $350 \\times 44 = 15\\,400\\ \\text{g} = 15{,}4\\ \\text{kg}$ bulunur. Doğru yanıt C seçeneğidir.",
+          "trapNote": "$\\text{H}_2$'nin mol kütlesini 2 yerine 1 almak her iki değeri yarıya (7,7 ve 9,0) indirir; $\\text{C}_7\\text{H}_{16}$ yanmasındaki 7 katsayısını unutmak ise 2,2 kg hatasına neden olur.",
+          "verifyRef": "verify_kim_07_14"
+        }
+      ]
+    }
+  ],
+  "openEnded": [
+    {
+      "id": "KIM-07-OE1",
+      "title": "Döngüsel Bakır Üretiminde Atom Ekonomisi, Su Geri Kazanımı ve E-Faktör Analizi",
+      "tymmCodes": [
+        "KB2.10",
+        "KB2.16",
+        "KB3.2",
+        "KB3.3",
+        "FBAB4",
+        "FBAB11",
+        "Sürdürülebilirlik Okuryazarlığı",
+        "Veri Okuryazarlığı",
+        "Görsel Okuryazarlık",
+        "Sorumluluk"
+      ],
+      "totalPoints": 12,
+      "context": "Bir metalurji tesisi **1280 kg** saf bakır ($\\text{Cu}$) üretmek için geleneksel **Proses I** yerine aşağıdaki kapalı döngü akış şemasında gösterilen **Proses II**'ye geçmeyi planlamaktadır. **Proses I:** $2\\text{CuO}(k) + \\text{C}(k) \\longrightarrow 2\\text{Cu}(k) + \\text{CO}_2(g)$; ayrıca 1280 kg $\\text{Cu}$ için tek geçişli **840 kg** soğutma/yıkama suyu tamamen atık olarak deşarj edilmektedir. **Proses II:** $\\text{CuO}(k) + \\text{H}_2(g) \\xrightarrow{\\text{katalizör}} \\text{Cu}(k) + \\text{H}_2\\text{O}(g)$; yenilenebilir kaynaklı yeşil $\\text{H}_2$ kullanılmakta, açığa çıkan yan ürün $\\text{H}_2\\text{O}$'nun **%80**'i kapalı döngüde geri kazanılmakta (%20'si sistem dışına çıkmaktadır), başlangıçta eklenen **560 kg** işlem suyunun **%90**'ı geri kazanılmakta (%10'u atık olmaktadır) ve **10 kg** katalizörün **%100**'ü geri kazanılmaktadır. ($\\text{Cu}: 64,\\ \\text{O}: 16,\\ \\text{C}: 12,\\ \\text{H}: 1\\ \\text{g/mol}$; NK'da $1\\ \\text{kmol gaz} = 22{,}4\\ \\text{m}^3$; her iki proses %100 dönüşümle çalışmaktadır.)",
+      "svgSpec": {
+        "type": "flowchart",
+        "title": "Proses II Kapalı Döngü Akış Şeması",
+        "width": 380,
+        "height": 265,
+        "nodes": [
+          {
+            "id": "start",
+            "kind": "start",
+            "x": 95,
+            "y": 24,
+            "w": 122,
+            "h": 28,
+            "label": "CuO + H2 Girişi"
+          },
+          {
+            "id": "cat",
+            "kind": "process",
+            "x": 95,
+            "y": 82,
+            "w": 124,
+            "h": 34,
+            "label": "Katalitik Reaktör"
+          },
+          {
+            "id": "sep",
+            "kind": "process",
+            "x": 95,
+            "y": 150,
+            "w": 130,
+            "h": 34,
+            "label": "Yoğuşturma / Ayırma"
+          },
+          {
+            "id": "prod",
+            "kind": "end",
+            "x": 95,
+            "y": 234,
+            "w": 118,
+            "h": 28,
+            "label": "Ürün: Saf Cu"
+          },
+          {
+            "id": "chk",
+            "kind": "decision",
+            "x": 285,
+            "y": 150,
+            "w": 126,
+            "h": 52,
+            "label": "Saflık >= %95?"
+          },
+          {
+            "id": "waste",
+            "kind": "io",
+            "x": 285,
+            "y": 234,
+            "w": 122,
+            "h": 32,
+            "label": "Atık Arıtma"
+          }
+        ],
+        "edges": [
+          {
+            "from": "start",
+            "to": "cat",
+            "fromSide": "bottom",
+            "toSide": "top"
+          },
+          {
+            "from": "cat",
+            "to": "sep",
+            "fromSide": "bottom",
+            "toSide": "top"
+          },
+          {
+            "from": "sep",
+            "to": "prod",
+            "fromSide": "bottom",
+            "toSide": "top",
+            "label": "Katı",
+            "labelDx": 8
+          },
+          {
+            "from": "sep",
+            "to": "chk",
+            "fromSide": "right",
+            "toSide": "left",
+            "label": "Su/Kat.",
+            "labelDy": -14
+          },
+          {
+            "from": "chk",
+            "to": "cat",
+            "fromSide": "top",
+            "toSide": "right",
+            "route": "step-mid",
+            "midY": 82,
+            "label": "Evet"
+          },
+          {
+            "from": "chk",
+            "to": "waste",
+            "fromSide": "bottom",
+            "toSide": "top",
+            "label": "Hayır",
+            "labelDx": 12
+          }
+        ]
+      },
+      "parts": [
+        {
+          "label": "a)",
+          "prompt": "Proses I ve Proses II'nin teorik atom ekonomisi yüzdelerini stokiyometrik kütleleri açıkça göstererek hesaplayınız ve aralarındaki farkı belirtiniz.",
+          "points": 3
+        },
+        {
+          "label": "b)",
+          "prompt": "1280 kg $\\text{Cu}$ üretimi için Proses I'de oluşan $\\text{CO}_2$ gazının kütlesi (kg) ile NK'daki hacmini ($\\text{m}^3$) ve Proses II'de oluşan yan ürün $\\text{H}_2\\text{O}$ kütlesi ile kapalı döngüye geri kazanılan su kütlesini (kg) hesaplayınız.",
+          "points": 3
+        },
+        {
+          "label": "c)",
+          "prompt": "Her iki proseste sistem dışına atılan toplam atık kütlelerinden hareketle $\\text{E-faktör} = \\frac{\\text{Dışarı Verilen Toplam Atık Kütlesi}}{\\text{Ürün Kütlesi}}$ değerlerini bulunuz ve toplam atık kütlesindeki yüzde azalışı hesaplayınız.",
+          "points": 3
+        },
+        {
+          "label": "d)",
+          "prompt": "Akış şemasındaki 'Saflık >= %95?' karar düğümünde koşul sağlanamadığında (Hayır kolu) hangi işlem yürütülür? Proses I'den Proses II'ye geçişin Yeşil Kimya'nın en az üç ilkesi ve küresel ısınma üzerindeki etkisini bilimsel gerekçelerle değerlendiriniz.",
+          "points": 3
+        }
+      ],
+      "rubric": [
+        {
+          "criterion": "a) Atom ekonomisi hesaplaması ve karşılaştırması",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "Her iki prosesin tepken ve ürün toplam kütlelerini doğru bulur; %74,4 ve %78,0 değerleri ile 3,6 puanlık farkı doğru gösterir."
+            },
+            {
+              "label": "Kısmi",
+              "points": 2,
+              "descriptor": "Formülü doğru uygular ancak katsayı veya yuvarlama hatasıyla bir değeri yanlış hesaplar."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 1,
+              "descriptor": "Yalnızca mol kütlelerini yazar veya tek prosesin oranını doğru verir."
+            },
+            {
+              "label": "Boş/Hatalı",
+              "points": 0,
+              "descriptor": "Yanıt yok ya da atom ekonomisi bağıntısı tamamen hatalı."
+            }
+          ]
+        },
+        {
+          "criterion": "b) Yan ürün gaz hacmi ve su geri kazanım hesabı",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "20 kmol Cu üzerinden 440 kg CO2, 224 m³ NK hacim, 360 kg H2O ve 288 kg geri kazanılan suyu eksiksiz bulur."
+            },
+            {
+              "label": "Kısmi",
+              "points": 2,
+              "descriptor": "Cu mol sayısını ve en az iki ara büyüklüğü doğru hesaplar; birim veya %80 adımında tek hata yapar."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 1,
+              "descriptor": "Yalnızca 20 kmol Cu veya CO2/H2O kütlelerinden birini doğru belirler."
+            },
+            {
+              "label": "Boş/Hatalı",
+              "points": 0,
+              "descriptor": "Yanıt yok ya da stokiyometrik dönüşüm kurulamamış."
+            }
+          ]
+        },
+        {
+          "criterion": "c) E-faktör ve atık azalış yüzdesi",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "Proses I (1280 kg atık, E=1,00) ve Proses II (72+56+0=128 kg atık, E=0,10) ile %90 atık azalışını eksiksiz hesaplar."
+            },
+            {
+              "label": "Kısmi",
+              "points": 2,
+              "descriptor": "Toplam dış atık kütlelerini doğru bulur ancak E-faktör veya yüzde azalışı eksik bırakır."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 1,
+              "descriptor": "Yalnızca bir prosesin atık kütlesini veya E-faktörünü doğru hesaplar."
+            },
+            {
+              "label": "Boş/Hatalı",
+              "points": 0,
+              "descriptor": "Yanıt yok ya da geri kazanılan sular hatalı biçimde atık sayılmış."
+            }
+          ]
+        },
+        {
+          "criterion": "d) Akış şeması karar analizi ve Yeşil Kimya gerekçelendirmesi",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "Hayır kolunun atık arıtmaya gittiğini belirtir; en az üç yeşil kimya ilkesini (atık önleme, katalizör/geri kazanım, daha güvenli madde veya su tasarrufu) ve 440 kg CO2 önlemenin sera etkisine katkısını doğru gerekçelendirir."
+            },
+            {
+              "label": "Kısmi",
+              "points": 2,
+              "descriptor": "Hayır kolunu ve iki yeşil kimya ilkesini doğru açıklar, CO2/sera etkisi bağını yüzeysel bırakır."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 1,
+              "descriptor": "Yalnızca şemadaki akışı veya tek bir çevresel faydayı genel ifadeyle yazar."
+            },
+            {
+              "label": "Boş/Hatalı",
+              "points": 0,
+              "descriptor": "Yanıt yok ya da bilimsel olarak yanlış yorum içeriyor."
+            }
+          ]
+        }
+      ],
+      "sampleSolution": "**a)** Proses I: $2\\text{CuO} + \\text{C} \\longrightarrow 2\\text{Cu} + \\text{CO}_2$. Tepken kütlesi $2(80) + 12 = 172\\ \\text{g}$; istenen ürün $2\\text{Cu} = 128\\ \\text{g}$ (yan ürün $\\text{CO}_2 = 44\\ \\text{g}$). $\\text{AE}_{\\text{I}} = \\frac{128}{172} \\times 100 \\approx 74{,}4$ (%74,4). Proses II: $\\text{CuO} + \\text{H}_2 \\longrightarrow \\text{Cu} + \\text{H}_2\\text{O}$. Tepken kütlesi $80 + 2 = 82\\ \\text{g}$; istenen ürün $\\text{Cu} = 64\\ \\text{g}$ (yan ürün $\\text{H}_2\\text{O} = 18\\ \\text{g}$). $\\text{AE}_{\\text{II}} = \\frac{64}{82} \\times 100 \\approx 78{,}0$ (%78,0). Fark yaklaşık $3{,}6$ yüzde puandır.\n\n**b)** $1280\\ \\text{kg}\\ \\text{Cu} = \\frac{1280}{64} = 20\\ \\text{kmol}\\ \\text{Cu}$'dur. Proses I'de $2:1$ oranından $10\\ \\text{kmol}\\ \\text{CO}_2$ oluşur: kütle $10 \\times 44 = 440\\ \\text{kg}$, NK hacmi $10 \\times 22{,}4 = 224\\ \\text{m}^3$. Proses II'de $1:1$ oranından $20\\ \\text{kmol}\\ \\text{H}_2\\text{O}$ oluşur: kütle $20 \\times 18 = 360\\ \\text{kg}$. %80'i geri kazanıldığında kapalı döngüye dönen su $360 \\times 0{,}80 = 288\\ \\text{kg}$ olur ($72\\ \\text{kg}$ dışarı çıkar).\n\n**c)** Proses I dış atığı: $440\\ \\text{kg}\\ \\text{CO}_2 + 840\\ \\text{kg}$ atık su $= 1280\\ \\text{kg}$; $\\text{E-faktör}_{\\text{I}} = \\frac{1280}{1280} = 1{,}00$. Proses II dış atığı: $72\\ \\text{kg}$ kayıp yan ürün suyu $+ 560 \\times 0{,}10\\ (56\\ \\text{kg})$ kayıp işlem suyu $+ 0\\ \\text{kg}$ katalizör kaybı $= 128\\ \\text{kg}$; $\\text{E-faktör}_{\\text{II}} = \\frac{128}{1280} = 0{,}10$. Toplam atıktaki azalış $\\frac{1280 - 128}{1280} \\times 100 = 90$ (%90)'dır.\n\n**d)** Karar düğümünde saflık %95'in altında kalırsa Hayır kolu izlenir ve akış doğrudan çevreye bırakılmayıp Atık Arıtma ünitesine yönlendirilir; böylece alıcı su ortamına kirlilik geçmesi önlenir. Proses II; (1) atık oluşumunu kaynağında %90 önleme, (2) %100 geri kazanılabilen katalitik sistem kullanma, (3) yenilenebilir kaynaklı hammadde (yeşil $\\text{H}_2$) ve kapalı döngü su tasarrufu, (4) daha yüksek atom ekonomisi ilkelerini destekler. Ayrıca her 1280 kg Cu partisinde 440 kg sera gazı $\\text{CO}_2$ salınımını ortadan kaldırarak küresel ısınma etkisini doğrudan azaltır.",
+      "verifyRef": "verify_kim_07_oe1"
+    }
+  ]
+}

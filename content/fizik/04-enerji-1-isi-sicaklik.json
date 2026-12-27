@@ -1,0 +1,1122 @@
+{
+  "meta": {
+    "bookTitle": "MAARİF 2028 · Hibrit TYT Sayısal + Türkçe Soru Bankası",
+    "subject": "Fizik",
+    "subjectKey": "fizik",
+    "gradeLevels": [
+      9
+    ],
+    "themeNumber": 4,
+    "themeId": "FIZ-04",
+    "title": "Enerji I: İç Enerji, Isıl Denge ve Isı Aktarımı",
+    "accentColor": "#0369A1",
+    "accentDark": "#0C4A6E",
+    "pastelBg": "#F0F9FF",
+    "borderColor": "#BAE6FD",
+    "estimatedPages": 7
+  },
+  "pusula": {
+    "learningOutcomes": [
+      {
+        "code": "FİZ.9.4.1",
+        "text": "İç enerjinin ısı ve sıcaklık ile arasındaki ilişki hakkında tümevarımsal akıl yürütebilme (termometre ölçekleri ve ısıl genleşme zenginleştirmesiyle)",
+        "processComponents": [
+          "Isı, sıcaklık ve iç enerji kavramlarını birim, ölçüm aracı ve aktarım koşulu bakımından ayırt eder.",
+          "Celsius, Fahrenheit, Kelvin ve özel ($X$) termometre ölçekleri arasında doğrusal dönüşüm kurar.",
+          "Katı ve sıvıların ısıl genleşmesi ile suyun $+4^\\circ\\text{C}$ anomalisini günlük yaşam bağlamlarında yorumlar."
+        ]
+      },
+      {
+        "code": "FİZ.9.4.2 / FİZ.9.4.3",
+        "text": "Öz ısı, ısı sığası, sıcaklık değişimi ve hâl değişimi için alınan veya verilen ısının matematiksel modellerini kullanabilme",
+        "processComponents": [
+          "$Q = m \\cdot c \\cdot \\Delta T$ ve $Q = m \\cdot L$ bağıntılarını SI birimleriyle ($\\text{J}, \\text{kg}, \\text{W}, \\text{K}/{}^\\circ\\text{C}$) tutarlı kullanır.",
+          "Sıcaklık-ısı ($T$-$Q$) ve sıcaklık-zaman ($T$-$t$) grafiklerinden öz ısı, hâl değişim ısısı ve ısıtıcı gücü çıkarımı yapar."
+        ]
+      },
+      {
+        "code": "FİZ.9.4.4",
+        "text": "Farklı sıcaklıktaki maddelerin ısıl dengeye ulaşma sürecine ilişkin gözlemlere dayalı nicel ve nitel çıkarım yapabilme",
+        "processComponents": [
+          "Isı sığası ihmal edilmeyen kap, ısı kaybı/verim yüzdesi ve çok bileşenli karışımlarda enerji korunumu kurar.",
+          "Hâl değişimi içeren karışımlarda kısmi erime/donma sınır koşulunu enerji karşılaştırmasıyla test eder."
+        ]
+      },
+      {
+        "code": "FİZ.9.4.5 / FİZ.9.4.6",
+        "text": "Isı aktarım yollarını sınıflayabilme ve katı maddelerde ısı iletim hızını etkileyen etmenleri yalıtım ve enerji verimliliğiyle ilişkilendirebilme",
+        "processComponents": [
+          "İletim, konveksiyon ve ışıma mekanizmalarını maddesel ortam gereksinimi bakımından ayrıştırır.",
+          "Kararlı rejimde $P = \\frac{Q}{\\Delta t} = k \\cdot A \\cdot \\frac{\\Delta T}{d}$ bağıntısıyla yalıtım tasarımı ve arayüz sıcaklığı hesabı yapar."
+        ]
+      }
+    ],
+    "tymmBadges": {
+      "kb": [
+        "KB2.4",
+        "KB2.10",
+        "KB2.14",
+        "KB2.16",
+        "KB3.2"
+      ],
+      "alan": [
+        "FBAB2",
+        "FBAB3",
+        "FBAB4",
+        "FBAB7",
+        "FBAB8",
+        "FBAB9",
+        "FBAB10",
+        "FBAB11",
+        "FBAB12"
+      ],
+      "egilim": [
+        "E1.3",
+        "E3.6",
+        "E3.7"
+      ],
+      "sdb": [
+        "SDB1.2",
+        "SDB3.3"
+      ],
+      "ede": [
+        "Tasarruf",
+        "Sorumluluk",
+        "Çalışkanlık"
+      ],
+      "okuryazarlik": [
+        "Veri Okuryazarlığı",
+        "Görsel Okuryazarlık",
+        "Sürdürülebilirlik Okuryazarlığı"
+      ]
+    },
+    "keyFormulas": [
+      "Termometre dönüşümü: $\\frac{T_{\\text{C}}}{100} = \\frac{T_{\\text{F}} - 32}{180} = \\frac{T_{\\text{K}} - 273}{100} = \\frac{T_{\\text{X}} - T_{\\text{D}}}{T_{\\text{K}}' - T_{\\text{D}}}$",
+      "Duyulur ve gizli ısı: $Q = m \\cdot c \\cdot \\Delta T = C \\cdot \\Delta T$ ve $Q = m \\cdot L$ (SI birimleri: $\\text{J}, \\text{kg}, \\text{J/(kg}\\cdot{}^\\circ\\text{C)}, \\text{J/kg}$)",
+      "Isı iletim hızı (kararlı rejim): $P = \\frac{Q}{\\Delta t} = k \\cdot A \\cdot \\frac{\\Delta T}{d}$ (Watt, $\\text{W = J/s}$)",
+      "Isıl genleşme: $\\Delta L = L_0 \\cdot \\lambda \\cdot \\Delta T$ ve $\\Delta V = V_0 \\cdot \\gamma \\cdot \\Delta T$ (izotropik katılarda $\\gamma = 3\\lambda$)"
+    ],
+    "trapNotes": [
+      "'Bir cismin ısısı' ifadesi fiziksel olarak yanlıştır: ısı yalnızca sıcaklık farkı nedeniyle aktarılan enerjidir, maddeye ait olan büyüklük iç enerjidir.",
+      "Buz-su karışımlarında doğrudan tek denklem kurmak negatif sıcaklık gibi fiziksel olmayan sonuç verebilir; önce $Q_{\\text{su,max}}$ ile $m_{\\text{buz}} L_e$ karşılaştırılmalıdır.",
+      "Sıvı genleşmesi sorularında kabın boyca uzama katsayısı $\\lambda$ verilirse hacimce genleşme için mutlaka $\\gamma_{\\text{kap}} = 3\\lambda$ alınmalıdır.",
+      "Saf su $0^\\circ\\text{C}$ ile $+4^\\circ\\text{C}$ arasında ısıtılırken büzülür, $+4^\\circ\\text{C}$'den $0^\\circ\\text{C}$'ye soğutulurken genleşir; en büyük öz kütle $+4^\\circ\\text{C}$'dedir."
+    ]
+  },
+  "tests": [
+    {
+      "tier": 1,
+      "title": "Basamak 1 · Hızlı Süreç Girişi",
+      "subtitle": "İç Enerji-Isı-Sıcaklık Ayrımı ve Termometre Ölçek Dönüşümleri",
+      "questions": [
+        {
+          "id": "FIZ-04-01",
+          "tier": 1,
+          "tymmCodes": [
+            "KB2.4",
+            "FBAB8",
+            "E3.7"
+          ],
+          "contextTag": "Kavramsal Analiz",
+          "stem": "Isıl yalıtımlı iki ayrı özdeş kapta bulunan saf sulardan $K$ kabında $200\\text{ g}$ ve $27^\\circ\\text{C}$'de, $L$ kabında ise $400\\text{ g}$ ve $27^\\circ\\text{C}$'de sıvı su vardır. Buna göre (mutlak sıcaklık için $0^\\circ\\text{C} = 273\\text{ K}$ alınız):\nI. Her iki kaptaki suyun mutlak sıcaklığı $300\\text{ K}$'dir.\nII. $L$ suyunun iç enerjisi, $K$ suyunun iç enerjisinin iki katına eşittir.\nIII. $L$ suyunun moleküllerinin ortalama kinetik enerjisi, $K$ suyunun iki katıdır.\nIV. $K$ ve $L$ suları ısıl temas hâline getirilirse, iç enerjisi büyük olan $L$'den $K$'ye net ısı akışı olur.\nyargılarından hangileri doğrudur?",
+          "table": {
+            "headers": [
+              "Kap",
+              "Madde",
+              "Kütle",
+              "Sıcaklık"
+            ],
+            "rows": [
+              [
+                "K",
+                "Saf su (sıvı)",
+                "200 g",
+                "27 °C"
+              ],
+              [
+                "L",
+                "Saf su (sıvı)",
+                "400 g",
+                "27 °C"
+              ]
+            ]
+          },
+          "options": {
+            "A": "Yalnız I",
+            "B": "I ve II",
+            "C": "I ve IV",
+            "D": "II ve III",
+            "E": "I, II ve IV"
+          },
+          "answer": "B",
+          "solution": "I. öncül: $T_{\\text{K}} = T_{\\text{C}} + 273 = 27 + 273 = 300\\text{ K}$ olduğu için her iki kaptaki suyun mutlak sıcaklığı $300\\text{ K}$'dir (doğru). II. öncül: Aynı sıcaklıkta ve aynı fiziksel hâldeki saf maddede iç enerji kütleyle doğru orantılı bir kapsamlı (ekstansif) büyüklüktür; $m_L = 400\\text{ g} = 2 \\cdot 200\\text{ g} = 2m_K$ olduğundan $U_L = 2U_K$ olur (doğru). III. öncül: Taneciklerin ortalama kinetik enerjisi yalnızca sıcaklığa bağlıdır; sıcaklıklar eşit ($27^\\circ\\text{C}$) olduğu için oran $1$'dir, iki katı değildir (yanlış). IV. öncül: Net ısı akışı iç enerji farkından değil, sıcaklık farkından kaynaklanır; $\\Delta T = 0$ olduğundan $L$'den $K$'ye net ısı akışı gerçekleşmez (yanlış). Buna göre doğru öncüller I ve II'dir.",
+          "trapNote": "İç enerjinin kütleyle arttığını gören öğrenciler sıklıkla 'iç enerjisi büyük olandan küçük olana ısı akar' veya 'ısı miktarı iki katıdır' hatasına düşer; ısı akışını yalnızca sıcaklık farkı başlatır.",
+          "verifyRef": "verify_fiz_04.py::verify_fiz_04_01"
+        },
+        {
+          "id": "FIZ-04-02",
+          "tier": 1,
+          "tymmCodes": [
+            "FBAB4",
+            "KB2.10",
+            "Veri Okuryazarlığı"
+          ],
+          "contextTag": "Kalibrasyon Grafiği",
+          "stem": "Bir laboratuvarda özel olarak kalibre edilen doğrusal $X$ termometresinin ölçtüğü $T_X$ değerlerinin Celsius termometresinin ölçtüğü $T_C$ değerlerine bağlı grafiği verilmiştir. Buna göre $X$ ve Celsius termometrelerinin aynı sayısal değeri ($T_X = T_C$) gösterdiği ortam sıcaklığı kaç Kelvin'dir? ($0^\\circ\\text{C} = 273\\text{ K}$ alınız.)",
+          "svgSpec": {
+            "type": "coordinatePlot",
+            "title": "X ve Celsius Termometre Kalibrasyon Doğrusu",
+            "width": 355,
+            "height": 205,
+            "padL": 44,
+            "padR": 56,
+            "padT": 24,
+            "padB": 30,
+            "xMin": -20,
+            "xMax": 120,
+            "yMin": -60,
+            "yMax": 150,
+            "xStep": 20,
+            "yStep": 30,
+            "xTicks": [
+              0,
+              50,
+              100
+            ],
+            "yTicks": [
+              -30,
+              0,
+              120
+            ],
+            "xLabel": "TC (°C)",
+            "yLabel": "TX (°X)",
+            "lines": [
+              {
+                "x1": -10,
+                "y1": -45,
+                "x2": 110,
+                "y2": 135,
+                "color": "#0369A1",
+                "width": 2.2
+              },
+              {
+                "x1": 100,
+                "y1": 0,
+                "x2": 100,
+                "y2": 120,
+                "color": "#94A3B8",
+                "width": 1.1,
+                "dashed": true
+              },
+              {
+                "x1": 0,
+                "y1": 120,
+                "x2": 100,
+                "y2": 120,
+                "color": "#94A3B8",
+                "width": 1.1,
+                "dashed": true
+              }
+            ],
+            "points": [
+              {
+                "x": 0,
+                "y": -30,
+                "color": "#0369A1",
+                "label": "(0; -30)",
+                "dx": 28,
+                "dy": 6
+              },
+              {
+                "x": 100,
+                "y": 120,
+                "color": "#0369A1",
+                "label": "(100; 120)",
+                "dx": -14,
+                "dy": -11
+              }
+            ]
+          },
+          "options": {
+            "A": "$213$",
+            "B": "$273$",
+            "C": "$293$",
+            "D": "$333$",
+            "E": "$393$"
+          },
+          "answer": "D",
+          "solution": "Grafikte doğrunun geçtiği iki kalibrasyon noktası $(T_C, T_X) = (0, -30)$ ve $(100, 120)$ olarak okunur. Doğrunun eğimi $m = \\frac{120 - (-30)}{100 - 0} = \\frac{150}{100} = \\frac{3}{2}$ bulunur. Dolayısıyla dönüşüm denklemi $T_X = \\frac{3}{2} T_C - 30$ olur. Her iki termometrenin aynı sayıyı gösterdiği sıcaklık için $T_X = T_C = t$ yazılırsa $t = \\frac{3}{2} t - 30 \\Rightarrow \\frac{1}{2} t = 30 \\Rightarrow t = 60^\\circ\\text{C}$ elde edilir. Sağlama: $T_X(60) = \\frac{3}{2}(60) - 30 = 90 - 30 = 60^\\circ\\text{X}$. Kelvin karşılığı $T_K = 60 + 273 = 333\\text{ K}$ olarak bulunur.",
+          "trapNote": "Grafikteki $T_X = 0$ eksen kesim noktası olan $T_C = 20^\\circ\\text{C}$ değerini $T_X = T_C$ sanıp $293\\text{ K}$ işaretlemek veya $60^\\circ\\text{C}$'yi Kelvin'e çevirirken $+273$ yerine $-273$ uygulamak ($213$) en sık yapılan hatalardır.",
+          "verifyRef": "verify_fiz_04.py::verify_fiz_04_02"
+        }
+      ]
+    },
+    {
+      "tier": 2,
+      "title": "Basamak 2 · Bağlam, Deney ve Veri",
+      "subtitle": "Kalorimetri, Hâl Değişim Grafikleri, Isı Aktarım Yolları ve Enerji Verimliliği",
+      "questions": [
+        {
+          "id": "FIZ-04-03",
+          "tier": 2,
+          "tymmCodes": [
+            "FBAB7",
+            "FBAB8",
+            "KB2.10"
+          ],
+          "contextTag": "Kalorimetri Deneyi",
+          "stem": "Isı sığası $C_{\\text{kap}}$ olan bir kalorimetre kabında başlangıçta $20^\\circ\\text{C}$'de $0{,}5\\text{ kg}$ saf su ile kap ısıl dengededir. Kaba tabloda özellikleri verilen $K$ sıvısı ve ikinci bir saf su örneği eklendikten sonra dış çevreyle ısı alışverişi olmadan denge sıcaklığı $38^\\circ\\text{C}$ olarak ölçülüyor. Buna göre kalorimetre kabının ısı sığası $C_{\\text{kap}}$ kaç $\\text{J}/{}^\\circ\\text{C}$'dir?",
+          "table": {
+            "headers": [
+              "Bileşen",
+              "Kütle (kg)",
+              "Öz ısı J/(kg·°C)",
+              "İlk Sıcaklık (°C)"
+            ],
+            "rows": [
+              [
+                "Su-1 (kapta)",
+                "0,5",
+                "4200",
+                "20"
+              ],
+              [
+                "K sıvısı",
+                "0,4",
+                "2100",
+                "80"
+              ],
+              [
+                "Su-2 (eklenen)",
+                "0,2",
+                "4200",
+                "50"
+              ]
+            ]
+          },
+          "options": {
+            "A": "$420$",
+            "B": "$360$",
+            "C": "$630$",
+            "D": "$840$",
+            "E": "$1260$"
+          },
+          "answer": "A",
+          "solution": "SI birimlerinde her bileşenin ısı sığasını ($C = m \\cdot c$) hesaplayalım: $C_{\\text{su1}} = 0{,}5 \\times 4200 = 2100\\text{ J}/{}^\\circ\\text{C}$, $C_K = 0{,}4 \\times 2100 = 840\\text{ J}/{}^\\circ\\text{C}$, $C_{\\text{su2}} = 0{,}2 \\times 4200 = 840\\text{ J}/{}^\\circ\\text{C}$. Denge sıcaklığı $T_d = 38^\\circ\\text{C}$ olduğuna göre verilen toplam ısı $Q_{\\text{ver}} = C_K(80 - 38) + C_{\\text{su2}}(50 - 38) = 840 \\times 42 + 840 \\times 12 = 35\\,280 + 10\\,080 = 45\\,360\\text{ J}$ olur. Su-1'in aldığı ısı $Q_{\\text{su1}} = 2100(38 - 20) = 2100 \\times 18 = 37\\,800\\text{ J}$'dir. Kalorimetre kabının aldığı ısı $Q_{\\text{kap}} = 45\\,360 - 37\\,800 = 7560\\text{ J}$ olup $C_{\\text{kap}} = \\frac{7560}{38 - 20} = \\frac{7560}{18} = 420\\text{ J}/{}^\\circ\\text{C}$ bulunur.",
+          "trapNote": "Kabın başlangıçta su-1 ile aynı sıcaklıkta ($20^\\circ\\text{C}$) ısındığını atlayıp yalnızca sıcak sıvıların verdiği ısıyı $38 - 20 = 18^\\circ\\text{C}$'ye bölmek veya kütleleri öz ısılarla çarpmadan doğrudan ağırlıklı ortalama almak sonucu bozar.",
+          "verifyRef": "verify_fiz_04.py::verify_fiz_04_03"
+        },
+        {
+          "id": "FIZ-04-04",
+          "tier": 2,
+          "tymmCodes": [
+            "FBAB4",
+            "FBAB8",
+            "Görsel Okuryazarlık"
+          ],
+          "contextTag": "Hâl Değişim Deneyi",
+          "stem": "Isı kaybının önemsiz olduğu ortamda, başlangıçta katı hâlde bulunan $m = 0{,}2\\text{ kg}$ kütleli saf bir madde sabit $P = 100\\text{ W}$ gücündeki bir ısıtıcıyla ısıtılmaktadır. Maddenin sıcaklığının ($T$) aldığı toplam ısıya ($Q$, $\\text{kJ}$) bağlı grafiği verilmiştir. Buna göre katı hâldeki öz ısı $c_{\\text{katı}}$ ($\\text{J/(kg}\\cdot{}^\\circ\\text{C)}$), erime ısısı $L_e$ ($\\text{kJ/kg}$) ve erime süresi $\\Delta t_e$ ($\\text{dk}$) aşağıdakilerin hangisinde doğru verilmiştir?",
+          "svgSpec": {
+            "type": "coordinatePlot",
+            "title": "Saf Maddenin Sıcaklık-Isı (T-Q) Grafiği",
+            "width": 355,
+            "height": 210,
+            "padL": 44,
+            "padR": 50,
+            "padT": 24,
+            "padB": 30,
+            "xMin": 0,
+            "xMax": 48,
+            "yMin": -30,
+            "yMax": 115,
+            "xStep": 6,
+            "yStep": 20,
+            "xTicks": [
+              0,
+              6,
+              18,
+              30,
+              42
+            ],
+            "yTicks": [
+              -20,
+              0,
+              40,
+              100
+            ],
+            "xLabel": "Q (kJ)",
+            "yLabel": "T (°C)",
+            "polylines": [
+              {
+                "points": [
+                  [
+                    0,
+                    -20
+                  ],
+                  [
+                    6,
+                    40
+                  ],
+                  [
+                    30,
+                    40
+                  ],
+                  [
+                    42,
+                    100
+                  ]
+                ],
+                "color": "#0369A1",
+                "width": 2.3
+              }
+            ],
+            "lines": [
+              {
+                "x1": 6,
+                "y1": 0,
+                "x2": 6,
+                "y2": 40,
+                "color": "#94A3B8",
+                "width": 1.0,
+                "dashed": true
+              },
+              {
+                "x1": 30,
+                "y1": 0,
+                "x2": 30,
+                "y2": 40,
+                "color": "#94A3B8",
+                "width": 1.0,
+                "dashed": true
+              },
+              {
+                "x1": 42,
+                "y1": 0,
+                "x2": 42,
+                "y2": 100,
+                "color": "#94A3B8",
+                "width": 1.0,
+                "dashed": true
+              },
+              {
+                "x1": 0,
+                "y1": 100,
+                "x2": 42,
+                "y2": 100,
+                "color": "#94A3B8",
+                "width": 1.0,
+                "dashed": true
+              }
+            ],
+            "points": [
+              {
+                "x": 0,
+                "y": -20,
+                "color": "#0369A1"
+              },
+              {
+                "x": 6,
+                "y": 40,
+                "color": "#0369A1"
+              },
+              {
+                "x": 30,
+                "y": 40,
+                "color": "#0369A1"
+              },
+              {
+                "x": 42,
+                "y": 100,
+                "color": "#0369A1"
+              }
+            ],
+            "annotations": [
+              {
+                "x": 18,
+                "y": 50,
+                "text": "Erime platosu",
+                "color": "#0C4A6E"
+              },
+              {
+                "x": 34,
+                "y": 82,
+                "text": "Sıvı",
+                "color": "#0C4A6E"
+              }
+            ]
+          },
+          "options": {
+            "A": "$c_{\\text{katı}} = 500$, $L_e = 150$, $\\Delta t_e = 5$",
+            "B": "$c_{\\text{katı}} = 1000$, $L_e = 120$, $\\Delta t_e = 4$",
+            "C": "$c_{\\text{katı}} = 500$, $L_e = 120$, $\\Delta t_e = 5$",
+            "D": "$c_{\\text{katı}} = 750$, $L_e = 120$, $\\Delta t_e = 4$",
+            "E": "$c_{\\text{katı}} = 500$, $L_e = 120$, $\\Delta t_e = 4$"
+          },
+          "answer": "E",
+          "solution": "1. bölge (katı ısınması): $\\Delta Q_1 = 6\\text{ kJ} = 6000\\text{ J}$, $\\Delta T_1 = 40 - (-20) = 60^\\circ\\text{C}$ olduğundan $c_{\\text{katı}} = \\frac{6000}{0{,}2 \\times 60} = 500\\text{ J/(kg}\\cdot{}^\\circ\\text{C)}$ bulunur (karşılaştırma için sıvı bölgede $\\Delta Q_3 = 42 - 30 = 12\\text{ kJ}$ ve $\\Delta T_3 = 60^\\circ\\text{C}$ olduğundan $c_{\\text{sıvı}} = 1000\\text{ J/(kg}\\cdot{}^\\circ\\text{C)}$'dir). 2. bölge (erime platosu): $\\Delta Q_2 = 30 - 6 = 24\\text{ kJ}$ olduğundan $L_e = \\frac{24}{0{,}2} = 120\\text{ kJ/kg}$ bulunur. Isıtıcı gücü $P = 100\\text{ W} = 100\\text{ J/s}$ olduğundan erime süresi $\\Delta t_e = \\frac{24\\,000\\text{ J}}{100\\text{ W}} = 240\\text{ s} = 4\\text{ dk}$ elde edilir.",
+          "trapNote": "Erime platosu için aralık farkı $\\Delta Q = 30 - 6 = 24\\text{ kJ}$ yerine kümülatif uç değer olan $30\\text{ kJ}$'ü kullanmak ($L_e = 150$, $\\Delta t_e = 5$) veya $\\Delta T_1$ yerine yalnızca $40^\\circ\\text{C}$ almak ($750$) tipik grafik okuma tuzaklarıdır.",
+          "verifyRef": "verify_fiz_04.py::verify_fiz_04_04"
+        },
+        {
+          "id": "FIZ-04-05",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.14",
+            "FBAB2",
+            "Sürdürülebilirlik Okuryazarlığı"
+          ],
+          "contextTag": "Mühendislik Analizi",
+          "stem": "Çift cidarlı vakumlu bir çelik termosun tasarım ilkelerini ve günlük yaşamdaki ısı aktarım olaylarını inceleyen bir fizik öğrencisi aşağıdaki dört çıkarımı not etmiştir. Buna göre öğrencinin hangi çıkarımları bilimsel olarak doğrudur?",
+          "table": {
+            "headers": [
+              "Öncül",
+              "İnceleme İfadesi"
+            ],
+            "rows": [
+              [
+                "I",
+                "Termosun iki duvarı arasındaki vakum boşluğunda ısı, iletim ve konveksiyonla aktarılamaz; yalnızca ışıma yoluyla aktarılabilir."
+              ],
+              [
+                "II",
+                "Isıtıcı radyatörlerin oda tabanına yakın, klimaların ise tavana yakın yerleştirilmesi konveksiyon akımlarından verimli yararlanmayı sağlar."
+              ],
+              [
+                "III",
+                "Elimizden daha düşük ve birbiriyle aynı sıcaklıktaki metal ile tahta bloklara dokunulduğunda metalin daha soğuk hissedilmesi, metalin ısı iletim hızının yüksek olmasından kaynaklanır."
+              ],
+              [
+                "IV",
+                "Katı maddelerde ısı yalnızca iletim yoluyla aktarılır; hiçbir katı madde ışıma yoluyla ısı yayamaz."
+              ]
+            ]
+          },
+          "options": {
+            "A": "I ve II",
+            "B": "I ve IV",
+            "C": "I, II ve III",
+            "D": "II, III ve IV",
+            "E": "I, II, III ve IV"
+          },
+          "answer": "C",
+          "solution": "I. öncül: İletim ve konveksiyon maddesel ortam (tanecik etkileşimi veya akışkan kütle hareketi) gerektirir; vakum boşluğunda bu iki yol durur, fakat elektromanyetik dalgalarla gerçekleşen ışıma devam eder (doğru). II. öncül: Isınan hava genleşip öz kütlesi azaldığı için yükselir, soğuyan hava ise yoğunlaşıp alçalır; bu yüzden ısıtıcının altta, soğutucunun üstte olması odanın tamamında etkili konveksiyon döngüsü kurar (doğru). III. öncül: Aynı sıcaklıktaki iki cisimden metalin derimizden birim zamanda daha fazla ısı çekmesi sinir uçlarının metali daha soğuk algılamasına yol açar; bu durum sıcaklık değil ısı iletim hızı farkıdır (doğru). IV. öncül: Mutlak sıfırın ($0\\text{ K}$) üzerindeki her madde (katı, sıvı veya gaz) yüzeyinden termal ışıma yayar; termosun iç duvarının parlatılması da bu ışıma kaybını azaltmak içindir (yanlış). Doğru cevap I, II ve III'tür.",
+          "trapNote": "Vakumun her türlü ısı aktarımını tamamen durdurduğunu düşünmek veya yalnızca çok sıcak akkor cisimlerin (Güneş, lamba) ışıma yaptığını sanmak kavram yanılgısıdır; oda sıcaklığındaki katılar da kızılötesi ışıma yayar.",
+          "verifyRef": "verify_fiz_04.py::verify_fiz_04_05"
+        },
+        {
+          "id": "FIZ-04-06",
+          "tier": 2,
+          "tymmCodes": [
+            "FBAB4",
+            "FBAB12",
+            "Tasarruf"
+          ],
+          "contextTag": "Enerji Verimliliği",
+          "stem": "Bir yapı fiziği laboratuvarında yüzey alanı $A = 2\\text{ m}^2$ ve iki yüzeyi arasındaki sıcaklık farkı $\\Delta T = 20^\\circ\\text{C}$ sabit tutulan dört farklı yapı malzemesinin $d_1 = 5\\text{ cm}$ ($0{,}05\\text{ m}$) ve $d_2 = 10\\text{ cm}$ ($0{,}10\\text{ m}$) kalınlıklardaki kararlı ısı iletim hızları ($P = Q/\\Delta t$, Watt) grafikte verilmiştir. Buna göre $10\\text{ cm}$ kalınlıklı ve $2\\text{ m}^2$ alanlı gazbeton duvar yerine aynı boyutlarda taş yünü kullanıldığında $1$ saatte ($3600\\text{ s}$) tasarruf edilen ısı enerjisi ($\\text{kJ}$) ve taş yününün ısı iletim katsayısı $k$ ($\\text{W/(m}\\cdot\\text{K)}$) aşağıdakilerin hangisinde doğru verilmiştir?",
+          "svgSpec": {
+            "type": "groupedBarChart",
+            "title": "Kalınlığa Göre Yapı Malzemelerinde Isı İletim Hızı",
+            "width": 350,
+            "height": 195,
+            "maxY": 280,
+            "stepY": 40,
+            "unit": "P (W)",
+            "categories": [
+              "Taş Yünü",
+              "Ahşap",
+              "Gazbeton",
+              "Tuğla"
+            ],
+            "series": [
+              {
+                "name": "d = 5 cm",
+                "color": "#0369A1",
+                "values": [
+                  32,
+                  80,
+                  120,
+                  240
+                ]
+              },
+              {
+                "name": "d = 10 cm",
+                "color": "#38BDF8",
+                "values": [
+                  16,
+                  40,
+                  60,
+                  120
+                ]
+              }
+            ]
+          },
+          "options": {
+            "A": "$158{,}4\\text{ kJ}$ ve $0{,}08$",
+            "B": "$158{,}4\\text{ kJ}$ ve $0{,}04$",
+            "C": "$316{,}8\\text{ kJ}$ ve $0{,}04$",
+            "D": "$316{,}8\\text{ kJ}$ ve $0{,}08$",
+            "E": "$79{,}2\\text{ kJ}$ ve $0{,}02$"
+          },
+          "answer": "B",
+          "solution": "Kalınlık iki katına ($5\\text{ cm} \\to 10\\text{ cm}$) çıktığında her dört malzemede de ısı iletim hızı yarıya inmektedir ($P = k \\cdot A \\cdot \\frac{\\Delta T}{d}$). $d_2 = 0{,}10\\text{ m}$ serisinden gazbeton için $P_{\\text{gb}} = 60\\text{ W}$ ve taş yünü için $P_{\\text{ty}} = 16\\text{ W}$ okunur. Tasarruf edilen güç $\\Delta P = 60 - 16 = 44\\text{ W}$ olup $t = 3600\\text{ s}$ sürede tasarruf edilen enerji $\\Delta Q = 44 \\times 3600 = 158\\,400\\text{ J} = 158{,}4\\text{ kJ}$ bulunur. Taş yününün ısı iletim katsayısı $k_{\\text{ty}} = \\frac{P_2 \\cdot d_2}{A \\cdot \\Delta T} = \\frac{16 \\times 0{,}10}{2 \\times 20} = \\frac{1{,}6}{40} = 0{,}04\\text{ W/(m}\\cdot\\text{K)}$ elde edilir (kontrol: $d_1 = 0{,}05\\text{ m}$ için $\\frac{32 \\times 0{,}05}{2 \\times 20} = 0{,}04$).",
+          "trapNote": "Sütun grafiğinde $d_2 = 10\\text{ cm}$ sorulurken yanlışlıkla $d_1 = 5\\text{ cm}$ çubuklarını okumak ($316{,}8\\text{ kJ}$) veya $k$ hesabında $d$'yi santimetre cinsinden bırakmak ya da yüzey alanı $A = 2\\text{ m}^2$'yi unutmak ($0{,}08$) sık görülen birim/veri hatalarıdır.",
+          "verifyRef": "verify_fiz_04.py::verify_fiz_04_06"
+        },
+        {
+          "id": "FIZ-04-07",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.16",
+            "FBAB8",
+            "FBAB11"
+          ],
+          "contextTag": "Hâl Değişim Dengesi",
+          "stem": "Isıca yalıtılmış ve ısı sığası önemsiz bir kapta $0^\\circ\\text{C}$'de $0{,}5\\text{ kg}$ buz bulunmaktadır. Kaba $40^\\circ\\text{C}$'de $0{,}6\\text{ kg}$ saf su eklendiğinde sistem ısıl dengeye ulaşıyor. Buna göre denge anında kaptaki sıvı su kütlesi ve denge sıcaklığı aşağıdakilerin hangisinde doğru verilmiştir? ($c_{\\text{su}} = 4200\\text{ J/(kg}\\cdot{}^\\circ\\text{C)}$, $L_e = 336\\,000\\text{ J/kg}$)",
+          "options": {
+            "A": "$0{,}6\\text{ kg}$ ve $0^\\circ\\text{C}$",
+            "B": "$0{,}8\\text{ kg}$ ve $0^\\circ\\text{C}$",
+            "C": "$0{,}9\\text{ kg}$ ve $5^\\circ\\text{C}$",
+            "D": "$0{,}9\\text{ kg}$ ve $0^\\circ\\text{C}$",
+            "E": "$1{,}1\\text{ kg}$ ve $0^\\circ\\text{C}$"
+          },
+          "answer": "D",
+          "solution": "Önce buzun tamamen eriyip erimeyeceğini sınır enerji karşılaştırmasıyla test edelim. Sıcak suyun $0^\\circ\\text{C}$'ye soğurken verebileceği en büyük ısı: $Q_{\\text{su,max}} = 0{,}6 \\times 4200 \\times (40 - 0) = 100\\,800\\text{ J}$. Tüm buzun $0^\\circ\\text{C}$'de erimesi için gereken ısı: $Q_{\\text{erime,tam}} = 0{,}5 \\times 336\\,000 = 168\\,000\\text{ J}$. $Q_{\\text{su,max}} < Q_{\\text{erime,tam}}$ olduğundan buzun tamamı erimez ve sistem su-buz karışımı olarak $T_d = 0^\\circ\\text{C}$'de dengede kalır. Eriyen buz kütlesi $m_{\\text{eriyen}} = \\frac{100\\,800}{336\\,000} = 0{,}3\\text{ kg}$ olur. Kalan buz $0{,}5 - 0{,}3 = 0{,}2\\text{ kg}$, kaptaki toplam sıvı su ise $0{,}6 + 0{,}3 = 0{,}9\\text{ kg}$ olarak bulunur.",
+          "trapNote": "Sınır kontrolü yapmadan doğrudan tüm buz erimiş gibi denklem kurulursa $-14{,}5^\\circ\\text{C}$ gibi fiziksel olmayan negatif denge sıcaklığı bulunur; ayrıca kalan buz ($0{,}2\\text{ kg}$) ile toplam sıvı suyu ($0{,}9\\text{ kg}$) karıştırmamak gerekir.",
+          "verifyRef": "verify_fiz_04.py::verify_fiz_04_07"
+        }
+      ]
+    },
+    {
+      "tier": 3,
+      "title": "Basamak 3 · 2028 ÖSYM Tavan ve Zenginleştirme",
+      "subtitle": "Kayıplı Tersine Kalorimetri, Isıl Genleşme Sentezi, Seri İletim Duvarı ve Anomali",
+      "questions": [
+        {
+          "id": "FIZ-04-08",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.16",
+            "KB3.2",
+            "FBAB11"
+          ],
+          "contextTag": "Tersine Kalorimetri",
+          "stem": "Isı yalıtımı tam olmayan bir kapta $-20^\\circ\\text{C}$'de $0{,}3\\text{ kg}$ buz bulunmaktadır. Kaba $60^\\circ\\text{C}$'de $m_s$ kütleli saf su eklendiğinde, sıcak suyun soğurken verdiği ısının $\\%20$'si çevreye kaçmakta (aktarım verimi $\\%80$), kalan ısı yalnızca buz ve erime suyuna aktarılmaktadır. Sistem son durumda $10^\\circ\\text{C}$'de tamamen sıvı su olarak ısıl dengeye ulaştığına göre $m_s$ kaç $\\text{kg}$'dır? ($c_{\\text{buz}} = 2100\\text{ J/(kg}\\cdot{}^\\circ\\text{C)}$, $c_{\\text{su}} = 4200\\text{ J/(kg}\\cdot{}^\\circ\\text{C)}$, $L_e = 336\\,000\\text{ J/kg}$)",
+          "options": {
+            "A": "$0{,}48$",
+            "B": "$0{,}60$",
+            "C": "$0{,}675$",
+            "D": "$0{,}90$",
+            "E": "$0{,}75$"
+          },
+          "answer": "E",
+          "solution": "Buzun $-20^\\circ\\text{C}$ katı hâlden $10^\\circ\\text{C}$ sıvı hâle geçmesi üç aşamada gerçekleşir: $Q_1 = 0{,}3 \\times 2100 \\times 20 = 12\\,600\\text{ J}$ (ısınma), $Q_2 = 0{,}3 \\times 336\\,000 = 100\\,800\\text{ J}$ (erime) ve $Q_3 = 0{,}3 \\times 4200 \\times 10 = 12\\,600\\text{ J}$ (eriyen suyun ısınması). Toplam alınan ısı $Q_{\\text{al}} = 12\\,600 + 100\\,800 + 12\\,600 = 126\\,000\\text{ J}$ olur. Sıcak suyun $60^\\circ\\text{C}$'den $10^\\circ\\text{C}$'ye inerken verdiği ısı $Q_{\\text{ver}} = m_s \\times 4200 \\times (60 - 10) = 210\\,000 \\, m_s$ olup bunun $\\%80$'i aktarıldığından $0{,}80 \\times 210\\,000 \\, m_s = 126\\,000 \\Rightarrow 168\\,000 \\, m_s = 126\\,000 \\Rightarrow m_s = \\frac{126\\,000}{168\\,000} = \\frac{3}{4} = 0{,}75\\text{ kg}$ bulunur. (Çevreye kaçan ısı $0{,}20 \\times 157\\,500 = 31\\,500\\text{ J}$'dir.)",
+          "trapNote": "$\\%20$ ısı kaybını $Q_{\\text{ver}}$'i $0{,}80$ ile çarpmak yerine $Q_{\\text{al}}$'ı $0{,}80$ ile çarparak $0{,}48\\text{ kg}$ bulmak veya $Q_{\\text{ver}}$'i $1{,}20$'ye göre kurup $0{,}90\\text{ kg}$ bulmak klasik verim hatasıdır; ayrıca $Q_1$ ve $Q_3$ duyulur ısı adımları unutulmamalıdır.",
+          "verifyRef": "verify_fiz_04.py::verify_fiz_04_08"
+        },
+        {
+          "id": "FIZ-04-09",
+          "tier": 3,
+          "tymmCodes": [
+            "FBAB4",
+            "FBAB10",
+            "KB2.16"
+          ],
+          "contextTag": "Isıl Genleşme",
+          "stem": "İlk boyları sırasıyla $L_{0K} = 1{,}0\\text{ m}$, $L_{0L} = 2{,}0\\text{ m}$ ve $L_{0M} = 2{,}0\\text{ m}$ olan homojen $K, L, M$ metal çubuklarının sıcaklık artışına ($\\Delta T$) bağlı boy uzama ($\\Delta L$, $\\text{mm}$) grafiği verilmiştir. Buna göre; (1) $K$ ve $L$ maddelerinden yapılan iki yeni çubuğun tüm sıcaklıklarda boy farkının $0{,}4\\text{ m}$ olarak sabit kalması için $K$ maddesinden yapılan çubuğun ilk boyu kaç metre olmalıdır? (2) $K$ ve $M$ şeritleri $20^\\circ\\text{C}$'de uç uca perçinlenip bir bimetalik şerit oluşturularak $0^\\circ\\text{C}$'ye soğutulursa şerit hangi tarafa doğru bükülür?",
+          "svgSpec": {
+            "type": "coordinatePlot",
+            "title": "K, L, M Çubuklarının Boy Uzama-Sıcaklık Artışı Grafiği",
+            "width": 350,
+            "height": 205,
+            "padL": 42,
+            "padR": 54,
+            "padT": 24,
+            "padB": 30,
+            "xMin": 0,
+            "xMax": 225,
+            "yMin": 0,
+            "yMax": 7,
+            "xStep": 50,
+            "yStep": 1,
+            "xTicks": [
+              0,
+              100,
+              200
+            ],
+            "yTicks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "xLabel": "ΔT (°C)",
+            "yLabel": "ΔL (mm)",
+            "lines": [
+              {
+                "x1": 0,
+                "y1": 0,
+                "x2": 200,
+                "y2": 6,
+                "color": "#0F766E",
+                "width": 2.1,
+                "label": "L",
+                "labelT": 1.0,
+                "labelDx": 10,
+                "labelDy": 0
+              },
+              {
+                "x1": 0,
+                "y1": 0,
+                "x2": 200,
+                "y2": 4,
+                "color": "#0369A1",
+                "width": 2.1,
+                "label": "K",
+                "labelT": 1.0,
+                "labelDx": 10,
+                "labelDy": 0
+              },
+              {
+                "x1": 0,
+                "y1": 0,
+                "x2": 200,
+                "y2": 2,
+                "color": "#B45309",
+                "width": 2.1,
+                "label": "M",
+                "labelT": 1.0,
+                "labelDx": 10,
+                "labelDy": 0
+              }
+            ],
+            "points": [
+              {
+                "x": 100,
+                "y": 3,
+                "color": "#0F766E"
+              },
+              {
+                "x": 200,
+                "y": 6,
+                "color": "#0F766E"
+              },
+              {
+                "x": 100,
+                "y": 2,
+                "color": "#0369A1"
+              },
+              {
+                "x": 200,
+                "y": 4,
+                "color": "#0369A1"
+              },
+              {
+                "x": 100,
+                "y": 1,
+                "color": "#B45309"
+              },
+              {
+                "x": 200,
+                "y": 2,
+                "color": "#B45309"
+              }
+            ]
+          },
+          "options": {
+            "A": "$1{,}2\\text{ m}$ ve $K$ tarafına",
+            "B": "$1{,}2\\text{ m}$ ve $M$ tarafına",
+            "C": "$1{,}6\\text{ m}$ ve $K$ tarafına",
+            "D": "$1{,}6\\text{ m}$ ve $M$ tarafına",
+            "E": "$0{,}8\\text{ m}$ ve $K$ tarafına"
+          },
+          "answer": "A",
+          "solution": "$\\Delta L = L_0 \\cdot \\lambda \\cdot \\Delta T$ olduğundan $\\Delta T = 200^\\circ\\text{C}$ için boyca uzama katsayıları hesaplanır ($\\text{mm} \\to 10^{-3}\\text{ m}$): $\\lambda_K = \\frac{4 \\times 10^{-3}}{1{,}0 \\times 200} = 2{,}0 \\times 10^{-5}\\;{}^\\circ\\text{C}^{-1}$, $\\lambda_L = \\frac{6 \\times 10^{-3}}{2{,}0 \\times 200} = 1{,}5 \\times 10^{-5}\\;{}^\\circ\\text{C}^{-1}$ ve $\\lambda_M = \\frac{2 \\times 10^{-3}}{2{,}0 \\times 200} = 0{,}5 \\times 10^{-5}\\;{}^\\circ\\text{C}^{-1}$ bulunur. (1) İki çubuğun boy farkının her sıcaklıkta sabit kalması için uzama miktarları eşit olmalıdır: $L_{0K'} \\cdot \\lambda_K = L_{0L'} \\cdot \\lambda_L \\Rightarrow \\frac{L_{0L'}}{L_{0K'}} = \\frac{2{,}0}{1{,}5} = \\frac{4}{3}$. Fark $L_{0L'} - L_{0K'} = \\frac{1}{3} L_{0K'} = 0{,}4\\text{ m}$ olduğundan $L_{0K'} = 1{,}2\\text{ m}$ (ve $L_{0L'} = 1{,}6\\text{ m}$) bulunur. (2) $\\lambda_K > \\lambda_M$ olduğundan bimetalik şerit ısıtılırsa $K$ daha fazla uzayıp dışta kalır ($M$ tarafına bükülür); ancak burada $20^\\circ\\text{C}$'den $0^\\circ\\text{C}$'ye soğutulduğu için $K$ daha fazla kısalır, iç yaya geçer ve şerit $K$ tarafına bükülür.",
+          "trapNote": "Grafikteki eğimlerin doğrudan $\\lambda$'yı verdiğini sanıp ilk boyları ($L_0$) unutmak, $L_{0K'}$ yerine $L_{0L'} = 1{,}6\\text{ m}$ işaretlemek ve soruda soğutma sorulduğu hâlde ısıtma alışkanlığıyla $M$ tarafına bükülür demek en kritik tuzaklardır.",
+          "verifyRef": "verify_fiz_04.py::verify_fiz_04_09"
+        },
+        {
+          "id": "FIZ-04-10",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.16",
+            "KB3.2",
+            "FBAB11"
+          ],
+          "contextTag": "Çift Deney Sentezi",
+          "stem": "Isıca yalıtılmış bir düzenekte iki ardışık deney yapılmaktadır. 1. deneyde $0^\\circ\\text{C}$'de $m$ kütleli su ile $0^\\circ\\text{C}$'de $m$ kütleli buz dengededir; kaba $80^\\circ\\text{C}$'de $M$ kütleli ve öz ısısı $c_K = \\frac{c_{\\text{su}}}{2}$ olan $K$ metal bloğu atıldığında denge anında kapta yalnızca $\\frac{m}{4}$ kütleli buz kalmaktadır. 2. deneyde aynı $K$ metalinden $2M$ kütleli bir blok $100^\\circ\\text{C}$'ye ısıtılarak, ısıca yalıtılmış başka bir kapta $10^\\circ\\text{C}$'de bulunan $3m$ kütleli saf su içine bırakılıyor. Buna göre 2. deneyde denge sıcaklığı kaç $^\\circ\\text{C}$ olur? ($c_{\\text{su}} = 4200\\text{ J/(kg}\\cdot{}^\\circ\\text{C)}$, $L_e = 336\\,000\\text{ J/kg}$)",
+          "options": {
+            "A": "$28$",
+            "B": "$32{,}5$",
+            "C": "$40$",
+            "D": "$46$",
+            "E": "$55$"
+          },
+          "answer": "C",
+          "solution": "Önce $\\frac{L_e}{c_{\\text{su}}} = \\frac{336\\,000}{4200} = 80^\\circ\\text{C}$ oranına dikkat edelim. 1. deneyde denge anında buz kaldığına göre denge sıcaklığı $0^\\circ\\text{C}$'dir ve başlangıçtaki $m$ kütleli sıvı suyun sıcaklığı değişmediği için ısı alışverişine katılmaz. Eriyen buz kütlesi $m - \\frac{m}{4} = \\frac{3m}{4}$ olup aldığı ısı $Q_{\\text{al}} = \\frac{3m}{4} L_e = \\frac{3m}{4} (80 c_{\\text{su}}) = 60 m c_{\\text{su}}$ bulunur. $K$ bloğunun $80^\\circ\\text{C}$'den $0^\\circ\\text{C}$'ye inerken verdiği ısı $Q_{\\text{ver}} = M \\cdot \\frac{c_{\\text{su}}}{2} \\cdot 80 = 40 M c_{\\text{su}}$ olur. Enerji korunumundan $40 M = 60 m \\Rightarrow M = \\frac{3m}{2}$ elde edilir. 2. deneyde $2M$ kütleli bloğun ısı sığası $C_{2K} = 2M c_K = 2 \\cdot \\frac{3m}{2} \\cdot \\frac{c_{\\text{su}}}{2} = 1{,}5 m c_{\\text{su}}$ ve suyun ısı sığası $C_{\\text{su}} = 3 m c_{\\text{su}}$ olur. Denge sıcaklığı $T_d = \\frac{1{,}5(100) + 3(10)}{1{,}5 + 3} = \\frac{150 + 30}{4{,}5} = \\frac{180}{4{,}5} = 40^\\circ\\text{C}$ bulunur.",
+          "trapNote": "1. deneyde kapta kalan $\\frac{m}{4}$ kütlesini eriyen kütle sanmak, başlangıçtaki $0^\\circ\\text{C}$ suyun sıcaklığını değiştireceğini varsaymak veya 2. deneyde $2M$ yerine $M$ ($28^\\circ\\text{C}$) ya da $c_K$ yerine $c_{\\text{su}}$ ($55^\\circ\\text{C}$) almak sık düşülen tuzaklardır.",
+          "verifyRef": "verify_fiz_04.py::verify_fiz_04_10"
+        },
+        {
+          "id": "FIZ-04-11",
+          "tier": 3,
+          "tymmCodes": [
+            "FBAB9",
+            "FBAB11",
+            "KB3.2"
+          ],
+          "contextTag": "Yalıtım Tasarımı",
+          "stem": "Toplam yüzey alanı $A = 10\\text{ m}^2$ olan bir bina dış duvarı, birbirine sıkıca temas eden iki düzlem katmandan oluşmaktadır: iç katman $d_1 = 0{,}20\\text{ m}$ kalınlıklı tuğla ($k_1 = 0{,}40\\text{ W/(m}\\cdot\\text{K)}$) ve dış katman $d_2 = 0{,}06\\text{ m}$ kalınlıklı taş yünü mantolama ($k_2 = 0{,}04\\text{ W/(m}\\cdot\\text{K)}$). İç ortam sıcaklığı $24^\\circ\\text{C}$ ve dış ortam sıcaklığı $-8^\\circ\\text{C}$ sabitken kararlı ısı iletim rejiminde iki katman arasındaki arayüz sıcaklığı $T_{\\text{ara}}$ ve tüm duvardan birim zamanda geçen ısı miktarı $P = Q/\\Delta t$ kaç olur?",
+          "options": {
+            "A": "$8^\\circ\\text{C}$ ve $160\\text{ W}$",
+            "B": "$0^\\circ\\text{C}$ ve $160\\text{ W}$",
+            "C": "$16^\\circ\\text{C}$ ve $320\\text{ W}$",
+            "D": "$16^\\circ\\text{C}$ ve $160\\text{ W}$",
+            "E": "$20^\\circ\\text{C}$ ve $80\\text{ W}$"
+          },
+          "answer": "D",
+          "solution": "Kararlı rejimde ısı enerjisi arayüzde birikmeyeceği için her iki katmandan birim zamanda geçen ısı hızı birbirine eşittir: $P = k_1 A \\frac{24 - T_{\\text{ara}}}{d_1} = k_2 A \\frac{T_{\\text{ara}} - (-8)}{d_2}$. Katsayıları yerleştirelim: $\\frac{k_1}{d_1} = \\frac{0{,}40}{0{,}20} = 2\\text{ W/(m}^2\\cdot\\text{K)}$ ve $\\frac{k_2}{d_2} = \\frac{0{,}04}{0{,}06} = \\frac{2}{3}\\text{ W/(m}^2\\cdot\\text{K)}$. Oranlanırsa $2(24 - T_{\\text{ara}}) = \\frac{2}{3}(T_{\\text{ara}} + 8) \\Rightarrow 3(24 - T_{\\text{ara}}) = T_{\\text{ara}} + 8 \\Rightarrow 72 - 3T_{\\text{ara}} = T_{\\text{ara}} + 8 \\Rightarrow 4T_{\\text{ara}} = 64 \\Rightarrow T_{\\text{ara}} = 16^\\circ\\text{C}$ bulunur. Isı iletim hızı ise $P = 0{,}40 \\times 10 \\times \\frac{24 - 16}{0{,}20} = 160\\text{ W}$ olarak hesaplanır (dış katmandan doğrulama: $0{,}04 \\times 10 \\times \\frac{16 - (-8)}{0{,}06} = 160\\text{ W}$). Dış mantolama sayesinde tuğla duvar $16^\\circ\\text{C}$'de sıcak kalarak yoğuşma ve donma hasarından korunur.",
+          "trapNote": "Arayüz sıcaklığını kalınlıklara bakmadan doğrudan iki uç sıcaklığın ortalaması ($8^\\circ\\text{C}$) almak veya yalnızca yalıtım tabakasının direnci büyük diye tuğlanın sıcaklık düşümünü ters çevirmek ($0^\\circ\\text{C}$) seri iletimde en sık yapılan hatadır.",
+          "verifyRef": "verify_fiz_04.py::verify_fiz_04_11"
+        },
+        {
+          "id": "FIZ-04-12",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.16",
+            "FBAB3",
+            "FBAB8"
+          ],
+          "contextTag": "Genleşme Anomalisi",
+          "stem": "Bir araştırmacı iki ayrı genleşme düzeneği kuruyor. Düzenek 1: Boyca uzama katsayısı $\\lambda_{\\text{kap}} = 1 \\times 10^{-5}\\;{}^\\circ\\text{C}^{-1}$ olan izotropik cam kap, $20^\\circ\\text{C}$'de ağzına kadar ($V_0 = 500\\text{ mL}$) hacimce genleşme katsayısı $\\gamma_{\\text{sıvı}} = 2{,}1 \\times 10^{-4}\\;{}^\\circ\\text{C}^{-1}$ olan sıvıyla doldurularak $70^\\circ\\text{C}$'ye homojen ısıtılıyor. Düzenek 2: Genleşmesi ihmal edilen bir kapta $+4^\\circ\\text{C}$'de ağzına kadar saf su bulunuyor ve kap bir deneyde $0^\\circ\\text{C}$'ye soğutulurken başka bir deneyde $8^\\circ\\text{C}$'ye ısıtılıyor. Buna göre aşağıdaki yargılardan hangileri doğrudur?",
+          "table": {
+            "headers": [
+              "Yargı",
+              "Önerme"
+            ],
+            "rows": [
+              [
+                "I",
+                "Düzenek 1'de kaptan taşan sıvı hacmi 4,5 mL'dir."
+              ],
+              [
+                "II",
+                "Düzenek 1'de ısınma sonunda kap içinde kalan sıvının öz kütlesi ilk duruma göre azalmıştır."
+              ],
+              [
+                "III",
+                "Düzenek 2'deki su 0 °C'ye soğutulduğunda seviyesi alçalır, 8 °C'ye ısıtıldığında ise taşar."
+              ],
+              [
+                "IV",
+                "Göllerin kışın yüzeyden donup dipte +4 °C civarında sıvı kalması, Düzenek 2'deki anomali davranışının doğrudan sonucudur."
+              ]
+            ]
+          },
+          "options": {
+            "A": "I ve II",
+            "B": "I, II ve IV",
+            "C": "I, III ve IV",
+            "D": "II ve IV",
+            "E": "I, II, III ve IV"
+          },
+          "answer": "B",
+          "solution": "Düzenek 1'de sıcaklık artışı $\\Delta T = 70 - 20 = 50^\\circ\\text{C}$'dir. İzotropik cam kabın hacimce genleşme katsayısı $\\gamma_{\\text{kap}} = 3\\lambda_{\\text{kap}} = 3 \\times 10^{-5}\\;{}^\\circ\\text{C}^{-1}$ olur. Sıvının hacim artışı $\\Delta V_{\\text{sıvı}} = 500 \\times 2{,}1 \\times 10^{-4} \\times 50 = 5{,}25\\text{ mL}$ ve kabın iç hacim artışı $\\Delta V_{\\text{kap}} = 500 \\times 3 \\times 10^{-5} \\times 50 = 0{,}75\\text{ mL}$ bulunur. Taşan hacim $\\Delta V_{\\text{taşan}} = 5{,}25 - 0{,}75 = 4{,}50\\text{ mL}$ olduğundan I doğrudur. ($\\lambda_{\\text{kap}}$ doğrudan alınsaydı $5{,}00\\text{ mL}$, kap genleşmesi ihmal edilseydi $5{,}25\\text{ mL}$ bulunurdu.) II. yargı: Sıvının $\\gamma_{\\text{sıvı}} > 0$ olduğundan birim kütlenin hacmi artar, dolayısıyla öz kütlesi azalır (doğru). III. yargı: Saf su $+4^\\circ\\text{C}$'de en küçük hacme ve en büyük öz kütleye sahip olduğu için hem $0^\\circ\\text{C}$'ye soğutulduğunda hem de $8^\\circ\\text{C}$'ye ısıtıldığında genleşerek taşar (yanlış). IV. yargı: Su soğudukça $+4^\\circ\\text{C}$'ye kadar yoğunlaşıp dibe çöker, $0^\\circ\\text{C}$'ye inerken genleşip yüzeyde kalır ve üstten donar (doğru). Doğru cevap I, II ve IV'tür.",
+          "trapNote": "Cam kabın $\\lambda_{\\text{kap}}$ değerini $3$ ile çarpmadan kullanmak ($5{,}0\\text{ mL}$), kabın genleşmesini sıfır almak ($5{,}25\\text{ mL}$) veya saf suyun $+4^\\circ\\text{C}$ altında da soğurken büzüleceğini varsaymak en sık yapılan hatalardır.",
+          "verifyRef": "verify_fiz_04.py::verify_fiz_04_12"
+        }
+      ]
+    }
+  ],
+  "openEnded": [
+    {
+      "id": "FIZ-04-OE1",
+      "title": "Güneş Destekli Termal Depolama Tankında Isıtma, Hâl Değişimi ve Yalıtım Analizi",
+      "tymmCodes": [
+        "FBAB4",
+        "FBAB8",
+        "FBAB12",
+        "KB3.2",
+        "Sürdürülebilirlik Okuryazarlığı",
+        "Tasarruf"
+      ],
+      "totalPoints": 12,
+      "context": "Bir enerji araştırma merkezinde faz değiştiren parafin bazlı saf bir termal depolama maddesi ($P$) test edilmektedir. Başlangıçta $20^\\circ\\text{C}$'de katı hâlde bulunan $m_P = 0{,}5\\text{ kg}$ kütleli $P$ maddesi, şebekeden $P_{\\text{elektrik}} = 200\\text{ W}$ güç çeken bir elektrikli ısıtıcıyla ısıtılmaktadır. Sistemin ısı aktarım verimi $\\%75$ olduğundan $P$ maddesine sabit $P_{\\text{etkin}}$ hızında ısı aktarılmakta ve maddenin sıcaklık-zaman ($T$-$t$) grafiği aşağıda verilmektedir.",
+      "svgSpec": {
+        "type": "coordinatePlot",
+        "title": "Termal Depolama Maddesi P için Sıcaklık-Zaman (T-t) Grafiği",
+        "width": 365,
+        "height": 215,
+        "padL": 44,
+        "padR": 48,
+        "padT": 24,
+        "padB": 30,
+        "xMin": 0,
+        "xMax": 21,
+        "yMin": 0,
+        "yMax": 96,
+        "xStep": 2,
+        "yStep": 20,
+        "xTicks": [
+          0,
+          4,
+          14,
+          18
+        ],
+        "yTicks": [
+          0,
+          20,
+          56,
+          80
+        ],
+        "xLabel": "t (dk)",
+        "yLabel": "T (°C)",
+        "polylines": [
+          {
+            "points": [
+              [
+                0,
+                20
+              ],
+              [
+                4,
+                56
+              ],
+              [
+                14,
+                56
+              ],
+              [
+                18,
+                80
+              ]
+            ],
+            "color": "#0369A1",
+            "width": 2.4
+          }
+        ],
+        "lines": [
+          {
+            "x1": 4,
+            "y1": 0,
+            "x2": 4,
+            "y2": 56,
+            "color": "#94A3B8",
+            "width": 1.0,
+            "dashed": true
+          },
+          {
+            "x1": 14,
+            "y1": 0,
+            "x2": 14,
+            "y2": 56,
+            "color": "#94A3B8",
+            "width": 1.0,
+            "dashed": true
+          },
+          {
+            "x1": 18,
+            "y1": 0,
+            "x2": 18,
+            "y2": 80,
+            "color": "#94A3B8",
+            "width": 1.0,
+            "dashed": true
+          },
+          {
+            "x1": 0,
+            "y1": 56,
+            "x2": 4,
+            "y2": 56,
+            "color": "#94A3B8",
+            "width": 1.0,
+            "dashed": true
+          },
+          {
+            "x1": 0,
+            "y1": 80,
+            "x2": 18,
+            "y2": 80,
+            "color": "#94A3B8",
+            "width": 1.0,
+            "dashed": true
+          }
+        ],
+        "points": [
+          {
+            "x": 0,
+            "y": 20,
+            "color": "#0369A1"
+          },
+          {
+            "x": 4,
+            "y": 56,
+            "color": "#0369A1"
+          },
+          {
+            "x": 14,
+            "y": 56,
+            "color": "#0369A1"
+          },
+          {
+            "x": 18,
+            "y": 80,
+            "color": "#0369A1"
+          }
+        ],
+        "annotations": [
+          {
+            "x": 9,
+            "y": 63,
+            "text": "Erime (Katı + Sıvı)",
+            "color": "#0C4A6E"
+          },
+          {
+            "x": 2.5,
+            "y": 26,
+            "text": "Katı",
+            "color": "#0C4A6E"
+          },
+          {
+            "x": 15.6,
+            "y": 73,
+            "text": "Sıvı",
+            "color": "#0C4A6E"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "label": "a",
+          "prompt": "Isıtıcının etkin ısı aktarım gücünü ($P_{\\text{etkin}}$, $\\text{W}$) ve grafikteki üç aşamada ($0$-$4\\text{ dk}$, $4$-$14\\text{ dk}$, $14$-$18\\text{ dk}$) $P$ maddesine aktarılan ısı enerjilerini ($Q_1, Q_2, Q_3$, $\\text{kJ}$ cinsinden) hesaplayınız.",
+          "points": 3
+        },
+        {
+          "label": "b",
+          "prompt": "Grafikteki verileri kullanarak $P$ maddesinin katı hâldeki öz ısısını ($c_{\\text{katı}}$), sıvı hâldeki öz ısısını ($c_{\\text{sıvı}}$) ve erime ısısını ($L_e$) SI birimleriyle ($\\text{J/(kg}\\cdot{}^\\circ\\text{C)}$ ve $\\text{J/kg}$) bulunuz.",
+          "points": 3
+        },
+        {
+          "label": "c",
+          "prompt": "Deneyin $t = 18\\text{ dk}$ anında $80^\\circ\\text{C}$'de tamamen sıvı hâlde bulunan $0{,}5\\text{ kg}$ kütleli $P$ maddesi, ısıca yalıtılmış bir serpantin sisteminde $20^\\circ\\text{C}$'de $m_{\\text{su}} = 0{,}5\\text{ kg}$ saf su ($c_{\\text{su}} = 4200\\text{ J/(kg}\\cdot{}^\\circ\\text{C)}$) ile ısıl etkileşime bırakılıyor. $P$ maddesinin tamamen donup donmadığını enerji karşılaştırmasıyla ispatlayınız; son denge sıcaklığını ($T_d$) ve donan $P$ kütlesini hesaplayınız.",
+          "points": 3
+        },
+        {
+          "label": "d",
+          "prompt": "İlk sistemde çevreye kaçan $50\\text{ W}$'lık ısı kaybını azaltmak için $A = 0{,}5\\text{ m}^2$ yüzey alanlı ve $\\Delta T = 36^\\circ\\text{C}$ sıcaklık farkına sahip tank çeperi $d = 0{,}04\\text{ m}$ kalınlıklı yalıtım köpüğü ($k = 0{,}04\\text{ W/(m}\\cdot\\text{K)}$) ile kaplanıyor. Kaplama sonrası iletimle ısı kaybı hızını ($P_{\\text{kayıp}}$) ve kayıp azalma yüzdesini hesaplayınız; ayrıca ışıma ve konveksiyon kayıplarını azaltacak iki fiziksel önlem yazınız.",
+          "points": 3
+        }
+      ],
+      "rubric": [
+        {
+          "criterion": "a) Etkin güç ve aşama ısıları",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "$P_{\\text{etkin}} = 150\\text{ W}$ değerini ve $Q_1 = 36\\text{ kJ}$, $Q_2 = 90\\text{ kJ}$, $Q_3 = 36\\text{ kJ}$ (toplam $162\\text{ kJ}$) değerlerini eksiksiz hesaplar."
+            },
+            {
+              "label": "Kısmi",
+              "points": 2,
+              "descriptor": "Etkin gücü doğru bulur ancak dakika-saniye dönüşümünde veya bir aşamanın ısı hesabında tek aritmetik hata yapar."
+            },
+            {
+              "label": "Başlangıç",
+              "points": 1,
+              "descriptor": "Yalnızca verim bağıntısıyla $P_{\\text{etkin}} = 150\\text{ W}$ yazar veya $200\\text{ W}$ kullanarak aşama ısılarını kurar."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Boş bırakır veya geçerli fiziksel model kuramaz."
+            }
+          ]
+        },
+        {
+          "criterion": "b) Öz ısı ve erime ısısı tayini",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "$c_{\\text{katı}} = 2000\\text{ J/(kg}\\cdot{}^\\circ\\text{C)}$, $c_{\\text{sıvı}} = 3000\\text{ J/(kg}\\cdot{}^\\circ\\text{C)}$ ve $L_e = 180\\,000\\text{ J/kg}$ sonuçlarını doğru SI birimleriyle bulur."
+            },
+            {
+              "label": "Kısmi",
+              "points": 2,
+              "descriptor": "Üç büyüklükten ikisini doğru bulur veya tümünü bulup yalnızca birim dönüşümünde ($\\text{kJ}$/$\\text{J}$) küçük hata yapar."
+            },
+            {
+              "label": "Başlangıç",
+              "points": 1,
+              "descriptor": "Doğru formülleri ($Q = mc\\Delta T$, $Q = mL$) yazar fakat yalnızca bir büyüklüğü doğru hesaplar."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Boş bırakır veya üç büyüklüğü de yanlış hesaplar."
+            }
+          ]
+        },
+        {
+          "label": "c) Faz değişimli ısıl denge ve kısmi donma",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "$Q_{P,\\text{sıvı}} = 36\\,000\\text{ J} < Q_{\\text{su,max}} = 75\\,600\\text{ J} < Q_{P,\\text{tam}} = 126\\,000\\text{ J}$ karşılaştırmasıyla kısmi donmayı ispatlar, $T_d = 56^\\circ\\text{C}$ ve $m_{\\text{donan}} = 0{,}22\\text{ kg}$ ($0{,}28\\text{ kg}$ sıvı kalır) bulur."
+            },
+            {
+              "label": "Kısmi",
+              "points": 2,
+              "descriptor": "Enerji karşılaştırmasını yapıp $T_d = 56^\\circ\\text{C}$ bulur ancak donan kütleyi yanlış hesaplar veya sıvı soğuma ısısını unutur."
+            },
+            {
+              "label": "Başlangıç",
+              "points": 1,
+              "descriptor": "Yalnızca suyun $56^\\circ\\text{C}$'ye çıkması için gereken ısıyı veya $P$'nin soğuma ısısını doğru yazar."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Sınır kontrolü yapmadan geçersiz bir denge sıcaklığı yazar veya boş bırakır."
+            }
+          ]
+        },
+        {
+          "criterion": "d) Yalıtım iletim kaybı ve ısı aktarım önlemleri",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "$P_{\\text{kayıp}} = 18\\text{ W}$ ve $\\%64$ azalma ($32\\text{ W}$ tasarruf) değerlerini doğru hesaplar; ışıma ve konveksiyon için iki geçerli fiziksel önlem (parlak yansıtıcı folyo ve hava sızdırmaz çift cidar/vakum) belirtir."
+            },
+            {
+              "label": "Kısmi",
+              "points": 2,
+              "descriptor": "$P_{\\text{kayıp}} = 18\\text{ W}$ sonucunu bulur fakat yüzde azalma hesabını veya önlemlerden birini eksik bırakır."
+            },
+            {
+              "label": "Başlangıç",
+              "points": 1,
+              "descriptor": "Isı iletim hızı formülünü doğru kurar veya yalnızca nitel yalıtım önerileri verir."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Boş bırakır veya fiziksel olarak geçersiz çözüm sunar."
+            }
+          ]
+        }
+      ],
+      "sampleSolution": "(a) Verim $\\eta = 0{,}75$ olduğundan etkin ısı aktarım gücü $P_{\\text{etkin}} = 0{,}75 \\times 200 = 150\\text{ W}$ olur. Dakika başına aktarılan ısı $150 \\times 60 = 9000\\text{ J} = 9\\text{ kJ}$'dir. Buna göre 1. aşama ($4\\text{ dk}$): $Q_1 = 4 \\times 9 = 36\\text{ kJ}$; 2. aşama ($14 - 4 = 10\\text{ dk}$): $Q_2 = 10 \\times 9 = 90\\text{ kJ}$; 3. aşama ($18 - 14 = 4\\text{ dk}$): $Q_3 = 4 \\times 9 = 36\\text{ kJ}$ (toplam $162\\text{ kJ}$). (b) $m_P = 0{,}5\\text{ kg}$ için: katı ısınması ($\\Delta T_1 = 56 - 20 = 36^\\circ\\text{C}$) $c_{\\text{katı}} = \\frac{36\\,000}{0{,}5 \\times 36} = 2000\\text{ J/(kg}\\cdot{}^\\circ\\text{C)}$; erime platosu $L_e = \\frac{90\\,000}{0{,}5} = 180\\,000\\text{ J/kg}$; sıvı ısınması ($\\Delta T_3 = 80 - 56 = 24^\\circ\\text{C}$) $c_{\\text{sıvı}} = \\frac{36\\,000}{0{,}5 \\times 24} = 3000\\text{ J/(kg}\\cdot{}^\\circ\\text{C)}$. (c) $0{,}5\\text{ kg}$ suyun $20^\\circ\\text{C}$'den donma sıcaklığı $56^\\circ\\text{C}$'ye çıkması için gereken ısı $Q_{\\text{su,max}} = 0{,}5 \\times 4200 \\times 36 = 75\\,600\\text{ J}$'dir. Sıvı $P$'nin $80^\\circ\\text{C}$'den $56^\\circ\\text{C}$'ye soğurken verdiği ısı $Q_{P,\\text{sıvı}} = 36\\,000\\text{ J}$, tamamen donarsa vereceği ek ısı $90\\,000\\text{ J}$ (toplam $126\\,000\\text{ J}$) olur. $36\\,000 < 75\\,600 < 126\\,000$ eşitsizliği nedeniyle $P$'nin tamamı donmaz ve denge sıcaklığı $T_d = 56^\\circ\\text{C}$'de sabitlenir. Donan kütle $m_{\\text{donan}} = \\frac{75\\,600 - 36\\,000}{180\\,000} = \\frac{39\\,600}{180\\,000} = 0{,}22\\text{ kg}$ olup $0{,}28\\text{ kg}$ $P$ sıvı kalır. (d) Yalıtımlı iletim kaybı $P_{\\text{kayıp}} = k A \\frac{\\Delta T}{d} = 0{,}04 \\times 0{,}5 \\times \\frac{36}{0{,}04} = 18\\text{ W}$ bulunur. İlk $50\\text{ W}$ kayba göre tasarruf $50 - 18 = 32\\text{ W}$, yani $\\%64$ azalmadır. Kalan ışıma kaybı yansıtıcı (parlak alüminyum folyo / düşük emisyonlu) dış yüzey kaplamasıyla, konveksiyon kaybı ise sızdırmaz kapak contası ve hareketsiz hava/vakum içeren çift cidar yapısıyla azaltılabilir.",
+      "verifyRef": "verify_fiz_04.py::verify_fiz_04_oe1"
+    }
+  ]
+}

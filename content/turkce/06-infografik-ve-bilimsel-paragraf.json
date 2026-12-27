@@ -1,0 +1,1108 @@
+{
+  "meta": {
+    "bookTitle": "MAARİF 2028 : HİBRİT TYT SAYISAL + TÜRKÇE SORU BANKASI",
+    "subject": "TYT Türkçe (Sayısal Odaklı)",
+    "subjectKey": "turkce",
+    "gradeLevels": [
+      9,
+      10
+    ],
+    "themeNumber": 6,
+    "themeId": "TRK-06",
+    "title": "İnfografik, Veri Okuryazarlığı ve Bilimsel Paragraf Analizi",
+    "accentColor": "#BE123C",
+    "accentDark": "#881337",
+    "pastelBg": "#FFF1F2",
+    "borderColor": "#FECDD3",
+    "estimatedPages": 14
+  },
+  "pusula": {
+    "learningOutcomes": [
+      {
+        "code": "T.O.9.4 / T.O.10.6",
+        "text": "Bilimsel, teknolojik ve çoklu veri içeren metinlerde (infografik, grafik, tablo) ana düşünceyi, örtülü varsayımları ve mantıksal tutarsızlıkları çözümleyebilme",
+        "processComponents": [
+          "Grafik/tablo verilerini metindeki genellemelerle karşılaştırarak çelişki ve korelasyon hatalarını saptar.",
+          "Çoklu bilimsel metinler arasında neden-sonuç, kontrol değişkeni ve kanıt yeterliliği bağı kurar."
+        ]
+      },
+      {
+        "code": "T.Y.9.3 / T.Y.10.2",
+        "text": "Dil bilgisi yapılarını, yazım kurallarını ve noktalama işaretlerini metin içi işlevleriyle doğru kullanabilme",
+        "processComponents": [
+          "Sözcük türleri, fiilimsiler ve cümle ögelerinin bilimsel metindeki anlam belirginleştirici rolünü çözümler.",
+          "Kısaltmalar, bağlaçlar (de/ki), birleşik sözcükler ve noktalı virgül tuzaklarını bağlam içinde ayırt eder."
+        ]
+      }
+    ],
+    "tymmBadges": {
+      "kb": [
+        "KB2.1",
+        "KB2.7",
+        "KB2.10",
+        "KB2.14",
+        "KB2.19",
+        "KB2.20",
+        "KB3.3"
+      ],
+      "alan": [
+        "T.O",
+        "T.Y"
+      ],
+      "egilim": [
+        "E3.4",
+        "E3.6",
+        "E3.9",
+        "E3.10"
+      ],
+      "sdb": [
+        "SDB1.2",
+        "SDB3.3"
+      ],
+      "ede": [
+        "Dürüstlük",
+        "Sorumluluk"
+      ],
+      "okuryazarlik": [
+        "Veri Okuryazarlığı",
+        "Görsel Okuryazarlık",
+        "Bilgi Okuryazarlığı",
+        "Sürdürülebilirlik Okuryazarlığı"
+      ]
+    },
+    "keyFormulas": [
+      "Grafik sorularında mutlak artış ($b - a$) ile oransal artış ($\\frac{b - a}{a}$) farkı en sık kullanılan sayısal çeldiricidir.",
+      "Korelasyon ($X$ ve $Y$ birlikte artıyor) tek başına nedensellik ($X$, $Y$'ye yol açar) kanıtı değildir.",
+      "Noktalı virgül (`;`) virgülün olmadığı yerde kullanılmaz; virgülle ayrılmış tür/takım veya ögeleri ayırmak için devreye girer.",
+      "Soru kökündeki `değildir / çıkarılamaz / çelişmektedir` olumsuzlukları mutlaka daire içine alınmalıdır."
+    ],
+    "trapNotes": [
+      "Metinde geçen iki gerçek bilgiyi yanlış neden-sonuç bağıyla birleştiren şıklar TYT Türkçe'nin bir numaralı tuzağıdır.",
+      "Sayısal verili paragraflarda `her / tümü / yalnızca / kesinlikle` gibi uç genelleme sözcükleri verideki tek istisnayla elenir.",
+      "Kısaltmalara gelen ekler kısaltmanın okunuşuna (`TÜBİTAK'a`, `kg'ı`, `mm'ye`), büyük harfli kısaltmalarda ise son harfe göre (`TDK'nin`, `TRT'de`) getirilir."
+    ]
+  },
+  "tests": [
+    {
+      "tier": 1,
+      "title": "TEST 01 · KAVRAMA VE SÜREÇ GİRİŞİ",
+      "subtitle": "Bilimsel Bağlamda Sözcük, Kesin Çıkarım ve Yüksek Frekanslı Yazım-Noktalama",
+      "questions": [
+        {
+          "id": "TRK-06-01",
+          "tier": 1,
+          "tymmCodes": [
+            "KB2.14",
+            "T.O",
+            "Bilgi Okuryazarlığı"
+          ],
+          "contextTag": "Bilimsel Terim & Bağlam",
+          "stem": "\"Çözünürlük\" kavramı, optik fiziğinde birbirine çok yakın iki noktayı ayırt edebilme gücünü; kimyada ise belirli sıcaklıkta birim çözücüde çözünebilen en yüksek madde miktarını anlatır. Buna göre aşağıdaki cümlelerin hangisinde \"çözünürlük\" veya \"çözmek\" sözcüğü bir durumun **ayrıntılarını net biçimde ayırt etme** anlamında kullanılmıştır?",
+          "options": {
+            "A": "Tuzun sıcak sudaki çözünürlüğü, soğuk sudakinden belirgin biçimde yüksektir.",
+            "B": "Yeni teleskop aynası, uzak galaksilerin sarmal kollarını yüksek çözünürlükle görüntüledi.",
+            "C": "Ekip, deney düzeneğindeki bağlantı sorununu yedek kabloyla kısa sürede çözdü.",
+            "D": "Sınavdaki son olasılık sorusunu alternatif bir sayma yoluyla çözdük.",
+            "E": "Asidik yağmur suları, kireç taşı kayacını yüzyıllar içinde yavaş yavaş çözdü."
+          },
+          "answer": "B",
+          "solution": "A ve E şıkları kimyasal çözünmeyi, C ve D şıkları ise bir problemi veya aksaklığı gidermeyi ifade eder. B şıkkında teleskobun uzak galaksilerin sarmal kollarını **yüksek çözünürlükle** görüntülemesi, tam olarak birbirine yakın ayrıntıları net biçimde ayırt edebilme anlamını karşılar.",
+          "trapNote": "Soru kökünde hem fizik hem kimya tanımı verilmiştir; ancak istenen anlam yalnızca optikteki \"ayrıntıları ayırt etme\" boyutudur.",
+          "verifyRef": "verify_trk_06_01"
+        },
+        {
+          "id": "TRK-06-02",
+          "tier": 1,
+          "tymmCodes": [
+            "KB2.10",
+            "KB2.19",
+            "T.O",
+            "E3.6"
+          ],
+          "contextTag": "Kesin Çıkarım Cümlesi",
+          "stem": "\"Kuantum mekaniğinde bir elektronun aynı anda hem konumunu hem de momentumunu sıfır belirsizlikle ölçmenin kuramsal olarak mümkün olmadığını gösteren Heisenberg Belirsizlik İlkesi, ölçüm cihazlarının teknik yetersizliğinden değil, doğanın dalga-parçacık ikiliğinden kaynaklanır.\"\nBu cümleden **kesin olarak** çıkarılabilecek yargı aşağıdakilerden hangisidir?",
+          "options": {
+            "A": "Ölçüm teknolojisi yeterince geliştirilirse elektronun konumu ve momentumu aynı anda tam ölçülebilir.",
+            "B": "Heisenberg Belirsizlik İlkesi yalnızca mikroskobik düzeydeki protonlar için geçerlidir.",
+            "C": "Konum ve momentumdaki eş zamanlı ölçüm sınırı, cihaz kusuru olmayıp doğanın temel yapısıyla ilgilidir.",
+            "D": "Elektronun konumundaki belirsizlik arttıkça kinetik enerjisi de aynı oranda artar.",
+            "E": "Klasik mekanikteki tüm yasalar kuantum ölçeğinde bütünüyle geçersiz hâle gelir."
+          },
+          "answer": "C",
+          "solution": "Metinde ilkenin \"ölçüm cihazlarının teknik yetersizliğinden değil, doğanın dalga-parçacık ikiliğinden kaynaklandığı\" açıkça vurgulanmıştır; C şıkkı bunu birebir ve ek yorum katmadan ifade eder. A şıkkı cümleyle doğrudan çelişir; B, D ve E şıkları ise metinde hiç geçmeyen kapsam ve ilişki genellemeleri ekler.",
+          "trapNote": "Bilimsel bilgi olarak doğru görünebilecek yan bilgiler (ör. enerji veya protonlar) metnin kendi sınırları içinde yoksa kesin çıkarım olamaz.",
+          "verifyRef": "verify_trk_06_02"
+        },
+        {
+          "id": "TRK-06-03",
+          "tier": 1,
+          "tymmCodes": [
+            "KB2.4",
+            "T.O",
+            "E3.6"
+          ],
+          "contextTag": "Koşul & Neden-Sonuç",
+          "stem": "(I) Yarı iletken çiplerde transistör boyutu nanometre ölçeğine indikçe kuantum tünelleme akımı artar. (II) Bu sızıntı akımı kontrol altına alınmazsa işlemcinin ısıl verimliliği hızla düşer. (III) Üreticiler bu etkiyi azaltmak için düzlemsel kapılar yerine üç boyutlu FinFET mimarisine yönelmiştir. (IV) Böylece aynı yüzey alanında daha yüksek işlem gücü daha düşük enerji kaybıyla elde edilebilmiştir.\nNumaralanmış cümlelerle ilgili aşağıdakilerden hangisi **yanlıştır**?",
+          "options": {
+            "A": "I. cümlede bir değişkenin değişimine bağlı olarak ortaya çıkan sonuç belirtilmiştir.",
+            "B": "II. cümlede olumsuz bir sonucun gerçekleşmesi belirli bir koşulun oluşmamasına bağlanmıştır.",
+            "C": "III. cümlede bir mühendislik tercihinin amacı gerekçesiyle açıklanmıştır.",
+            "D": "IV. cümlede uygulanan yöntemin sağladığı somut kazanım dile getirilmiştir.",
+            "E": "II. ve IV. cümleler aynı fiziksel sorunun giderek büyüdüğünü vurgulamaktadır."
+          },
+          "answer": "E",
+          "solution": "I. cümle boyut küçülmesine bağlı artışı (`-dıkça`), II. cümle koşulu (`alınmazsa`), III. cümle FinFET tercihinin amacını (`azaltmak için`), IV. cümle ise sağlanan verim artışını anlatır. E şıkkı yanlıştır çünkü IV. cümle sorunun büyüdüğünü değil, yeni mimariyle **çözülüp iyileştiğini** belirtir.",
+          "trapNote": "ÖSYM cümle analizi sorularında şıkların son sözcüklerindeki yön değişimini (`büyüdü` vs `azaldı/iyileşti`) yakalamak belirleyicidir.",
+          "verifyRef": "verify_trk_06_03"
+        },
+        {
+          "id": "TRK-06-04",
+          "tier": 1,
+          "tymmCodes": [
+            "KB2.19",
+            "T.Y",
+            "Bilgi Okuryazarlığı"
+          ],
+          "contextTag": "Sayısal Kısaltma & Yazım",
+          "stem": "Aşağıdaki bilimsel rapor cümlelerinin hangisinde **yazım veya noktalama yanlışı** vardır?",
+          "options": {
+            "A": "Örneklem grubunun yüzde 15'i ilk ölçümde beklenen eşik değerin altında kaldı.",
+            "B": "Deney sırasında TÜBİTAK'ın sağladığı yüksek hassasiyetli sensörler kullanıldı.",
+            "C": "Karışımın pH değeri 6,8 olarak ölçüldü; ancak sıcaklık sabit tutulamadığı için ölçüm yinelendi.",
+            "D": "Araştırmada kullanılan 25 kg'lık numunenin TDK'nın önerdiği terimlerle etiketlenmesi istendi.",
+            "E": "Veri setindeki aykırı değerler ayıklandıktan sonra standart sapma 0,42'ye geriledi."
+          },
+          "answer": "D",
+          "solution": "D şıkkında `TDK'nın` yazımı yanlıştır! Türkçede `K` harfi \"ke\" olarak okunduğundan, büyük harfli kısaltmalara getirilen ek kısaltmanın son harfinin okunuşuna göre **`TDK'nin`** biçiminde yazılmalıdır (`ka` diye okunmaz). Diğer şıklardaki `15'i`, `TÜBİTAK'ın`, `6,8`, noktalı virgül ve `0,42'ye` kullanımları doğrudur.",
+          "trapNote": "`TDK'nın`, `TBMM'ye`, `RTÜK'e` gibi büyük harfli kısaltmalarda `K` harfini daima `ke` diye okuyun (`TDK'nin`); kelime gibi okunan `TÜBİTAK'ın` ise doğrudur.",
+          "verifyRef": "verify_trk_06_04"
+        }
+      ]
+    },
+    {
+      "tier": 2,
+      "title": "TEST 02 · BAĞLAM, İNFOGRAFİK VE VERİ OKURYAZARLIĞI",
+      "subtitle": "Grafik/Tablo Yorumlama, Popüler Bilim Paragrafı ve Metin İçi İşlevsel Dil Bilgisi",
+      "questions": [
+        {
+          "id": "TRK-06-05",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.7",
+            "KB2.10",
+            "T.O",
+            "Veri Okuryazarlığı",
+            "Sürdürülebilirlik Okuryazarlığı"
+          ],
+          "contextTag": "Enerji Payı Grafiği",
+          "stem": "Bir ülkenin toplam elektrik üretimi içindeki yenilenebilir enerji kaynaklarının yüzdelik payları 2020 ve 2025 yılları için grafikte verilmiştir. Yalnızca grafikteki verilere dayanarak aşağıdakilerden hangisi **kesinlikle söylenemez**?",
+          "svgSpec": {
+            "type": "groupedBarChart",
+            "width": 330,
+            "height": 182,
+            "title": "Yenilenebilir Elektrik Payları",
+            "unit": "Birim: % Pay",
+            "maxY": 28,
+            "stepY": 7,
+            "categories": [
+              "Güneş",
+              "Rüzgâr",
+              "Hidro",
+              "Jeotermal"
+            ],
+            "series": [
+              {
+                "name": "2020",
+                "color": "#FDA4AF",
+                "values": [
+                  8,
+                  12,
+                  24,
+                  4
+                ]
+              },
+              {
+                "name": "2025",
+                "color": "#BE123C",
+                "values": [
+                  20,
+                  21,
+                  22,
+                  5
+                ]
+              }
+            ]
+          },
+          "options": {
+            "A": "Dört yenilenebilir kaynağın toplam payı 2020'de %48 iken 2025'te %68'e çıkmıştır.",
+            "B": "2020'den 2025'e geçerken hem mutlak puan artışı hem oransal büyüme oranı en yüksek kaynak Güneş'tir.",
+            "C": "2025 yılında Rüzgâr enerjisinin elektrik üretimindeki payı Güneş enerjisinin payını aşmıştır.",
+            "D": "İki yılda da en yüksek paya sahip yenilenebilir kaynak Hidroelektriktir.",
+            "E": "2025 yılında Jeotermal enerjiden üretilen toplam elektrik miktarı (kWh), 2020'ye göre %25 artmıştır."
+          },
+          "answer": "E",
+          "solution": "Grafik yalnızca toplam üretim içindeki **yüzdelik payları** vermektedir; 2020 ve 2025 yıllarındaki toplam elektrik üretiminin (kWh) aynı kalıp kalmadığı bilinmediğinden mutlak üretim miktarı (kWh) artışı kesin söylenemez (E yanlış!). Diğer şıklar grafikten birebir doğrulanır: A) $8+12+24+4=48$ ve $20+21+22+5=68$; B) Güneş $+12$ puan ve $+\\%150$ ile en yüksek; C) $21 > 20$; D) $24$ ve $22$ her iki yılda en yüksek.",
+          "trapNote": "Yüzdelik pay grafiğinden mutlak miktar (kWh, TL, kişi sayısı) çıkarımı yapmak klasik TYT veri okuryazarlığı tuzağıdır.",
+          "verifyRef": "verify_trk_06_05"
+        },
+        {
+          "id": "TRK-06-06",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.14",
+            "T.O",
+            "Bilgi Okuryazarlığı"
+          ],
+          "contextTag": "Bilimsel Paragrafta Ana Düşünce",
+          "stem": "Bilim tarihinde birçok büyük kırılma, yeni bir doğa yasası keşfetmekten çok, yüzyıllardır \"doğal\" kabul edilen bir varsayıma kuşkuyla bakmakla başlamıştır. Kopernik Dünya'nın merkezde olduğunu tartışmaya açtığında elinde yeni teleskoplar yoktu; ancak aynı gözlem verilerini farklı bir koordinat merkezinden okuyarak karmaşık epikikl hesaplarını yalınlaştırdı. Benzer biçimde Einstein da ışığın hızının gözlemciye göre değişmediğini varsayan mutlak zaman kabulünü sorgulayarak göreliliğe ulaştı.\nBu parçanın **ana düşüncesi** aşağıdakilerden hangisidir?",
+          "options": {
+            "A": "Bilimsel devrimler her zaman önceki tüm gözlem verilerinin bütünüyle yanlışlanmasını gerektirir.",
+            "B": "Köklü bilimsel ilerlemeler çoğu kez mevcut verileri farklı bir çerçeveden sorgulamayla doğar.",
+            "C": "Gözlem araçlarının teknik kapasitesi artmadıkça kuramsal fizik ilerleyemez.",
+            "D": "Kopernik ve Einstein arasındaki en büyük ortaklık, ikisinin de astronomi alanında çalışmasıdır.",
+            "E": "Kuramsal sadelik yalnızca matematiksel hesap yükünü azaltmak için tercih edilir."
+          },
+          "answer": "B",
+          "solution": "Parça, yeni teleskoplar veya yeni veriler olmadan da \"doğal kabul edilen varsayımları sorgulayıp mevcut veriyi yeni bir çerçeveden okumanın\" büyük bilimsel kırılmalar yarattığını Kopernik ve Einstein örnekleriyle savunmaktadır (B). A, C ve E metindeki bilgiyle çelişir; D ise yüzeysel ve hatalı bir genellemedir.",
+          "trapNote": "Örneklerin ortak özelliğini (varsayımı sorgulamak) yakalamak yerine örneklerdeki yan ayrıntılara (teleskop, hesap) odaklanmayın.",
+          "verifyRef": "verify_trk_06_06"
+        },
+        {
+          "id": "TRK-06-07",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.7",
+            "KB2.10",
+            "T.O",
+            "Veri Okuryazarlığı",
+            "Dijital Okuryazarlık"
+          ],
+          "contextTag": "Yapay Zekâ Ölçekleme Grafiği",
+          "stem": "İki yapay zekâ modelinin (`Model X` ve `Model Y`) parametre sayısı büyüdükçe bir testteki doğruluk yüzdelerinin değişimi çizgi grafiğinde verilmiştir. Grafiğe göre aşağıdaki yorumlardan hangisi **doğrudur**?",
+          "svgSpec": {
+            "type": "lineChart",
+            "width": 330,
+            "height": 182,
+            "title": "Parametre Sayısına Göre Doğruluk",
+            "unit": "Doğruluk (%)",
+            "minY": 40,
+            "maxY": 100,
+            "stepY": 15,
+            "categories": [
+              "10M",
+              "50M",
+              "200M",
+              "800M"
+            ],
+            "series": [
+              {
+                "name": "Model X",
+                "color": "#0F766E",
+                "values": [
+                  62,
+                  74,
+                  83,
+                  86
+                ]
+              },
+              {
+                "name": "Model Y",
+                "color": "#BE123C",
+                "values": [
+                  54,
+                  70,
+                  82,
+                  91
+                ],
+                "dashed": true
+              }
+            ]
+          },
+          "options": {
+            "A": "Parametre sayısı 200M'den 800M'ye çıktığında Model X'in doğruluk artışı Model Y'ninkinden fazladır.",
+            "B": "Model Y, grafikte yer alan tüm parametre düzeylerinde Model X'ten daha yüksek doğruluk sunmuştur.",
+            "C": "Model X'te parametre sayısı 10M'den 50M'ye çıkarken görülen puan artışı, 200M'den 800M'ye çıkarken görülen artışın 4 katıdır.",
+            "D": "50M parametre düzeyinde iki model arasındaki doğruluk farkı, 800M düzeyindeki farktan büyüktür.",
+            "E": "Her iki model de 800M'de 10M'ye göre en az %50 göreli doğruluk artışı yakalamıştır."
+          },
+          "answer": "C",
+          "solution": "Model X için 10M $\\to$ 50M artışı $74 - 62 = 12$ puan; 200M $\\to$ 800M artışı ise $86 - 83 = 3$ puandır ve $12 / 3 = 4$ kattır (C doğru!). A yanlıştır ($3 < 9$). B yanlıştır (10M, 50M, 200M'de X önde). D yanlıştır (50M farkı $74-70=4$, 800M farkı $91-86=5$). E yanlıştır (Model X'in göreli artışı $(86-62)/62 \\approx \\%38,7 < \\%50$).",
+          "trapNote": "Çizgi grafikte iki eğrinin 200M'den sonra kesişip yer değiştirdiğini ve puan farkı ile göreli yüzde artışının farklı olduğunu ayırt edin.",
+          "verifyRef": "verify_trk_06_07"
+        },
+        {
+          "id": "TRK-06-08",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.4",
+            "T.O",
+            "T.Y"
+          ],
+          "contextTag": "İşlevsel Fiilimsi & Öge",
+          "stem": "\"**Verilerin gürültüden arındırılmadan doğrudan modele beslenmesi**, beklenmedik çıkarım sapmalarına yol açar.\"\nBu cümledeki altı çizili (kalın) söz öbeğinin **cümledeki ögesi** ve içinde barındırdığı **fiilimsi türleri** aşağıdakilerden hangisinde doğru verilmiştir?",
+          "options": {
+            "A": "Özne / Zarf-fiil ve İsim-fiil",
+            "B": "Belirtili Nesne / Sıfat-fiil ve İsim-fiil",
+            "C": "Özne / Sıfat-fiil ve Zarf-fiil",
+            "D": "Dolaylı Tümleç / İsim-fiil ve Zarf-fiil",
+            "E": "Özne / Yalnızca İsim-fiil"
+          },
+          "answer": "A",
+          "solution": "\"Yol açar\" yüklemine \"Ne yol açar?\" sorusu sorulduğunda yanıtın tamamı \"Verilerin gürültüden arındırılmadan doğrudan modele beslenmesi\" grubudur; dolayısıyla öge **Özne**dir. Grup içindeki `arındırıl-madan` sözcüğü `-mAdAn` ekiyle **zarf-fiil**, `beslen-me-si` sözcüğü ise `-mA` ekiyle **isim-fiil**dir.",
+          "trapNote": "`arındırıl-ma-dan` yapısında `-mA` olumsuzluk eki değil, ayrılmaz biçimde `-mAdAn` zarf-fiil ekidir; bunu isim-fiil sanıp iki isim-fiil aramayın.",
+          "verifyRef": "verify_trk_06_08"
+        },
+        {
+          "id": "TRK-06-09",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.7",
+            "KB2.17",
+            "T.O",
+            "Veri Okuryazarlığı"
+          ],
+          "contextTag": "Klinik Deney Tablosu",
+          "stem": "Bir faz-II ilaç araştırmasında her biri $120$ gönüllüden oluşan üç gruba 8 hafta boyunca Plasebo, İlaç A veya İlaç B uygulanmış ve sonuçlar tabloda toplanmıştır. Tabloya göre aşağıdakilerden hangisi **yanlıştır**?",
+          "table": {
+            "headers": [
+              "Grup ($N=120$)",
+              "İyileşen Kişi",
+              "Yan Etki Görülen Kişi"
+            ],
+            "rows": [
+              [
+                "Plasebo",
+                "30",
+                "6"
+              ],
+              [
+                "İlaç A",
+                "72",
+                "18"
+              ],
+              [
+                "İlaç B",
+                "84",
+                "42"
+              ]
+            ]
+          },
+          "options": {
+            "A": "İlaç B grubundaki iyileşme oranı %70 iken yan etki oranı %35'tir.",
+            "B": "İlaç A, Plaseboya kıyasla iyileşen sayısını 42 kişi artırırken yan etki sayısını 3 katına çıkarmıştır.",
+            "C": "İyileşme oranındaki artışın yan etki oranındaki artışa göre verimliliği en yüksek olan seçenek İlaç A'dır.",
+            "D": "İlaç B uygulanan grupta yan etki görülenlerin sayısı, Plasebo grubundaki iyileşen sayısından fazladır.",
+            "E": "İlaç A grubunda yan etki görülmeyen kişi sayısı, İlaç B grubundaki iyileşmeyen kişi sayısına eşittir."
+          },
+          "answer": "E",
+          "solution": "Verileri hesaplayalım ($N=120$):\n- A) İlaç B iyileşme: $84/120 = \\%70$, yan etki: $42/120 = \\%35$ (Doğru).\n- B) İlaç A iyileşen artışı: $72 - 30 = 42$ kişi; yan etki oranı/sayısı: $18 / 6 = 3$ kat (Doğru).\n- C) Plaseboya göre net ek iyileşen / net ek yan etki oranı: İlaç A için $(72-30)/(18-6) = 42/12 = 3,5$; İlaç B için $(84-30)/(42-6) = 54/36 = 1,5$ (İlaç A daha verimli, Doğru).\n- D) İlaç B yan etki $42 >$ Plasebo iyileşen $30$ (Doğru).\n- E) İlaç A'da yan etki görülmeyen: $120 - 18 = 102$; İlaç B'de iyileşmeyen: $120 - 84 = 36$. $102 \\ne 36$ (E yanlıştır!).",
+          "trapNote": "Tablodaki sayıları birbirinin tamamlayanıyla ($N - x$) karıştırmamak için her grubun kendi $120$ toplamını kenara yazın.",
+          "verifyRef": "verify_trk_06_09"
+        },
+        {
+          "id": "TRK-06-10",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.4",
+            "KB2.10",
+            "T.O",
+            "E3.4"
+          ],
+          "contextTag": "Yardımcı Düşünce",
+          "stem": "Derin deniz hidrotermal bacalarının keşfi, yaşamın mutlak surette güneş ışığına ve fotosenteze muhtaç olduğu yönündeki yerleşik biyoloji kabulünü sarstı. Okyanus tabanında güneş ışığının hiç ulaşmadığı bu bölgelerde yaşayan tüp solucanları, enerjilerini kükürt bileşiklerini oksitleyerek organik madde üreten kemosentetik bakterilerden alır. Bu ekosistemler, güneşsiz gezegen uydularındaki (örneğin Europa veya Enceladus) yer altı okyanuslarında yaşam olasılığını araştıran astrobiyologlar için güçlü bir doğal model oluşturur.\nBu parçadan aşağıdakilerden **hangisine ulaşılamaz**?",
+          "options": {
+            "A": "Hidrotermal bacalar çevresindeki yaşam, birincil enerji kaynağı olarak güneş ışığını kullanmaz.",
+            "B": "Tüp solucanları ile kemosentetik bakteriler arasında besin ve enerjiye dayalı bir yaşam ortaklığı bulunur.",
+            "C": "Güneş ışığından yoksun bazı gök cisimlerinde yaşam bulunabileceği düşüncesi Dünya'daki benzer ekosistemlerden beslenmektedir.",
+            "D": "Kemosentez temelli bu ekosistemlerdeki tür çeşitliliği, yüzeye yakın fotosentetik mercan resiflerinden daha yüksektir.",
+            "E": "Yeni ekosistemlerin keşfi, bilimde kesin sanılan genellemelerin güncellenmesine yol açabilmektedir."
+          },
+          "answer": "D",
+          "solution": "Parçada hidrotermal ekosistemlerdeki **tür çeşitliliğinin mercan resiflerinden daha yüksek olduğuna** dair hiçbir karşılaştırma verisi yer almamaktadır (D ulaşılamaz). A, B, C ve E şıkları metnin doğrudan anlam ve çıkarım sınırları içindedir.",
+          "trapNote": "Parçada hiç anılmayan bir karşılaştırma ölçütü (tür çeşitliliği, mercan resifleri) genellikle yardımcı düşünce sorularında doğru cevap olur.",
+          "verifyRef": "verify_trk_06_10"
+        },
+        {
+          "id": "TRK-06-11",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.14",
+            "T.O",
+            "Bilgi Okuryazarlığı"
+          ],
+          "contextTag": "Anlatım Teknikleri",
+          "stem": "Termodinamiğin ikinci yasası, kapalı bir sistemde düzensizliğin yani entropinin kendiliğinden azalmayacağını söyler. Bunu günlük yaşamdan bir örnekle somutlaştırmak gerekirse: sıcak bir kahve fincanı oda sıcaklığındaki masada bırakıldığında ısı kendiliğinden fincandan havaya yayılır; ancak odadaki hava moleküllerinin enerjisini tek bir noktada toplayıp soğumuş kahveyi kendi kendine yeniden kaynattığı hiç görülmez. Kısacası doğadaki süreçlerin tek yönlü bir \"zaman oku\" vardır.\nBu parçanın anlatımıyla ilgili aşağıdakilerden hangisi **söylenemez**?",
+          "options": {
+            "A": "Tanımlamadan ve teknik terim açıklamasından yararlanılmıştır.",
+            "B": "Soyut bir fizik yasasını anlaşılır kılmak için günlük yaşamdan örneklemeye başvurulmuştur.",
+            "C": "Benzetme (\"zaman oku\") yoluyla anlatım somutlaştırılmıştır.",
+            "D": "Bilgi aktarmaya yönelik açıklayıcı anlatım biçimi ağır basmaktadır.",
+            "E": "Kişisel izlenimlere ve tartışmacı bir üslup çatışmasına yer verilmiştir."
+          },
+          "answer": "E",
+          "solution": "Parça nesnel bir bilimsel yasayı açıklamakta, \"entropi\" terimini tanımlamakta, soğuyan kahve örneğini vermekte ve \"zaman oku\" benzetmesini kullanmaktadır (A, B, C, D doğru). Metinde herhangi bir karşıt görüşle polemik veya kişisel izlenim bulunmadığından E söylenemez.",
+          "trapNote": "Açıklayıcı bilimsel metinlerde akıcı bir benzetme veya günlük örnek bulunması metni öznel/tartışmacı yapmaz.",
+          "verifyRef": "verify_trk_06_11"
+        },
+        {
+          "id": "TRK-06-12",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.7",
+            "KB2.10",
+            "T.O",
+            "Veri Okuryazarlığı",
+            "Sürdürülebilirlik Okuryazarlığı"
+          ],
+          "contextTag": "Su Ayak İzi Grafiği",
+          "stem": "Dört üretim kolunda $1$ kg ürün elde etmek için harcanan su miktarı ($\\times 100$ litre cinsinden) geleneksel ve döngüsel (geri dönüşümlü/verimli) üretim yöntemleri için grafikte karşılaştırılmıştır. Buna göre aşağıdaki yargılardan hangisi **doğrudur**?",
+          "svgSpec": {
+            "type": "groupedBarChart",
+            "width": 330,
+            "height": 182,
+            "title": "Üretim Yöntemine Göre Su Ayak İzi",
+            "unit": "Birim: ×100 L/kg",
+            "maxY": 32,
+            "stepY": 8,
+            "categories": [
+              "Tahıl",
+              "Süt",
+              "Tekstil",
+              "Kâğıt"
+            ],
+            "series": [
+              {
+                "name": "Geleneksel",
+                "color": "#FB7185",
+                "values": [
+                  16,
+                  10,
+                  28,
+                  12
+                ]
+              },
+              {
+                "name": "Döngüsel",
+                "color": "#0F766E",
+                "values": [
+                  12,
+                  8,
+                  14,
+                  5
+                ]
+              }
+            ]
+          },
+          "options": {
+            "A": "Su tasarruf oranı (%) en yüksek olan sektör Tekstil, mutlak tasarruf miktarı en yüksek olan sektör Kâğıt'tır.",
+            "B": "Döngüsel yönteme geçildiğinde Tekstil sektöründe 1 kg ürün başına su kullanımı tam %50 azalırken Kâğıt'ta %50'den fazla azalmıştır.",
+            "C": "Süt üretiminde döngüsel yöntemle sağlanan su tasarruf oranı %25'tir.",
+            "D": "Döngüsel yöntemde dört ürünün toplam su ayak izi, geleneksel toplamın yarısından azdır.",
+            "E": "Tahıl üretiminde sağlanan mutlak su tasarrufu (litre/kg), Kâğıt üretimindeki mutlak tasarruftan büyüktür."
+          },
+          "answer": "B",
+          "solution": "Değerleri inceleyelim:\n- Tekstil: $28 \\to 14$, azalma $14/28 = \\%50$ ($1400$ L mutlak tasarruf).\n- Kâğıt: $12 \\to 5$, azalma $7/12 \\approx \\%58,3 > \\%50$ ($700$ L mutlak tasarruf).\nDolayısıyla B şıkkı tamamen doğrudur! A tam tersidir (oransal en yüksek Kâğıt, mutlak en yüksek Tekstil); C yanlıştır ($2/10 = \\%20$); D yanlıştır (geleneksel toplam $66$, döngüsel toplam $39 > 33$); E yanlıştır (Tahıl $400$ L < Kâğıt $700$ L).",
+          "trapNote": "Aynı grafik üzerinde hem mutlak fark ($28-14=14$) hem yüzdelik azalma ($7/12 > 14/28$) ayrı ayrı sorulabilir; ikisini karıştırmayın.",
+          "verifyRef": "verify_trk_06_12"
+        },
+        {
+          "id": "TRK-06-13",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.19",
+            "T.Y",
+            "E3.7"
+          ],
+          "contextTag": "Metin İçi Dil Bilgisi",
+          "stem": "\"Biyokimyasal tepkimelerin hızını **büyük ölçüde** artıran enzimler, tepkime sonunda **hiç** değişmeden çıkar; **bu nedenle** hücre içinde **çok** az miktarda bulunmaları **bile** yeterlidir.\"\nBu cümlede kalın yazılmış sözcüklerin **türleri** sırasıyla hangi şıkta doğru verilmiştir?",
+          "options": {
+            "A": "Zarf - Zarf - Bağlaç - Zarf - Bağlaç",
+            "B": "Sıfat - Sıfat - Edat - Sıfat - Bağlaç",
+            "C": "Zarf - Zarf - Edat - Sıfat - Edat",
+            "D": "Sıfat - Zarf - Bağlaç - Zarf - Edat",
+            "E": "Zarf - Sıfat - Bağlaç - Zarf - Bağlaç"
+          },
+          "answer": "A",
+          "solution": "Tek tek çözümleyelim:\n1) `büyük ölçüde` -> fiilimsiyi (`artıran`) durum/miktar yönünden belirttiği için **Zarf** öbeğidir.\n2) `hiç` -> fiilimsi (`değişmeden`) önünde pekiştirici **Zarf**tır.\n3) `bu nedenle` -> iki yargı arasında sonuç ilişkisi kuran bağlaç öbeğidir.\n4) `çok` -> sıfatı (`az` miktarı) derecelendirdiği için **Zarf**tır.\n5) `bile` -> \"dahi\" anlamında **Bağlaç**tır.\nDoğru sıra: Zarf - Zarf - Bağlaç - Zarf - Bağlaç (A).",
+          "trapNote": "`çok` sözcüğü doğrudan ismin önüne gelirse sıfat (`çok para`), sıfat veya zarfı derecelendirirse (`çok az miktar`) **miktar zarfı** olur.",
+          "verifyRef": "verify_trk_06_13"
+        }
+      ]
+    },
+    {
+      "tier": 3,
+      "title": "TEST 03 · 2028 ÖSYM TAVAN ELEŞTİREL OKUMA VE ÇOKLU VERİ SENTEZİ",
+      "subtitle": "Nedensellik Yanılgısı, Deney Kontrolü, Çoklu Metin/Grafik Çelişkisi ve Zor Yazım-Yapı",
+      "questions": [
+        {
+          "id": "TRK-06-14",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.1",
+            "KB3.3",
+            "T.O",
+            "E3.9",
+            "Veri Okuryazarlığı"
+          ],
+          "contextTag": "Korelasyon vs. Nedensellik",
+          "stem": "Bir belediye raporunda: \"Son beş yılda kütüphane sayısı artan ilçelerde çocukların ortalama matematik puanlarının da yükseldiği görülmüştür. Bu durum, yeni kütüphane açmanın matematik başarısını doğrudan artırdığını kanıtlar.\" denilmektedir.\nBilimsel yöntem açısından bu çıkarımdaki **temel akıl yürütme hatası** ve onu test edecek **en güçlü kontrol sorusu** aşağıdakilerden hangisidir?",
+          "options": {
+            "A": "Örneklem büyüklüğü azdır; diğer ülkelerdeki kütüphane mimarileri de incelenmelidir.",
+            "B": "Korelasyon nedensellik sanılmıştır; aynı ilçelerde sosyoekonomik düzey, öğretmen sayısı veya okul bütçesi gibi karıştırıcı değişkenlerin değişip değişmediği kontrol edilmelidir.",
+            "C": "Matematik başarısı öznel bir ölçüttür; öğrencilerin kitap okuma hızları ölçülmelidir.",
+            "D": "Beş yıllık süre çok uzundur; veriler yalnızca son aya indirgenmelidir.",
+            "E": "Kütüphanelerde matematik kitapları az olabilir; kitapların sayfa sayıları sayılmalıdır."
+          },
+          "answer": "B",
+          "solution": "İki değişkenin aynı dönemde artması ($X$ ve $Y$ pozitif korelasyon) birinin diğerinin doğrudan nedeni olduğunu kanıtlamaz. Her ikisini birden etkileyen üçüncü bir değişken (ilçedeki gelir/eğitim yatırımı artışı gibi **karıştırıcı değişken / confounding variable**) bulunabilir. B şıkkı hem korelasyon-nedensellik hatasını hem de kontrol edilmesi gereken karıştırıcı değişkeni tam olarak tespit eder.",
+          "trapNote": "Sırf \"örneklem az\" veya \"süre uzun\" gibi klişe eleştiriler, korelasyon-nedensellik mantık hatasını açıklamaz.",
+          "verifyRef": "verify_trk_06_14"
+        },
+        {
+          "id": "TRK-06-15",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.1",
+            "KB2.19",
+            "KB3.3",
+            "T.O",
+            "Veri Okuryazarlığı",
+            "Sürdürülebilirlik Okuryazarlığı"
+          ],
+          "contextTag": "Grafik & Makale Çelişki Denetimi",
+          "stem": "Grafikte iki farklı güneş paneli türünün ortam sıcaklığına bağlı enerji dönüşüm verimlilikleri verilmiştir. Bir popüler bilim yazarı bu verilere bakarak şu cümleyi kurmuştur:\n\"Monokristal paneller her sıcaklıkta daha verimli olsa da sıcaklık $25^\\circ\\text{C}$'tan $45^\\circ\\text{C}$'a çıktığında mutlak verim kaybı İnce Film panellerden az olduğu için çöl ikliminde kesinlikle daha kararlıdır.\"\nYazarın cümlesindeki **veriye dayalı çelişki** aşağıdakilerden hangisidir?",
+          "svgSpec": {
+            "type": "lineChart",
+            "width": 330,
+            "height": 180,
+            "title": "Sıcaklığa Göre Panel Verimliliği",
+            "unit": "Verimlilik (%)",
+            "minY": 10,
+            "maxY": 26,
+            "stepY": 4,
+            "categories": [
+              "15°C",
+              "25°C",
+              "35°C",
+              "45°C"
+            ],
+            "series": [
+              {
+                "name": "Monokristal",
+                "color": "#1D4ED8",
+                "values": [
+                  22,
+                  21,
+                  19,
+                  16
+                ]
+              },
+              {
+                "name": "İnce Film",
+                "color": "#BE123C",
+                "values": [
+                  15,
+                  15,
+                  14,
+                  13
+                ],
+                "dashed": true
+              }
+            ]
+          },
+          "options": {
+            "A": "Monokristal panellerin verimliliği $15^\\circ\\text{C}$'ta da İnce Film panellerden düşüktür.",
+            "B": "İnce Film panellerin verimliliği sıcaklık arttıkça sürekli yükselmektedir.",
+            "C": "$25^\\circ\\text{C}$ ile $45^\\circ\\text{C}$ arasında Monokristal panel $5$ puan ($21 \\to 16$), İnce Film ise yalnızca $2$ puan ($15 \\to 13$) kaybetmiştir; dolayısıyla sıcaklık kararlılığı İnce Film'de daha yüksektir.",
+            "D": "Her iki panel de $45^\\circ\\text{C}$'ta tam olarak aynı verimlilik değerine düşmüştür.",
+            "E": "Grafik yalnızca kış aylarındaki bulutlu günleri ölçtüğü için çöl iklimine genellenemez."
+          },
+          "answer": "C",
+          "solution": "Grafikten $25^\\circ\\text{C} \\to 45^\\circ\\text{C}$ aralığını okuyalım: Monokristal $21\\% \\to 16\\%$ yani **$-5$ puan** (ve oransal olarak $-5/21 \\approx -23,8\\%$) düşerken; İnce Film $15\\% \\to 13\\%$ yani **$-2$ puan** ($-2/15 \\approx -13,3\\%$) düşmüştür. Yazar mutlak verimlilik üstünlüğünü ($16 > 13$) sıcaklık kararlılığıyla karıştırmış ve kaybın daha az olduğunu iddia ederek grafikle doğrudan çelişmiştir (C).",
+          "trapNote": "Monokristal hâlâ $16 > 13$ ile daha yüksek verimde olsa da \"kaybı daha az\" iddiası grafik verisiyle taban tabana zıttır.",
+          "verifyRef": "verify_trk_06_15"
+        },
+        {
+          "id": "TRK-06-16",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.10",
+            "KB3.3",
+            "T.O",
+            "E3.9"
+          ],
+          "contextTag": "Algoritmik Örnekleme Yanlılığı",
+          "stem": "Bir şehirdeki yol çukurlarını tespit etmek için akıllı telefon ivmeölçer verilerini toplayan bir uygulama geliştirilmiştir. Uygulama yalnızca son model araç sahipleri ve hızlı internet paketi kullanan gönüllüler arasında yaygınlaşmıştır. Sistemin ürettiği \"bakımsız yol haritası\", belediyenin bütçesini ağırlıklı olarak yüksek gelirli mahallelere kaydırmasına yol açmıştır.\nBu parçadan aşağıdakilerden hangisine **ulaşılabilir**?",
+          "options": {
+            "A": "Akıllı telefon ivmeölçerleri yol yüzeyindeki çukurları fiziksel olarak algılayamamaktadır.",
+            "B": "Belediye bütçelerinin artırılması dijital veri toplama hatalarını kendiliğinden ortadan kaldırır.",
+            "C": "Düşük gelirli mahallelerdeki yolların aslında daha bakımlı olduğu verilerle kanıtlanmıştır.",
+            "D": "Algoritmalar tarafsız görünse de veri toplama örneklemi yanlıysa, kaynak dağılımındaki eşitsizliği büyüten kararlar üretebilir.",
+            "E": "Gönüllü katılımcı sayısı 1000'i geçtiğinde örnekleme hatası matematiksel olarak sıfırlanır."
+          },
+          "answer": "D",
+          "solution": "Parça, sensörlerin tek başına yanlı olmadığını ancak veriyi toplayan kullanıcı kitlesinin belirli bir gelir grubunda yoğunlaşmasının (seçim yanlılığı / selection bias), algoritmik çıktıyı ve bütçe dağıtımını bozarak eşitsizliği artırdığını anlatmaktadır (D). E şıkkı özellikle sayısalcıların düştüğü \"büyük örneklem yanlılığı sıfırlar\" yanılgısıdır.",
+          "trapNote": "Örneklem büyüklüğü yalnızca rastgele hatayı (varyansı) azaltır; sistematik seçim yanlılığını (bias) asla sıfırlamaz.",
+          "verifyRef": "verify_trk_06_16"
+        },
+        {
+          "id": "TRK-06-17",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.7",
+            "KB2.20",
+            "T.O",
+            "E3.10"
+          ],
+          "contextTag": "Çoklu Bilimsel Metin Sentezi",
+          "stem": "**Metin I:** Büyük dil modelleri, milyarlarca metindeki istatistiksel örüntüleri öğrenerek son derece akıcı yanıtlar üretir; ancak bir olgunun gerçekliğini fiziksel dünyayla sınamadığı için güvenle yanlış bilgi (halüsinasyon) üretebilir.\n**Metin II:** Bu modellerin çıktıları, sembolik bir doğrulama motoru veya dış bilgi tabanıyla eşleştirildiğinde, akıcılık korunurken olgusal hata oranı dramatik biçimde düşürülebilir.\nBu iki metnin **ortak ve tamamlayıcı bakış açısı** aşağıdakilerden hangisidir?",
+          "options": {
+            "A": "Metin II, Metin I'deki istatistiksel öğrenme yaklaşımının bütünüyle terk edilmesi gerektiğini savunmaktadır.",
+            "B": "İki metin de büyük dil modellerinin yalnızca akıcı metin üretebildiğini ancak hiçbir mühendislik probleminde kullanılamayacağını iddia eder.",
+            "C": "Metin I salt istatistiksel akıcılığın olgusal riskini saptamakta; Metin II ise bu açığı kapatacak hibrit (istatistiksel + sembolik/dış doğrulama) bir çözüm önermektedir.",
+            "D": "Metin II, Metin I'de sözü edilen halüsinasyon sorununun model boyutu büyütüldüğünde kendiliğinden kaybolacağını öne sürer.",
+            "E": "Her iki metin de dış bilgi tabanlarının istatistiksel örüntü öğrenmeden daha akıcı cümle kurduğunu vurgular."
+          },
+          "answer": "C",
+          "solution": "Metin I saf istatistiksel modellerin sınırını (akıcı ama olgusal halüsinasyon riski) ortaya koyarken, Metin II bu modellerin sembolik doğrulama veya dış bilgi tabanıyla birleştirilmesini önererek Metin I'deki problemi çözen tamamlayıcı yaklaşımı sunar (C). Diğer şıklar metinlerin söylemediği mutlak reddiyeler veya yanlış karşılaştırmalar içerir.",
+          "trapNote": "İki metin sorularında birinin \"tamamen reddettiğini\" iddia eden sert ifadeler çoğu kez çeldiricidir; ilişkiler çoğunlukla sorun-çözüm veya tez-sınırlama biçimindedir.",
+          "verifyRef": "verify_trk_06_17"
+        },
+        {
+          "id": "TRK-06-18",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.1",
+            "KB2.19",
+            "T.O",
+            "E3.6"
+          ],
+          "contextTag": "Deney Tasarımı & Kontrol Değişkeni",
+          "stem": "Bir öğrenci, \"A gübresi domates bitkisinin boy uzamasını hızlandırır.\" hipotezini test etmek için iki saksı hazırlar:\n- 1. saksı: Killi toprak, günde 4 saat güneş, haftada 3 kez sulama ve 10 g A gübresi.\n- 2. saksı: Humuslu toprak, günde 8 saat güneş, haftada 3 kez sulama ve gübresiz.\n21 gün sonra 2. saksıdaki bitki daha uzun çıkmıştır. Öğrencinin \"A gübresi büyümeyi yavaşlatır.\" sonucuna varmasının **geçersiz olmasının** temel nedeni nedir?",
+          "options": {
+            "A": "Saksılardaki su miktarının haftada 3 kez verilmesi bitkileri çürütmüş olabilir.",
+            "B": "21 günlük gözlem süresi domatesin meyve vermesi için yeterli değildir.",
+            "C": "Bağımsız değişken (gübre) dışında toprak türü ve güneşlenme süresi de değiştirildiği için sonucun hangi değişkenden kaynaklandığı ayrıştırılamaz.",
+            "D": "Deneyde kontrol grubu olarak hiç sulanmayan üçüncü bir saksı kullanılmamıştır.",
+            "E": "Büyüme hızını ölçmek için bitki boyu yerine yaprak rengine bakılması gerekirdi."
+          },
+          "answer": "C",
+          "solution": "Bilimsel bir kontrollü deneyde yalnızca **tek bir bağımsız değişken** (A gübresi) farklı tutulup diğer tüm koşullar (toprak türü, güneş ışığı süresi, sulama) sabit (kontrol değişkeni) bırakılmalıdır. Burada toprak ve ışık da farklı olduğu için 2. saksının daha uzun olmasının sebebi gübre yokluğu değil humuslu toprak veya fazla güneş olabilir (C).",
+          "trapNote": "Fen derslerinden aşina olduğunuz bağımsız/kontrol değişkeni ilkesini sözel paragraf içinde mantıksal geçersizlik olarak saptamak TYT 2028'in çekirdeğidir.",
+          "verifyRef": "verify_trk_06_18"
+        },
+        {
+          "id": "TRK-06-19",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.7",
+            "KB2.10",
+            "KB3.3",
+            "T.O",
+            "Veri Okuryazarlığı"
+          ],
+          "contextTag": "Sensör Hata Oranı Sentezi",
+          "stem": "Dört farklı endüstriyel sensörün (`S1, S2, S3, S4`) $20^\\circ\\text{C}$ normal ortam ve $60^\\circ\\text{C}$ yüksek sıcaklık altındaki ölçüm hata yüzdeleri grafikte verilmiştir. Bir mühendislik ekibi hem $60^\\circ\\text{C}$'taki hata oranı $\\%12$'yi aşmayan hem de sıcaklık artışında hata oranı **en az katına çıkan** sensörü seçmek istemektedir. Ekibin seçeceği sensör ve $60^\\circ\\text{C}$'ta hata artışı en yüksek olan sensör sırasıyla hangileridir?",
+          "svgSpec": {
+            "type": "groupedBarChart",
+            "width": 330,
+            "height": 182,
+            "title": "Sensör Hata Oranları",
+            "unit": "Hata Oranı (%)",
+            "maxY": 20,
+            "stepY": 5,
+            "categories": [
+              "S1",
+              "S2",
+              "S3",
+              "S4"
+            ],
+            "series": [
+              {
+                "name": "20°C Normal",
+                "color": "#94A3B8",
+                "values": [
+                  4,
+                  6,
+                  3,
+                  8
+                ]
+              },
+              {
+                "name": "60°C Sıcak",
+                "color": "#BE123C",
+                "values": [
+                  12,
+                  9,
+                  15,
+                  10
+                ]
+              }
+            ]
+          },
+          "options": {
+            "A": "S2 ve S1",
+            "B": "S4 ve S3",
+            "C": "S2 ve S3",
+            "D": "S4 ve S1",
+            "E": "S1 ve S3"
+          },
+          "answer": "B",
+          "solution": "Her iki ölçütü tek tek hesaplayalım:\n1) $60^\\circ\\text{C}$'ta hata oranı $\\le \\%12$ olanlar: `S1` (%12), `S2` (%9), `S4` (%10). (`S3` %15 ile elenir.)\n2) Sıcaklık artışındaki hata artış katları:\n- `S1`: $12 / 4 = 3$ kat (+%200)\n- `S2`: $9 / 6 = 1,5$ kat (+%50)\n- `S3`: $15 / 3 = 5$ kat (+%400) -> **en yüksek artış!**\n- `S4`: $10 / 8 = 1,25$ kat (+%25) -> **en az katına çıkan!**\nSeçilecek sensör **S4**, en yüksek oransal artış gösteren **S3** olur (B).",
+          "trapNote": "`S2` $60^\\circ\\text{C}$'ta en düşük mutlak hataya (%9) sahip olsa da $20^\\circ\\text{C} \\to 60^\\circ\\text{C}$ arasında $1,5$ kat büyümüştür; `S4` ise yalnızca $1,25$ kat büyür.",
+          "verifyRef": "verify_trk_06_19"
+        },
+        {
+          "id": "TRK-06-20",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.10",
+            "KB2.20",
+            "T.O",
+            "E3.6"
+          ],
+          "contextTag": "Bilimsel Paragraf Tamamlama",
+          "stem": "Bilim insanları uzun süre beynin yalnızca çocukluk döneminde yeni sinaptik bağlantılar kurduğunu, yetişkinlikte ise yapısının büyük ölçüde sabitlendiğini varsayıyordu. Ancak son otuz yılda yapılan beyin görüntüleme çalışmaları, yoğun bir yabancı dil veya müzik aleti öğrenen yetişkinlerin ilgili beyin bölgelerinde gri madde yoğunluğunun ölçülebilir düzeyde arttığını ortaya koydu. Böylece nöroplastisite araştırmaları, ----.\nBu parçanın sonuna düşüncenin akışına göre aşağıdakilerden hangisi **getirilmelidir**?",
+          "options": {
+            "A": "yetişkin beyninin öğrenme deneyimleriyle yaşam boyu yeniden şekillenebileceğini göstermiştir",
+            "B": "çocukluk dönemindeki öğrenmenin yetişkinlikten daha yavaş olduğunu kanıtlamıştır",
+            "C": "müzik eğitiminin matematiksel düşünme üzerinde hiçbir etkisinin bulunmadığını bildirmiştir",
+            "D": "beyin görüntüleme cihazlarının yetişkinlerde hatalı ölçüm yaptığını doğrulamıştır",
+            "E": "sinaptik bağlantı sayısının yaş ilerledikçe mutlaka sıfıra düştüğünü belirlemiştir"
+          },
+          "answer": "A",
+          "solution": "Parça önce eski varsayımı (\"yetişkinlikte yapı sabitlenir\") verir, ardından \"Ancak\" bağlacıyla bunu çürüten bulguyu (yetişkinlerde gri madde artışı) sunar. Bu nedenle sonuç cümlesi, beynin yalnızca çocuklukta değil **yaşam boyu** öğrenmeyle yeniden şekillenebileceğini söyleyen A şıkkı olmalıdır.",
+          "trapNote": "\"Ancak\" dönüşümünden sonra gelen kanıtların ilk cümledeki \"sabitlenir\" iddiasını nasıl tersine çevirdiğine odaklanın.",
+          "verifyRef": "verify_trk_06_20"
+        },
+        {
+          "id": "TRK-06-21",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.1",
+            "KB2.4",
+            "T.O"
+          ],
+          "contextTag": "Düşünce Akışını Bozan Cümle",
+          "stem": "(I) Kriptografide asimetrik şifreleme, şifreleme ve şifre çözme işlemlerinde farklı iki anahtarın kullanılması ilkesine dayanır. (II) Herkesle paylaşılabilen açık anahtarla şifrelenen bir mesaj, yalnızca alıcının gizli tuttuğu özel anahtarla çözülebilir. (III) Bu güvenlik mekanizması, büyük asal sayıların çarpımını hesaplamanın kolay, çarpımı tekrar asal çarpanlarına ayırmanın ise klasik bilgisayarlar için aşırı maliyetli olmasına yaslanır. (IV) İlk mekanik hesap makineleri 17. yüzyılda Pascal ve Leibniz tarafından toplama-çıkarma işlemleri için tasarlanmıştır. (V) Kuantum bilgisayarların gelişmesiyle birlikte çarpanlara ayırma süresi kısalabileceğinden günümüzde kuantum sonrası şifreleme algoritmaları geliştirilmektedir.\nNumaralanmış cümlelerden hangisi **düşüncenin akışını bozmaktadır**?",
+          "options": {
+            "A": "I",
+            "B": "II",
+            "C": "III",
+            "D": "IV",
+            "E": "V"
+          },
+          "answer": "D",
+          "solution": "I, II ve III. cümleler asimetrik şifrelemenin çalışma ilkesini ve klasik bilgisayarlarda asal çarpanlara ayırma zorluğuna dayanmasını anlatmaktadır. V. cümle de doğrudan III. cümledeki çarpanlara ayırma zorluğunun kuantum bilgisayarlarla aşılması riskine bağlanır. IV. cümle ise 17. yüzyıl mekanik hesap makinelerinin tarihine saparak konu bütünlüğünü ve III–V bağlantısını koparır (D).",
+          "trapNote": "Akışı bozan cümleyi bulduktan sonra III. cümleden doğrudan V. cümleye geçip anlam bağının kusursuz akıp akmadığını mutlaka test edin.",
+          "verifyRef": "verify_trk_06_21"
+        },
+        {
+          "id": "TRK-06-22",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.14",
+            "KB2.20",
+            "T.O",
+            "E3.10"
+          ],
+          "contextTag": "Varsayım & Örtülü Anlam",
+          "stem": "\"Yapay zekâ destekli otonom laboratuvarlar deney tasarlayıp günde binlerce kimyasal sentez tarayabiliyor; ancak yalnızca literatürde en sık atıf alan bileşik ailelerine yöneldikleri için bütünüyle beklenmedik molekül sınıflarını gözden kaçırıyorlar. Bu yüzden bir algoritmanın verimli sayılabilmesi, taradığı deney sayısından çok, mevcut bilgi sınırının dışına ne ölçüde çıkabildiğine bağlıdır.\"\nBu parçada savunulan görüşün temelinde **hangi örtülü kabul** yer almaktadır?",
+          "options": {
+            "A": "Bilimsel verimlilik yalnızca deney hızının artırılmasıyla değil, bilinmeyen alanların keşfedilebilmesiyle ölçülmelidir.",
+            "B": "Otonom laboratuvarlar insan kimyagerlerden daha yavaş deney yürütmektedir.",
+            "C": "Literatürde sık atıf alan bileşiklerin tamamı endüstriyel açıdan değersizdir.",
+            "D": "Bir gün içinde binlerce sentez yapılması kimyasal maddelerin saflığını bozar.",
+            "E": "Kimya araştırmalarında yapay zekâ kullanımı önümüzdeki yıllarda yasaklanacaktır."
+          },
+          "answer": "A",
+          "solution": "Parça, çok sayıda deney taramanın tek başına verimlilik olmadığını, \"mevcut bilgi sınırının dışına çıkabilmenin\" asıl ölçüt olduğunu vurgular. Bu yargı, bilimsel verimliliğin salt hız/nicelik yerine **keşif niteliği ve yenilik** ölçütüyle tanımlanması gerektiği kabulüne dayanır (A).",
+          "trapNote": "Eleştirilen bir yönü (sık atıf alanlara yönelmek) o şeyin \"tamamen değersiz olduğu\" (C) gibi aşırı uca taşımayın.",
+          "verifyRef": "verify_trk_06_22"
+        },
+        {
+          "id": "TRK-06-23",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.19",
+            "T.Y",
+            "Bilgi Okuryazarlığı"
+          ],
+          "contextTag": "İleri Yazım & Noktalama Tuzağı",
+          "stem": "(I) Güneş sistemindeki en yüksek yanardağ olan Olympus Mons'un yüksekliği yaklaşık 21,9 km'dir; bu ölçü, Everest'in deniz seviyesinden yüksekliğinin neredeyse iki buçuk katına denk gelir. (II) Mars atmosferinin Dünya'dakinden çok daha seyrek olmasıda yüzeydeki ısı kaybını hızlandırır. (III) Bilim insanları, kızıl gezegende geçmişte sıvı su aktığını gösteren kurumuş vadi ağlarını uydu görüntüleriyle haritalamıştır. (IV) Bu bulgular, yaşam arayışını yer altı buz tabakalarının bulunduğu bölgelere yöneltmiştir.\nNumaralanmış cümlelerin hangilerinde **yazım yanlışı** vardır?",
+          "options": {
+            "A": "Yalnız II",
+            "B": "I ve II",
+            "C": "II ve IV",
+            "D": "II ve III",
+            "E": "III ve IV"
+          },
+          "answer": "A",
+          "solution": "Cümleleri tek tek denetleyelim:\n- I: `Olympus Mons'un`, `21,9 km'dir`, `;`, `Everest'in` tamamen doğrudur (`kızıl gezegen` değil `Olympus Mons` özel addır).\n- II: `olmasıda` yanlıştır! Buradaki `da` bağlaç olup cümleden çıkarıldığında anlam bozulmaz (`olması yüzeydeki ısı kaybını hızlandırır`); ayrı ve `de` ünsüz uyumuna girmeden **`olması da`** biçiminde yazılmalıdır.\n- III: `kızıl gezegende` (özel ad olmayan niteleme küçük), `yer altı` ayrı yazılır (IV'te de `yer altı` doğrudur!).\nYalnızca II. cümlede yazım yanlışı vardır (A).",
+          "trapNote": "`yer altı` (somut yerin altı kastedildiğinde) ve `kızıl gezegen` (cins/niteleme kullanımı) yazımlarında yanlış aramayın; `olmasıda` gözden kaçmamalıdır.",
+          "verifyRef": "verify_trk_06_23"
+        },
+        {
+          "id": "TRK-06-24",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.4",
+            "KB2.19",
+            "T.Y",
+            "E3.6"
+          ],
+          "contextTag": "Cümle Yapısı & İşlevsel Noktalama",
+          "stem": "\"Gözlemsel veriler **hem** hipotezi doğrulayabilir **hem de** kuramın sınırlarını gösterebilir**;** ancak deney düzeneği yanlı kurulmuşsa elde edilen hiçbir sonuç geçerli sayılmaz.\"\nBu cümle ile ilgili aşağıdaki dil bilgisi ve noktalama yargılarından hangisi **yanlıştır**?",
+          "options": {
+            "A": "Yapıca birden fazla yargıyı bağlaçlar ve noktalı virgülle birleştiren bağlı-sıralı bir cümle özelliği taşır.",
+            "B": "Cümledeki noktalı virgül, anlamca birbirine bağlı olan ilk iki yargı grubunu karşıtlık bildiren `ancak` yargısından ayırmak için kullanılmıştır.",
+            "C": "`doğrulayabilir` ve `gösterebilir` sözcükleri yeterlilik birleşik fiilidir.",
+            "D": "`elde edilen hiçbir sonuç` söz öbeği içinde sıfat-fiil yer almaktadır.",
+            "E": "Cümlenin son yargısı olan `sayılmaz` yüklemi etken ve geçişli bir fiildir."
+          },
+          "answer": "E",
+          "solution": "`sayılmaz` fiili `say-ıl-maz` yapısında olup `-ıl` edilgenlik ekini almıştır ve \"hiçbir sonuç (başkaları tarafından) geçerli sayılmaz\" anlamında **edilgen** (ve geçişsiz) çatılıdır; gerçek öznesi yoktur, `hiçbir sonuç` sözde öznedir. Dolayısıyla E şıkkı yanlıştır. A, B, C (`-Abil-`) ve D (`ed-il-en`) tamamen doğrudur.",
+          "trapNote": "Olumsuz fiillerin çatısını bulurken olumluya çevirip (`sayılır` -> başkası tarafından sayılır) `-ıl/-il` edilgenlik ekini görün.",
+          "verifyRef": "verify_trk_06_24"
+        }
+      ]
+    }
+  ],
+  "openEnded": [
+    {
+      "id": "TRK-06-OE1",
+      "title": "Kent İçi Ulaşım Emisyonu: İnfografik ve Makale Çelişki Denetimi",
+      "tymmCodes": [
+        "KB2.1",
+        "KB2.7",
+        "KB3.3",
+        "T.O",
+        "T.Y",
+        "Veri Okuryazarlığı",
+        "Sürdürülebilirlik Okuryazarlığı",
+        "Sorumluluk"
+      ],
+      "totalPoints": 10,
+      "context": "Aşağıdaki grafikte bir büyükşehirde dört ulaşım türünün 2018 ve 2025 yıllarındaki yolcu-kilometre başına karbon salımı (g CO2 / yolcu-km) verilmiştir. Bir köşe yazarı bu grafiği yorumlarken şu cümleyi kaleme almıştır:\n\"2018'den 2025'e kadar en büyük yüzde emisyon düşüşünü sağlayan tür Bireysel Araç olmuş; Raylı Sistem ise başlangıçta zaten düşük olduğu için 2025'te Bireysel Araç ile arasındaki fark oransal olarak kapanmıştır.\"",
+      "svgSpec": {
+        "type": "groupedBarChart",
+        "width": 355,
+        "height": 185,
+        "title": "Yolcu-km Başına Karbon Salımı",
+        "unit": "Birim: g CO2/yolcu-km",
+        "maxY": 240,
+        "stepY": 60,
+        "categories": [
+          "Bireysel Araç",
+          "Hibrit Taksi",
+          "Otobüs",
+          "Raylı Sistem"
+        ],
+        "series": [
+          {
+            "name": "2018",
+            "color": "#FDA4AF",
+            "values": [
+              200,
+              140,
+              80,
+              50
+            ]
+          },
+          {
+            "name": "2025",
+            "color": "#BE123C",
+            "values": [
+              180,
+              105,
+              56,
+              25
+            ]
+          }
+        ]
+      },
+      "parts": [
+        {
+          "label": "a",
+          "prompt": "Grafikteki 4 ulaşım türünün 2018'den 2025'e yüzde azalma oranlarını tek tek hesaplayınız.",
+          "points": 4
+        },
+        {
+          "label": "b",
+          "prompt": "Köşe yazarının iddiasındaki **iki ayrı veri çelişkisini** 2018 ve 2025 oranlarıyla (kat hesabı yaparak) çürütünüz.",
+          "points": 3
+        },
+        {
+          "label": "c",
+          "prompt": "Grafikteki verilere birebir sadık kalarak sürdürülebilir kent ulaşımı için $2$ cümlelik bilimsel bir sonuç paragrafı yazınız.",
+          "points": 3
+        }
+      ],
+      "rubric": [
+        {
+          "criterion": "1. Yüzde Azalma Hesaplamaları (a şıkkı)",
+          "maxPoints": 4,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 4,
+              "descriptor": "Dört türün azalma oranlarını hatasız bulur: Bireysel Araç %10, Hibrit Taksi %25, Otobüs %30, Raylı Sistem %50."
+            },
+            {
+              "label": "Kısmi",
+              "points": 2,
+              "descriptor": "Yalnızca 2 veya 3 türü doğru hesaplar ya da mutlak farkla yüzdeyi karıştırır."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Yüzde değişim hesapları hatalıdır veya boş bırakılmıştır."
+            }
+          ]
+        },
+        {
+          "criterion": "2. İki Veri Çelişkisinin Çürütülmesi (b şıkkı)",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "En yüksek yüzde düşüşünün %50 ile Raylı Sistem'de olduğunu (Bireysel Araç yalnızca %10) ve Bireysel Araç / Raylı Sistem oranının 2018'de 4 kattan (200/50) 2025'te 7,2 kata (180/25) çıkarak açıldığını gösterir."
+            },
+            {
+              "label": "Kısmi",
+              "points": 1,
+              "descriptor": "Çelişkilerden yalnızca birini veriyle açıklar."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Yazarın iddialarını veriyle çürütemez."
+            }
+          ]
+        },
+        {
+          "criterion": "3. Veri Temelli Bilimsel Sonuç Yazımı (c şıkkı)",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "Toplu ve raylı ulaşımın hem mutlak hem oransal karbon avantajını veriyle tutarlı, abartısız ve düzgün Türkçeyle ifade eder."
+            },
+            {
+              "label": "Kısmi",
+              "points": 2,
+              "descriptor": "İçerik doğrudur ancak veriden bağımsız genel ifadeler içerir veya yazım/noktalama hatası taşır."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Veriyle çelişen veya kopuk metin yazar."
+            }
+          ]
+        }
+      ],
+      "sampleSolution": "a) Yüzde emisyon düşüşleri:\n- Bireysel Araç: $(200 - 180) / 200 = 20 / 200 = \\%10$\n- Hibrit Taksi: $(140 - 105) / 140 = 35 / 140 = \\%25$\n- Otobüs: $(80 - 56) / 80 = 24 / 80 = \\%30$\n- Raylı Sistem: $(50 - 25) / 50 = 25 / 50 = \\%50$.\nb) 1. Çelişki: En yüksek yüzde düşüşünü sağlayan tür Bireysel Araç (%10) değil, %50 ile Raylı Sistemdir.\n2. Çelişki: Bireysel Araç ile Raylı Sistem arasındaki emisyon oranı 2018'de $200 / 50 = 4$ kat iken, 2025'te $180 / 25 = 7,2$ kata çıkmıştır; yani oransal fark kapanmamış, aksine açılmıştır.\nc) 2018-2025 döneminde tüm ulaşım türlerinde yolcu başına emisyon azalmış olsa da en hızlı iyileşme %50 düşüşle raylı sistemlerde gerçekleşmiştir. 2025 itibarıyla bireysel araçların yolcu başına salımı raylı sistemlerin 7,2 katına ulaştığından, kent içi karbonsuzlaşma politikalarının toplu ve raylı taşımayı öncelemesi zorunludur.",
+      "verifyRef": "verify_trk_06_oe1"
+    },
+    {
+      "id": "TRK-06-OE2",
+      "title": "Yapay Zekâ ve Tıbbi Tanı: İki Görüşün Sentezi ve Dil Denetimi",
+      "tymmCodes": [
+        "KB2.18",
+        "KB2.20",
+        "KB3.3",
+        "T.O",
+        "T.Y",
+        "Dürüstlük"
+      ],
+      "totalPoints": 10,
+      "context": "Tıbbi görüntülemede yapay zekâ kullanımıyla ilgili iki uzman görüşü ve editör onayından geçmemiş bir taslak özet cümlesi aşağıdadır:\n- Uzman 1 (Radyolog): \"Yapay zekâ algoritmaları binlerce röntgen ve MR görüntüsünü saniyeler içinde tarayarak erken evre nodülleri insan gözünden daha tutarlı yakalayabilmektedir.\"\n- Uzman 2 (Tıp Etiği Uzmanı): \"Modelin hangi görüntü bölgesine dayanarak karar verdiğini açıklayamaması (kara kutu sorunu) ve yanlış tanıda hukuki sorumluluğun belirsiz kalması nedeniyle son karar hekime ait olmalıdır.\"\n- Hatalı Taslak Cümlesi: \"Yapay zekâ tıbbi görüntülerde insan gözünün kaçırdığı ayrıntılarıda yakalayabilmektedir, ancak klinik sorumluluk belirsiz olduğu için hekim onayı şarttır\"",
+      "parts": [
+        {
+          "label": "a",
+          "prompt": "İki uzmanın görüşünü tek bir tutarlı sentez paragrafında (en fazla 3 cümleyle) birleştiriniz.",
+          "points": 4
+        },
+        {
+          "label": "b",
+          "prompt": "Hatalı taslak cümlesindeki **3 yazım/noktalama hatasını** bularak nedenleriyle açıklayınız.",
+          "points": 3
+        },
+        {
+          "label": "c",
+          "prompt": "Taslak cümleyi hatasız biçimde yeniden yazınız.",
+          "points": 3
+        }
+      ],
+      "rubric": [
+        {
+          "criterion": "1. Uzman Görüşlerinin Sentezi (a şıkkı)",
+          "maxPoints": 4,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 4,
+              "descriptor": "Hem yapay zekânın hız/tutarlılık katkısını hem de açıklanabilirlik/etik sorumluluk gereği nihai kararın hekimde kalmasını dengeli biçimde sentezler."
+            },
+            {
+              "label": "Kısmi",
+              "points": 2,
+              "descriptor": "Yalnızca bir uzmanın görüşüne ağırlık verir veya sentez bağı kurmaz."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Görüşleri çarpıtır veya özetleyemez."
+            }
+          ]
+        },
+        {
+          "criterion": "2. Üç Dil Hatasının Tespiti (b şıkkı)",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "1) 'ayrıntılarıda' -> bağlaç 'da' ayrı yazılmalı, 2) ', ancak' -> sıralı/karşıt yargı grubu önüne ';' veya '.' gelmeli, 3) Cümle sonuna nokta (.) konmalı hatalarının üçünü de doğru açıklar."
+            },
+            {
+              "label": "Kısmi",
+              "points": 2,
+              "descriptor": "İki hatayı doğru tespit edip açıklar."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Bir veya sıfır hata tespit eder."
+            }
+          ]
+        },
+        {
+          "criterion": "3. Hatasız Yeniden Yazım (c şıkkı)",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "Cümleyi 'ayrıntıları da', noktalı virgül (veya iki ayrı cümle) ve son noktayı doğru uygulayarak yazar."
+            },
+            {
+              "label": "Kısmi",
+              "points": 1,
+              "descriptor": "Hatalardan birini düzeltmeden bırakır."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Düzeltme yapmaz veya yeni hata ekler."
+            }
+          ]
+        }
+      ],
+      "sampleSolution": "a) Yapay zekâ algoritmaları binlerce tıbbi görüntüyü hızla ve tutarlı biçimde tarayarak erken evre bulguların yakalanmasında hekimlere güçlü bir destek sunmaktadır. Ancak kara kutu sorunu nedeniyle karar gerekçesinin şeffaf olmaması ve hukuki sorumluluğun devredilememesi, bu sistemlerin hekimin yerini almasını değil hekim denetiminde karar destek aracı olarak kullanılmasını zorunlu kılmaktadır.\nb) 1. Hata: `ayrıntılarıda` sözcüğündeki `da` bağlaçtır, cümleden çıkarılabildiği için ayrı (`ayrıntıları da`) yazılmalıdır. 2. Hata: `ancak` bağlacından önceki virgül, özellikle bağlaçla ayrılan iki ayrı yargı arasında yeterli ayrımı sağlamadığından noktalı virgül (`;`) kullanılmalıdır (veya iki ayrı cümleye bölünmelidir). 3. Hata: Cümle sonunda bitiş noktası (`.`) eksiktir.\nc) Yapay zekâ tıbbi görüntülerde insan gözünün kaçırdığı ayrıntıları da yakalayabilmektedir; ancak klinik sorumluluk belirsiz olduğu için hekim onayı şarttır.",
+      "verifyRef": "verify_trk_06_oe2"
+    }
+  ]
+}

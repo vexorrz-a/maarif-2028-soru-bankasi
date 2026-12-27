@@ -1,0 +1,1450 @@
+{
+  "meta": {
+    "bookTitle": "MAARİF 2028 · Hibrit TYT Sayısal + Türkçe Soru Bankası",
+    "subject": "Matematik",
+    "subjectKey": "matematik",
+    "gradeLevels": [
+      9
+    ],
+    "themeNumber": 3,
+    "themeId": "MAT-03",
+    "title": "Nicelikler ve Değişimler I: Doğrusal ve Mutlak Değer Fonksiyonları",
+    "accentColor": "#1D4ED8",
+    "accentDark": "#1E3A8A",
+    "pastelBg": "#EFF6FF",
+    "borderColor": "#BFDBFE",
+    "estimatedPages": 10
+  },
+  "pusula": {
+    "learningOutcomes": [
+      {
+        "code": "MAT.9.2.1",
+        "text": "Doğrusal referans fonksiyonu $f(x)=x$ üzerinden $g(x)=ax+b$ dönüşümlerini inceleyebilme; tanım-görüntü kümesi, sıfır, işaret, artanlık-azalanlık, değişim oranı ve bire bir olma nitel özelliklerini yorumlayabilme",
+        "processComponents": [
+          "Ölçekleme, yansıma ve öteleme dönüşümlerinin $f(x)=x$ grafiği ve cebirsel kuralı üzerindeki etkisini sırasına dikkat ederek kurar.",
+          "Tablo, grafik ve cebirsel temsiller arasında geçiş yaparak eğim (sabit değişim oranı) ve eksen kesim noktalarını belirler.",
+          "Parçalı doğrusal fonksiyonların bire birlik ve görüntü kümesi koşullarını aralık birleşimleriyle denetler."
+        ]
+      },
+      {
+        "code": "MAT.9.2.2",
+        "text": "Mutlak değer fonksiyonu $h(x)=a|x-r|+k$ ile mutlak değer toplam/fark fonksiyonlarının grafiğini, köşe noktalarını, maksimum-minimum değerlerini ve değişim oranlarını çözümleyebilme",
+        "processComponents": [
+          "$a|bx-c|+k = a|b|\\cdot|x-c/b|+k$ özdeşliğini kullanarak gerçek eğim (değişim oranı) ve simetri eksenini belirler.",
+          "Birden fazla mutlak değer içeren ifadeleri kritik noktalara göre parçalayarak düz tabanlı minimum ve seviye aralıklarını bulur.",
+          "Mutlak değer grafiği ile doğrular arasında kalan kapalı üçgensel bölgelerin alanını kesişim noktalarından hesaplar."
+        ]
+      },
+      {
+        "code": "MAT.9.2.3",
+        "text": "Gerçek yaşam bağlamlarını doğrusal ve parçalı doğrusal fonksiyonlarla modelleyebilme; birinci dereceden ve mutlak değerli denklem ile eşitsizlik sistemlerini cebirsel ve grafiksel olarak çözebilme",
+        "processComponents": [
+          "Kademeli tarife, enerji depolama, sensör kalibrasyonu ve akıllı sera modellerini parçalı doğrusal kurallara dönüştürür.",
+          "İç içe mutlak değerli denklemlerin kök sayısını parametreye göre inceler; $|A|+|B|=|A+B| \\iff A\\cdot B \\ge 0$ ve evrensel eşitsizlik koşullarını uygular.",
+          "Koordinat düzleminde doğrusal ve mutlak değerli eşitsizlik sistemlerinin kesişimindeki tam sayı ikililerini sistematik sayar."
+        ]
+      }
+    ],
+    "tymmBadges": {
+      "kb": [
+        "KB2.4",
+        "KB2.7",
+        "KB2.10",
+        "KB2.14",
+        "KB2.16",
+        "KB2.19",
+        "KB3.2"
+      ],
+      "alan": [
+        "MAB1",
+        "MAB2",
+        "MAB3",
+        "MAB4"
+      ],
+      "egilim": [
+        "E1.3",
+        "E3.6",
+        "E3.7",
+        "E3.10"
+      ],
+      "sdb": [
+        "SDB1.2",
+        "SDB3.3"
+      ],
+      "ede": [
+        "Sorumluluk",
+        "Tasarruf",
+        "Çalışkanlık"
+      ],
+      "okuryazarlik": [
+        "Finansal Okuryazarlık",
+        "Görsel Okuryazarlık",
+        "Veri Okuryazarlığı",
+        "Sürdürülebilirlik Okuryazarlığı"
+      ]
+    },
+    "keyFormulas": [
+      "$f(x) = ax + b$ ($a \\ne 0$) doğrusal fonksiyonunun değişim oranı (eğimi) $a$, sıfırı $x = -\\frac{b}{a}$ olup $a > 0$ ise artan, $a < 0$ ise azalandır.",
+      "$h(x) = a|bx - c| + k = (a|b|)\\left|x - \\frac{c}{b}\\right| + k$ fonksiyonunun köşe noktası $\\left(\\frac{c}{b},\\, k\\right)$ olup sağ/sol kolların değişim oranları $\\pm a|b|$ değerlerini alır.",
+      "Her $x \\in \\mathbb{R}$ için $|A| + |B| \\ge |A \\pm B|$ ve $\\big||A| - |B|\\big| \\le |A - B|$; ayrıca $|A| + |B| = |A + B| \\iff A \\cdot B \\ge 0$.",
+      "Parçalı doğrusal bir fonksiyonun tüm $\\mathbb{R}$ üzerinde bire bir ve görüntü kümesinin $\\mathbb{R}$ olması için kolların eğimleri aynı işaretli ($m_1 m_2 > 0$) olmalı ve kırılma noktasında kopma/örtüşme bulunmamalıdır."
+    ],
+    "trapNotes": [
+      "Dönüşüm sırası kritiktir: $f(x)=x$ önce $k$ ile ölçeklenip sonra $h$ birim sağa ötelenirse $k(x-h)$ elde edilir; $kx - h$ ile karıştırmayın.",
+      "$f(x) = -2|3x - 9| + 5$ gibi ifadelerde sağ/sol kolun eğimi $\\pm 2$ değil, iç katsayıyla birlikte $\\mp 6$ olur ($|3x - 9| = 3|x - 3|$).",
+      "Tabloda verilen en küçük $f(x)$ değeri, örnekleme noktaları köşeyi atlıyorsa fonksiyonun gerçek minimumu olmak zorunda değildir; kolların eğimlerinden köşe noktasını hesaplayın.",
+      "$|A| + |B| = |A + B|$ denkleminde yalnızca $A \\ge 0, B \\ge 0$ durumunu değil, her ikisinin birden negatif veya sıfır olduğu ($A \\le 0, B \\le 0$) kolu da mutlaka inceleyin."
+    ]
+  },
+  "tests": [
+    {
+      "tier": 1,
+      "title": "BASAMAK 1 · HIZLI SÜREÇ GİRİŞİ",
+      "subtitle": "Doğrusal Dönüşümler, Mutlak Değerin Nitel Özellikleri ve Temel Eşitsizlikler",
+      "questions": [
+        {
+          "id": "MAT-03-01",
+          "tier": 1,
+          "tymmCodes": [
+            "KB2.4",
+            "MAB1",
+            "MAB3",
+            "E3.7"
+          ],
+          "contextTag": "Doğrusal Dönüşüm & Sıfır",
+          "stem": "Gerçek sayılarda tanımlı $f(x) = x$ referans fonksiyonunun grafiği önce dikey eksende $k$ ($k > 0$) katına ölçeklenip $x$-eksenine göre yansıtılıyor, ardından $3$ birim sağa ve $4$ birim yukarı ötelenerek $g(x)$ doğrusal fonksiyonu elde ediliyor.\n\n$g(x)$ fonksiyonunun grafiği $(5, -2)$ noktasından geçtiğine göre, $g(x)$ fonksiyonunun sıfırı ($x$-eksenini kestiği noktanın apsisi) aşağıdakilerden hangisidir?",
+          "options": {
+            "A": "$\\frac{7}{3}$",
+            "B": "$\\frac{11}{3}$",
+            "C": "$\\frac{13}{3}$",
+            "D": "$\\frac{14}{3}$",
+            "E": "$\\frac{17}{3}$"
+          },
+          "answer": "C",
+          "solution": "Referans fonksiyonu $f(x) = x$ dikeyde $k$ katına ölçeklenip $x$-eksenine göre yansıtıldığında $f_1(x) = -kx$ elde edilir. Ardından grafik $3$ birim sağa ($x \\mapsto x - 3$) ve $4$ birim yukarı ($+4$) ötelendiğinde $g(x) = -k(x - 3) + 4$ kuralı bulunur. Grafik $(5, -2)$ noktasından geçtiğinden $g(5) = -k(5 - 3) + 4 = -2 \\implies -2k = -6 \\implies k = 3$ olur ($k > 0$ koşulu sağlanır). Bu durumda $g(x) = -3(x - 3) + 4 = -3x + 13$ bulunur. Fonksiyonun sıfırı için $g(x) = 0 \\implies -3x + 13 = 0 \\implies x = \\frac{13}{3}$ elde edilir.",
+          "trapNote": "$3$ birim sağa ötelemeyi $x + 3$ olarak yazmak $k = \\frac{3}{4}$ ve sıfırı $\\frac{7}{3}$ çıkarır; sağa ötelemede her zaman $x - 3$ kullanılır.",
+          "verifyRef": "verify_mat_03_01"
+        },
+        {
+          "id": "MAT-03-02",
+          "tier": 1,
+          "tymmCodes": [
+            "KB2.7",
+            "KB2.14",
+            "MAB1",
+            "MAB3"
+          ],
+          "contextTag": "Mutlak Değer & Nitel Özellikler",
+          "stem": "Gerçek sayılarda tanımlı $f(x) = -2|3x - 9| + 5$ fonksiyonu veriliyor. Bu fonksiyonla ilgili aşağıdaki ifadeler inceleniyor:\nI. Fonksiyonun alabileceği en büyük değer $5$'tir ve bu değer $x = 3$ noktasında alınır.\nII. Fonksiyonun görüntü kümesi $(-\\infty, 5]$ aralığıdır.\nIII. Fonksiyonun grafiği $x$-eksenini apsisleri toplamı $6$ olan iki farklı noktada keser.\nIV. $x \\in (3, \\infty)$ aralığında fonksiyonun değişim oranı $-2$'dir.\n\nBuna göre, yukarıdaki ifadelerden hangileri doğrudur?",
+          "options": {
+            "A": "I, II ve III",
+            "B": "I ve II",
+            "C": "I, III ve IV",
+            "D": "II ve III",
+            "E": "I, II, III ve IV"
+          },
+          "answer": "A",
+          "solution": "Önce iç ifadeyi ortak çarpan parantezine alalım: $|3x - 9| = 3|x - 3|$ olduğundan $f(x) = -6|x - 3| + 5$ biçiminde yazılır. Her $x \\in \\mathbb{R}$ için $|x - 3| \\ge 0 \\implies -6|x - 3| \\le 0 \\implies f(x) \\le 5$ olur ve eşitlik yalnızca $x = 3$ iken sağlanır; dolayısıyla I ve II doğrudur. $f(x) = 0 \\iff |x - 3| = \\frac{5}{6}$ denkleminden kökler $x_1 = 3 - \\frac{5}{6} = \\frac{13}{6}$ ve $x_2 = 3 + \\frac{5}{6} = \\frac{23}{6}$ bulunur; apsisler toplamı $\\frac{13}{6} + \\frac{23}{6} = 6$ olduğundan III doğrudur. $x > 3$ için $f(x) = -6(x - 3) + 5 = -6x + 23$ olup değişim oranı $-2$ değil $-6$'dır; bu nedenle IV yanlıştır. Doğru ifadeler I, II ve III'tür.",
+          "trapNote": "Mutlak değer dışındaki $-2$ katsayısına bakıp sağ kolun eğimini $-2$ sanmak yaygın bir hatadır; içerideki $3$ çarpanı eğimi $-2 \\cdot 3 = -6$ yapar.",
+          "verifyRef": "verify_mat_03_02"
+        },
+        {
+          "id": "MAT-03-03",
+          "tier": 1,
+          "tymmCodes": [
+            "KB2.4",
+            "MAB2",
+            "E3.7"
+          ],
+          "contextTag": "Mutlak Değerli Eşitsizlik Sistemi",
+          "stem": "Gerçek sayılarda tanımlı $|2x - 5| \\le 11$ eşitsizliğini sağlayan $x$ tam sayıları arasından $|x - 2| > 3$ koşulunu da sağlayanların toplamı kaçtır?",
+          "options": {
+            "A": "16",
+            "B": "20",
+            "C": "21",
+            "D": "24",
+            "E": "30"
+          },
+          "answer": "A",
+          "solution": "Birinci eşitsizlikten $-11 \\le 2x - 5 \\le 11 \\implies -6 \\le 2x \\le 16 \\implies -3 \\le x \\le 8$ elde edilir. Bu aralıktaki tam sayılar $\\{-3, -2, -1, 0, 1, 2, 3, 4, 5, 6, 7, 8\\}$ kümesidir. İkinci eşitsizlik $|x - 2| > 3 \\iff x - 2 > 3 \\text{ veya } x - 2 < -3 \\iff x > 5 \\text{ veya } x < -1$ biçimindedir. İki koşulun tam sayı kesişimi $\\{-3, -2\\} \\cup \\{6, 7, 8\\} = \\{-3, -2, 6, 7, 8\\}$ olur. Bu tam sayıların toplamı $(-3) + (-2) + 6 + 7 + 8 = -5 + 21 = 16$ olarak bulunur.",
+          "trapNote": "$|x - 2| > 3$ eşitsizliğinde kesin büyüklük olduğundan $x = -1$ ve $x = 5$ sınır değerleri kümeye dahil edilmez; bunları eklemek toplamı $20$'ye çıkarır.",
+          "verifyRef": "verify_mat_03_03"
+        }
+      ]
+    },
+    {
+      "tier": 2,
+      "title": "BASAMAK 2 · BAĞLAM, DENEY VE VERİ",
+      "subtitle": "Parçalı Doğrusal Modeller, Deneysel Tablolar ve Grafiksel Alan-İşaret Analizi",
+      "questions": [
+        {
+          "id": "MAT-03-04",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.10",
+            "KB2.14",
+            "MAB2",
+            "MAB4",
+            "Finansal Okuryazarlık"
+          ],
+          "contextTag": "Parçalı Doğrusal Tarife & Ortalama Maliyet",
+          "stem": "Aşağıdaki grafikte bir konutun aylık elektrik tüketimi $x$ ($\\text{kWh}$) ile toplam fatura tutarı $T(x)$ ($\\text{TL}$) arasındaki parçalı doğrusal ilişki verilmiştir. Grafik $x = 0$'da sabit abonelik ücreti olan $60\\text{ TL}$'den başlamakta ve $x > 250$ için $(250, 660)$ ile $(300, 910)$ noktalarından geçen doğru boyunca doğrusal olarak devam etmektedir.\n\nBuna göre, aylık ortalama birim tüketim maliyetinin $\\frac{T(x)}{x} \\le 3\\text{ TL/kWh}$ koşulunu sağladığı en geniş tüketim aralığının uzunluğu kaç $\\text{kWh}$'dir?",
+          "svgSpec": {
+            "type": "coordinatePlot",
+            "title": "Parçalı Doğrusal Elektrik Fatura Tarifesi",
+            "width": 340,
+            "height": 215,
+            "padL": 42,
+            "padR": 24,
+            "padT": 24,
+            "padB": 30,
+            "xMin": 0,
+            "xMax": 320,
+            "yMin": 0,
+            "yMax": 1000,
+            "xStep": 50,
+            "yStep": 200,
+            "xTicks": [
+              0,
+              50,
+              100,
+              150,
+              200,
+              250,
+              300
+            ],
+            "yTicks": [
+              0,
+              200,
+              400,
+              600,
+              800,
+              1000
+            ],
+            "xLabel": "x",
+            "yLabel": "T(x)",
+            "polylines": [
+              {
+                "points": [
+                  [
+                    0,
+                    60
+                  ],
+                  [
+                    150,
+                    360
+                  ],
+                  [
+                    250,
+                    660
+                  ],
+                  [
+                    300,
+                    910
+                  ]
+                ],
+                "color": "#1D4ED8",
+                "width": 2.2
+              }
+            ],
+            "lines": [
+              {
+                "x1": 150,
+                "y1": 0,
+                "x2": 150,
+                "y2": 360,
+                "color": "#94A3B8",
+                "width": 1,
+                "dashed": true
+              },
+              {
+                "x1": 0,
+                "y1": 360,
+                "x2": 150,
+                "y2": 360,
+                "color": "#94A3B8",
+                "width": 1,
+                "dashed": true
+              },
+              {
+                "x1": 250,
+                "y1": 0,
+                "x2": 250,
+                "y2": 660,
+                "color": "#94A3B8",
+                "width": 1,
+                "dashed": true
+              },
+              {
+                "x1": 0,
+                "y1": 660,
+                "x2": 250,
+                "y2": 660,
+                "color": "#94A3B8",
+                "width": 1,
+                "dashed": true
+              },
+              {
+                "x1": 300,
+                "y1": 0,
+                "x2": 300,
+                "y2": 910,
+                "color": "#94A3B8",
+                "width": 1,
+                "dashed": true
+              },
+              {
+                "x1": 0,
+                "y1": 910,
+                "x2": 300,
+                "y2": 910,
+                "color": "#94A3B8",
+                "width": 1,
+                "dashed": true
+              }
+            ],
+            "points": [
+              {
+                "x": 0,
+                "y": 60,
+                "label": "(0, 60)",
+                "dx": 22,
+                "dy": -8,
+                "color": "#1D4ED8"
+              },
+              {
+                "x": 150,
+                "y": 360,
+                "label": "(150, 360)",
+                "dx": -28,
+                "dy": -10,
+                "color": "#1D4ED8"
+              },
+              {
+                "x": 250,
+                "y": 660,
+                "label": "(250, 660)",
+                "dx": -30,
+                "dy": -10,
+                "color": "#1D4ED8"
+              },
+              {
+                "x": 300,
+                "y": 910,
+                "label": "(300, 910)",
+                "dx": -32,
+                "dy": -9,
+                "color": "#1D4ED8"
+              }
+            ],
+            "annotations": [
+              {
+                "x": 240,
+                "y": 110,
+                "text": "x: kWh, T(x): TL",
+                "color": "#475569"
+              }
+            ]
+          },
+          "options": {
+            "A": "190",
+            "B": "235",
+            "C": "250",
+            "D": "295",
+            "E": "355"
+          },
+          "answer": "B",
+          "solution": "Her kademedeki eğimi (marjinal birim ücreti) ve doğru kuralını bulalım: 1) $0 < x \\le 150$: eğim $\\frac{360 - 60}{150 - 0} = 2 \\implies T(x) = 60 + 2x$. $T(x) \\le 3x \\iff 60 + 2x \\le 3x \\iff x \\ge 60$ olduğundan çözüm $[60, 150]$ olur. 2) $150 < x \\le 250$: eğim $\\frac{660 - 360}{250 - 150} = 3 \\implies T(x) = 360 + 3(x - 150) = 3x - 90$. $3x - 90 \\le 3x \\iff -90 \\le 0$ tüm aralıkta sağlanır: $(150, 250]$. 3) $x > 250$: eğim $\\frac{910 - 660}{300 - 250} = 5 \\implies T(x) = 660 + 5(x - 250) = 5x - 590$. $5x - 590 \\le 3x \\iff 2x \\le 590 \\iff x \\le 295$ olduğundan çözüm $(250, 295]$ olur. Üç kademenin birleşimi $[60, 295]$ aralığıdır; uzunluğu $295 - 60 = 235\\text{ kWh}$ bulunur.",
+          "trapNote": "Sabit $60\\text{ TL}$ abonelik ücreti nedeniyle $0 < x < 60$ tüketiminde ortalama birim maliyet $3\\text{ TL/kWh}$'nin üzerindedir; aralığı $[0, 295]$ almak $295$ tuzağına düşürür.",
+          "verifyRef": "verify_mat_03_04"
+        },
+        {
+          "id": "MAT-03-05",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.7",
+            "KB2.10",
+            "MAB2",
+            "MAB4",
+            "Veri Okuryazarlığı"
+          ],
+          "contextTag": "Deneysel Sensör Kalibrasyonu",
+          "stem": "Bir laboratuvarda gerçek sıcaklığa ($S$, $^\\circ\\text{C}$) göre doğrusal tepki veren $A$ ve $B$ dijital termometrelerinin kalibrasyon testindeki ölçümleri aşağıdaki tabloda verilmiştir.\n\nGüvenlik protokolü gereği iki termometrenin okuduğu değerler arasındaki fark $4^\\circ\\text{C}$'yi aşmamalı ($|A(S) - B(S)| \\le 4$) ve $A$ termometresi gerçek sıcaklıktan en fazla $2^\\circ\\text{C}$ sapmalıdır ($|A(S) - S| \\le 2$). Buna göre, her iki protokol koşulunu aynı anda sağlayan kaç farklı **tam sayı** $S$ gerçek sıcaklık değeri vardır?",
+          "table": {
+            "headers": [
+              "Gerçek Sıcaklık S (°C)",
+              "Termometre A(S) (°C)",
+              "Termometre B(S) (°C)"
+            ],
+            "rows": [
+              [
+                "0",
+                "-4",
+                "5"
+              ],
+              [
+                "20",
+                "20",
+                "21"
+              ],
+              [
+                "50",
+                "56",
+                "45"
+              ]
+            ]
+          },
+          "options": {
+            "A": "14",
+            "B": "15",
+            "C": "16",
+            "D": "17",
+            "E": "18"
+          },
+          "answer": "E",
+          "solution": "Tablodan doğrusal fonksiyonların eğimlerini bulalım: $A(S)$ için eğim $\\frac{20 - (-4)}{20 - 0} = \\frac{24}{20} = \\frac{6}{5}$ olup $A(S) = \\frac{6}{5}S - 4$ bulunur (kontrol: $A(50) = 60 - 4 = 56$). $B(S)$ için eğim $\\frac{21 - 5}{20 - 0} = \\frac{16}{20} = \\frac{4}{5}$ olup $B(S) = \\frac{4}{5}S + 5$ bulunur (kontrol: $B(50) = 40 + 5 = 45$). 1. koşul: $|A(S) - B(S)| = \\left|\\frac{2}{5}S - 9\\right| \\le 4 \\iff -4 \\le \\frac{2}{5}S - 9 \\le 4 \\iff 5 \\le \\frac{2}{5}S \\le 13 \\iff 12{,}5 \\le S \\le 32{,}5$. 2. koşul: $|A(S) - S| = \\left|\\frac{1}{5}S - 4\\right| \\le 2 \\iff -2 \\le \\frac{1}{5}S - 4 \\le 2 \\iff 2 \\le \\frac{1}{5}S \\le 6 \\iff 10 \\le S \\le 30$. İki aralığın kesişimi $[12{,}5,\\, 30]$ olup bu aralıktaki tam sayılar $13, 14, \\dots, 30$ olmak üzere $30 - 13 + 1 = 18$ tanedir.",
+          "trapNote": "$[12{,}5,\\, 30]$ aralığındaki tam sayı adedini hesaplarken $30 - 13 = 17$ yazmak (uç nokta $+1$ eklememek) $17$ çeldiricisine götürür.",
+          "verifyRef": "verify_mat_03_05"
+        },
+        {
+          "id": "MAT-03-06",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.4",
+            "KB2.14",
+            "MAB2",
+            "MAB3",
+            "Görsel Okuryazarlık"
+          ],
+          "contextTag": "Mutlak Değer Grafiği & Gölgeli Alan",
+          "stem": "Dik koordinat düzleminde $f(x) = a|x - h| + k$ mutlak değer fonksiyonu ile $g(x)$ doğrusal fonksiyonunun grafikleri verilmiştir. $f(x)$'in köşe noktası $V(1, -4)$ olup her iki grafik $A(-3, 0)$ ve $B$ noktalarında kesişmekte, ayrıca $g(x)$ doğrusu $y$-eksenini $C(0, 1)$ noktasında kesmektedir.\n\nBuna göre, $y \\ge f(x)$ ve $y \\le g(x)$ eşitsizliklerinin belirlediği gölgeli bölgenin alanı kaç birimkaredir?",
+          "svgSpec": {
+            "type": "coordinatePlot",
+            "title": "Mutlak Değer ve Doğru Arasındaki Gölgeli Bölge",
+            "width": 340,
+            "height": 220,
+            "padL": 36,
+            "padR": 24,
+            "padT": 24,
+            "padB": 28,
+            "xMin": -5,
+            "xMax": 11,
+            "yMin": -5,
+            "yMax": 6,
+            "xStep": 2,
+            "yStep": 2,
+            "xTicks": [
+              -4,
+              -2,
+              2,
+              4,
+              6,
+              8,
+              10
+            ],
+            "yTicks": [
+              -4,
+              -2,
+              2,
+              4
+            ],
+            "xLabel": "x",
+            "yLabel": "y",
+            "shadedPolygons": [
+              {
+                "points": [
+                  [
+                    -3,
+                    0
+                  ],
+                  [
+                    1,
+                    -4
+                  ],
+                  [
+                    9,
+                    4
+                  ]
+                ],
+                "fill": "#BFDBFE",
+                "opacity": 0.6,
+                "stroke": "none"
+              }
+            ],
+            "polylines": [
+              {
+                "points": [
+                  [
+                    -4,
+                    1
+                  ],
+                  [
+                    1,
+                    -4
+                  ],
+                  [
+                    10,
+                    5
+                  ]
+                ],
+                "color": "#1D4ED8",
+                "width": 2.2,
+                "label": "y = f(x)",
+                "labelPos": [
+                  9.4,
+                  4.6
+                ],
+                "labelDx": -34,
+                "labelDy": -10
+              }
+            ],
+            "lines": [
+              {
+                "x1": -4.5,
+                "y1": -0.5,
+                "x2": 10.5,
+                "y2": 4.5,
+                "color": "#0F766E",
+                "width": 2,
+                "label": "y = g(x)",
+                "labelT": 0.52,
+                "labelDx": -10,
+                "labelDy": -12
+              },
+              {
+                "x1": 1,
+                "y1": 0,
+                "x2": 1,
+                "y2": -4,
+                "color": "#94A3B8",
+                "width": 1,
+                "dashed": true
+              },
+              {
+                "x1": 0,
+                "y1": -4,
+                "x2": 1,
+                "y2": -4,
+                "color": "#94A3B8",
+                "width": 1,
+                "dashed": true
+              }
+            ],
+            "points": [
+              {
+                "x": -3,
+                "y": 0,
+                "label": "A(-3, 0)",
+                "dx": -2,
+                "dy": 13,
+                "color": "#0F172A"
+              },
+              {
+                "x": 0,
+                "y": 1,
+                "label": "C(0, 1)",
+                "dx": -22,
+                "dy": -7,
+                "color": "#0F766E"
+              },
+              {
+                "x": 1,
+                "y": -4,
+                "label": "V(1, -4)",
+                "dx": 24,
+                "dy": 4,
+                "color": "#1D4ED8"
+              },
+              {
+                "x": 9,
+                "y": 4,
+                "label": "B",
+                "dx": 10,
+                "dy": -6,
+                "color": "#0F172A"
+              }
+            ]
+          },
+          "options": {
+            "A": "24",
+            "B": "28",
+            "C": "32",
+            "D": "36",
+            "E": "40"
+          },
+          "answer": "C",
+          "solution": "Köşe noktası $V(1, -4)$ olduğundan $f(x) = a|x - 1| - 4$ yazılır. $f(-3) = 0 \\implies a|-4| - 4 = 0 \\implies 4a = 4 \\implies a = 1$ bulunur; yani $f(x) = |x - 1| - 4$. $g(x)$ doğrusu $A(-3, 0)$ ve $C(0, 1)$ noktalarından geçtiğinden eğimi $\\frac{1 - 0}{0 - (-3)} = \\frac{1}{3}$ olup $g(x) = \\frac{1}{3}x + 1$ olur. $B$ kesişim noktası $x > 1$ kolundadır: $x - 5 = \\frac{1}{3}x + 1 \\implies \\frac{2}{3}x = 6 \\implies x = 9$ ve $y = 4$; yani $B(9, 4)$ elde edilir. Üçgeni $x = 1$ dikey doğrusu boyunca iki parçaya bölelim: $x = 1$'de $g(1) = \\frac{4}{3}$ ve $f(1) = -4$ olduğundan ortak taban uzunluğu $\\frac{4}{3} - (-4) = \\frac{16}{3}$ birim, sol ve sağ yükseklikler toplamı $9 - (-3) = 12$ birimdir. Dolayısıyla alan $\\frac{1}{2} \\cdot \\frac{16}{3} \\cdot 12 = 32$ birimkare bulunur.",
+          "trapNote": "$B$ kesişim noktasını bulurken mutlak değerin sol kolunu ($-x - 3$) eşitlemek yeniden $A(-3, 0)$ noktasını verir; $x > 1$ kolundaki $x - 5$ ifadesi kullanılmalıdır.",
+          "verifyRef": "verify_mat_03_06"
+        },
+        {
+          "id": "MAT-03-07",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.10",
+            "KB3.2",
+            "MAB2",
+            "Sürdürülebilirlik Okuryazarlığı"
+          ],
+          "contextTag": "Enerji Depolama & Değişim Oranı",
+          "stem": "Bir güneş enerjisi mikro şebekesinde $K$ ve $L$ depolama üniteleri aynı anda ($t = 0$) devreye alınıyor:\n- $K$ ünitesi başlangıçta $180\\text{ kWh}$ enerjiye sahiptir ve saatte sabit $12\\text{ kWh}$ hızla deşarj olmaktadır.\n- $L$ ünitesi başlangıçta $30\\text{ kWh}$ enerjiye sahiptir; ilk $5$ saat boyunca saatte $18\\text{ kWh}$ hızla şarj olmakta, $t = 5$. saatten itibaren bulutlanma nedeniyle şarj hızı saatte $6\\text{ kWh}$'ye düşmektedir.\n\nBuna göre, $K$ ve $L$ ünitelerinin enerji miktarları arasındaki farkın mutlak değerinin $18\\text{ kWh}$'yi aşmadığı ($|K(t) - L(t)| \\le 18$) toplam süre kaç dakikadır?",
+          "options": {
+            "A": "72",
+            "B": "84",
+            "C": "96",
+            "D": "108",
+            "E": "120"
+          },
+          "answer": "C",
+          "solution": "$K$ ünitesinin enerji fonksiyonu $K(t) = 180 - 12t$ ($0 \\le t \\le 15$) şeklindedir. $L$ ünitesi için $0 \\le t \\le 5$ aralığında $L(t) = 30 + 18t$ olup $L(5) = 120\\text{ kWh}$'dir; $t > 5$ için $L(t) = 120 + 6(t - 5) = 90 + 6t$ olur. Dikkat edilirse $K(5) = 180 - 60 = 120 = L(5)$ olduğundan iki ünitenin enerjileri tam $t = 5$. saatte eşitlenir. 1) $0 \\le t \\le 5$: $|K(t) - L(t)| = |150 - 30t| \\le 18 \\implies 132 \\le 30t \\le 168 \\implies 4{,}4 \\le t \\le 5{,}6$. Aralıkla kesişim $[4{,}4,\\, 5]$ olup süre $0{,}6\\text{ saat} = 36\\text{ dakika}$ olur. 2) $5 < t \\le 15$: $|K(t) - L(t)| = |90 - 18t| \\le 18 \\implies 72 \\le 18t \\le 108 \\implies 4 \\le t \\le 6$. Aralıkla kesişim $(5,\\, 6]$ olup süre $1\\text{ saat} = 60\\text{ dakika}$ olur. Toplam süre $36 + 60 = 96$ dakikadır.",
+          "trapNote": "$t = 5$ anından sonra bağıl değişim hızı $30\\text{ kWh/saat}$'ten $18\\text{ kWh/saat}$'e düştüğünden süre $t = 5$ etrafında simetrik değildir; $2 \\times 36 = 72$ veya $2 \\times 60 = 120$ almak hatalıdır.",
+          "verifyRef": "verify_mat_03_07"
+        },
+        {
+          "id": "MAT-03-08",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.4",
+            "KB2.10",
+            "MAB1",
+            "MAB4",
+            "Veri Okuryazarlığı"
+          ],
+          "contextTag": "Akustik Profil & Gizli Köşe Noktası",
+          "stem": "Doğrusal bir test koridorunda $x$ (metre) konumundaki akustik gürültü düzeyi, gerçek sayılarda tanımlı $f(x) = a|x - h| + k$ fonksiyonu ile modellenmektedir. Koridor boyunca alınan dört ölçüm aşağıdaki tabloda verilmiştir.\n\nBuna göre, $f(x)$ fonksiyonunun alabileceği **en küçük değer** ($m$) ile $f(x) = 19$ denkleminin $x = -2$'den farklı diğer kökünün ($x_0$) toplamı $m + x_0$ kaçtır?",
+          "table": {
+            "headers": [
+              "Konum x (m)",
+              "-2",
+              "1",
+              "4",
+              "7"
+            ],
+            "rows": [
+              [
+                "f(x) (dB)",
+                "19",
+                "10",
+                "7",
+                "16"
+              ]
+            ]
+          },
+          "options": {
+            "A": "12",
+            "B": "14",
+            "C": "15",
+            "D": "17",
+            "E": "19"
+          },
+          "answer": "A",
+          "solution": "Ardışık ölçüm noktaları arasındaki değişim oranlarını inceleyelim: $[-2, 1]$ aralığında $\\frac{10 - 19}{1 - (-2)} = -3$, $[1, 4]$ aralığında $\\frac{7 - 10}{4 - 1} = -1$ ve $[4, 7]$ aralığında $\\frac{16 - 7}{7 - 4} = +3$ bulunur. Değişim oranı $-3$'ten $+3$'e $[1, 4]$ aralığı içinde geçtiğinden $a = 3$ ve $h \\in (1, 4)$ olmak zorundadır. Sol kol $(-2, 19)$ ve $(1, 10)$ noktalarından geçtiği için $y = -3x + 13$; sağ kol $(4, 7)$ ve $(7, 16)$ noktalarından geçtiği için $y = 3x - 5$ olur. İki kolun kesişimi köşe noktasını verir: $-3h + 13 = 3h - 5 \\implies 6h = 18 \\implies h = 3$ ve $k = 3(3) - 5 = 4$. Yani $f(x) = 3|x - 3| + 4$ olup en küçük değer $m = 4$'tür. $f(x) = 19 \\iff 3|x - 3| + 4 = 19 \\iff |x - 3| = 5 \\implies x = -2$ veya $x_0 = 8$ bulunur. Dolayısıyla $m + x_0 = 4 + 8 = 12$ elde edilir.",
+          "trapNote": "Tablodaki en küçük ölçüm olan $(4, 7)$ noktasını köşe noktası sanmak $m = 7$ ve $x_0 = 10$ vererek $17$ çeldiricisine sürükler; köşe noktası tabloda ölçülmeyen $x = 3$ konumundadır.",
+          "verifyRef": "verify_mat_03_08"
+        },
+        {
+          "id": "MAT-03-09",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.16",
+            "KB2.19",
+            "MAB1",
+            "MAB2"
+          ],
+          "contextTag": "Parametrik Doğrusal Denklem & Eşitsizlik",
+          "stem": "$a$ ve $b$ gerçek sayılar olmak üzere, gerçek sayılarda tanımlı\n$$f(x) = (b - 2a)x + a + 12 \\quad \\text{ve} \\quad g(x) = (-a - b)x + 4b - 1$$\ndoğrusal fonksiyonları veriliyor.\n- $f(x) = g(x)$ denkleminin çözüm kümesi boş kümedir ($\\emptyset$).\n- $f(x) \\le 0$ eşitsizliğinin çözüm kümesi $[2, \\infty)$ aralığıdır.\n\nBuna göre, $g(-1)$ değeri kaçtır?",
+          "options": {
+            "A": "11",
+            "B": "14",
+            "C": "18",
+            "D": "20",
+            "E": "27"
+          },
+          "answer": "D",
+          "solution": "$f(x) = g(x)$ denkleminin çözüm kümesinin boş küme olması için doğrular paralel ancak çakışık olmamalıdır: eğimler eşit $b - 2a = -a - b \\implies a = 2b$ ve sabit terimler farklı $a + 12 \\ne 4b - 1$. $f(x) \\le 0$ eşitsizliğinin çözüm kümesinin $[2, \\infty)$ olması iki koşul gerektirir: birincisi $f(2) = 0$, ikincisi $f$ azalan olmalıdır ($b - 2a < 0$). $f(2) = 2(b - 2a) + a + 12 = -3a + 2b + 12 = 0$ denkleminde $a = 2b$ yazılırsa $-6b + 2b + 12 = 0 \\implies 4b = 12 \\implies b = 3$ ve $a = 6$ bulunur. Kontrol: eğim $b - 2a = 3 - 12 = -9 < 0$ (azalan) ve $f(0) = 18 \\ne g(0) = 11$ (boş küme koşulu sağlanır). O hâlde $g(x) = -9x + 11$ olup $g(-1) = -9(-1) + 11 = 20$ bulunur.",
+          "trapNote": "$f(x) \\le 0$ eşitsizliği $x \\ge 2$ aralığını veriyorsa eğim negatif olmak zorundadır; ayrıca sorulan $g(-1)$ yerine $f(-1) = 27$ hesaplamamaya dikkat edin.",
+          "verifyRef": "verify_mat_03_09"
+        },
+        {
+          "id": "MAT-03-10",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.4",
+            "KB2.14",
+            "MAB2",
+            "MAB3",
+            "Görsel Okuryazarlık"
+          ],
+          "contextTag": "Grafiksel İşaret & Fark Eşitsizliği",
+          "stem": "Dik koordinat düzleminde grafikleri verilen $f$ ve $g$ doğrusal fonksiyonları için\n$$f(x) \\cdot g(x) > 0 \\quad \\text{ve} \\quad |f(x) - g(x)| \\le 6$$\nkoşullarının ikisini birden sağlayan $x$ tam sayılarının toplamı kaçtır?",
+          "svgSpec": {
+            "type": "coordinatePlot",
+            "title": "İki Doğrusal Fonksiyonun İşaret ve Kesişim Grafiği",
+            "width": 330,
+            "height": 210,
+            "padL": 34,
+            "padR": 24,
+            "padT": 24,
+            "padB": 28,
+            "xMin": -5,
+            "xMax": 7,
+            "yMin": -2,
+            "yMax": 6,
+            "xStep": 1,
+            "yStep": 1,
+            "xTicks": [
+              -4,
+              -2,
+              2,
+              4,
+              6
+            ],
+            "yTicks": [
+              -2,
+              2,
+              4,
+              6
+            ],
+            "xLabel": "x",
+            "yLabel": "y",
+            "lines": [
+              {
+                "x1": -5,
+                "y1": -0.5,
+                "x2": 6.5,
+                "y2": 5.25,
+                "color": "#1D4ED8",
+                "width": 2.2,
+                "label": "y = f(x)",
+                "labelT": 0.86,
+                "labelDx": -10,
+                "labelDy": -10
+              },
+              {
+                "x1": -0.5,
+                "y1": 5.5,
+                "x2": 6.5,
+                "y2": -1.5,
+                "color": "#BE123C",
+                "width": 2.2,
+                "label": "y = g(x)",
+                "labelT": 0.28,
+                "labelDx": 24,
+                "labelDy": -6
+              }
+            ],
+            "points": [
+              {
+                "x": -4,
+                "y": 0,
+                "label": "(-4, 0)",
+                "dx": 2,
+                "dy": 13,
+                "color": "#1D4ED8"
+              },
+              {
+                "x": 0,
+                "y": 2,
+                "label": "(0, 2)",
+                "dx": -18,
+                "dy": -7,
+                "color": "#1D4ED8"
+              },
+              {
+                "x": 0,
+                "y": 5,
+                "label": "(0, 5)",
+                "dx": -18,
+                "dy": -3,
+                "color": "#BE123C"
+              },
+              {
+                "x": 5,
+                "y": 0,
+                "label": "(5, 0)",
+                "dx": 12,
+                "dy": -10,
+                "color": "#BE123C"
+              }
+            ]
+          },
+          "options": {
+            "A": "4",
+            "B": "7",
+            "C": "10",
+            "D": "12",
+            "E": "18"
+          },
+          "answer": "B",
+          "solution": "Grafikteki eksen kesim noktalarından fonksiyon kurallarını yazalım: $f(x)$ doğrusu $(-4, 0)$ ve $(0, 2)$ noktalarından geçtiğinden $f(x) = \\frac{1}{2}x + 2$; $g(x)$ doğrusu $(0, 5)$ ve $(5, 0)$ noktalarından geçtiğinden $g(x) = -x + 5$ bulunur. 1. koşul: $f(x) \\cdot g(x) > 0$ olması için her iki fonksiyon da aynı işaretli ve sıfırdan farklı olmalıdır. Grafikte $x \\in (-4, 5)$ aralığında hem $f(x) > 0$ hem $g(x) > 0$ olduğundan birinci koşulun çözüm kümesi $(-4, 5)$ açık aralığıdır. 2. koşul: $f(x) - g(x) = \\frac{3}{2}x - 3$ olup $\\left|\\frac{3}{2}x - 3\\right| \\le 6 \\iff -6 \\le \\frac{3}{2}x - 3 \\le 6 \\iff -3 \\le \\frac{3}{2}x \\le 9 \\iff -2 \\le x \\le 6$ elde edilir. Kesişim $(-4, 5) \\cap [-2, 6] = [-2, 5)$ olup tam sayılar $\\{-2, -1, 0, 1, 2, 3, 4\\}$'tür; toplamları $(-2) + (-1) + 0 + 1 + 2 + 3 + 4 = 7$ olur.",
+          "trapNote": "$f(x) \\cdot g(x) > 0$ kesin eşitsizliği $g(5) = 0$ olduğu için $x = 5$'i dışlar; $x = 5$'i dahil etmek toplamı $12$'ye çıkarır.",
+          "verifyRef": "verify_mat_03_10"
+        }
+      ]
+    },
+    {
+      "tier": 3,
+      "title": "BASAMAK 3 · 2028 ÖSYM TAVAN VE ZENGİNLEŞTİRME",
+      "subtitle": "İç İçe Mutlak Değer, Çoklu Kritik Nokta, Aile Analizi ve Kafes Noktası Sentezi",
+      "questions": [
+        {
+          "id": "MAT-03-11",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.16",
+            "KB3.2",
+            "MAB1",
+            "MAB2",
+            "E3.6"
+          ],
+          "contextTag": "İç İçe Mutlak Değer & Kök Sayısı",
+          "stem": "$m$ bir gerçek sayı olmak üzere,\n$$\\big|\\,|2x - 6| - 5\\,\\big| = m$$\ndenkleminin **tam olarak $3$ farklı gerçek kökü** vardır.\n\nBuna göre, bu $m$ değeri için $|2x - m| + |x + 1| \\le 11$ eşitsizliğini sağlayan $x$ tam sayılarının toplamı kaçtır?",
+          "options": {
+            "A": "4",
+            "B": "8",
+            "C": "12",
+            "D": "15",
+            "E": "18"
+          },
+          "answer": "C",
+          "solution": "$u = |2x - 6| \\ge 0$ dönüşümü yapılırsa $|u - 5| = m$ olur. $m < 0$ iken $0$ kök; $m = 0$ iken $u = 5$ ($2$ kök); $0 < m < 5$ iken $u = 5 \\pm m > 0$ ($4$ kök); $m > 5$ iken yalnızca $u = 5 + m > 0$ ($2$ kök) oluşur. Tam olarak $3$ farklı gerçek kök yalnızca $m = 5$ iken oluşur: $u = 10$ ($x \\in \\{-2, 8\\}$) ve $u = 0$ ($x = 3$). Şimdi $m = 5$ için $|2x - 5| + |x + 1| \\le 11$ eşitsizliğini kritik noktalar $x = -1$ ve $x = \\frac{5}{2}$ üzerinden çözelim: 1) $x < -1$: $(5 - 2x) + (-x - 1) = 4 - 3x \\le 11 \\implies x \\ge -\\frac{7}{3}$ (tam sayılar: $-2$). 2) $-1 \\le x < \\frac{5}{2}$: $(5 - 2x) + (x + 1) = 6 - x \\le 11 \\implies x \\ge -5$ (tam sayılar: $-1, 0, 1, 2$). 3) $x \\ge \\frac{5}{2}$: $(2x - 5) + (x + 1) = 3x - 4 \\le 11 \\implies x \\le 5$ (tam sayılar: $3, 4, 5$). Çözüm kümesi $\\left[-\\frac{7}{3},\\, 5\\right]$ olup tam sayılar $\\{-2, -1, 0, 1, 2, 3, 4, 5\\}$ ve toplamları $3 + 4 + 5 = 12$ bulunur.",
+          "trapNote": "Tam $3$ kök veren $m$ değerini iç ifadenin sıfırı olan $3$ ile karıştırmak $|2x - 3| + |x + 1| \\le 11$ eşitsizliğinden toplamı $4$ buldurur; doğru kritik parametre $m = 5$'tir.",
+          "verifyRef": "verify_mat_03_11"
+        },
+        {
+          "id": "MAT-03-12",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.10",
+            "KB3.2",
+            "MAB2",
+            "MAB3",
+            "Görsel Okuryazarlık"
+          ],
+          "contextTag": "Çoklu Mutlak Değer & Lojistik Optimizasyon",
+          "stem": "Doğrusal bir dağıtım hattı üzerinde $-2$, $2$ ve $4$ kilometre noktalarında bulunan üç lojistik istasyona, $x$ kilometre konumuna kurulacak ana depodan günde sırasıyla $1$, $1$ ve $2$ tek yönlü sefer yapılacaktır. Günlük toplam tek yönlü yol uzunluğu\n$$f(x) = |x + 2| + |x - 2| + 2|x - 4|$$\nfonksiyonu ile modellenmiş ve grafiği aşağıda verilmiştir. Ana deponun günlük toplam tek yönlü yolunun en fazla $22\\text{ km}$ olması ($f(x) \\le 22$), ancak ekolojik koruma alanı olan minimum plato bölgesi $[2, 4]$ kapalı aralığının **dışında** kurulması istenmektedir.\n\nBuna göre, ana deponun kurulabileceği uygun $x$ konumlarının oluşturduğu bölgenin toplam uzunluğu kaç kilometredir?",
+          "svgSpec": {
+            "type": "coordinatePlot",
+            "title": "Ağırlıklı Mutlak Değer Toplam Grafiği ve Koruma Bölgesi",
+            "width": 340,
+            "height": 220,
+            "padL": 38,
+            "padR": 24,
+            "padT": 24,
+            "padB": 28,
+            "xMin": -5,
+            "xMax": 9,
+            "yMin": 0,
+            "yMax": 26,
+            "xStep": 2,
+            "yStep": 4,
+            "xTicks": [
+              -4,
+              -2,
+              2,
+              4,
+              6,
+              8
+            ],
+            "yTicks": [
+              4,
+              8,
+              12,
+              16,
+              20,
+              24
+            ],
+            "xLabel": "x",
+            "yLabel": "y",
+            "shadedPolygons": [
+              {
+                "points": [
+                  [
+                    2,
+                    0
+                  ],
+                  [
+                    4,
+                    0
+                  ],
+                  [
+                    4,
+                    8
+                  ],
+                  [
+                    2,
+                    8
+                  ]
+                ],
+                "fill": "#FECDD3",
+                "opacity": 0.65,
+                "stroke": "#E11D48"
+              }
+            ],
+            "polylines": [
+              {
+                "points": [
+                  [
+                    -4,
+                    24
+                  ],
+                  [
+                    -3.5,
+                    22
+                  ],
+                  [
+                    -2,
+                    16
+                  ],
+                  [
+                    2,
+                    8
+                  ],
+                  [
+                    4,
+                    8
+                  ],
+                  [
+                    7.5,
+                    22
+                  ],
+                  [
+                    8,
+                    24
+                  ]
+                ],
+                "color": "#1D4ED8",
+                "width": 2.2,
+                "label": "y = f(x)",
+                "labelPos": [
+                  7.8,
+                  23.4
+                ],
+                "labelDx": -40,
+                "labelDy": -3
+              }
+            ],
+            "lines": [
+              {
+                "x1": -4.6,
+                "y1": 22,
+                "x2": 8.6,
+                "y2": 22,
+                "color": "#0F766E",
+                "width": 1.5,
+                "dashed": true,
+                "label": "y = 22",
+                "labelT": 0.48,
+                "labelDx": 0,
+                "labelDy": -7
+              },
+              {
+                "x1": -2,
+                "y1": 0,
+                "x2": -2,
+                "y2": 16,
+                "color": "#94A3B8",
+                "width": 1,
+                "dashed": true
+              },
+              {
+                "x1": 2,
+                "y1": 0,
+                "x2": 2,
+                "y2": 8,
+                "color": "#94A3B8",
+                "width": 1,
+                "dashed": true
+              },
+              {
+                "x1": 4,
+                "y1": 0,
+                "x2": 4,
+                "y2": 8,
+                "color": "#94A3B8",
+                "width": 1,
+                "dashed": true
+              }
+            ],
+            "points": [
+              {
+                "x": -2,
+                "y": 16,
+                "label": "(-2, 16)",
+                "dx": 24,
+                "dy": -5,
+                "color": "#1D4ED8"
+              },
+              {
+                "x": 2,
+                "y": 8,
+                "label": "(2, 8)",
+                "dx": -18,
+                "dy": -8,
+                "color": "#1D4ED8"
+              },
+              {
+                "x": 4,
+                "y": 8,
+                "label": "(4, 8)",
+                "dx": 18,
+                "dy": -8,
+                "color": "#1D4ED8"
+              },
+              {
+                "x": -3.5,
+                "y": 22,
+                "label": "x1",
+                "dx": 10,
+                "dy": 12,
+                "color": "#0F766E"
+              },
+              {
+                "x": 7.5,
+                "y": 22,
+                "label": "x2",
+                "dx": -12,
+                "dy": 12,
+                "color": "#0F766E"
+              }
+            ],
+            "annotations": [
+              {
+                "x": 3,
+                "y": 3.5,
+                "text": "Yasak",
+                "color": "#BE123C"
+              }
+            ]
+          },
+          "options": {
+            "A": "$\\frac{15}{2}$",
+            "B": "9",
+            "C": "$\\frac{21}{2}$",
+            "D": "11",
+            "E": "$\\frac{25}{2}$"
+          },
+          "answer": "B",
+          "solution": "Kritik noktalar $x = -2$, $x = 2$ ve $x = 4$ üzerinden $f(x)$'in parçalı kuralını yazalım: 1) $x < -2$: $f(x) = (-x - 2) + (2 - x) + 2(4 - x) = 8 - 4x$. $8 - 4x \\le 22 \\iff -4x \\le 14 \\iff x \\ge -\\frac{7}{2} = -3{,}5$. Dolayısıyla $x_1 = -\\frac{7}{2}$. 2) $-2 \\le x < 2$: $f(x) = (x + 2) + (2 - x) + 2(4 - x) = 12 - 2x \\in (8, 16]$, tamamı $22$'den küçüktür. 3) $2 \\le x \\le 4$: $f(x) = (x + 2) + (x - 2) + 2(4 - x) = 8$ (sabit minimum plato; yasak bölge). 4) $x > 4$: $f(x) = (x + 2) + (x - 2) + 2(x - 4) = 4x - 8$. $4x - 8 \\le 22 \\iff 4x \\le 30 \\iff x \\le \\frac{15}{2} = 7{,}5$. Dolayısıyla $x_2 = \\frac{15}{2}$. $[2, 4]$ aralığı çıkarıldığında uygun küme $\\left[-\\frac{7}{2},\\, 2\\right) \\cup \\left(4,\\, \\frac{15}{2}\\right]$ olur. Toplam uzunluk $\\left(2 - \\left(-\\frac{7}{2}\\right)\\right) + \\left(\\frac{15}{2} - 4\\right) = \\frac{11}{2} + \\frac{7}{2} = 9\\text{ km}$ bulunur.",
+          "trapNote": "$x < -2$ bölgesinde eğimin $-2$ değil $-4$ olduğunu gözden kaçırmak $x_1 = -5$ vererek $\\frac{21}{2}$ sonucuna, $[2, 4]$ yasak bölgesini çıkarmayı unutmak ise $11$ sonucuna götürür.",
+          "verifyRef": "verify_mat_03_12"
+        },
+        {
+          "id": "MAT-03-13",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.16",
+            "KB2.19",
+            "MAB1",
+            "MAB2",
+            "E3.6"
+          ],
+          "contextTag": "Doğrusal Fonksiyonel Eşitlik & Mutlak Değer",
+          "stem": "Gerçek sayılarda tanımlı bir $f$ doğrusal fonksiyonu her $x \\in \\mathbb{R}$ için\n$$f(2x + 1) - 3f(1 - x) = -10x - 10$$\neşitliğini sağlamaktadır.\n\nBuna göre, $g(x) = |f(x)| - 5$ fonksiyonu için $g(x) \\le 0$ eşitsizliğini sağlayan $x$ tam sayılarının toplamı kaçtır?",
+          "options": {
+            "A": "9",
+            "B": "14",
+            "C": "15",
+            "D": "18",
+            "E": "21"
+          },
+          "answer": "E",
+          "solution": "$f$ doğrusal fonksiyon olduğundan $f(x) = ax + b$ ($a, b \\in \\mathbb{R}$) yazalım. Bu durumda $f(2x + 1) = a(2x + 1) + b = 2ax + a + b$ ve $3f(1 - x) = 3(a(1 - x) + b) = -3ax + 3a + 3b$ olur. Fark alındığında $(2a - (-3a))x + (a + b - 3a - 3b) = 5ax - 2a - 2b = -10x - 10$ özdeşliği elde edilir. Katsayılar eşitlenirse $5a = -10 \\implies a = -2$ ve $-2(-2) - 2b = -10 \\implies 4 - 2b = -10 \\implies b = 7$ bulunur; yani $f(x) = -2x + 7$ tek biçimde belirlenir. $g(x) \\le 0 \\iff |-2x + 7| - 5 \\le 0 \\iff -5 \\le -2x + 7 \\le 5 \\iff -12 \\le -2x \\le -2 \\iff 1 \\le x \\le 6$. Bu aralıktaki tam sayılar $\\{1, 2, 3, 4, 5, 6\\}$ olup toplamları $1 + 2 + 3 + 4 + 5 + 6 = 21$ bulunur.",
+          "trapNote": "$-2(-2) - 2b = -10$ adımında işaret hatasıyla $-4 - 2b = -10 \\implies b = 3$ bulmak $[-1, 4]$ aralığından toplamı $9$ çıkarır; ayrıca $g(x) \\le 0$ eşitsizliğinde uç noktalar $1$ ve $6$ dahildir.",
+          "verifyRef": "verify_mat_03_13"
+        },
+        {
+          "id": "MAT-03-14",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.16",
+            "KB2.19",
+            "MAB1",
+            "E3.6",
+            "E3.10"
+          ],
+          "contextTag": "Evrensel Mutlak Değer Eşitsizlikleri",
+          "stem": "$k$ bir gerçek sayı olmak üzere,\n- $|3x - 7| + |3x + 5| > 2k - 4$\n- $|2x - 1| - |2x + 7| \\le 2k + 2$\neşitsizliklerinin **her ikisi de tüm $x \\in \\mathbb{R}$ gerçek sayıları için** sağlanmaktadır.\n\nBuna göre, $k$'nin alabileceği tam sayı değerlerinin toplamı kaçtır?",
+          "options": {
+            "A": "22",
+            "B": "25",
+            "C": "28",
+            "D": "30",
+            "E": "33"
+          },
+          "answer": "B",
+          "solution": "Birinci ifadeyi $A(x) = |3x - 7| + |3x + 5|$ olarak inceleyelim. Üçgen eşitsizliğine göre $A(x) = |7 - 3x| + |3x + 5| \\ge |(7 - 3x) + (3x + 5)| = 12$ olup bu en küçük değer $x \\in \\left[-\\frac{5}{3},\\, \\frac{7}{3}\\right]$ aralığında elde edilir. Her $x \\in \\mathbb{R}$ için $A(x) > 2k - 4$ olması $\\min A(x) > 2k - 4$ koşuluna denktir: $12 > 2k - 4 \\implies 2k < 16 \\implies k < 8$. İkinci ifadeyi $B(x) = |2x - 1| - |2x + 7|$ olarak inceleyelim: $x \\le -\\frac{7}{2}$ için $B(x) = (1 - 2x) - (-2x - 7) = 8$, $x \\ge \\frac{1}{2}$ için $B(x) = (2x - 1) - (2x + 7) = -8$ ve arada doğrusal azaldığından $B(x)$'in görüntü kümesi $[-8, 8]$'dir; yani $\\max B(x) = 8$'dir. Her $x \\in \\mathbb{R}$ için $B(x) \\le 2k + 2$ olması $\\max B(x) \\le 2k + 2$ koşuluna denktir: $8 \\le 2k + 2 \\implies 2k \\ge 6 \\implies k \\ge 3$. Sonuç olarak $3 \\le k < 8$ aralığındaki tam sayılar $\\{3, 4, 5, 6, 7\\}$ olup toplamları $3 + 4 + 5 + 6 + 7 = 25$ bulunur.",
+          "trapNote": "$A(x) > 2k - 4$ kesin eşitsizlik olduğundan $k = 8$ alınamaz ($12 > 12$ yanlıştır); $k = 8$'i dahil etmek $33$, $k = 3$'ü dışlamak ise $22$ çeldiricisini üretir.",
+          "verifyRef": "verify_mat_03_14"
+        },
+        {
+          "id": "MAT-03-15",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.10",
+            "KB2.16",
+            "MAB1",
+            "MAB2",
+            "E3.7"
+          ],
+          "contextTag": "Doğrusal Fonksiyon Ailesi & Sabit Nokta",
+          "stem": "$m$ bir gerçek sayı olmak üzere, gerçek sayılarda tanımlı\n$$f_m(x) = (2m - 5)x - 4m + 13$$\ndoğrusal fonksiyon ailesinin tüm grafikleri sabit bir $P(x_0, y_0)$ noktasından geçmektedir. Bu aile içinden seçilen bir $f_m$ fonksiyonunun **azalan** olduğu ve sıfırının ($x$-eksenini kestiği noktanın apsisinin) $[3, 5]$ kapalı aralığında yer aldığı biliniyor.\n\nBuna göre, $f_m(-1) + x_0 + y_0$ ifadesinin alabileceği **en büyük değer** ile **en küçük değerin** toplamı kaçtır?",
+          "options": {
+            "A": "18",
+            "B": "23",
+            "C": "26",
+            "D": "28",
+            "E": "32"
+          },
+          "answer": "D",
+          "solution": "Önce sabit $P(x_0, y_0)$ noktasını bulalım: $f_m(x) = m(2x - 4) + (-5x + 13)$ olduğundan $m$'den bağımsızlık $2x_0 - 4 = 0 \\implies x_0 = 2$ ve $y_0 = -5(2) + 13 = 3$ verir. Böylece $P(2, 3)$ ve $x_0 + y_0 = 5$ bulunur. $f_m$ azalan olduğundan eğim $2m - 5 < 0 \\implies m < \\frac{5}{2}$ olmalıdır. Azalan bir doğrusal fonksiyonun sıfırının $[3, 5]$ aralığında olması $f_m(3) \\ge 0$ ve $f_m(5) \\le 0$ koşullarına denktir: $f_m(3) = 3(2m - 5) - 4m + 13 = 2m - 2 \\ge 0 \\implies m \\ge 1$; $f_m(5) = 5(2m - 5) - 4m + 13 = 6m - 12 \\le 0 \\implies m \\le 2$. O hâlde $1 \\le m \\le 2$ (tüm değerler $m < \\frac{5}{2}$ koşulunu sağlar). Şimdi $f_m(-1) = -(2m - 5) - 4m + 13 = -6m + 18$ ifadesini $m \\in [1, 2]$ için sınırlayalım: $6 \\le f_m(-1) \\le 12 \\implies 11 \\le f_m(-1) + x_0 + y_0 \\le 17$. En büyük ve en küçük değerlerin toplamı $17 + 11 = 28$ bulunur.",
+          "trapNote": "Azalan fonksiyonda sıfırın $[3, 5]$ aralığında olması için $f_m(3) \\le 0, f_m(5) \\ge 0$ değil $f_m(3) \\ge 0, f_m(5) \\le 0$ yazılmalıdır; ayrıca $x_0 + y_0 = 5$ toplamını iki uca da eklemeyi unutmayın.",
+          "verifyRef": "verify_mat_03_15"
+        },
+        {
+          "id": "MAT-03-16",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.16",
+            "KB2.19",
+            "MAB1",
+            "MAB3",
+            "E3.10"
+          ],
+          "contextTag": "Parçalı Doğrusal Fonksiyonda Bire Birlik",
+          "stem": "$a$ ve $b$ gerçek sayılar olmak üzere, gerçek sayılarda tanımlı\n$$f(x) = \\begin{cases} (a - 3)x + 10, & x < 2 \\\\ (2a + 2)x + b, & x \\ge 2 \\end{cases}$$\nparçalı doğrusal fonksiyonunun **bire bir** ve **görüntü kümesinin tüm gerçek sayılar ($\\mathbb{R}$)** olduğu biliniyor.\n\nAyrıca $|f(3) - 18| = 8$ olduğuna göre, $f(-1) + f(4)$ toplamı kaçtır?",
+          "options": {
+            "A": "26",
+            "B": "34",
+            "C": "38",
+            "D": "42",
+            "E": "46"
+          },
+          "answer": "E",
+          "solution": "İki parçalı doğrusal fonksiyonun hem bire bir hem de görüntü kümesinin $\\mathbb{R}$ olması için: 1) İki kolun eğimleri aynı işaretli ve sıfırdan farklı olmalıdır: $(a - 3)(2a + 2) > 0 \\iff a > 3 \\text{ veya } a < -1$. 2) $x < 2$ ve $x \\ge 2$ kollarının görüntü aralıklarının boşluk bırakmadan ve çakışmadan $\\mathbb{R}$'yi oluşturması için $x = 2$'de uç değerler eşit olmalıdır: $2(a - 3) + 10 = 2(2a + 2) + b \\implies 2a + 4 = 4a + 4 + b \\implies b = -2a$. Şimdi $3 \\ge 2$ olduğundan $f(3) = 3(2a + 2) + b = 6a + 6 - 2a = 4a + 6$ olur. $|f(3) - 18| = 8 \\iff |4a - 12| = 8 \\iff |a - 3| = 2 \\implies a = 5 \\text{ veya } a = 1$. $a = 1$ için eğimler $m_1 = -2 < 0$ ve $m_2 = 4 > 0$ zıt işaretlidir; bu durumda $f$ bire bir olmaz ve görüntü kümesi $[6, \\infty) \\ne \\mathbb{R}$ olur, dolayısıyla $a = 1$ elenir. Tek geçerli değer $a = 5$ ($m_1 = 2 > 0, m_2 = 12 > 0$) ve $b = -10$'dur. Bu durumda $f(-1) = 2(-1) + 10 = 8$ ve $f(4) = 12(4) - 10 = 38$ olup toplam $8 + 38 = 46$ bulunur.",
+          "trapNote": "$|4a - 12| = 8$ denkleminden gelen $a = 1$ adayını eğim işaret koşuluna göre elemeyi unutmak $f(-1) + f(4) = 12 + 14 = 26$ tuzağına düşürür.",
+          "verifyRef": "verify_mat_03_16"
+        },
+        {
+          "id": "MAT-03-17",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.16",
+            "KB3.2",
+            "MAB1",
+            "MAB2",
+            "E3.6"
+          ],
+          "contextTag": "Mutlak Değer Özdeşliği & Aralık Kesişimi",
+          "stem": "$x$ bir gerçek sayı olmak üzere,\n$$|2x - 5| + |x + 1| = |3x - 4| \\quad \\text{ve} \\quad |x - 5| + |x + 4| = 9$$\ndenklemlerinin ikisini birden sağlayan $x$ gerçek sayılarının oluşturduğu kümenin toplam uzunluğu kaç birimdir?",
+          "options": {
+            "A": "$\\frac{5}{2}$",
+            "B": "$\\frac{7}{2}$",
+            "C": "$\\frac{9}{2}$",
+            "D": "$\\frac{11}{2}$",
+            "E": "9"
+          },
+          "answer": "D",
+          "solution": "Birinci denklemde $A = 2x - 5$ ve $B = x + 1$ alınırsa $A + B = 3x - 4$ olduğundan denklem $|A| + |B| = |A + B|$ biçimindedir. Bu eşitlik $A$ ve $B$'nin aynı işaretli veya sıfır olmasıyla ($A \\cdot B \\ge 0$) sağlanır: - Her ikisi $\\ge 0$: $2x - 5 \\ge 0$ ve $x + 1 \\ge 0 \\iff x \\ge \\frac{5}{2}$. - Her ikisi $\\le 0$: $2x - 5 \\le 0$ ve $x + 1 \\le 0 \\iff x \\le -1$. Böylece birinci denklemin çözüm kümesi $(-\\infty, -1] \\cup \\left[\\frac{5}{2}, \\infty\\right)$ olur. İkinci denklemde $|5 - x| + |x + 4| = |(5 - x) + (x + 4)| = 9$ olduğundan $5 - x \\ge 0$ ve $x + 4 \\ge 0 \\iff -4 \\le x \\le 5$ bulunur (ikisinin birden $\\le 0$ olması olanaksızdır). İki çözüm kümesinin kesişimi $[-4, -1] \\cup \\left[\\frac{5}{2}, 5\\right]$ aralığıdır. Toplam uzunluk $(-1 - (-4)) + \\left(5 - \\frac{5}{2}\\right) = 3 + \\frac{5}{2} = \\frac{11}{2}$ birimdir.",
+          "trapNote": "$|A| + |B| = |A + B|$ eşitliğinde yalnızca $A \\ge 0, B \\ge 0$ durumunu inceleyip $A \\le 0, B \\le 0$ kolunu unutmak $[-4, -1]$ parçasını kaybettirir ve $\\frac{5}{2}$ sonucunu verir.",
+          "verifyRef": "verify_mat_03_17"
+        },
+        {
+          "id": "MAT-03-18",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.4",
+            "KB2.16",
+            "KB3.2",
+            "MAB1",
+            "MAB3",
+            "E3.7"
+          ],
+          "contextTag": "Koordinat Düzleminde Kafes Noktası Sayımı",
+          "stem": "Dik koordinat düzleminde\n$$|x - 2| + |y + 1| \\le 3 \\quad \\text{ve} \\quad y \\ge 2x - 5$$\neşitsizlik sistemini aynı anda sağlayan $(x, y)$ tam sayı ikililerinin sayısı kaçtır?",
+          "options": {
+            "A": "11",
+            "B": "12",
+            "C": "13",
+            "D": "14",
+            "E": "15"
+          },
+          "answer": "D",
+          "solution": "Öteleme dönüşümüyle $u = x - 2$ ($x = u + 2$) ve $v = y + 1$ ($y = v - 1$) yazalım. Sistem $|u| + |v| \\le 3$ ve $v - 1 \\ge 2(u + 2) - 5 \\iff v \\ge 2u$ biçimine dönüşür. Yöntem 1 (Dilimleme): $u \\in \\{-3, -2, -1, 0, 1, 2, 3\\}$ için $|v| \\le 3 - |u|$ ve $v \\ge 2u$ sayılır: $u = -3 \\Rightarrow v \\in \\{0\\}$ ($1$ nokta); $u = -2 \\Rightarrow v \\in \\{-1, 0, 1\\}$ ($3$ nokta); $u = -1 \\Rightarrow v \\in \\{-2, -1, 0, 1, 2\\}$ ($5$ nokta); $u = 0 \\Rightarrow v \\in \\{0, 1, 2, 3\\}$ ($4$ nokta); $u = 1 \\Rightarrow v \\in \\{2\\}$ ($1$ nokta); $u = 2$ ($|v| \\le 1, v \\ge 4$) ve $u = 3$ ($v = 0, v \\ge 6$) için $0$ nokta. Toplam $1 + 3 + 5 + 4 + 1 = 14$ ikili elde edilir. Yöntem 2 (Merkezi Simetri): $|u| + |v| \\le 3$ bölgesinde toplam $1 + 3 + 5 + 7 + 5 + 3 + 1 = 25$ tam sayı noktası vardır. $v = 2u$ doğrusu $(0, 0)$ merkezinden geçtiği için bölgeyi simetrik böler; doğru üzerinde $|u| + |2u| = 3|u| \\le 3 \\implies u \\in \\{-1, 0, 1\\}$ olmak üzere $3$ nokta vardır. Kalan $25 - 3 = 22$ noktanın yarısı ($11$) doğrunun üstünde olduğundan toplam $11 + 3 = 14$ olur.",
+          "trapNote": "$y = 2x - 5$ sınır doğrusu üzerindeki $3$ noktanın tamamı ($y \\ge 2x - 5$) dahil edilir; yalnızca kesin eşitsizliği ($11$) almak veya merkez dışında sınır noktası olmadığını sanıp $13$ bulmak hatalıdır.",
+          "verifyRef": "verify_mat_03_18"
+        }
+      ]
+    }
+  ],
+  "openEnded": [
+    {
+      "id": "MAT-03-OE1",
+      "title": "Akıllı Sera Isı Regülasyonu ve Enerji Maliyeti Analizi",
+      "tymmCodes": [
+        "KB2.4",
+        "KB2.10",
+        "KB2.14",
+        "KB3.2",
+        "MAB1",
+        "MAB2",
+        "MAB3",
+        "Sürdürülebilirlik Okuryazarlığı"
+      ],
+      "totalPoints": 12,
+      "context": "Bir akıllı tarım serasında $t \\in [0, 12]$ saatlik gözlem aralığındaki iç ortam sıcaklığı $S(t)$ ($^\\circ\\text{C}$), otomasyon kayıtlarına göre aşağıdaki parçalı doğrusal fonksiyon ve grafikle modellenmiştir:\n$$S(t) = \\begin{cases} 14 + 2t, & 0 \\le t \\le 4 \\\\ 18 + t, & 4 < t \\le 8 \\\\ 42 - 2t, & 8 < t \\le 12 \\end{cases}$$\nSeranın ideal bitki büyüme sıcaklığı $21^\\circ\\text{C}$ olarak belirlenmiş ve iklimlendirme sisteminin anlık elektrik güç tüketimi, sıcaklığın ideal değerden sapmasına bağlı olarak $P(S) = 15|S - 21| + 20$ ($\\text{kW}$) fonksiyonuyla tanımlanmıştır.",
+      "svgSpec": {
+        "type": "coordinatePlot",
+        "title": "Akıllı Sera 12 Saatlik Sıcaklık Profili S(t)",
+        "width": 340,
+        "height": 215,
+        "padL": 38,
+        "padR": 24,
+        "padT": 24,
+        "padB": 28,
+        "xMin": 0,
+        "xMax": 13,
+        "yMin": 10,
+        "yMax": 29,
+        "xStep": 2,
+        "yStep": 4,
+        "xTicks": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10,
+          12
+        ],
+        "yTicks": [
+          12,
+          16,
+          20,
+          24,
+          28
+        ],
+        "xLabel": "t",
+        "yLabel": "S(t)",
+        "polylines": [
+          {
+            "points": [
+              [
+                0,
+                14
+              ],
+              [
+                4,
+                22
+              ],
+              [
+                8,
+                26
+              ],
+              [
+                12,
+                18
+              ]
+            ],
+            "color": "#1D4ED8",
+            "width": 2.3
+          }
+        ],
+        "lines": [
+          {
+            "x1": 0,
+            "y1": 21,
+            "x2": 12.5,
+            "y2": 21,
+            "color": "#0F766E",
+            "width": 1.4,
+            "dashed": true,
+            "label": "İdeal S = 21",
+            "labelT": 0.78,
+            "labelDx": 0,
+            "labelDy": -7
+          },
+          {
+            "x1": 4,
+            "y1": 10,
+            "x2": 4,
+            "y2": 22,
+            "color": "#94A3B8",
+            "width": 1,
+            "dashed": true
+          },
+          {
+            "x1": 8,
+            "y1": 10,
+            "x2": 8,
+            "y2": 26,
+            "color": "#94A3B8",
+            "width": 1,
+            "dashed": true
+          },
+          {
+            "x1": 12,
+            "y1": 10,
+            "x2": 12,
+            "y2": 18,
+            "color": "#94A3B8",
+            "width": 1,
+            "dashed": true
+          }
+        ],
+        "points": [
+          {
+            "x": 0,
+            "y": 14,
+            "label": "(0, 14)",
+            "dx": 20,
+            "dy": -6,
+            "color": "#1D4ED8"
+          },
+          {
+            "x": 4,
+            "y": 22,
+            "label": "(4, 22)",
+            "dx": -18,
+            "dy": -10,
+            "color": "#1D4ED8"
+          },
+          {
+            "x": 8,
+            "y": 26,
+            "label": "(8, 26)",
+            "dx": 0,
+            "dy": -10,
+            "color": "#1D4ED8"
+          },
+          {
+            "x": 12,
+            "y": 18,
+            "label": "(12, 18)",
+            "dx": -20,
+            "dy": -10,
+            "color": "#1D4ED8"
+          }
+        ],
+        "annotations": [
+          {
+            "x": 6.5,
+            "y": 12,
+            "text": "t: saat, S(t): °C",
+            "color": "#475569"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "label": "a",
+          "prompt": "$S(t)$ fonksiyonunun $[0, 4]$, $[4, 8]$ ve $[8, 12]$ zaman aralıklarındaki değişim oranlarını (eğimlerini) hesaplayınız; seranın hangi aralıkta en hızlı ısındığını ve hangi aralıkta soğuduğunu gerekçesiyle belirtiniz.",
+          "points": 3
+        },
+        {
+          "label": "b",
+          "prompt": "Bitki sağlığı için ideal sıcaklık bandı $|S(t) - 21| \\le 3$ eşitsizliği ile tanımlanmıştır. Her üç parçayı ayrı ayrı inceleyerek bu koşulun sağlandığı $t$ zaman aralıklarını ve seranın $12$ saatlik sürede toplam kaç saat ideal bantta kaldığını bulunuz.",
+          "points": 3
+        },
+        {
+          "label": "c",
+          "prompt": "$t \\in [0, 12]$ aralığında $P(S(t)) = 15|S(t) - 21| + 20$ güç tüketiminin en küçük değerini aldığı $t$ anlarını ve sistemin $12$ saat boyunca ulaştığı en yüksek güç tüketimini ($\\text{kW}$) gerekçesiyle hesaplayınız.",
+          "points": 3
+        },
+        {
+          "label": "d",
+          "prompt": "Enerji tasarrufu modunda sistemin güç tüketiminin $50\\text{ kW}$'yi aşmaması ($P(S(t)) \\le 50$) hedeflenmektedir. Bu hedefin sağlandığı $t$ aralıklarını bularak toplam süreyi saat cinsinden hesaplayınız.",
+          "points": 3
+        }
+      ],
+      "rubric": [
+        {
+          "criterion": "1. Parçalı Değişim Oranları ve Yorum (a şıkkı)",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "$[0, 4]$ için $+2$, $[4, 8]$ için $+1$ ve $[8, 12]$ için $-2\\ ^\\circ\\text{C/saat}$ eğimlerini doğru hesaplar; en hızlı ısınmanın $[0, 4]$'te, soğumanın $[8, 12]$'de gerçekleştiğini belirtir."
+            },
+            {
+              "label": "Kısmi",
+              "points": 1,
+              "descriptor": "Eğimlerden ikisini doğru bulur veya yorumu eksik bırakır."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Değişim oranlarını kuramaz veya çözüm sunmaz."
+            }
+          ]
+        },
+        {
+          "criterion": "2. İdeal Sıcaklık Bandı Eşitsizliği (b şıkkı)",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "$18 \\le S(t) \\le 24$ eşitsizliğini her üç parçada çözerek $[2, 6] \\cup [9, 12]$ aralıklarını ve toplam $7\\text{ saat}$ süreyi doğru bulur."
+            },
+            {
+              "label": "Kısmi",
+              "points": 2,
+              "descriptor": "$18 \\le S(t) \\le 24$ dönüşümünü doğru yazar ancak bir parçadaki uç noktayı hatalı hesaplar."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Mutlak değer eşitsizliğini parçalı fonksiyona uygulayamaz."
+            }
+          ]
+        },
+        {
+          "criterion": "3. Minimum ve Maksimum Güç Analizi (c şıkkı)",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "$P_{\\min} = 20\\text{ kW}$ değerinin $t = 3{,}5$ ve $t = 10{,}5$ anlarında alındığını; $|14 - 21| = 7 > |26 - 21| = 5$ karşılaştırmasıyla $P_{\\max} = 125\\text{ kW}$ ($t = 0$) değerini doğru bulur."
+            },
+            {
+              "label": "Kısmi",
+              "points": 1,
+              "descriptor": "Yalnızca minimum anlarını doğru bulur ya da $P_{\\max}$ için tepe sıcaklığı ($26^\\circ\\text{C} \\to 95\\text{ kW}$) seçer."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Hem minimum anlarını hem maksimum gücü yanlış hesaplar."
+            }
+          ]
+        },
+        {
+          "criterion": "4. Tasarruf Modu Süresi (d şıkkı)",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "$P(S) \\le 50 \\iff |S - 21| \\le 2 \\iff 19 \\le S(t) \\le 23$ eşitsizliğini kurar; $[2{,}5,\\, 5] \\cup [9{,}5,\\, 11{,}5]$ aralıklarından toplam $4{,}5\\text{ saat}$ ($\\frac{9}{2}\\text{ saat}$) bulur."
+            },
+            {
+              "label": "Kısmi",
+              "points": 1,
+              "descriptor": "$19 \\le S(t) \\le 23$ bandını doğru belirler ancak parça kesişimlerinde işlem hatası yapar."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Güç eşitsizliğini sıcaklık bandına indirgeyemez."
+            }
+          ]
+        }
+      ],
+      "sampleSolution": "a) Parçalı doğrusal fonksiyonun her aralıktaki sabit değişim oranı (eğimi) sırasıyla: $[0, 4]$ için $\\frac{22 - 14}{4 - 0} = +2\\ ^\\circ\\text{C/saat}$, $[4, 8]$ için $\\frac{26 - 22}{8 - 4} = +1\\ ^\\circ\\text{C/saat}$ ve $[8, 12]$ için $\\frac{18 - 26}{12 - 8} = -2\\ ^\\circ\\text{C/saat}$ olur. Pozitif değişim oranı en büyük olduğu için sera $[0, 4]$ aralığında en hızlı ısınır; eğim negatif olduğundan $[8, 12]$ aralığında soğur.\nb) $|S(t) - 21| \\le 3 \\iff 18 \\le S(t) \\le 24$ eşitsizliğini her parçada çözelim: 1. parça ($0 \\le t \\le 4$): $18 \\le 14 + 2t \\le 24 \\implies 2 \\le t \\le 5$, aralıkla kesişim $[2, 4]$ ($2\\text{ saat}$). 2. parça ($4 < t \\le 8$): $18 \\le 18 + t \\le 24 \\implies 0 \\le t \\le 6$, aralıkla kesişim $(4, 6]$ ($2\\text{ saat}$). 3. parça ($8 < t \\le 12$): $18 \\le 42 - 2t \\le 24 \\implies 9 \\le t \\le 12$, aralıkla kesişim $[9, 12]$ ($3\\text{ saat}$). Birleşim $[2, 6] \\cup [9, 12]$ olup toplam süre $(6 - 2) + (12 - 9) = 4 + 3 = 7\\text{ saat}$ bulunur.\nc) $P(S) = 15|S - 21| + 20 \\ge 20$ olup en küçük değer $P_{\\min} = 20\\text{ kW}$, $S(t) = 21$ iken alınır: $[0, 4]$'te $14 + 2t = 21 \\implies t = 3{,}5$ ($\\frac{7}{2}$) saat; $(4, 8]$'de $18 + t = 21 \\implies t = 3 \\notin (4, 8]$ (çözüm yok); $(8, 12]$'de $42 - 2t = 21 \\implies t = 10{,}5$ ($\\frac{21}{2}$) saat. $S(t)$'nin görüntü kümesi $[14, 26]$ olduğundan $21$'den en büyük sapma $S(0) = 14$'te gerçekleşir: $|14 - 21| = 7 > |26 - 21| = 5$. Dolayısıyla $P_{\\max} = 15 \\cdot 7 + 20 = 125\\text{ kW}$ ($t = 0$ anında) olur.\nd) $15|S(t) - 21| + 20 \\le 50 \\iff |S(t) - 21| \\le 2 \\iff 19 \\le S(t) \\le 23$. 1. parça: $19 \\le 14 + 2t \\le 23 \\implies 2{,}5 \\le t \\le 4{,}5 \\to [2{,}5,\\, 4]$ ($1{,}5\\text{ saat}$). 2. parça: $19 \\le 18 + t \\le 23 \\implies 1 \\le t \\le 5 \\to (4,\\, 5]$ ($1\\text{ saat}$). 3. parça: $19 \\le 42 - 2t \\le 23 \\implies 9{,}5 \\le t \\le 11{,}5 \\to [9{,}5,\\, 11{,}5]$ ($2\\text{ saat}$). Birleşim $[2{,}5,\\, 5] \\cup [9{,}5,\\, 11{,}5]$ olup toplam süre $2{,}5 + 2 = 4{,}5\\text{ saat}$ ($\\frac{9}{2}\\text{ saat}$) bulunur.",
+      "verifyRef": "verify_mat_03_oe1"
+    }
+  ]
+}

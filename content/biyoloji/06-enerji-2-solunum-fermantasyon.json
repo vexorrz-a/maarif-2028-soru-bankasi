@@ -1,0 +1,1101 @@
+{
+  "meta": {
+    "bookTitle": "MAARİF 2028 · Hibrit TYT Sayısal + Türkçe Soru Bankası",
+    "subject": "Biyoloji",
+    "subjectKey": "biyoloji",
+    "gradeLevels": [
+      10
+    ],
+    "themeNumber": 6,
+    "themeId": "BIY-06",
+    "title": "Enerji II: Hücresel Solunum ve Fermantasyon",
+    "accentColor": "#15803D",
+    "accentDark": "#14532D",
+    "pastelBg": "#F0FDF4",
+    "borderColor": "#BBF7D0",
+    "estimatedPages": 7
+  },
+  "pusula": {
+    "learningOutcomes": [
+      {
+        "code": "BİY.10.1.3",
+        "text": "Oksijenli ve oksijensiz solunum evrelerini (glikoliz, pirüvat oksidasyonu, Krebs döngüsü, ETS), enerji muhasebesini ve hücresel konumlarını deneysel verilerle çözümleyebilme",
+        "processComponents": [
+          "Glikoliz, pirüvat oksidasyonu, Krebs döngüsü ve ETS basamaklarının gerçekleştiği hücresel bölgeleri, $\\text{CO}_2$, $\\text{NADH}$, $\\text{FADH}_2$ ve $\\text{ATP}$ çıktılarını hesaplar.",
+          "Oksijenli ve oksijensiz solunumda ETS kullanımını, son elektron alıcısı farkını ve oksidatif fosforilasyon verimini karşılaştırır.",
+          "Solunum katsayısı ($RQ = \\text{CO}_2/\\text{O}_2$), proton gradiyenti ve enzim inhibisyonu deney tablolarından mekanistik çıkarım yapar."
+        ]
+      },
+      {
+        "code": "BİY.10.1.4",
+        "text": "Etil alkol ve laktik asit fermantasyonlarını $\\text{NAD}^+$ rejenerasyonu, gaz/pH/ısı değişimleri, Pasteur etkisi ve fotosentez-solunum telafi noktası bağlamında bilimsel kanıtlarla değerlendirebilme",
+        "processComponents": [
+          "Kapalı deney düzeneklerinde kireç suyu bulanıklığı, bromtimol mavisi pH dönüşümü, $\\text{KOH}$ tuzağı ve manometre basıncı verilerini yorumlar.",
+          "Fotosentez-solunum telafi noktası ve farklı sıcaklıklardaki net $\\text{CO}_2$ eğrilerinden gerçek fotosentez ($P_g$) ve solunum ($R$) hızlarını ayırt eder.",
+          "Oksijenli ortamdan oksijensiz ortama geçişte glikoz tüketim hızı, etil alkol üretimi ve $\\text{ATP}$ verimi arasındaki ilişkiyi nicel olarak kurar."
+        ]
+      }
+    ],
+    "tymmBadges": {
+      "kb": [
+        "KB2.4",
+        "KB2.7",
+        "KB2.10",
+        "KB2.14",
+        "KB2.16",
+        "KB2.17",
+        "KB2.18",
+        "KB3.2"
+      ],
+      "alan": [
+        "FBAB1",
+        "FBAB2",
+        "FBAB5",
+        "FBAB7",
+        "FBAB8",
+        "FBAB10",
+        "FBAB12"
+      ],
+      "egilim": [
+        "E1.1",
+        "E1.3",
+        "E3.6",
+        "E3.7"
+      ],
+      "sdb": [
+        "SDB1.2",
+        "SDB2.2",
+        "SDB3.3"
+      ],
+      "ede": [
+        "Sağlıklı Yaşam",
+        "Sorumluluk",
+        "Tasarruf",
+        "Çalışkanlık"
+      ],
+      "okuryazarlik": [
+        "Veri Okuryazarlığı",
+        "Görsel Okuryazarlık",
+        "Bilgi Okuryazarlığı",
+        "Sürdürülebilirlik Okuryazarlığı"
+      ]
+    },
+    "keyFormulas": [
+      "Oksijenli solunum (glikoz): $\\text{C}_6\\text{H}_{12}\\text{O}_6 + 6\\text{O}_2 \\to 6\\text{CO}_2 + 6\\text{H}_2\\text{O}$ ; modern modelde ($1\\ \\text{NADH}=2{,}5\\ \\text{ATP}$, $1\\ \\text{FADH}_2=1{,}5\\ \\text{ATP}$) net $4\\ \\text{SDF} + 28\\ \\text{OF} = 32\\ \\text{ATP}$ (gliserol-3-fosfat mekiği ile $30\\ \\text{ATP}$).",
+      "Pirüvat oksidasyonu ve Krebs (1 mol glikoz = 2 pirüvat için): $2\\ \\text{CO}_2 + 2\\ \\text{NADH}$ (pirüvat oks.) ve $4\\ \\text{CO}_2 + 6\\ \\text{NADH} + 2\\ \\text{FADH}_2 + 2\\ \\text{ATP (SDF)}$ (Krebs); toplam $6\\ \\text{CO}_2$, $8\\ \\text{NADH}$, $2\\ \\text{FADH}_2$, $2\\ \\text{ATP (SDF)}$.",
+      "Etil alkol ferm.: $1\\ \\text{Glikoz} \\to 2\\ \\text{Etil alkol} + 2\\ \\text{CO}_2 + 2\\ \\text{ATP (net)}$ ; Laktik asit ferm.: $1\\ \\text{Glikoz} \\to 2\\ \\text{Laktik asit} + 2\\ \\text{ATP (net)}$ ($\\text{CO}_2$ çıkışı yok).",
+      "Solunum katsayısı ve telafi noktası: $RQ = \\frac{\\text{CO}_2\\ \\text{çıkışı}}{\\text{O}_2\\ \\text{tüketimi}}$ (glikoz: $1$, yağ asidi: $\\approx 0{,}7$, malik asit: $1{,}33$) ; Net fotosentez $P_{\\text{net}} = P_g - R$, telafi noktasında $P_g = R \\Rightarrow P_{\\text{net}} = 0$."
+    ],
+    "trapNotes": [
+      "Laktik asit fermantasyonunda $\\text{CO}_2$ çıkışı yoktur; kireç suyu bulanmaz ve izotermal kapalı kapta gaz basıncı değişmez, ancak laktik asit birikimi ortam pH'ını düşürür.",
+      "Etil alkol ve laktik asit fermantasyonlarının son basamaklarında (indirgenme) ATP üretilmez; amaç yalnızca $\\text{NADH}$ yükseltgenmesiyle glikolizin sürmesi için $\\text{NAD}^+$ rejenere etmektir.",
+      "İç zarda proton ($\\text{H}^+$) sızıntısına yol açan eşleşme çözücü maddeler ATP sentezini düşürürken, elektron akışındaki geri basınç kalktığı için $\\text{O}_2$ tüketim hızını ve ısı çıkışını artırır.",
+      "Fotosentez-solunum telafi noktasında net gaz alışverişi sıfırdır, fakat hücre içinde hem fotosentez hem solunum devam eder; $RQ > 1$ olması da oksijence zengin organik asit varlığında tek başına fermantasyon kanıtı değildir."
+    ]
+  },
+  "tests": [
+    {
+      "tier": 1,
+      "title": "TEST 01 · BASAMAK 1: HIZLI SÜREÇ GİRİŞİ",
+      "subtitle": "Evre Muhasebesi ve Glikolizden Dallanan Metabolik Yollar",
+      "questions": [
+        {
+          "id": "BIY-06-01",
+          "tier": 1,
+          "tymmCodes": [
+            "KB2.4",
+            "KB2.10",
+            "FBAB8",
+            "E3.7"
+          ],
+          "contextTag": "Mitokondri Matriks Muhasebesi",
+          "stem": "Ökaryot bir hücrede $3\\ \\text{mol}$ glikozun tamamen oksijenli solunumla parçalandığı bir süreçte, **yalnızca mitokondri matriksinde** gerçekleşen pirüvat oksidasyonu ve Krebs döngüsü evreleri inceleniyor (glikoliz ve kristadaki ETS basamakları hesap dışı bırakılacaktır). Buna göre bu iki evrede toplam açığa çıkan $(\\text{CO}_2,\\ \\text{NADH},\\ \\text{FADH}_2,\\ \\text{ATP}_{\\text{SDF}})$ mol sayıları sırasıyla aşağıdakilerin hangisinde doğru verilmiştir?",
+          "options": {
+            "A": "(18, 30, 6, 12)",
+            "B": "(12, 18, 6, 6)",
+            "C": "(18, 24, 6, 6)",
+            "D": "(18, 24, 3, 6)",
+            "E": "(12, 24, 6, 12)"
+          },
+          "answer": "C",
+          "solution": "1 mol glikoz sitoplazmadaki glikolizde 2 mol pirüvata dönüşür (2 net ATP ve 2 NADH sitoplazmada oluşur, hesaba katılmaz). Mitokondri matriksine giren 2 mol pirüvatın her biri pirüvat oksidasyonunda 1 $\\text{CO}_2$ ve 1 $\\text{NADH}$ verir; böylece 1 glikoz için $2\\ \\text{CO}_2$, $2\\ \\text{NADH}$, $0\\ \\text{FADH}_2$ ve $0\\ \\text{ATP}$ oluşur. Oluşan 2 mol Asetil-CoA iki tur Krebs döngüsüne girer; her tur $2\\ \\text{CO}_2$, $3\\ \\text{NADH}$, $1\\ \\text{FADH}_2$ ve $1\\ \\text{ATP (SDF)}$ ürettiğinden 1 glikoz için Krebs'te $4\\ \\text{CO}_2$, $6\\ \\text{NADH}$, $2\\ \\text{FADH}_2$ ve $2\\ \\text{ATP}$ sentezlenir. Matrikste 1 glikozluk toplam: $(2+4,\\ 2+6,\\ 0+2,\\ 0+2) = (6,\\ 8,\\ 2,\\ 2)$ olur. $3\\ \\text{mol}$ glikoz için bu değerler 3 ile çarpıldığında $(18,\\ 24,\\ 6,\\ 6)$ elde edilir. Doğru yanıt C'dir.",
+          "trapNote": "Öğrenciler en sık sitoplazmadaki glikolizin 2 NADH ve 2 net ATP'sini matrikse ekler (A seçeneği) veya pirüvat oksidasyonundaki $2\\ \\text{CO}_2$ ve $2\\ \\text{NADH}$'ı unutur (B seçeneği).",
+          "verifyRef": "validators/biyoloji/verify_biy_06.py::verify_biy_06_01"
+        },
+        {
+          "id": "BIY-06-02",
+          "tier": 1,
+          "tymmCodes": [
+            "KB2.4",
+            "KB2.7",
+            "FBAB2",
+            "Görsel Okuryazarlık"
+          ],
+          "contextTag": "Metabolik Yol Karar Şeması",
+          "stem": "Aşağıdaki akış şemasında, glikoliz sonunda oluşan pirüvat moleküllerinin farklı hücresel koşullarda izlediği dört temel enerji üretim yolu ($X, Y, Z, T$) sınıflandırılmıştır. Şemadaki metabolik yollar için aşağıdakilerden hangisi **kesinlikle doğrudur**?",
+          "svgSpec": {
+            "type": "flowchart",
+            "width": 425,
+            "height": 340,
+            "nodes": [
+              {
+                "id": "s",
+                "kind": "start",
+                "x": 184,
+                "y": 24,
+                "w": 186,
+                "h": 30,
+                "label": "Glikoliz (2 Pirüvat, +2 ATP)"
+              },
+              {
+                "id": "d1",
+                "kind": "decision",
+                "x": 184,
+                "y": 88,
+                "w": 126,
+                "h": 50,
+                "label": "O₂ kullanılır mı?"
+              },
+              {
+                "id": "px",
+                "kind": "process",
+                "x": 356,
+                "y": 88,
+                "w": 118,
+                "h": 40,
+                "label": "Yol X: O₂'li Solunum"
+              },
+              {
+                "id": "d2",
+                "kind": "decision",
+                "x": 156,
+                "y": 170,
+                "w": 128,
+                "h": 50,
+                "label": "ETS görev yapar mı?"
+              },
+              {
+                "id": "py",
+                "kind": "process",
+                "x": 344,
+                "y": 170,
+                "w": 132,
+                "h": 40,
+                "label": "Yol Y: İnorganik Alıcı"
+              },
+              {
+                "id": "d3",
+                "kind": "decision",
+                "x": 156,
+                "y": 250,
+                "w": 126,
+                "h": 48,
+                "label": "CO₂ çıkışı var mı?"
+              },
+              {
+                "id": "pz",
+                "kind": "process",
+                "x": 64,
+                "y": 312,
+                "w": 116,
+                "h": 34,
+                "label": "Yol Z: Etil Alkol"
+              },
+              {
+                "id": "pt",
+                "kind": "process",
+                "x": 256,
+                "y": 312,
+                "w": 124,
+                "h": 34,
+                "label": "Yol T: Laktik Asit"
+              }
+            ],
+            "edges": [
+              {
+                "from": "s",
+                "to": "d1",
+                "fromSide": "bottom",
+                "toSide": "top"
+              },
+              {
+                "from": "d1",
+                "to": "px",
+                "fromSide": "right",
+                "toSide": "left",
+                "label": "Evet",
+                "labelDx": 0,
+                "labelDy": -13
+              },
+              {
+                "from": "d1",
+                "to": "d2",
+                "fromSide": "bottom",
+                "toSide": "top",
+                "route": "step-mid",
+                "midY": 129,
+                "label": "Hayır",
+                "labelDx": 34,
+                "labelDy": 0
+              },
+              {
+                "from": "d2",
+                "to": "py",
+                "fromSide": "right",
+                "toSide": "left",
+                "label": "Evet",
+                "labelDx": 0,
+                "labelDy": -13
+              },
+              {
+                "from": "d2",
+                "to": "d3",
+                "fromSide": "bottom",
+                "toSide": "top",
+                "label": "Hayır",
+                "labelDx": 24,
+                "labelDy": 0
+              },
+              {
+                "from": "d3",
+                "to": "pz",
+                "fromSide": "left",
+                "toSide": "top",
+                "route": "step-down",
+                "label": "Evet",
+                "labelDx": -16,
+                "labelDy": -11
+              },
+              {
+                "from": "d3",
+                "to": "pt",
+                "fromSide": "right",
+                "toSide": "top",
+                "route": "step-down",
+                "label": "Hayır",
+                "labelDx": 16,
+                "labelDy": -11
+              }
+            ]
+          },
+          "options": {
+            "A": "Y, Z ve T yollarının hiçbirinde son elektron alıcısı $\\text{O}_2$ değildir; ancak yalnızca Y yolunda oksidatif fosforilasyonla ATP üretilir.",
+            "B": "Z ve T yollarında $\\text{NAD}^+$ rejenerasyonu gerçekleşmediği için glikoliz tepkimesi her glikozda yalnızca bir kez başlayabilir.",
+            "C": "Y yolunda ETS'nin son elektron alıcısı organik bir molekül olan pirüvattır.",
+            "D": "Z yolunda birim glikoz başına elde edilen net 2 ATP, asetaldehitin etil alkole indirgenmesi sırasında sentezlenir.",
+            "E": "T yolunda glikoliz evresinde harcanan ATP sayısı, X yolundaki glikoliz evresinde harcanandan daha fazladır."
+          },
+          "answer": "A",
+          "solution": "Akış şeması izlendiğinde X oksijenli solunumu ($\\text{O}_2$ ve ETS var), Y oksijensiz solunumu ($\\text{O}_2$ yok, ETS ve $\\text{NO}_3^-/\\text{SO}_4^{2-}$ gibi inorganik son elektron alıcısı var), Z etil alkol fermantasyonunu ($\\text{O}_2$ yok, ETS yok, $\\text{CO}_2$ çıkar) ve T laktik asit fermantasyonunu ($\\text{O}_2$ yok, ETS yok, $\\text{CO}_2$ çıkmaz) temsil eder. Y, Z ve T'nin hiçbirinde $\\text{O}_2$ son elektron alıcısı değildir; ETS üzerinden oksidatif fosforilasyon (OF) yalnızca Y yolunda gerçekleşir (A doğru). Z ve T'de $\\text{NAD}^+$ rejenerasyonu yapılır (B yanlış). Y'de son alıcı inorganiktir, pirüvat değildir (C yanlış). Z'de net 2 ATP glikolizde SDF ile üretilir, asetaldehitin etil alkole indirgenmesinde ATP çıkmaz (D yanlış). Her dört yolun da glikolizinde 2 ATP harcanır (E yanlış).",
+          "trapNote": "Öğrenciler sıklıkla oksijensiz solunum ile fermantasyonu eş anlamlı sanarak oksijensiz solunumda ETS ve oksidatif fosforilasyonun çalışmadığını düşünür.",
+          "verifyRef": "validators/biyoloji/verify_biy_06.py::verify_biy_06_02"
+        }
+      ]
+    },
+    {
+      "tier": 2,
+      "title": "TEST 02 · BASAMAK 2: BAĞLAM, DENEY VE VERİ",
+      "subtitle": "Deneysel Düzenekler, Telafi Noktası, Solunum Katsayısı ve Proton Gradiyenti",
+      "questions": [
+        {
+          "id": "BIY-06-03",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.10",
+            "KB2.14",
+            "FBAB8",
+            "Veri Okuryazarlığı"
+          ],
+          "contextTag": "Eşit ATP Üretim Deneyi",
+          "stem": "Dört farklı kapalı biyoreaktörde yalnızca glikoz substrat olarak kullanılarak her kapta eşit miktarda ($64\\ \\text{mmol}$) net ATP üretilmiştir. Kap I'de zorunlu aerob bakteri, Kap II'de havasız ortamda ekmek mayası, Kap III'te yoğurt bakterisi, Kap IV'te ise sınırlı $\\text{O}_2$ verilen ortamda glikozun bir kısmını oksijenli solunumla, kalanını etil alkol fermantasyonuyla parçalayan ekmek mayası bulunmaktadır. Oksijenli solunumda $1\\ \\text{mol}$ glikozdan net $32\\ \\text{mol ATP}$ ve $6\\ \\text{mol CO}_2$, fermantasyonda ise net $2\\ \\text{mol ATP}$ üretildiği kabul edildiğine göre, **dört kapta toplam tüketilen glikoz miktarı kaç mmol'dür**?",
+          "svgSpec": {
+            "type": "groupedBarChart",
+            "title": "Kap I-IV Gaz ve ATP Verileri",
+            "width": 350,
+            "height": 195,
+            "maxY": 72,
+            "stepY": 12,
+            "unit": "mmol",
+            "categories": [
+              "Kap I",
+              "Kap II",
+              "Kap III",
+              "Kap IV"
+            ],
+            "series": [
+              {
+                "name": "O2 tük.",
+                "color": "#0284C7",
+                "values": [
+                  12,
+                  0,
+                  0,
+                  6
+                ]
+              },
+              {
+                "name": "CO2 çık.",
+                "color": "#15803D",
+                "values": [
+                  12,
+                  64,
+                  0,
+                  38
+                ]
+              },
+              {
+                "name": "Net ATP",
+                "color": "#D97706",
+                "values": [
+                  64,
+                  64,
+                  64,
+                  64
+                ]
+              }
+            ]
+          },
+          "options": {
+            "A": "51",
+            "B": "66",
+            "C": "75",
+            "D": "83",
+            "E": "85"
+          },
+          "answer": "D",
+          "solution": "Grafikteki değerler her kap için ayrı ayrı çözümlenir: Kap I (saf oksijenli solunum): $12/6 = 2\\ \\text{mmol}$ glikoz ($2 \\times 32 = 64\\ \\text{ATP}$). Kap II (saf etil alkol fermantasyonu): $64/2 = 32\\ \\text{mmol}$ glikoz ($32 \\times 2 = 64\\ \\text{ATP}$). Kap III (saf laktik asit fermantasyonu; $\\text{CO}_2 = 0$ olsa da ATP üretilmiştir): $64/2 = 32\\ \\text{mmol}$ glikoz. Kap IV (karma ekmek mayası): Tüketilen $6\\ \\text{mmol O}_2$ yalnızca oksijenli solunuma aittir; buradan $6/6 = 1\\ \\text{mmol}$ glikoz parçalanır, $6\\ \\text{mmol CO}_2$ ve $1 \\times 32 = 32\\ \\text{mmol ATP}$ üretilir. Geriye kalan $38 - 6 = 32\\ \\text{mmol CO}_2$ etil alkol fermantasyonundan gelir; bu da $32/2 = 16\\ \\text{mmol}$ glikoz ($16 \\times 2 = 32\\ \\text{mmol ATP}$, toplam $32+32=64\\ \\text{ATP}$) demektir. Kap IV toplamı $1 + 16 = 17\\ \\text{mmol}$ glikozdur. Dört kap toplamı: $2 + 32 + 32 + 17 = 83\\ \\text{mmol}$ olur. Doğru yanıt D'dir.",
+          "trapNote": "Kap III'te $\\text{CO}_2$ çıkmadığı için glikoz tüketilmediği sanılabilir (A: 51) veya Kap IV'teki $38\\ \\text{mmol CO}_2$'nin tamamı etil alkol fermantasyonuna yazılarak 19 mmol bulunur (E: 85).",
+          "verifyRef": "validators/biyoloji/verify_biy_06.py::verify_biy_06_03"
+        },
+        {
+          "id": "BIY-06-04",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.14",
+            "KB2.16",
+            "FBAB5",
+            "FBAB7",
+            "E1.3"
+          ],
+          "contextTag": "Kontrollü Tüp ve Belirteç Deneyi",
+          "stem": "Özdeş hacimde ve başlangıçta nötr pH'lı ($\\text{pH}=7$) glikoz çözeltisi içeren dört kapalı deney düzeneği $30\\,^\\circ\\text{C}$'de 30 dakika bekletilmiştir. Her düzeneğe pH belirteci olarak bromtimol mavisi (nötrde yeşil-mavi, asidikte sarı) damlatılmış, manometre ve belirtilen gaz tutucu/ayıraçlar bağlanmıştır. Tablodaki deney düzeneklerine ilişkin verilen aşağıdaki ifadelerden hangileri **doğrudur**?\n\nI. Düzenek I'de kireç suyu bulanmaz ve izotermal koşullarda gaz basıncı değişmez; ancak çözelti sarı renge döner.\nII. Düzenek II'de gaz basıncı artar, kireç suyu bulanır ve sıcaklık artışı gözlenir.\nIII. Düzenek III'te üretilen $\\text{CO}_2$ gazı $\\text{KOH}$ tarafından tutulduğu için manometre basıncı artar.\nIV. Düzenek IV'te metabolik tepkime sürdüğünden bromtimol mavisi sarı renge döner ve $\\text{CO}_2$ çıkışı gözlenir.",
+          "table": {
+            "headers": [
+              "Düzenek",
+              "Canlı ve Ön İşlem",
+              "Gaz Ortamı",
+              "Ek Bağlantı"
+            ],
+            "rows": [
+              [
+                "I",
+                "Yoğurt bakterisi (canlı)",
+                "Havasız ($\\text{N}_2$)",
+                "Kireç suyu ($\\text{Ca(OH)}_2$)"
+              ],
+              [
+                "II",
+                "Ekmek mayası (canlı)",
+                "Havasız ($\\text{N}_2$)",
+                "Kireç suyu ($\\text{Ca(OH)}_2$)"
+              ],
+              [
+                "III",
+                "Ekmek mayası (canlı)",
+                "Oksijenli ($\\text{O}_2$)",
+                "$\\text{KOH}$ ($\\text{CO}_2$ tutucu)"
+              ],
+              [
+                "IV",
+                "Ekmek mayası ($95\\,^\\circ\\text{C}$'de 15 dk kaynatılmış)",
+                "Havasız ($\\text{N}_2$)",
+                "Kireç suyu ($\\text{Ca(OH)}_2$)"
+              ]
+            ]
+          },
+          "options": {
+            "A": "Yalnız I",
+            "B": "I ve II",
+            "C": "I ve III",
+            "D": "II ve IV",
+            "E": "I, II ve III"
+          },
+          "answer": "B",
+          "solution": "Düzenek I'de yoğurt bakterisi laktik asit fermantasyonu yapar: $\\text{CO}_2$ oluşmadığı için kireç suyu bulanmaz ve gaz mol sayısı değişmez (basınç sabit kalır), fakat biriken laktik asit pH'ı düşürdüğünden bromtimol mavisi sararır (I doğru). Düzenek II'de havasız ortamdaki ekmek mayası etil alkol fermantasyonu yapar: $\\text{CO}_2$ çıkışı nedeniyle gaz basıncı artar, kireç suyu bulanır ($\\text{CaCO}_3$ çöker) ve ekzotermik tepkime sonucu sıcaklık artar (II doğru). Düzenek III'te $\\text{O}_2$ tüketilirken çıkan $\\text{CO}_2$ gazı $\\text{KOH}$ tarafından tutulduğundan kapalı kaptaki toplam gaz mol sayısı azalır, yani basınç artmaz azalır (III yanlış). Düzenek IV'te $95\\,^\\circ\\text{C}$'de kaynatılan mayanın enzimleri denatüre olduğu için fermantasyon gerçekleşmez, kontrol tüpünde renk ve gaz değişimi olmaz (IV yanlış). Doğru yanıt B'dir.",
+          "trapNote": "Öğrenciler Düzenek III'te oksijenli solunumda $\\text{O}_2$ ve $\\text{CO}_2$ katsayıları eşit olduğu için $\\text{KOH}$ varlığını gözden kaçırarak basıncın sabit kalacağını veya artacağını düşünebilir.",
+          "verifyRef": "validators/biyoloji/verify_biy_06.py::verify_biy_06_04"
+        },
+        {
+          "id": "BIY-06-05",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.10",
+            "KB2.17",
+            "FBAB8",
+            "Veri Okuryazarlığı",
+            "Görsel Okuryazarlık"
+          ],
+          "contextTag": "Fotosentez-Solunum Telafi Noktası",
+          "stem": "Sabit sıcaklık ve yeterli $\\text{CO}_2$ bulunan kapalı bir düzenekteki bir bitkinin ışık şiddetine bağlı **gerçek fotosentez hızı ($P_g$)** ve **hücresel solunum hızı ($R$)** grafikte verilmiştir. Bu bitki **12 saat $2\\ \\text{klx}$**, **6 saat $8\\ \\text{klx}$** ve **6 saat karanlık ($0\\ \\text{klx}$)** koşullarında tutulduğunda, **24 saat sonunda net kaç birim $\\text{CO}_2$ tutulumu** ($\\sum P_g - \\sum R$) gerçekleşir?",
+          "svgSpec": {
+            "type": "lineChart",
+            "title": "Işık Şiddetine Göre Gerçek Fotosentez ve Solunum",
+            "width": 350,
+            "height": 195,
+            "minY": 0,
+            "maxY": 28,
+            "stepY": 7,
+            "unit": "birim CO2/sa",
+            "categories": [
+              "0 klx",
+              "2 klx",
+              "4 klx",
+              "6 klx",
+              "8 klx",
+              "10 klx"
+            ],
+            "series": [
+              {
+                "name": "Fotosentez (Pg)",
+                "color": "#15803D",
+                "values": [
+                  0,
+                  6,
+                  12,
+                  18,
+                  22,
+                  22
+                ]
+              },
+              {
+                "name": "Solunum (R)",
+                "color": "#B45309",
+                "dashed": true,
+                "values": [
+                  6,
+                  6,
+                  6,
+                  6,
+                  6,
+                  6
+                ]
+              }
+            ]
+          },
+          "options": {
+            "A": "24",
+            "B": "96",
+            "C": "132",
+            "D": "204",
+            "E": "60"
+          },
+          "answer": "E",
+          "solution": "Grafikten her ışık şiddetinde net hız ($P_{\\text{net}} = P_g - R$) okunur: $2\\ \\text{klx}$ telafi noktasıdır ($P_g = R = 6 \\Rightarrow P_{\\text{net}} = 0$); 12 saatte net değişim $12 \\times 0 = 0$ birimdir. $8\\ \\text{klx}$'te $P_g = 22$, $R = 6$ olduğundan $P_{\\text{net}} = 16$ birim/sa; 6 saatte net kazanç $6 \\times 16 = +96$ birimdir. Karanlıkta ($0\\ \\text{klx}$) $P_g = 0$, $R = 6$ olduğundan 6 saatte net kayıp $6 \\times (-6) = -36$ birimdir. 24 saatlik toplam net $\\text{CO}_2$ tutulumu: $0 + 96 - 36 = 60$ birimdir. İkinci yöntemle sağlama: Toplam $P_g = 12(6) + 6(22) + 6(0) = 72 + 132 = 204$; toplam $R = 24(6) = 144$; $204 - 144 = 60$ birim bulunur. Doğru yanıt E'dir.",
+          "trapNote": "En yaygın hata 24 saatlik solunum yerine yalnızca gece solunumunu çıkarmak (B: 96) veya toplam gerçek fotosentezi ($204$) doğrudan net tutulum sanmaktır (D: 204).",
+          "verifyRef": "validators/biyoloji/verify_biy_06.py::verify_biy_06_05"
+        },
+        {
+          "id": "BIY-06-06",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.7",
+            "KB2.14",
+            "FBAB8",
+            "FBAB10"
+          ],
+          "contextTag": "Solunum Katsayısı (RQ) Analizi",
+          "stem": "Çimlenmekte olan dört farklı tohum grubunun (X, Y, Z, T) eşit süredeki gaz alışverişi ölçülerek aşağıdaki tablo oluşturulmuştur. Substratların oksidasyon denklemleri:\nGlikoz: $\\text{C}_6\\text{H}_{12}\\text{O}_6 + 6\\text{O}_2 \\to 6\\text{CO}_2 + 6\\text{H}_2\\text{O}$\nPalmitik asit: $\\text{C}_{16}\\text{H}_{32}\\text{O}_2 + 23\\text{O}_2 \\to 16\\text{CO}_2 + 16\\text{H}_2\\text{O}$\nMalik asit: $\\text{C}_4\\text{H}_6\\text{O}_5 + 3\\text{O}_2 \\to 4\\text{CO}_2 + 3\\text{H}_2\\text{O}$\nTablodaki veriler ve $RQ = \\text{CO}_2 / \\text{O}_2$ oranı dikkate alındığında aşağıdakilerden hangisi **kesinlikle doğrudur**?",
+          "table": {
+            "headers": [
+              "Tohum Grubu",
+              "Tüketilen $\\text{O}_2$ (mmol)",
+              "Üretilen $\\text{CO}_2$ (mmol)",
+              "Hesaplanan $RQ$"
+            ],
+            "rows": [
+              [
+                "X",
+                "18",
+                "18",
+                "1,00"
+              ],
+              [
+                "Y",
+                "23",
+                "16",
+                "0,70"
+              ],
+              [
+                "Z",
+                "9",
+                "12",
+                "1,33"
+              ],
+              [
+                "T",
+                "0",
+                "10",
+                "Tanımsız"
+              ]
+            ]
+          },
+          "options": {
+            "A": "Tohum T'de $\\text{O}_2$ tüketilmeden $\\text{CO}_2$ oluşması, hücrelerde laktik asit fermantasyonunun yapıldığını kanıtlar.",
+            "B": "Tohum Z'de $RQ > 1$ çıkması tek başına fermantasyon kanıtı değildir; malik asit gibi oksijence zengin bir organik asidin oksijenli solunumu da aynı oranı verebilir.",
+            "C": "Tohum Y'de tüketilen her $1\\ \\text{mol O}_2$ başına açığa çıkan $\\text{CO}_2$ miktarı, Tohum X'tekinden daha fazladır.",
+            "D": "Eşit kütledeki glikoz ve palmitik asit tamamen okside edildiğinde, glikozdan daha fazla metabolik su ve enerji elde edilir.",
+            "E": "Tohum X'te $RQ = 1$ olması, yalnızca pirüvat oksidasyonu ve Krebs evrelerinde $\\text{O}_2$ harcanmadığından ETS'nin çalışmadığını gösterir."
+          },
+          "answer": "B",
+          "solution": "Tablodaki solunum katsayıları incelendiğinde: X grubunda $18/18 = 1{,}00$ (karbonhidrat/glikoz oksijenli solunumuyla uyumlu), Y grubunda $16/23 \\approx 0{,}70$ (hidrojen oranı yüksek palmitik asit gibi yağ asidi ağırlıklı oksidasyon), Z grubunda $12/9 = 4/3 \\approx 1{,}33$ ve T grubunda $\\text{O}_2 = 0$, $\\text{CO}_2 = 10$ (etil alkol fermantasyonu; laktik asitte $\\text{CO}_2$ çıkmaz, A yanlış) görülür. Malik asit denklemi kontrol edildiğinde $RQ = 4/3 \\approx 1{,}33$ olduğundan, Z'deki $RQ > 1$ sonucu hem karma oksijenli+etil alkol solunumundan hem de saf malik asit oksijenli solunumundan kaynaklanabilir (B doğru). Y'de $\\text{CO}_2/\\text{O}_2 = 16/23 < 1$ olduğundan C yanlıştır. Yağ asitleri yüksek H/O oranı nedeniyle gram başına glikozdan daha fazla metabolik su ve ATP sağlar (D yanlış). X'te $\\text{O}_2$ ETS'nin sonunda harcanır ve ETS aktiftir (E yanlış).",
+          "trapNote": "Öğrenciler çoğu zaman $RQ > 1$ görülen her durumda hücrenin mutlaka fermantasyon yaptığını varsayar; oksijence zengin organik asitlerin ($\\text{C}_4\\text{H}_6\\text{O}_5$) oksijenli solunumunu gözden kaçırır.",
+          "verifyRef": "validators/biyoloji/verify_biy_06.py::verify_biy_06_06"
+        },
+        {
+          "id": "BIY-06-07",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.14",
+            "KB2.16",
+            "FBAB7",
+            "FBAB12",
+            "E3.6"
+          ],
+          "contextTag": "Mitokondri Proton Gradiyenti İnhibisyonu",
+          "stem": "Bol $\\text{O}_2$, pirüvat, $\\text{ADP}$ ve $\\text{P}_i$ içeren özdeş mitokondri süspansiyonlarına üç farklı madde (X, Y, Z) ayrı ayrı ekleniyor:\n- **Madde X:** İç zarda $\\text{H}^+$ iyonlarının ATP sentaz dışından matrikse sızmasına yol açar.\n- **Madde Y:** İç zar bütünlüğünü bozmadan yalnızca ATP sentaz kanalını doğrudan tıkar.\n- **Madde Z:** ETS'nin son basamağından $\\text{O}_2$'ye elektron aktarımını tamamen durdurur.\nMadde eklendikten hemen sonraki **ilk ölçüm aralığında** kontrol grubuna göre beklenen değişimler için aşağıdakilerden hangisi **kesinlikle doğrudur**?",
+          "options": {
+            "A": "Madde X eklendiğinde ATP sentezi dururken, $\\text{O}_2$ tüketim hızı ve ısı çıkışı da hızla sıfıra iner.",
+            "B": "Madde Y eklendiğinde zarlar arası boşluğun pH değeri hızla yükselerek matriksle eşitlenir.",
+            "C": "Madde Z eklendiğinde $\\text{NADH}$ ve $\\text{FADH}_2$ molekülleri hızla yükseltgenerek azalır.",
+            "D": "Madde X'te $\\text{O}_2$ tüketim hızı ve ısı çıkışı artarken zarlar arası boşluk ile matriks arası pH farkı azalır; Madde Y ve Z'de ise $\\text{O}_2$ tüketim hızı azalır.",
+            "E": "Üç madde de Krebs döngüsüne giren Asetil-CoA miktarını aynı oranda artırarak $\\text{CO}_2$ çıkışını yükseltir."
+          },
+          "answer": "D",
+          "solution": "Madde X eşleşmeyi çözücü (proton sızıntısı yapan) etki gösterir: $\\text{H}^+$ iyonları ATP sentazdan geçmeden matrikse döndüğünden zarlar arası boşluk ile matriks arasındaki pH farkı (derişim gradiyenti) azalır ve ATP sentezi çöker. Proton geri basıncı kalktığı için ETS elektron akışı hızlanır; buna bağlı olarak $\\text{O}_2$ tüketim hızı artar ve kullanılmayan enerji ısı olarak açığa çıkar (A yanlış, D'nin ilk kısmı doğru). Madde Y ATP sentazı tıkadığında $\\text{H}^+$ iyonları zarlar arası boşlukta birikir, yani zarlar arası pH daha da düşer (pH farkı büyür, B yanlış) ve biriken geri basınç ETS ile $\\text{O}_2$ tüketimini yavaşlatır. Madde Z son elektron aktarımını durdurduğunda $\\text{O}_2$ tüketimi ve $\\text{H}^+$ pompalanması durur; $\\text{NADH}$ ve $\\text{FADH}_2$ yükseltgenemediği için birikir (C yanlış). Z ve Y'de $\\text{CO}_2$ çıkışı artmaz, azalır (E yanlış). Doğru yanıt D'dir.",
+          "trapNote": "En sık yapılan kavramsal hata, ATP üretimi duran her durumda $\\text{O}_2$ tüketiminin de duracağını varsaymaktır; proton sızıntısında (X) ATP azalırken $\\text{O}_2$ tüketimi ve ısı artar.",
+          "verifyRef": "validators/biyoloji/verify_biy_06.py::verify_biy_06_07"
+        }
+      ]
+    },
+    {
+      "tier": 3,
+      "title": "TEST 03 · BASAMAK 3: 2028 ÖSYM TAVAN VE ZENGİNLEŞTİRME",
+      "subtitle": "Çoklu Sıcaklık Eğrileri, İzotop Stokiyometrisi, Oksijensiz Solunum ve Tek-Nokta İnhibitörleri",
+      "questions": [
+        {
+          "id": "BIY-06-08",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.10",
+            "KB2.17",
+            "KB2.18",
+            "FBAB8",
+            "Görsel Okuryazarlık"
+          ],
+          "contextTag": "Sıcaklık ve Telafi Noktası Kayması",
+          "stem": "Bir bitkinin $T_1 = 20\\,^\\circ\\text{C}$ ve $T_2 = 35\\,^\\circ\\text{C}$ sabit sıcaklıklarında ışık şiddetine bağlı **net $\\text{CO}_2$ değişim hızı** ($P_{\\text{net}} = P_g - R$) aşağıdaki koordinat grafiğinde verilmiştir. Her sıcaklıkta hücresel solunum hızının ($R$) ışık şiddetinden bağımsız sabit olduğu bilindiğine göre, aşağıdaki çıkarımlardan hangisi **kesinlikle doğrudur**?",
+          "svgSpec": {
+            "type": "coordinatePlot",
+            "title": "Farklı Sıcaklıklarda Net CO2 Değişimi",
+            "width": 375,
+            "height": 215,
+            "padR": 52,
+            "xMin": 0,
+            "xMax": 11,
+            "yMin": -10,
+            "yMax": 13,
+            "xStep": 2,
+            "yStep": 2,
+            "xLabel": "Işık (klx)",
+            "yLabel": "Net CO2",
+            "xTicks": [
+              2,
+              4,
+              6,
+              8,
+              10
+            ],
+            "yTicks": [
+              -8,
+              -4,
+              0,
+              4,
+              8,
+              10
+            ],
+            "polylines": [
+              {
+                "points": [
+                  [
+                    0,
+                    -4
+                  ],
+                  [
+                    2,
+                    0
+                  ],
+                  [
+                    4,
+                    4
+                  ],
+                  [
+                    6,
+                    8
+                  ],
+                  [
+                    8,
+                    10
+                  ],
+                  [
+                    10,
+                    10
+                  ]
+                ],
+                "color": "#15803D",
+                "width": 2.2,
+                "label": "T1 (20 C)",
+                "labelPos": [
+                  8.6,
+                  10.6
+                ],
+                "labelDx": -2,
+                "labelDy": -8
+              },
+              {
+                "points": [
+                  [
+                    0,
+                    -8
+                  ],
+                  [
+                    2,
+                    -4
+                  ],
+                  [
+                    4,
+                    0
+                  ],
+                  [
+                    6,
+                    4
+                  ],
+                  [
+                    8,
+                    8
+                  ],
+                  [
+                    10,
+                    10
+                  ]
+                ],
+                "color": "#BE123C",
+                "dashed": true,
+                "width": 2.2,
+                "label": "T2 (35 C)",
+                "labelPos": [
+                  8.0,
+                  6.2
+                ],
+                "labelDx": 2,
+                "labelDy": 8
+              }
+            ],
+            "points": [
+              {
+                "x": 2,
+                "y": 0,
+                "color": "#15803D",
+                "label": "C1",
+                "dx": -9,
+                "dy": -9
+              },
+              {
+                "x": 4,
+                "y": 0,
+                "color": "#BE123C",
+                "label": "C2",
+                "dx": 9,
+                "dy": -9
+              },
+              {
+                "x": 10,
+                "y": 10,
+                "color": "#0F172A",
+                "label": "",
+                "dx": 0,
+                "dy": 0
+              }
+            ]
+          },
+          "options": {
+            "A": "$8\\ \\text{klx}$ ışık şiddetinde $T_1$ sıcaklığındaki net $\\text{CO}_2$ tutulumu daha yüksek olduğu hâlde, gerçek fotosentez hızı ($P_g$) $T_2$ sıcaklığında daha yüksektir.",
+            "B": "$4\\ \\text{klx}$ ışık şiddetinde $T_2$'de net gaz alışverişinin sıfır olması, o sıcaklıkta $P_g$ hızının $T_1$'dekinden düşük olduğunu kanıtlar.",
+            "C": "$10\\ \\text{klx}$'te iki eğri kesiştiği için $T_1$ ve $T_2$ sıcaklıklarında gerçek fotosentez hızları birbirine eşittir ($10$ birim).",
+            "D": "Işık şiddeti $2\\ \\text{klx}$'ten $6\\ \\text{klx}$'e çıktığında $T_2$'de hücresel solunum hızı $8$ birimden $12$ birime yükselmiştir.",
+            "E": "Bitki 12 saat $6\\ \\text{klx}$ ışık ve 12 saat karanlıkta tutulursa $T_2$ sıcaklığında net kuru ağırlık artışı sağlanır."
+          },
+          "answer": "A",
+          "solution": "Karanlıktaki ($0\\ \\text{klx}$) değerlerden solunum hızları okunur: $R_1 = 4$, $R_2 = 8$ birimdir. Gerçek fotosentez hızı $P_g = P_{\\text{net}} + R$ ile bulunur. $8\\ \\text{klx}$'te: $T_1$'de $P_{\\text{net}} = 10$ ve $P_{g,1} = 10 + 4 = 14$ iken, $T_2$'de $P_{\\text{net}} = 8$ ve $P_{g,2} = 8 + 8 = 16$'dır ($10 > 8$ olmasına karşın $16 > 14$! A doğru). $4\\ \\text{klx}$'te $P_{g,1} = 4 + 4 = 8$ ve $P_{g,2} = 0 + 8 = 8$ olduğundan eşittir (B yanlış). $10\\ \\text{klx}$'te net hızlar $10$'a eşittir ancak $P_{g,1} = 14$ ve $P_{g,2} = 18$ farklıdır (C yanlış). Solunum hızı sabit ($R_2 = 8$) olup $6\\ \\text{klx}$'te $12$ olan değer $P_{g,2}$'dir (D yanlış). $T_2$'de 12 saat $6\\ \\text{klx}$ + 12 saat karanlık net toplamı: $12(4) + 12(-8) = 48 - 96 = -48 < 0$ olduğundan kuru ağırlık artmaz, azalır (E yanlış). Doğru yanıt A'dır.",
+          "trapNote": "Net $\\text{CO}_2$ eğrilerinin kesiştiği noktada ($10\\ \\text{klx}$) gerçek fotosentez hızları eşit sanılır ve $8\\ \\text{klx}$'te daha yüksek net hız veren $T_1$'in daha hızlı fotosentez yaptığı düşünülür.",
+          "verifyRef": "validators/biyoloji/verify_biy_06.py::verify_biy_06_08"
+        },
+        {
+          "id": "BIY-06-09",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.10",
+            "KB2.14",
+            "FBAB8",
+            "E3.7"
+          ],
+          "contextTag": "İzotop İzleme ve Çift Substrat Stokiyometrisi",
+          "stem": "Oksijenli solunum yapan bir kültür ortamına karbon atomları $^{14}\\text{C}$ ile işaretlenmiş glikoz ($\\text{C}_6\\text{H}_{12}\\text{O}_6$) ve **işaretlenmemiş** pirüvat ($\\text{C}_3\\text{H}_4\\text{O}_3$) eklenerek ortam havasına $^{18}\\text{O}_2$ veriliyor. Pirüvatın doğrudan mitokondriye alınarak (glikolizden geçmeden) oksitlendiği tam yıkım sonunda toplam **$30\\ \\text{mol CO}_2$** üretilmiş ve **$28\\ \\text{mol}\\ ^{18}\\text{O}_2$** harcanmıştır. ($\\text{C}_3\\text{H}_4\\text{O}_3 + \\frac{5}{2}\\text{O}_2 \\to 3\\text{CO}_2 + 2\\text{H}_2\\text{O}$ ; modelde $1\\ \\text{NADH} = 2{,}5\\ \\text{ATP}$, $1\\ \\text{FADH}_2 = 1{,}5\\ \\text{ATP}$ alınacaktır.)\nBuna göre açığa çıkan **$^{14}\\text{CO}_2$ miktarı (mol)** ile toplam **net $\\text{ATP}$ üretimi (mol)** sırasıyla hangi seçenekte doğru verilmiştir?",
+          "options": {
+            "A": "(12, 146)",
+            "B": "(18, 160)",
+            "C": "(20, 146)",
+            "D": "(18, 152)",
+            "E": "(18, 146)"
+          },
+          "answer": "E",
+          "solution": "Glikoz miktarına $a\\ \\text{mol}$, dışarıdan verilen pirüvat miktarına $b\\ \\text{mol}$ diyelim. Denklemlerden: $\\text{CO}_2 \\Rightarrow 6a + 3b = 30$ ve $\\text{O}_2 \\Rightarrow 6a + 2{,}5b = 28$ yazılır. İki denklem taraf tarafa çıkarıldığında $0{,}5b = 2 \\Rightarrow b = 4\\ \\text{mol}$ pirüvat bulunur. Yerine koyulduğunda $6a + 12 = 30 \\Rightarrow 6a = 18 \\Rightarrow a = 3\\ \\text{mol}$ glikoz elde edilir. $^{14}\\text{C}$ işareti yalnızca glikozda olduğundan üretilen $^{14}\\text{CO}_2 = 6a = 18\\ \\text{mol}$'dür ($^{18}\\text{O}$ ise ETS sonunda ilk olarak metabolik $\\text{H}_2^{18}\\text{O}$ yapısına geçer). Net ATP hesabı: 1 mol glikoz için $4\\ \\text{SDF} + 10(2{,}5) + 2(1{,}5) = 32\\ \\text{ATP}$; 1 mol pirüvat için (glikoliz yok) pirüvat oks. ($1\\ \\text{NADH}$) + 1 tur Krebs ($3\\ \\text{NADH} + 1\\ \\text{FADH}_2 + 1\\ \\text{SDF}$) $= 4(2{,}5) + 1(1{,}5) + 1 = 12{,}5\\ \\text{ATP}$'dir. Toplam net ATP: $3(32) + 4(12{,}5) = 96 + 50 = 146\\ \\text{mol}$ bulunur. Doğru yanıt E'dir.",
+          "trapNote": "En büyük tuzak, 1 mol pirüvatı yarım mol glikoz sanarak 16 ATP almaktır ($96 + 64 = 160$, B seçeneği); bu yaklaşım glikolizde oluşan net 2 ATP ve 2 NADH'ı fazladan sayar.",
+          "verifyRef": "validators/biyoloji/verify_biy_06.py::verify_biy_06_09"
+        },
+        {
+          "id": "BIY-06-10",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.4",
+            "KB2.14",
+            "KB2.16",
+            "FBAB7",
+            "FBAB10"
+          ],
+          "contextTag": "Aerobik, Anaerobik ve Fermantasyon Sentezi",
+          "stem": "Glikoz içeren üç farklı besi ortamında üç tek hücreli türün ($X, Y, Z$) üreme ve gaz profili aşağıdaki tabloda kaydedilmiştir. ($Z$ türü, oksijensiz koşullarda $\\text{NO}_3^-$ iyonunu son elektron alıcısı olarak kullanan bir bakteridir.)\n\nBuna göre aşağıdaki çıkarımlardan hangileri **kesinlikle doğrudur**?\nI. $Y$ canlısının Ortam 1 yerine Ortam 2'ye alındığında eşit ATP üretimi için daha çok glikoz tüketmesi, ETS devreden çıktığında üretimin yalnızca glikolizdeki SDF ile sınırlanmasından kaynaklanır.\nII. $Z$ canlısı Ortam 3'te ETS kullanmadığından birim glikoz başına ATP verimi, $Y$ canlısının Ortam 2'deki verimine eşittir.\nIII. $X$ canlısının Ortam 1'deki ve $Z$ canlısının Ortam 3'teki ortak özelliği, son elektron alıcısı olarak $\\text{O}_2$ kullanmalarıdır.\nIV. Üç tür de yaşadıkları uygun ortamlarda glikoliz evresinde $\\text{NAD}^+$ indirgenmesini ve net 2 ATP SDF üretimini ortak olarak gerçekleştirir.",
+          "table": {
+            "headers": [
+              "Tür",
+              "Ortam 1 ($\\text{O}_2$'li)",
+              "Ortam 2 ($\\text{O}_2$'siz, $\\text{NO}_3^-$ yok)",
+              "Ortam 3 ($\\text{O}_2$'siz, $\\text{NO}_3^-$ var)"
+            ],
+            "rows": [
+              [
+                "$X$ (Zorunlu aerob)",
+                "Hızlı üreme, yüksek ATP",
+                "Üreme yok",
+                "Üreme yok"
+              ],
+              [
+                "$Y$ (Ekmek mayası)",
+                "Hızlı üreme, yüksek ATP",
+                "Yavaş üreme, $\\text{CO}_2$ + etil alkol",
+                "Yavaş üreme, $\\text{CO}_2$ + etil alkol"
+              ],
+              [
+                "$Z$ (Denitrifikasyon bakt.)",
+                "Üreme yok",
+                "Üreme yok",
+                "Hızlı üreme, $\\text{N}_2$ çıkışı"
+              ]
+            ]
+          },
+          "options": {
+            "A": "Yalnız I",
+            "B": "I ve II",
+            "C": "I ve IV",
+            "D": "II ve III",
+            "E": "I, III ve IV"
+          },
+          "answer": "C",
+          "solution": "$X$ oksijenli solunum, $Y$ oksijenli solunum veya etil alkol fermantasyonu (Ortam 2 ve 3'ün özdeş olması $Y$'nin $\\text{NO}_3^-$ kullanamadığını gösterir), $Z$ ise oksijensiz solunum (ETS + $\\text{NO}_3^-$ alıcısı) yapmaktadır. Ortam 2'de $Y$'de ETS durur, yalnızca glikolizde 2 net ATP üretildiğinden aynı ATP için çok daha fazla glikoz yıkılır (I doğru). $Z$ Ortam 3'te ETS ve oksidatif fosforilasyon kullandığından birim glikoz başına ATP verimi fermantasyondan yüksektir (II yanlış). $X$'in son alıcısı $\\text{O}_2$, $Z$'ninki $\\text{NO}_3^-$'tür (III yanlış). Glikoliz üç canlıda da ortaktır: $\\text{NAD}^+$ indirgenir ve net 2 ATP SDF ile üretilir (IV doğru). Doğru yanıt C'dir.",
+          "trapNote": "Tabloda Ortam 2 ve Ortam 3 arasındaki farkı atlayan öğrenciler, oksijensiz ortamda üreyen $Z$'yi fermantasyon canlısı sanarak II numaralı ifadeyi doğru kabul edebilir.",
+          "verifyRef": "validators/biyoloji/verify_biy_06.py::verify_biy_06_10"
+        },
+        {
+          "id": "BIY-06-11",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.7",
+            "KB2.10",
+            "KB2.16",
+            "FBAB8",
+            "Sağlıklı Yaşam"
+          ],
+          "contextTag": "İskelet Kası, Olgun Alyuvar ve Yoğurt Bakterisi",
+          "stem": "Aynı sürede üç farklı hücre grubunun **her birinde eşit miktarda ($40\\ \\text{mmol}$) net $\\text{ATP}$** üretildiği belirlenmiştir:\n- **K (İskelet kası hücresi, yoğun egzersiz):** $1\\ \\text{mmol}$ glikoz oksijenli solunumda ve $4\\ \\text{mmol}$ glikoz laktik asit fermantasyonunda kullanılmıştır.\n- **L (Olgun memeli alyuvarı):** Bol $\\text{O}_2$ içeren ortamda yalnızca glikoz yıkılmıştır.\n- **M (Yoğurt bakterisi):** Havasız ortamda yalnızca glikoz yıkılmıştır.\n(Oksijenli solunumda $32\\ \\text{ATP/glikoz}$, laktik asit fermantasyonunda $2\\ \\text{ATP/glikoz}$ alınacaktır.) Buna göre aşağıdaki yargılardan hangisi **kesinlikle doğrudur**?",
+          "options": {
+            "A": "L hücresi bol $\\text{O}_2$'li ortamda bulunduğundan $40\\ \\text{mmol ATP}$ üretmek için $1{,}25\\ \\text{mmol}$ glikoz tüketmiştir.",
+            "B": "K hücresinde harcanan $\\text{O}_2$ ve açığa çıkan $\\text{CO}_2$ miktarları $6\\ \\text{mmol}$'e eşitken, L ve M'nin her birinde oluşan laktik asit miktarı K'dekinin $5$ katıdır.",
+            "C": "K hücresinde tüketilen glikoz başına ortalama net $\\text{ATP}$ kazancı $4\\ \\text{mmol/mmol}$'dür.",
+            "D": "Üç hücre grubunun her birinde açığa çıkan toplam $\\text{CO}_2$ miktarı, üretilen laktik asit miktarına eşittir.",
+            "E": "K, L ve M hücrelerinin tamamında $\\text{NAD}^+$ rejenerasyonu mitokondri kristasındaki ETS üzerinde gerçekleştirilir."
+          },
+          "answer": "B",
+          "solution": "K hücresi: $1 \\times 32 + 4 \\times 2 = 40\\ \\text{mmol ATP}$ üretir. Toplam glikoz $= 1 + 4 = 5\\ \\text{mmol}$ (ortalama verim $40/5 = 8\\ \\text{ATP/glikoz}$; C yanlış). K'de oksijenli kısımdan $6\\ \\text{mmol O}_2$ tüketilir ve $6\\ \\text{mmol CO}_2$ çıkar; laktik asit kısmından $4 \\times 2 = 8\\ \\text{mmol}$ laktik asit üretilir. L (olgun memeli alyuvarı) mitokondri içermediğinden bol $\\text{O}_2$'ye rağmen oksijenli solunum yapamaz; tıpkı prokaryot M (yoğurt bakterisi) gibi yalnızca laktik asit fermantasyonu yürütür. Her ikisi de $40/2 = 20\\ \\text{mmol}$ glikoz tüketir (A yanlış), $0\\ \\text{mmol O}_2$ harcar, $0\\ \\text{mmol CO}_2$ çıkarır ve $20 \\times 2 = 40\\ \\text{mmol}$ laktik asit üretir (D yanlış). L ve M'nin her birindeki laktik asit ($40\\ \\text{mmol}$), K'dekinin ($8\\ \\text{mmol}$) tam $40/8 = 5$ katıdır (B doğru). L ve M'de mitokondri ve ETS yoktur; $\\text{NAD}^+$ pirüvatın laktik aside indirgenmesiyle sitoplazmada yenilenir (E yanlış). Doğru yanıt B'dir.",
+          "trapNote": "Olgun memeli alyuvarının bol $\\text{O}_2$ bulunan ortamda bile mitokondrisizlik nedeniyle oksijenli solunum yapamadığını unutan öğrenciler A seçeneğine ($40/32 = 1{,}25$) yönelir.",
+          "verifyRef": "validators/biyoloji/verify_biy_06.py::verify_biy_06_11"
+        },
+        {
+          "id": "BIY-06-12",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.14",
+            "KB2.16",
+            "KB2.18",
+            "FBAB7",
+            "FBAB8",
+            "E3.6"
+          ],
+          "contextTag": "Tek-Nokta Metabolik İnhibitör Analizi",
+          "stem": "İskelet kası hücresi özütlerinde hücresel solunumun ardışık yolu $\\text{Glikoz} \\xrightarrow{E_1} \\text{Pirüvat} \\xrightarrow{E_2} \\text{Asetil-CoA} \\xrightarrow{E_3} \\text{Krebs} \\xrightarrow{E_4} \\text{ETS}$ şeklindedir. Bol $\\text{O}_2$ verilen ortamlara K, L ve M inhibitörleri ayrı ayrı eklenip $1\\ \\text{mol}$ glikoz tüketildiğindeki çıktılar tabloda ölçülmüştür. ($1\\ \\text{NADH} = 2{,}5\\ \\text{ATP}$, $1\\ \\text{FADH}_2 = 1{,}5\\ \\text{ATP}$ alınacaktır.)\nBuna göre aşağıdaki değerlendirmelerden hangisi **kesinlikle doğrudur**?",
+          "table": {
+            "headers": [
+              "Koşul (1 mol glikoz)",
+              "$\\text{O}_2$ (mol)",
+              "$\\text{CO}_2$ (mol)",
+              "Net ATP (mol)",
+              "$\\text{FADH}_2$ (mol)",
+              "Asetil-CoA / Özel Not"
+            ],
+            "rows": [
+              [
+                "Kontrol",
+                "6",
+                "6",
+                "32",
+                "2",
+                "Birikmez"
+              ],
+              [
+                "İnhibitör K",
+                "0",
+                "0",
+                "2",
+                "0",
+                "Birikmez (2 mol laktat)"
+              ],
+              [
+                "İnhibitör L",
+                "2",
+                "2",
+                "12",
+                "0",
+                "Birikir (0 mol laktat)"
+              ],
+              [
+                "İnhibitör M",
+                "6",
+                "6",
+                "4",
+                "2",
+                "Birikmez ($\\text{O}_2$ tüketim hızı artar)"
+              ]
+            ]
+          },
+          "options": {
+            "A": "İnhibitör M, glikoliz basamağını ($E_1$) durdurduğu için net ATP üretimi 4 mol düzeyinde kalmıştır.",
+            "B": "İnhibitör K eklenen ortamda $\\text{CO}_2$ oluşmaması, hücrenin etil alkol fermantasyonuna geçtiğini gösterir.",
+            "C": "İnhibitör L uygulandığında $\\text{FADH}_2$ üretimi sıfır olduğu için oksidatif fosforilasyonla ATP sentezi tamamen durmuştur.",
+            "D": "İnhibitör L, Krebs döngüsünün giriş basamağını ($E_3$) tıkamıştır; buna karşın glikoliz ve pirüvat oksidasyonunda oluşan $4\\ \\text{mol NADH}$, ETS'de $2\\ \\text{mol O}_2$ harcayarak $10\\ \\text{mol ATP}$ üretir.",
+            "E": "Kontrol grubunda üretilen $32\\ \\text{mol ATP}$'nin tamamı mitokondri kristasındaki ETS üzerinden sentezlenmiştir."
+          },
+          "answer": "D",
+          "solution": "Tablodaki her satır stokiyometrik olarak çözümlenir: Kontrol grubunda $4\\ \\text{SDF}$ (2 glikoliz + 2 Krebs) $+ 28\\ \\text{OF} = 32\\ \\text{ATP}$ üretilir (E yanlış). İnhibitör K'de $\\text{O}_2 = 0$, $\\text{CO}_2 = 0$ ve 2 mol laktat oluşması laktik asit fermantasyonudur ($E_2$ veya $E_4$ blokörü; etil alkol olsaydı $2\\ \\text{CO}_2$ çıkardı, B yanlış). İnhibitör M'de $\\text{O}_2 = 6$, $\\text{CO}_2 = 6$, $\\text{FADH}_2 = 2$ tam olduğu hâlde ATP yalnızca $4\\ \\text{mol}$ (2 glikoliz SDF + 2 Krebs SDF) olmuş ve $\\text{O}_2$ hızı artmıştır; bu durum $E_1$'in durmadığını, proton gradiyentinin bozulduğunu gösterir (A yanlış). İnhibitör L'de Asetil-CoA birikmesi ve $\\text{FADH}_2 = 0$ Krebs girişinin ($E_3$) tıkandığını kanıtlar. Ancak glikoliz (2 NADH, 2 SDF) ve pirüvat oksidasyonu (2 NADH, 2 $\\text{CO}_2$) sürer; toplam $4\\ \\text{mol NADH}$ ETS'de $4 \\times 0{,}5 = 2\\ \\text{mol O}_2$ harcar ve $4 \\times 2{,}5 = 10\\ \\text{mol ATP}$ (OF) üretir. Toplam: $2 + 10 = 12\\ \\text{ATP}$ (C yanlış, D doğru). Doğru yanıt D'dir.",
+          "trapNote": "Krebs döngüsü durduğunda ($E_3$ blokajı) hücrede tüm mitokondriyel solunumun ve ETS'nin sıfırlanacağı düşünülür; oysa glikoliz ve pirüvat oksidasyonu $4\\ \\text{NADH}$ ve $2\\ \\text{CO}_2$ üretmeye devam edebilir.",
+          "verifyRef": "validators/biyoloji/verify_biy_06.py::verify_biy_06_12"
+        }
+      ]
+    }
+  ],
+  "openEnded": [
+    {
+      "id": "BIY-06-OE1",
+      "title": "Maya Kültürlerinde Oksijen Geçişi, Pasteur Etkisi ve Fermantasyon Kinetiği",
+      "tymmCodes": [
+        "KB2.10",
+        "KB2.14",
+        "KB2.16",
+        "FBAB8",
+        "Veri Okuryazarlığı",
+        "Sürdürülebilirlik Okuryazarlığı"
+      ],
+      "totalPoints": 12,
+      "context": "Bir biyoteknoloji laboratuvarında sabit sıcaklıkta ($30\\,^\\circ\\text{C}$) ve başlangıçta çözünmüş $\\text{O}_2$ bulunduran kapalı bir biyoreaktöre ekmek mayası (*Saccharomyces cerevisiae*) ve bol miktarda glikoz eklenmiştir. 50 dakika boyunca her 10 dakikalık zaman diliminde tüketilen $\\text{O}_2$ ve üretilen $\\text{CO}_2$ miktarları (mmol/10 dk) ölçülerek aşağıdaki grafik çizilmiştir. Modelde $1\\ \\text{mol}$ glikozun oksijenli solunumunda $6\\ \\text{mol O}_2$, $6\\ \\text{mol CO}_2$ ve net $32\\ \\text{mol ATP}$; etil alkol fermantasyonunda ise $0\\ \\text{mol O}_2$, $2\\ \\text{mol CO}_2$, $2\\ \\text{mol}$ etil alkol ve net $2\\ \\text{mol ATP}$ oluştuğu kabul edilecektir.",
+      "svgSpec": {
+        "type": "lineChart",
+        "title": "Biyoreaktörde O2 ve CO2 Hızları",
+        "width": 355,
+        "height": 200,
+        "minY": 0,
+        "maxY": 32,
+        "stepY": 8,
+        "unit": "mmol/10 dk",
+        "categories": [
+          "0-10",
+          "10-20",
+          "20-30",
+          "30-40",
+          "40-50"
+        ],
+        "series": [
+          {
+            "name": "Tüketilen O2",
+            "color": "#0284C7",
+            "dashed": true,
+            "values": [
+              12,
+              12,
+              6,
+              0,
+              0
+            ]
+          },
+          {
+            "name": "Üretilen CO2",
+            "color": "#15803D",
+            "values": [
+              12,
+              12,
+              22,
+              28,
+              28
+            ]
+          }
+        ]
+      },
+      "parts": [
+        {
+          "label": "a",
+          "prompt": "0-10 dk, 20-30 dk ve 30-40 dk aralıklarında gerçekleşen metabolik yolları belirtiniz. Özellikle **20-30 dk** aralığında oksijenli solunuma ve etil alkol fermantasyonuna katılan glikoz miktarlarını (mmol), üretilen etil alkolü (mmol) ve net ATP üretimini (mmol) adım adım hesaplayınız.",
+          "points": 3
+        },
+        {
+          "label": "b",
+          "prompt": "50 dakikalık deneyin **tamamında (0-50 dk)** toplam tüketilen glikoz miktarını (mmol), açığa çıkan toplam etil alkol miktarını (mmol) ve elde edilen toplam net ATP'yi (mmol) hesaplayınız.",
+          "points": 3
+        },
+        {
+          "label": "c",
+          "prompt": "30-40 dk aralığındaki glikoz tüketim hızının 0-10 dk aralığına göre **kaç katına çıktığını** hesaplayınız ve bu artışın ATP verimi, ETS ve $\\text{NAD}^+$ rejenerasyonu açısından biyolojik nedenini açıklayınız.",
+          "points": 3
+        },
+        {
+          "label": "d",
+          "prompt": "Aynı deneyde 30-50 dk aralığında maya mantarı yerine **yoğurt bakterisi** bulunsaydı; $\\text{CO}_2$ eğrisi, kap içi gaz basıncı ve ortam pH'ı nasıl değişirdi? Maya mantarıyla gerekçeli karşılaştırınız.",
+          "points": 3
+        }
+      ],
+      "rubric": [
+        {
+          "criterion": "a) Aralıkların tanımlanması ve 20-30 dk karma çözümlemesi",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "Üç aralığı doğru sınıflandırır; 20-30 dk için 1 mmol aerobik + 8 mmol fermantasyon glikozu, 16 mmol etil alkol ve 48 mmol net ATP değerlerini eksiksiz hesaplar."
+            },
+            {
+              "label": "Kısmi",
+              "points": 2,
+              "descriptor": "Aralıkları doğru belirler, ancak fermantasyon CO₂ ayrımında veya ATP/etil alkol değerlerinden birinde işlem hatası yapar."
+            },
+            {
+              "label": "Sınırlı",
+              "points": 1,
+              "descriptor": "Yalnızca 20-30 dk'da iki yolun birlikte yürüdüğünü fark eder ya da sadece aerobik kısmı doğru bulur."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Yanıt yok veya metabolik yolları/hesapları bütünüyle hatalıdır."
+            }
+          ]
+        },
+        {
+          "criterion": "b) 0-50 dk toplam glikoz, etil alkol ve net ATP hesabı",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "Toplam 41 mmol glikoz (5 aerobik + 36 fermantasyon), 72 mmol etil alkol ve 232 mmol net ATP değerlerini doğru işlemle bulur."
+            },
+            {
+              "label": "Kısmi",
+              "points": 2,
+              "descriptor": "Üç toplam nicelikten ikisini doğru hesaplar ve doğru yöntemi gösterir."
+            },
+            {
+              "label": "Sınırlı",
+              "points": 1,
+              "descriptor": "Toplam O₂ (30 mmol) veya toplam CO₂ (102 mmol) değerlerini doğru çıkarır ancak dönüşümü tamamlayamaz."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Yanıt yok veya stokiyometrik bağlantı kurulmamıştır."
+            }
+          ]
+        },
+        {
+          "criterion": "c) Glikoz tüketim oranı ve Pasteur etkisi gerekçesi",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "14/2 = 7 kat artışını hesaplar; ETS devreden çıkınca ATP veriminin 32'den 2'ye düşmesini, sadece SDF kaldığını ve glikolizin sürmesi için NAD⁺ rejenerasyonunun zorunluluğunu açıklar."
+            },
+            {
+              "label": "Kısmi",
+              "points": 2,
+              "descriptor": "7 kat oranını doğru bulur ve ATP verimi düşüşünü kısmen açıklar, ancak ETS/NAD⁺ bağlantısı eksiktir."
+            },
+            {
+              "label": "Sınırlı",
+              "points": 1,
+              "descriptor": "Oksijensiz ortamda daha çok glikoz tüketildiğini söyler fakat oranı veya biyokimyasal nedeni kuramaz."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Yanıt yok veya oksijensiz ortamda ATP veriminin arttığını ileri sürer."
+            }
+          ]
+        },
+        {
+          "criterion": "d) Yoğurt bakterisi karşılaştırması (CO₂, basınç, pH)",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "Laktik asit fermantasyonunda CO₂ = 0 (eğri yatay eksende) ve gaz basıncının sabit kalacağını, pH'ın ise laktik asit birikimiyle düşeceğini; mayada ise hem basıncın arttığını hem CO₂ kaynaklı pH düşüşü olduğunu eksiksiz karşılaştırır."
+            },
+            {
+              "label": "Kısmi",
+              "points": 2,
+              "descriptor": "CO₂, basınç ve pH değişkenlerinden ikisini maya ile doğru gerekçelendirerek karşılaştırır."
+            },
+            {
+              "label": "Sınırlı",
+              "points": 1,
+              "descriptor": "Yalnızca laktik asit fermantasyonu adını verir veya sadece CO₂ çıkmayacağını belirtir."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Yanıt yok veya laktik asit fermantasyonunda CO₂ ve gaz basıncının artacağını savunur."
+            }
+          ]
+        }
+      ],
+      "sampleSolution": "a) 0-10 dk aralığında $\\text{O}_2 = \\text{CO}_2 = 12$ olduğundan yalnızca oksijenli solunum yürütülür ($12/6 = 2\\ \\text{mmol}$ glikoz). 30-40 dk aralığında $\\text{O}_2 = 0$, $\\text{CO}_2 = 28$ olduğundan yalnızca etil alkol fermantasyonu yapılır ($28/2 = 14\\ \\text{mmol}$ glikoz). 20-30 dk aralığında ise her iki yol birlikte çalışır: $6\\ \\text{mmol O}_2$ tüketimi $6/6 = 1\\ \\text{mmol}$ glikozun oksijenli solunumda kullanıldığını gösterir (bu kısımdan $6\\ \\text{mmol CO}_2$ ve $1 \\times 32 = 32\\ \\text{mmol ATP}$ çıkar). Kalan $22 - 6 = 16\\ \\text{mmol CO}_2$ etil alkol fermantasyonundan gelir; buradan $16/2 = 8\\ \\text{mmol}$ glikoz tüketilir, $16\\ \\text{mmol}$ etil alkol ve $8 \\times 2 = 16\\ \\text{mmol ATP}$ üretilir. 20-30 dk toplamında $9\\ \\text{mmol}$ glikoz harcanır ve $32 + 16 = 48\\ \\text{mmol}$ net ATP kazanılır.\nb) 0-50 dk boyunca toplam $\\text{O}_2 = 12+12+6+0+0 = 30\\ \\text{mmol}$ ve toplam $\\text{CO}_2 = 12+12+22+28+28 = 102\\ \\text{mmol}$'dür. Oksijenli solunuma katılan glikoz $30/6 = 5\\ \\text{mmol}$'dür ($30\\ \\text{mmol CO}_2$ üretir). Fermantasyondan gelen $\\text{CO}_2 = 102 - 30 = 72\\ \\text{mmol}$ olduğundan fermantasyon glikozu $72/2 = 36\\ \\text{mmol}$ ve toplam etil alkol $72\\ \\text{mmol}$'dür. Toplam tüketilen glikoz $5 + 36 = 41\\ \\text{mmol}$ ve toplam net ATP $5(32) + 36(2) = 160 + 72 = 232\\ \\text{mmol}$ bulunur.\nc) 0-10 dk'da glikoz tüketim hızı $2\\ \\text{mmol/10 dk}$, 30-40 dk'da ise $14\\ \\text{mmol/10 dk}$'dır; hız $14/2 = 7$ katına çıkmıştır. Oksijen tükendiğinde ETS ve oksidatif fosforilasyon durur; net ATP verimi 32'den 2'ye düştüğü için maya hücreleri enerji gereksinimini karşılamak üzere glikoliz hızını artırır (Pasteur etkisi) ve glikolizin sürmesi için $\\text{NADH}$'ı asetaldehite aktararak $\\text{NAD}^+$ rejenere eder. Buna rağmen toplam ATP hızı $64\\ \\text{mmol/10 dk}$'dan $28\\ \\text{mmol/10 dk}$'ya gerilemiştir.\nd) Yoğurt bakterisi laktik asit fermantasyonu yaptığından 30-50 dk aralığında $\\text{CO}_2$ üretilmez; $\\text{CO}_2$ eğrisi $0$ düzeyine iner. Kap içi gaz mol sayısı artmadığı için (izotermal kabulde) gaz basıncı sabit kalır; mayada ise çıkan $\\text{CO}_2$ gaz basıncını artırır. Ancak her iki durumda da ortam pH'ı düşer: yoğurt bakterisinde pH düşüşü doğrudan biriken laktik asitten, mayada ise suda çözünüp karbonik asit oluşturan $\\text{CO}_2$'den kaynaklanır.",
+      "verifyRef": "validators/biyoloji/verify_biy_06.py::verify_biy_06_oe1"
+    }
+  ]
+}

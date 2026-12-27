@@ -1,0 +1,2172 @@
+{
+  "meta": {
+    "bookTitle": "MAARİF 2028 · Hibrit TYT Sayısal + Türkçe Soru Bankası",
+    "subject": "Matematik",
+    "subjectKey": "matematik",
+    "gradeLevels": [
+      10
+    ],
+    "themeNumber": 4,
+    "themeId": "MAT-04",
+    "title": "Nicelikler ve Değişimler II: Referans Fonksiyonlar, Ters ve Bileşke",
+    "accentColor": "#1D4ED8",
+    "accentDark": "#1E3A8A",
+    "pastelBg": "#EFF6FF",
+    "borderColor": "#BFDBFE",
+    "estimatedPages": 10
+  },
+  "pusula": {
+    "learningOutcomes": [
+      {
+        "code": "MAT.10.2.1",
+        "text": "Karesel ($x^2$), karekök ($\\sqrt{x}$) ve rasyonel ($\\frac{1}{x}$) referans fonksiyonlarının dönüşümlerini ve nitel özelliklerini çözümleyebilme",
+        "processComponents": [
+          "Dönüşüm parametrelerinden tepe noktası, artma-azalma aralıkları, maksimum-minimum, sıfırlar ve işaret özelliklerini belirler.",
+          "Sınırlı tanım aralıklarında uç nokta ve tepe noktası karşılaştırmasıyla tam görüntü kümesini oluşturur."
+        ]
+      },
+      {
+        "code": "MAT.10.2.2",
+        "text": "Fonksiyon olma, bire birlik, örtenlik, ters fonksiyon ve bileşke işlemlerini cebirsel ve grafiksel temsiller arasında ilişkilendirebilme",
+        "processComponents": [
+          "Bire bir ve örtenlik koşullarına göre ters fonksiyonun varlığını denetler ve $y=x$ simetrisini yorumlar.",
+          "Bileşke fonksiyonun tanım kümesini iç ve dış fonksiyon kısıtlarıyla birlikte kurar ve $(f \\circ g)^{-1} = g^{-1} \\circ f^{-1}$ kuralını uygular."
+        ]
+      },
+      {
+        "code": "MAT.10.2.3",
+        "text": "Karesel, karekök ve rasyonel fonksiyonları içeren denklem ve eşitsizlikleri gerçek yaşam ve deneysel bağlamlarda çözebilme",
+        "processComponents": [
+          "Köklü eşitsizliklerde tanım kümesi ve sağ taraf işaret vakalarını ayrı inceleyerek yalancı veya kayıp kökleri önler.",
+          "Rasyonel ve grafiksel eşitsizliklerde tanımsızlık noktalarını ve çift katlı köklerin izole çözümlerini işaret tablosuyla denetler."
+        ]
+      }
+    ],
+    "tymmBadges": {
+      "kb": [
+        "KB2.4",
+        "KB2.10",
+        "KB2.14",
+        "KB2.16",
+        "KB3.2"
+      ],
+      "alan": [
+        "MAB1",
+        "MAB2",
+        "MAB3",
+        "MAB4"
+      ],
+      "egilim": [
+        "E1.3",
+        "E3.6",
+        "E3.7"
+      ],
+      "sdb": [
+        "SDB1.2",
+        "SDB3.3"
+      ],
+      "ede": [
+        "Sorumluluk",
+        "Çalışkanlık",
+        "Tasarruf"
+      ],
+      "okuryazarlik": [
+        "Görsel Okuryazarlık",
+        "Veri Okuryazarlığı",
+        "Bilgi Okuryazarlığı"
+      ]
+    },
+    "keyFormulas": [
+      "Karesel referans dönüşümü: $f(x) = a(x - r)^2 + k$ için tepe noktası $T(r, k)$, simetri ekseni $x = r$ olup $f$, $[r, \\infty)$ ve $(-\\infty, r]$ aralıklarında ayrı ayrı bire birdir.",
+      "Karekök referans dönüşümü: $g(x) = a\\sqrt{b(x - h)} + k$ için tanım koşulu $b(x - h) \\ge 0$; kısıtlı karesel fonksiyonun tersi karekök fonksiyonudur.",
+      "Rasyonel referans dönüşümü: $h(x) = \\frac{a}{x - p} + q$ ($a \\ne 0$) için tanım kümesi $\\mathbb{R} \\setminus \\{p\\}$, görüntü kümesi $\\mathbb{R} \\setminus \\{q\\}$ ve $h^{-1}(x) = p + \\frac{a}{x - q}$ olur.",
+      "Bileşke ve ters: $D_{f \\circ g} = \\{x \\in D_g : g(x) \\in D_f\\}$ ve bire bir-örten fonksiyonlarda $(f \\circ g)^{-1} = g^{-1} \\circ f^{-1}$ eşitliği geçerlidir.",
+      "Köklü eşitsizlik kuralı: $\\sqrt{A(x)} > B(x)$ eşitsizliği $(A(x) \\ge 0 \\text{ ve } B(x) < 0)$ veya $(B(x) \\ge 0 \\text{ ve } A(x) > [B(x)]^2)$ birleşimiyle çözülür."
+    ],
+    "trapNotes": [
+      "Karesel bir fonksiyonun $[a, b]$ aralığındaki en büyük/en küçük değeri aranırken yalnızca uç noktalar değil, $r \\in [a, b]$ ise tepe noktası mutlaka kontrol edilmelidir; tersine $r \\notin [a, b]$ ise tepe noktası kabul edilmez.",
+      "$h(x) = \\frac{a}{x - p} + q$ ($a > 0$) fonksiyonu $(-\\infty, p)$ ve $(p, \\infty)$ aralıklarında ayrı ayrı azalandır; ancak $x_1 < p < x_2$ için $h(x_1) < h(x_2)$ olduğundan tüm tanım kümesinde azalan değildir.",
+      "Azalan bire bir fonksiyonlarda $f(x) = f^{-1}(x)$ denkleminin $y = x$ doğrusu dışında da $f(a) = b$ ve $f(b) = a$ biçiminde simetrik kök çiftleri bulunabilir.",
+      "$\\sqrt{A(x)} > B(x)$ eşitsizliğinde her iki tarafın doğrudan karesini almak, $B(x) < 0$ ve $A(x) \\ge 0$ olan tüm gerçek çözümlerin kaybolmasına yol açar."
+    ]
+  },
+  "tests": [
+    {
+      "tier": 1,
+      "title": "BASAMAK 1 · HIZLI SÜREÇ GİRİŞİ",
+      "subtitle": "En Geniş Tanım Kümesi, Karesel Görüntü Kümesi ve Rasyonel Ters-Bileşke",
+      "questions": [
+        {
+          "id": "MAT-04-01",
+          "tier": 1,
+          "tymmCodes": [
+            "KB2.4",
+            "MAB1",
+            "E3.7"
+          ],
+          "contextTag": "En Geniş Tanım Kümesi",
+          "stem": "Gerçel sayılarda tanımlı $f(x) = \\frac{\\sqrt{12 - 2x}}{x^2 - x - 6} + \\frac{1}{\\sqrt{x + 4}}$ fonksiyonunun en geniş tanım kümesindeki tam sayıların toplamı kaçtır?",
+          "options": {
+            "A": "8",
+            "B": "10",
+            "C": "12",
+            "D": "14",
+            "E": "15"
+          },
+          "answer": "D",
+          "solution": "Fonksiyonun gerçel değer alabilmesi için üç koşul aynı anda sağlanmalıdır: (1) Paydaki karekök için $12 - 2x \\ge 0 \\Rightarrow x \\le 6$. (2) Paydadaki karekök sıfır olamayacağından $x + 4 > 0 \\Rightarrow x > -4$. (3) İlk kesrin paydası için $x^2 - x - 6 = (x - 3)(x + 2) \\ne 0 \\Rightarrow x \\ne 3$ ve $x \\ne -2$. Bu koşulları sağlayan tam sayılar $(-4, 6] \\setminus \\{-2, 3\\}$ kümesindeki $\\{-3, -1, 0, 1, 2, 4, 5, 6\\}$ elemanlarıdır. Toplamları: $(-3) + (-1) + 0 + 1 + 2 + 4 + 5 + 6 = 14$ bulunur.",
+          "trapNote": "Paydadaki $\\sqrt{x + 4}$ ifadesi için $x + 4 \\ge 0$ yerine $x + 4 > 0$ yazılmalı ($x = -4$ dışlanmalı) ve $x^2 - x - 6 = 0$ kökleri $(-2, 3)$ çıkarılmalıdır.",
+          "verifyRef": "verify_mat_04_01"
+        },
+        {
+          "id": "MAT-04-02",
+          "tier": 1,
+          "tymmCodes": [
+            "KB2.4",
+            "MAB3",
+            "E3.6"
+          ],
+          "contextTag": "Karesel Görüntü Kümesi",
+          "stem": "$f: [-2, 5] \\to \\mathbb{R}$ fonksiyonu $f(x) = -2(x - 1)^2 + 11$ biçiminde tanımlanıyor. Bu fonksiyonun görüntü kümesi $[m, M]$ olduğuna göre, $m + M$ toplamı kaçtır?",
+          "options": {
+            "A": "-28",
+            "B": "-10",
+            "C": "-4",
+            "D": "4",
+            "E": "11"
+          },
+          "answer": "B",
+          "solution": "$f(x) = -2(x - 1)^2 + 11$ karesel fonksiyonunun başkatsayısı $a = -2 < 0$ olduğundan kolları aşağı doğrudur ve tepe noktası $T(1, 11)$ noktasındadır. $r = 1 \\in [-2, 5]$ olduğundan fonksiyon en büyük değerini tepe noktasında alır: $M = f(1) = 11$. En küçük değer, $x = 1$ simetri ekseninden en uzak uç noktada oluşur: $f(-2) = -2(-3)^2 + 11 = -7$ ve $f(5) = -2(4)^2 + 11 = -21$. Dolayısıyla $m = -21$, görüntü kümesi $[-21, 11]$ ve $m + M = -21 + 11 = -10$ bulunur.",
+          "trapNote": "Yalnızca uç noktaları ($f(-2) = -7$ ve $f(5) = -21$) değerlendirmek tepe noktasındaki $M = 11$ maksimumunu gözden kaçırıp $-28$ tuzağına düşürür.",
+          "verifyRef": "verify_mat_04_02"
+        },
+        {
+          "id": "MAT-04-03",
+          "tier": 1,
+          "tymmCodes": [
+            "KB2.10",
+            "MAB1",
+            "E3.7"
+          ],
+          "contextTag": "Rasyonel Fonksiyon & Ters",
+          "stem": "$f: \\mathbb{R} \\setminus \\{a\\} \\to \\mathbb{R} \\setminus \\{b\\}$ bire bir ve örten fonksiyonu $f(x) = \\frac{3x - 7}{x - 2}$ olarak veriliyor. Buna göre $(f^{-1} \\circ f^{-1})(5) + a + b$ işleminin sonucu kaçtır?",
+          "options": {
+            "A": "$\\frac{13}{2}$",
+            "B": "$\\frac{20}{3}$",
+            "C": "$\\frac{23}{3}$",
+            "D": "$\\frac{25}{3}$",
+            "E": "$\\frac{26}{3}$"
+          },
+          "answer": "C",
+          "solution": "$f(x) = \\frac{3x - 7}{x - 2} = 3 - \\frac{1}{x - 2}$ biçiminde yazıldığında paydayı sıfırlayan değer $a = 2$ ve görüntü kümesinde ulaşılamayan değer $b = 3$ bulunur. Ters fonksiyon $y = 3 - \\frac{1}{x - 2} \\Rightarrow x - 2 = \\frac{1}{3 - y} \\Rightarrow f^{-1}(x) = 2 + \\frac{1}{3 - x} = \\frac{2x - 7}{x - 3}$ olur. Önce $f^{-1}(5) = \\frac{2 \\cdot 5 - 7}{5 - 3} = \\frac{3}{2}$ hesaplanır. Ardından $f^{-1}\\!\\left(\\frac{3}{2}\\right) = \\frac{2 \\cdot \\frac{3}{2} - 7}{\\frac{3}{2} - 3} = \\frac{-4}{-3/2} = \\frac{8}{3}$ elde edilir. Sonuç olarak $\\frac{8}{3} + 2 + 3 = \\frac{23}{3}$ bulunur.",
+          "trapNote": "$(f^{-1} \\circ f^{-1})(5)$ ifadesinde $f^{-1}$ kuralının art arda iki kez uygulanması gerekir; ilk adımda durup $\\frac{3}{2} + 5 = \\frac{13}{2}$ işaretlenmemelidir.",
+          "verifyRef": "verify_mat_04_03"
+        }
+      ]
+    },
+    {
+      "tier": 2,
+      "title": "BASAMAK 2 · BAĞLAM, DENEY VE VERİ",
+      "subtitle": "Grafiksel Bileşke-Simetri Okuma, Deneysel Veri Modelleme ve Kısıtlı Optimizasyon",
+      "questions": [
+        {
+          "id": "MAT-04-04",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.14",
+            "MAB3",
+            "Görsel Okuryazarlık"
+          ],
+          "contextTag": "Grafikten Bileşke & Ters",
+          "stem": "Aşağıdaki dik koordinat düzleminde $f: [-1, 8] \\to [-1, 5]$ (bire bir ve örten) ile $g: [0, 4] \\to [1, 5]$ (bire bir ve örten) fonksiyonlarının grafikleri ve üzerlerindeki bazı tam sayı koordinatlı noktalar gösterilmiştir. Buna göre $(f^{-1} \\circ g)(0) - (g^{-1} \\circ f)(0) - (f \\circ g)^{-1}(3)$ değeri kaçtır?",
+          "svgSpec": {
+            "type": "coordinatePlot",
+            "title": "y = f(x) ve y = g(x) fonksiyon grafiklerinden bileşke ve ters değer okuma",
+            "width": 340,
+            "height": 220,
+            "padL": 34,
+            "padR": 24,
+            "padT": 22,
+            "padB": 26,
+            "xMin": -2,
+            "xMax": 8.5,
+            "yMin": -2,
+            "yMax": 6,
+            "xStep": 1,
+            "yStep": 1,
+            "xTicks": [
+              -1,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "yTicks": [
+              -1,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "xLabel": "x",
+            "yLabel": "y",
+            "polylines": [
+              {
+                "points": [
+                  [
+                    -1.0,
+                    -1.0
+                  ],
+                  [
+                    -0.75,
+                    0.0
+                  ],
+                  [
+                    -0.5,
+                    0.4142
+                  ],
+                  [
+                    -0.25,
+                    0.7321
+                  ],
+                  [
+                    0.0,
+                    1.0
+                  ],
+                  [
+                    0.25,
+                    1.2361
+                  ],
+                  [
+                    0.5,
+                    1.4495
+                  ],
+                  [
+                    0.75,
+                    1.6458
+                  ],
+                  [
+                    1.0,
+                    1.8284
+                  ],
+                  [
+                    1.25,
+                    2.0
+                  ],
+                  [
+                    1.5,
+                    2.1623
+                  ],
+                  [
+                    1.75,
+                    2.3166
+                  ],
+                  [
+                    2.0,
+                    2.4641
+                  ],
+                  [
+                    2.25,
+                    2.6056
+                  ],
+                  [
+                    2.5,
+                    2.7417
+                  ],
+                  [
+                    2.75,
+                    2.873
+                  ],
+                  [
+                    3.0,
+                    3.0
+                  ],
+                  [
+                    3.25,
+                    3.1231
+                  ],
+                  [
+                    3.5,
+                    3.2426
+                  ],
+                  [
+                    3.75,
+                    3.3589
+                  ],
+                  [
+                    4.0,
+                    3.4721
+                  ],
+                  [
+                    4.25,
+                    3.5826
+                  ],
+                  [
+                    4.5,
+                    3.6904
+                  ],
+                  [
+                    4.75,
+                    3.7958
+                  ],
+                  [
+                    5.0,
+                    3.899
+                  ],
+                  [
+                    5.25,
+                    4.0
+                  ],
+                  [
+                    5.5,
+                    4.099
+                  ],
+                  [
+                    5.75,
+                    4.1962
+                  ],
+                  [
+                    6.0,
+                    4.2915
+                  ],
+                  [
+                    6.25,
+                    4.3852
+                  ],
+                  [
+                    6.5,
+                    4.4772
+                  ],
+                  [
+                    6.75,
+                    4.5678
+                  ],
+                  [
+                    7.0,
+                    4.6569
+                  ],
+                  [
+                    7.25,
+                    4.7446
+                  ],
+                  [
+                    7.5,
+                    4.831
+                  ],
+                  [
+                    7.75,
+                    4.9161
+                  ],
+                  [
+                    8.0,
+                    5.0
+                  ]
+                ],
+                "color": "#1D4ED8",
+                "width": 2.1,
+                "label": "y = f(x)",
+                "labelPos": [
+                  7.2,
+                  4.7
+                ],
+                "labelDx": -28,
+                "labelDy": 14
+              },
+              {
+                "points": [
+                  [
+                    0.0,
+                    5.0
+                  ],
+                  [
+                    0.1667,
+                    4.5385
+                  ],
+                  [
+                    0.3333,
+                    4.1429
+                  ],
+                  [
+                    0.5,
+                    3.8
+                  ],
+                  [
+                    0.6667,
+                    3.5
+                  ],
+                  [
+                    0.8333,
+                    3.2353
+                  ],
+                  [
+                    1.0,
+                    3.0
+                  ],
+                  [
+                    1.1667,
+                    2.7895
+                  ],
+                  [
+                    1.3333,
+                    2.6
+                  ],
+                  [
+                    1.5,
+                    2.4286
+                  ],
+                  [
+                    1.6667,
+                    2.2727
+                  ],
+                  [
+                    1.8333,
+                    2.1304
+                  ],
+                  [
+                    2.0,
+                    2.0
+                  ],
+                  [
+                    2.1667,
+                    1.88
+                  ],
+                  [
+                    2.3333,
+                    1.7692
+                  ],
+                  [
+                    2.5,
+                    1.6667
+                  ],
+                  [
+                    2.6667,
+                    1.5714
+                  ],
+                  [
+                    2.8333,
+                    1.4828
+                  ],
+                  [
+                    3.0,
+                    1.4
+                  ],
+                  [
+                    3.1667,
+                    1.3226
+                  ],
+                  [
+                    3.3333,
+                    1.25
+                  ],
+                  [
+                    3.5,
+                    1.1818
+                  ],
+                  [
+                    3.6667,
+                    1.1176
+                  ],
+                  [
+                    3.8333,
+                    1.0571
+                  ],
+                  [
+                    4.0,
+                    1.0
+                  ]
+                ],
+                "color": "#0F766E",
+                "width": 2.1,
+                "label": "y = g(x)",
+                "labelPos": [
+                  2.2,
+                  1.85
+                ],
+                "labelDx": 10,
+                "labelDy": -8
+              }
+            ],
+            "points": [
+              {
+                "x": -1,
+                "y": -1,
+                "color": "#1D4ED8",
+                "label": "(-1,-1)",
+                "dx": 4,
+                "dy": 12
+              },
+              {
+                "x": 0,
+                "y": 1,
+                "color": "#1D4ED8",
+                "label": "(0,1)",
+                "dx": -18,
+                "dy": -4
+              },
+              {
+                "x": 3,
+                "y": 3,
+                "color": "#1D4ED8",
+                "label": "(3,3)",
+                "dx": 14,
+                "dy": -8
+              },
+              {
+                "x": 8,
+                "y": 5,
+                "color": "#1D4ED8",
+                "label": "(8,5)",
+                "dx": -12,
+                "dy": -10
+              },
+              {
+                "x": 0,
+                "y": 5,
+                "color": "#0F766E",
+                "label": "(0,5)",
+                "dx": 18,
+                "dy": -4
+              },
+              {
+                "x": 1,
+                "y": 3,
+                "color": "#0F766E",
+                "label": "(1,3)",
+                "dx": -15,
+                "dy": -8
+              },
+              {
+                "x": 4,
+                "y": 1,
+                "color": "#0F766E",
+                "label": "(4,1)",
+                "dx": 14,
+                "dy": -8
+              }
+            ]
+          },
+          "options": {
+            "A": "3",
+            "B": "4",
+            "C": "5",
+            "D": "7",
+            "E": "11"
+          },
+          "answer": "A",
+          "solution": "Grafikteki işaretli noktalardan $f(0) = 1$, $f(3) = 3$, $f(8) = 5$ ve $g(0) = 5$, $g(1) = 3$, $g(4) = 1$ okunur. Her iki fonksiyon bire bir ve örten olduğundan ters değerler doğrudan belirlenir: (1) $(f^{-1} \\circ g)(0) = f^{-1}(g(0)) = f^{-1}(5) = 8$. (2) $(g^{-1} \\circ f)(0) = g^{-1}(f(0)) = g^{-1}(1) = 4$. (3) Ters bileşke kuralıyla $(f \\circ g)^{-1}(3) = (g^{-1} \\circ f^{-1})(3) = g^{-1}(f^{-1}(3)) = g^{-1}(3) = 1$. İstenen işlem: $8 - 4 - 1 = 3$ bulunur.",
+          "trapNote": "$(f \\circ g)^{-1}(3)$ ifadesinde sırayı tersine çevirmeyi unutup $f^{-1}(g^{-1}(3)) = f^{-1}(1) = 0$ hesaplamak sonucu $4$'e kaydırır.",
+          "verifyRef": "verify_mat_04_04"
+        },
+        {
+          "id": "MAT-04-05",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.10",
+            "MAB2",
+            "MAB4",
+            "Veri Okuryazarlığı"
+          ],
+          "contextTag": "Fren Mesafesi Karesel Modeli",
+          "stem": "Bir elektrikli aracın ıslak pistteki frenleme deneyinde başlangıç hızı $v$ ($\\text{m/s}$, $v \\ge 0$) ile durma mesafesi $d(v)$ ($\\text{m}$) arasındaki ilişki $d(v) = a v^2 + b v$ karesel fonksiyonuyla modelleniyor ve ölçüm verileri aşağıdaki tabloda veriliyor. $d: [0, \\infty) \\to [0, \\infty)$ bire bir ve örten olduğuna göre, durma mesafesinin $[75, 180]$ metre aralığında kalmasını sağlayan başlangıç hızı aralığının uzunluğu ($d^{-1}(180) - d^{-1}(75)$) kaç $\\text{m/s}$'dir?",
+          "table": {
+            "headers": [
+              "Başlangıç Hızı $v$ ($\\text{m/s}$)",
+              "10",
+              "20",
+              "30"
+            ],
+            "rows": [
+              [
+                "Durma Mesafesi $d(v)$ ($\\text{m}$)",
+                "15",
+                "50",
+                "105"
+              ]
+            ]
+          },
+          "options": {
+            "A": "12",
+            "B": "15",
+            "C": "20",
+            "D": "25",
+            "E": "30"
+          },
+          "answer": "B",
+          "solution": "Tablodan $d(10) = 100a + 10b = 15 \\Rightarrow 10a + b = \\frac{3}{2}$ ve $d(20) = 400a + 20b = 50 \\Rightarrow 20a + b = \\frac{5}{2}$ elde edilir. İki denklem çıkarılırsa $10a = 1 \\Rightarrow a = \\frac{1}{10}$ ve $b = \\frac{1}{2}$ bulunur; $d(30) = \\frac{900}{10} + \\frac{30}{2} = 105$ verisi modeli doğrular. $d(v) = \\frac{1}{10}v^2 + \\frac{1}{2}v$ fonksiyonu $v \\ge 0$ için artandır. $d(v) = 75 \\Rightarrow v^2 + 5v - 750 = (v + 30)(v - 25) = 0$ denkleminden $v \\ge 0$ ile $d^{-1}(75) = 25$. $d(v) = 180 \\Rightarrow v^2 + 5v - 1800 = (v + 45)(v - 40) = 0$ denkleminden $d^{-1}(180) = 40$. Hız aralığı $[25, 40]$ ve uzunluğu $40 - 25 = 15\\text{ m/s}$ olur.",
+          "trapNote": "Tablodaki değerler arasında doğrusal oran kurmak (ör. $\\frac{180-75}{3,5} = 30$) $v^2$ teriminin yol açtığı karesel artışı ihmal eder.",
+          "verifyRef": "verify_mat_04_05"
+        },
+        {
+          "id": "MAT-04-06",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.14",
+            "MAB1",
+            "MAB3",
+            "Görsel Okuryazarlık"
+          ],
+          "contextTag": "y = x Simetrisi & Karesel-Karekök",
+          "stem": "Şekilde tepe noktası $T(1, 1)$ olan $f: [1, \\infty) \\to [1, \\infty)$ karesel fonksiyonunun grafiği ile tersi $f^{-1}$ fonksiyonunun grafiği $y = x$ doğrusu üzerindeki $T(1, 1)$ ve $P(4, 4)$ noktalarında kesişmektedir. Buna göre $f(7) + f^{-1}(28)$ toplamı kaçtır?",
+          "svgSpec": {
+            "type": "coordinatePlot",
+            "title": "f ve f ters fonksiyonlarının y = x doğrusuna göre simetrisi",
+            "width": 320,
+            "height": 225,
+            "padL": 34,
+            "padR": 26,
+            "padT": 22,
+            "padB": 26,
+            "xMin": 0,
+            "xMax": 6,
+            "yMin": 0,
+            "yMax": 6,
+            "xStep": 1,
+            "yStep": 1,
+            "xTicks": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "yTicks": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "xLabel": "x",
+            "yLabel": "y",
+            "lines": [
+              {
+                "x1": 0,
+                "y1": 0,
+                "x2": 5.8,
+                "y2": 5.8,
+                "color": "#64748B",
+                "width": 1.3,
+                "dashed": true,
+                "label": "y = x",
+                "labelT": 0.9,
+                "labelDx": 14,
+                "labelDy": -2
+              }
+            ],
+            "polylines": [
+              {
+                "points": [
+                  [
+                    1.0,
+                    1.0
+                  ],
+                  [
+                    1.1583,
+                    1.0084
+                  ],
+                  [
+                    1.3167,
+                    1.0334
+                  ],
+                  [
+                    1.475,
+                    1.0752
+                  ],
+                  [
+                    1.6333,
+                    1.1337
+                  ],
+                  [
+                    1.7917,
+                    1.2089
+                  ],
+                  [
+                    1.95,
+                    1.3008
+                  ],
+                  [
+                    2.1083,
+                    1.4095
+                  ],
+                  [
+                    2.2667,
+                    1.5348
+                  ],
+                  [
+                    2.425,
+                    1.6769
+                  ],
+                  [
+                    2.5833,
+                    1.8356
+                  ],
+                  [
+                    2.7417,
+                    2.0111
+                  ],
+                  [
+                    2.9,
+                    2.2033
+                  ],
+                  [
+                    3.0583,
+                    2.4122
+                  ],
+                  [
+                    3.2167,
+                    2.6379
+                  ],
+                  [
+                    3.375,
+                    2.8802
+                  ],
+                  [
+                    3.5333,
+                    3.1393
+                  ],
+                  [
+                    3.6917,
+                    3.415
+                  ],
+                  [
+                    3.85,
+                    3.7075
+                  ],
+                  [
+                    4.0083,
+                    4.0167
+                  ],
+                  [
+                    4.1667,
+                    4.3426
+                  ],
+                  [
+                    4.325,
+                    4.6852
+                  ],
+                  [
+                    4.4833,
+                    5.0445
+                  ],
+                  [
+                    4.6417,
+                    5.4206
+                  ],
+                  [
+                    4.8,
+                    5.8133
+                  ]
+                ],
+                "color": "#1D4ED8",
+                "width": 2.1,
+                "label": "y = f(x)",
+                "labelPos": [
+                  4.5,
+                  5.0833
+                ],
+                "labelDx": -36,
+                "labelDy": -8
+              },
+              {
+                "points": [
+                  [
+                    1.0,
+                    1.0
+                  ],
+                  [
+                    1.0084,
+                    1.1583
+                  ],
+                  [
+                    1.0334,
+                    1.3167
+                  ],
+                  [
+                    1.0752,
+                    1.475
+                  ],
+                  [
+                    1.1337,
+                    1.6333
+                  ],
+                  [
+                    1.2089,
+                    1.7917
+                  ],
+                  [
+                    1.3008,
+                    1.95
+                  ],
+                  [
+                    1.4095,
+                    2.1083
+                  ],
+                  [
+                    1.5348,
+                    2.2667
+                  ],
+                  [
+                    1.6769,
+                    2.425
+                  ],
+                  [
+                    1.8356,
+                    2.5833
+                  ],
+                  [
+                    2.0111,
+                    2.7417
+                  ],
+                  [
+                    2.2033,
+                    2.9
+                  ],
+                  [
+                    2.4122,
+                    3.0583
+                  ],
+                  [
+                    2.6379,
+                    3.2167
+                  ],
+                  [
+                    2.8802,
+                    3.375
+                  ],
+                  [
+                    3.1393,
+                    3.5333
+                  ],
+                  [
+                    3.415,
+                    3.6917
+                  ],
+                  [
+                    3.7075,
+                    3.85
+                  ],
+                  [
+                    4.0167,
+                    4.0083
+                  ],
+                  [
+                    4.3426,
+                    4.1667
+                  ],
+                  [
+                    4.6852,
+                    4.325
+                  ],
+                  [
+                    5.0445,
+                    4.4833
+                  ],
+                  [
+                    5.4206,
+                    4.6417
+                  ],
+                  [
+                    5.8133,
+                    4.8
+                  ]
+                ],
+                "color": "#BE123C",
+                "width": 2.1,
+                "label": "y = f^-1(x)",
+                "labelPos": [
+                  5.0833,
+                  4.5
+                ],
+                "labelDx": -18,
+                "labelDy": 14
+              }
+            ],
+            "points": [
+              {
+                "x": 1,
+                "y": 1,
+                "color": "#0F172A",
+                "label": "T(1,1)",
+                "dx": 18,
+                "dy": 11
+              },
+              {
+                "x": 4,
+                "y": 4,
+                "color": "#0F172A",
+                "label": "P(4,4)",
+                "dx": -18,
+                "dy": -8
+              }
+            ]
+          },
+          "options": {
+            "A": "5",
+            "B": "13",
+            "C": "17",
+            "D": "19",
+            "E": "23"
+          },
+          "answer": "E",
+          "solution": "Tepe noktası $T(1, 1)$ olan karesel fonksiyon $f(x) = a(x - 1)^2 + 1$ ($x \\ge 1$) biçimindedir. Grafik $P(4, 4)$ noktasından geçtiğinden $a(4 - 1)^2 + 1 = 4 \\Rightarrow 9a = 3 \\Rightarrow a = \\frac{1}{3}$ bulunur. Buradan $f(x) = \\frac{1}{3}(x - 1)^2 + 1$ ve $x \\ge 1$ kısıtında tersi $f^{-1}(x) = 1 + \\sqrt{3(x - 1)}$ olur. $f(7) = \\frac{1}{3}(7 - 1)^2 + 1 = \\frac{36}{3} + 1 = 13$ ve $f^{-1}(28) = 1 + \\sqrt{3(28 - 1)} = 1 + \\sqrt{81} = 10$ hesaplanır. Toplam $f(7) + f^{-1}(28) = 13 + 10 = 23$ bulunur.",
+          "trapNote": "Ters fonksiyonu bulurken $x \\ge 1$ tanım kümesi nedeniyle $1 + \\sqrt{3(x-1)}$ pozitif dalı seçilmelidir; negatif dal seçilirse $1 - 9 = -8$ ile $5$ elde edilir.",
+          "verifyRef": "verify_mat_04_06"
+        },
+        {
+          "id": "MAT-04-07",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.16",
+            "MAB2",
+            "E3.6"
+          ],
+          "contextTag": "Karekök Modeli & Eşitsizlik",
+          "stem": "Bir malzeme laboratuvarında bir alaşımın yüzey sertlik endeksi $S(t)$, ısıl işlem süresi $t$ (dakika, $t \\ge 3$) olmak üzere $S(t) = a\\sqrt{t - 3} + b$ karekök fonksiyonuyla modellenmiştir. Deneyde $S(3) = 12$ ve $S(7) = 22$ ölçülmüştür. Kalite kontrol onayının verilebilmesi için $S(t) > t + 15$ koşulunu sağlayan $t$ tam sayı değerlerinin toplamı kaçtır?",
+          "options": {
+            "A": "38",
+            "B": "45",
+            "C": "50",
+            "D": "57",
+            "E": "65"
+          },
+          "answer": "A",
+          "solution": "$S(3) = a\\sqrt{0} + b = 12 \\Rightarrow b = 12$ bulunur. $S(7) = a\\sqrt{7 - 3} + 12 = 22 \\Rightarrow 2a = 10 \\Rightarrow a = 5$ olduğundan $S(t) = 5\\sqrt{t - 3} + 12$ ($t \\ge 3$) olur. Eşitsizlik: $5\\sqrt{t - 3} + 12 > t + 15 \\Rightarrow 5\\sqrt{t - 3} > t + 3$. $t \\ge 3$ için her iki taraf pozitif olduğundan kare alınabilir: $25(t - 3) > (t + 3)^2 \\Rightarrow 25t - 75 > t^2 + 6t + 9 \\Rightarrow t^2 - 19t + 84 < 0 \\Rightarrow (t - 7)(t - 12) < 0$. Çözüm aralığı $(7, 12)$ olup bu aralıktaki tam sayılar $8, 9, 10, 11$'dir ve toplamları $8 + 9 + 10 + 11 = 38$ bulunur.",
+          "trapNote": "Eşitsizlik kesin büyüklük ($>$) içerdiğinden $S(7) = 22 = 7 + 15$ ve $S(12) = 27 = 12 + 15$ sınır noktaları çözüme dahil edilmemelidir ($38 + 7 + 12 = 57$ tuzağı).",
+          "verifyRef": "verify_mat_04_07"
+        },
+        {
+          "id": "MAT-04-08",
+          "tier": 2,
+          "tymmCodes": [
+            "KB3.2",
+            "MAB2",
+            "Tasarruf"
+          ],
+          "contextTag": "Kısıtlı Karesel Optimizasyon",
+          "stem": "Bir enerji laboratuvarında dikdörtgen biçimindeki güneş test panelinin üç kenarı toplam $36\\text{ m}$ uzunluğunda yalıtım şeridiyle çevrelenecek, dördüncü kenarı ise sabit duvara yaslanacaktır. Bağlantı hattı gereği duvara paralel kenar en az $22\\text{ m}$, duvara dik kenarların her biri ise en az $2\\text{ m}$ olmak zorundadır. Buna göre panelin alanı en fazla kaç $\\text{m}^2$ olabilir?",
+          "options": {
+            "A": "130",
+            "B": "144",
+            "C": "154",
+            "D": "160",
+            "E": "162"
+          },
+          "answer": "C",
+          "solution": "Duvara dik kenar uzunluğu $x$ metre seçilirse duvara paralel kenar $L = 36 - 2x$ metre olur. Alan fonksiyonu $A(x) = x(36 - 2x) = -2x^2 + 36x = -2(x - 9)^2 + 162$ biçimindedir. Kısıtlar: $x \\ge 2$ ve $36 - 2x \\ge 22 \\Rightarrow 2x \\le 14 \\Rightarrow x \\le 7$, yani geçerli tanım aralığı $x \\in [2, 7]$ olur. Karesel fonksiyonun tepe noktası $x = 9$ bu aralığın dışında kaldığından $A(x)$ fonksiyonu $[2, 7]$ aralığında kesin artandır. Dolayısıyla maksimum alan $x = 7$ ($L = 22$) için $A(7) = 7 \\cdot 22 = 154\\text{ m}^2$ bulunur.",
+          "trapNote": "Kısıt aralığını denetlemeden doğrudan tepe noktası $x = 9$ değerini kullanmak $L = 18 < 22$ koşulunu ihlal eder ve $162$ tuzağına düşürür.",
+          "verifyRef": "verify_mat_04_08"
+        },
+        {
+          "id": "MAT-04-09",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.16",
+            "MAB1",
+            "E3.7"
+          ],
+          "contextTag": "Bire Bir & Örtenlik Denetimi",
+          "stem": "Aşağıda belirtilen tanım ve değer kümelerinde verilen fonksiyonlardan hangileri hem bire bir hem de örtendir?\nI. $f_1: [2, \\infty) \\to [-3, \\infty),\\; f_1(x) = (x - 2)^2 - 3$\nII. $f_2: \\mathbb{R} \\setminus \\{3\\} \\to \\mathbb{R} \\setminus \\{2\\},\\; f_2(x) = \\frac{2x + 1}{x - 3}$\nIII. $f_3: [1, \\infty) \\to [0, \\infty),\\; f_3(x) = \\sqrt{x - 1} + 2$\nIV. $f_4: \\mathbb{R} \\to [1, \\infty),\\; f_4(x) = x^2 + 1$",
+          "options": {
+            "A": "Yalnız I",
+            "B": "I ve II",
+            "C": "I ve III",
+            "D": "II ve IV",
+            "E": "I, II ve III"
+          },
+          "answer": "B",
+          "solution": "I. $f_1(x) = (x - 2)^2 - 3$ fonksiyonu $x \\ge 2$ üzerinde kesin artan (bire bir) olup görüntü kümesi $[-3, \\infty)$ değer kümesine eşittir (örten); doğrudur. II. $f_2(x) = 2 + \\frac{7}{x - 3}$ için her $y \\in \\mathbb{R} \\setminus \\{2\\}$ değerine karşılık tek bir $x = 3 + \\frac{7}{y - 2} \\in \\mathbb{R} \\setminus \\{3\\}$ bulunduğundan bire bir ve örtendir; doğrudur. III. $f_3$ bire birdir ancak $\\sqrt{x - 1} \\ge 0 \\Rightarrow f_3(x) \\ge 2$ olduğundan görüntü kümesi $[2, \\infty)$ olur; örneğin $y = 1 \\in [0, \\infty)$ açıkta kalır (örten değil). IV. $f_4$ örtendir ancak $f_4(-2) = f_4(2) = 5$ olduğundan bire bir değildir. Doğru yanıt I ve II'dir.",
+          "trapNote": "Karekök fonksiyonu $f_3(x) = \\sqrt{x - 1} + 2$ bire bir olsa da $+2$ dikey ötelemesi görüntü kümesini $[2, \\infty)$ yapar; değer kümesi $[0, \\infty)$ ise örtenlik bozulur.",
+          "verifyRef": "verify_mat_04_09"
+        },
+        {
+          "id": "MAT-04-10",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.10",
+            "MAB2",
+            "MAB4",
+            "Veri Okuryazarlığı"
+          ],
+          "contextTag": "Çözelti Derişimi Rasyonel Model",
+          "stem": "Bir kimya laboratuvarında içinde $60\\text{ g}$ çözünmüş tuz bulunan $4\\text{ L}$ çözeltiye, derişimi $3\\text{ g/L}$ olan seyreltik tuzlu sudan $x$ litre ($x \\ge 0$) eklendiğinde karışımın derişimi ($\\text{g/L}$) $C(x) = \\frac{60 + 3x}{4 + x}$ rasyonel fonksiyonuyla modellenmektedir. $C: [0, \\infty) \\to (3, 15]$ bire bir ve örten olduğuna göre, karışımın derişimini $9\\text{ g/L}$ ve $5\\text{ g/L}$ düzeylerine getirmek için ayrı deneylerde eklenmesi gereken hacimlerin toplamı $C^{-1}(9) + C^{-1}(5)$ kaç litredir?",
+          "options": {
+            "A": "8",
+            "B": "12",
+            "C": "16",
+            "D": "20",
+            "E": "24"
+          },
+          "answer": "E",
+          "solution": "Fonksiyon $C(x) = \\frac{3(x + 4) + 48}{x + 4} = 3 + \\frac{48}{x + 4}$ biçiminde düzenlenir. $x \\ge 0$ için $C(x)$ kesin azalandır ve ters fonksiyonu $y = 3 + \\frac{48}{x + 4} \\Rightarrow x + 4 = \\frac{48}{y - 3} \\Rightarrow C^{-1}(y) = \\frac{48}{y - 3} - 4$ olur. Buna göre $C^{-1}(9) = \\frac{48}{9 - 3} - 4 = 8 - 4 = 4\\text{ L}$ ve $C^{-1}(5) = \\frac{48}{5 - 3} - 4 = 24 - 4 = 20\\text{ L}$ bulunur. Toplam hacim $C^{-1}(9) + C^{-1}(5) = 4 + 20 = 24\\text{ L}$ elde edilir.",
+          "trapNote": "Ters fonksiyonu bulurken başlangıç hacmi $4\\text{ L}$'yi çıkarmayı unutmak ($8 + 24 = 32$) veya yalnızca $C^{-1}(5) = 20$ değerini almak sık yapılan hatalardır.",
+          "verifyRef": "verify_mat_04_10"
+        }
+      ]
+    },
+    {
+      "tier": 3,
+      "title": "BASAMAK 3 · 2028 ÖSYM TAVAN VE ZENGİNLEŞTİRME",
+      "subtitle": "Grafiksel İzole Kökler, Köklü Vaka Analizi, Azalan Ters Kesişimleri ve Bileşke Sentezi",
+      "questions": [
+        {
+          "id": "MAT-04-11",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.16",
+            "MAB1",
+            "MAB3",
+            "Görsel Okuryazarlık"
+          ],
+          "contextTag": "Grafiksel Eşitsizlik & İzole Kök",
+          "stem": "Şekildeki dik koordinat düzleminde tepe noktası $(2, 3)$ olan ve $x$-eksenini $-1$ ile $5$ noktalarında kesen $y = f(x)$ karesel fonksiyonu ile $x$-eksenine $(2, 0)$ noktasında teğet olan $y = g(x)$ karesel fonksiyonunun grafikleri verilmiştir. Buna göre $\\frac{f(x) \\cdot g(x)}{x^2 - 3x} \\ge 0$ eşitsizliğini sağlayan $x$ tam sayılarının toplamı kaçtır?",
+          "svgSpec": {
+            "type": "coordinatePlot",
+            "title": "f(x) ve x-eksenine teğet g(x) karesel fonksiyon grafikleri",
+            "width": 340,
+            "height": 220,
+            "padL": 34,
+            "padR": 24,
+            "padT": 22,
+            "padB": 26,
+            "xMin": -2.5,
+            "xMax": 6.5,
+            "yMin": -3,
+            "yMax": 5,
+            "xStep": 1,
+            "yStep": 1,
+            "xTicks": [
+              -2,
+              -1,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "yTicks": [
+              -2,
+              -1,
+              1,
+              2,
+              3,
+              4
+            ],
+            "xLabel": "x",
+            "yLabel": "y",
+            "polylines": [
+              {
+                "points": [
+                  [
+                    -2.0,
+                    -2.3333
+                  ],
+                  [
+                    -1.75,
+                    -1.6875
+                  ],
+                  [
+                    -1.5,
+                    -1.0833
+                  ],
+                  [
+                    -1.25,
+                    -0.5208
+                  ],
+                  [
+                    -1.0,
+                    0.0
+                  ],
+                  [
+                    -0.75,
+                    0.4792
+                  ],
+                  [
+                    -0.5,
+                    0.9167
+                  ],
+                  [
+                    -0.25,
+                    1.3125
+                  ],
+                  [
+                    0.0,
+                    1.6667
+                  ],
+                  [
+                    0.25,
+                    1.9792
+                  ],
+                  [
+                    0.5,
+                    2.25
+                  ],
+                  [
+                    0.75,
+                    2.4792
+                  ],
+                  [
+                    1.0,
+                    2.6667
+                  ],
+                  [
+                    1.25,
+                    2.8125
+                  ],
+                  [
+                    1.5,
+                    2.9167
+                  ],
+                  [
+                    1.75,
+                    2.9792
+                  ],
+                  [
+                    2.0,
+                    3.0
+                  ],
+                  [
+                    2.25,
+                    2.9792
+                  ],
+                  [
+                    2.5,
+                    2.9167
+                  ],
+                  [
+                    2.75,
+                    2.8125
+                  ],
+                  [
+                    3.0,
+                    2.6667
+                  ],
+                  [
+                    3.25,
+                    2.4792
+                  ],
+                  [
+                    3.5,
+                    2.25
+                  ],
+                  [
+                    3.75,
+                    1.9792
+                  ],
+                  [
+                    4.0,
+                    1.6667
+                  ],
+                  [
+                    4.25,
+                    1.3125
+                  ],
+                  [
+                    4.5,
+                    0.9167
+                  ],
+                  [
+                    4.75,
+                    0.4792
+                  ],
+                  [
+                    5.0,
+                    -0.0
+                  ],
+                  [
+                    5.25,
+                    -0.5208
+                  ],
+                  [
+                    5.5,
+                    -1.0833
+                  ],
+                  [
+                    5.75,
+                    -1.6875
+                  ],
+                  [
+                    6.0,
+                    -2.3333
+                  ]
+                ],
+                "color": "#1D4ED8",
+                "width": 2.1,
+                "label": "y = f(x)",
+                "labelPos": [
+                  5.5,
+                  -1.0833
+                ],
+                "labelDx": -44,
+                "labelDy": 12
+              },
+              {
+                "points": [
+                  [
+                    -1.0,
+                    4.5
+                  ],
+                  [
+                    -0.8,
+                    3.92
+                  ],
+                  [
+                    -0.6,
+                    3.38
+                  ],
+                  [
+                    -0.4,
+                    2.88
+                  ],
+                  [
+                    -0.2,
+                    2.42
+                  ],
+                  [
+                    0.0,
+                    2.0
+                  ],
+                  [
+                    0.2,
+                    1.62
+                  ],
+                  [
+                    0.4,
+                    1.28
+                  ],
+                  [
+                    0.6,
+                    0.98
+                  ],
+                  [
+                    0.8,
+                    0.72
+                  ],
+                  [
+                    1.0,
+                    0.5
+                  ],
+                  [
+                    1.2,
+                    0.32
+                  ],
+                  [
+                    1.4,
+                    0.18
+                  ],
+                  [
+                    1.6,
+                    0.08
+                  ],
+                  [
+                    1.8,
+                    0.02
+                  ],
+                  [
+                    2.0,
+                    0.0
+                  ],
+                  [
+                    2.2,
+                    0.02
+                  ],
+                  [
+                    2.4,
+                    0.08
+                  ],
+                  [
+                    2.6,
+                    0.18
+                  ],
+                  [
+                    2.8,
+                    0.32
+                  ],
+                  [
+                    3.0,
+                    0.5
+                  ],
+                  [
+                    3.2,
+                    0.72
+                  ],
+                  [
+                    3.4,
+                    0.98
+                  ],
+                  [
+                    3.6,
+                    1.28
+                  ],
+                  [
+                    3.8,
+                    1.62
+                  ],
+                  [
+                    4.0,
+                    2.0
+                  ],
+                  [
+                    4.2,
+                    2.42
+                  ],
+                  [
+                    4.4,
+                    2.88
+                  ],
+                  [
+                    4.6,
+                    3.38
+                  ],
+                  [
+                    4.8,
+                    3.92
+                  ],
+                  [
+                    5.0,
+                    4.5
+                  ]
+                ],
+                "color": "#0F766E",
+                "width": 2.1,
+                "label": "y = g(x)",
+                "labelPos": [
+                  4.6,
+                  3.38
+                ],
+                "labelDx": 4,
+                "labelDy": -8
+              }
+            ],
+            "points": [
+              {
+                "x": -1,
+                "y": 0,
+                "color": "#1D4ED8",
+                "label": "(-1,0)",
+                "dx": -14,
+                "dy": 12
+              },
+              {
+                "x": 2,
+                "y": 3,
+                "color": "#1D4ED8",
+                "label": "(2,3)",
+                "dx": 0,
+                "dy": -10
+              },
+              {
+                "x": 5,
+                "y": 0,
+                "color": "#1D4ED8",
+                "label": "(5,0)",
+                "dx": 14,
+                "dy": 12
+              },
+              {
+                "x": 2,
+                "y": 0,
+                "color": "#0F766E",
+                "label": "(2,0)",
+                "dx": 12,
+                "dy": -10
+              }
+            ]
+          },
+          "options": {
+            "A": "6",
+            "B": "8",
+            "C": "10",
+            "D": "11",
+            "E": "13"
+          },
+          "answer": "C",
+          "solution": "Grafikten $f(x)$ yalnızca $(-1, 5)$ aralığında pozitif, $x \\in \\{-1, 5\\}$ için sıfır ve diğer noktalarda negatiftir. $g(x)$ ise $(2, 0)$ noktasında $x$-eksenine teğet olduğundan her $x \\in \\mathbb{R}$ için $g(x) \\ge 0$ ve $g(2) = 0$ (çift katlı kök) olur. Payda $x^2 - 3x = x(x - 3)$ olduğundan $x = 0$ ve $x = 3$ tanımsızlık noktalarıdır (çözüme dahil edilemez). İşaret incelemesi: $x < -1$ için $(-)/(+) < 0$; $[-1, 0)$ aralığında $f \\ge 0, g > 0, x(x-3) > 0$ olduğundan kesir $\\ge 0$ (tam sayı: $-1$). $(0, 3)$ aralığında $f > 0, x(x-3) < 0$ olduğundan genel işaret negatiftir; ancak $x = 2$ noktasında $g(2) = 0$ ve payda $-2 \\ne 0$ olduğundan kesir $0 \\ge 0$ olur ve $x = 2$ izole çözümdür. $(3, 5]$ aralığında $f \\ge 0, g > 0, x(x-3) > 0$ olduğundan kesir $\\ge 0$ (tam sayılar: $4, 5$). $x > 5$ için kesir negatiftir. Tam sayı çözüm kümesi $\\{-1, 2, 4, 5\\}$ olup toplam $-1 + 2 + 4 + 5 = 10$ bulunur.",
+          "trapNote": "Negatif işaretli $(0, 3)$ aralığı içinde kalan $g(2) = 0$ çift katlı kökünü unutmak sonucu $8$'e, payda kökü $x = 3$'ü dahil etmek ise $13$'e götürür.",
+          "verifyRef": "verify_mat_04_11"
+        },
+        {
+          "id": "MAT-04-12",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.16",
+            "KB3.2",
+            "MAB1",
+            "E3.6"
+          ],
+          "contextTag": "Köklü Eşitsizlik İşaret Vakası",
+          "stem": "$\\sqrt{3x + 16} > x + 2$ eşitsizliğini sağlayan tüm $x$ tam sayılarının toplamı kaçtır?",
+          "options": {
+            "A": "-12",
+            "B": "-9",
+            "C": "-7",
+            "D": "-3",
+            "E": "0"
+          },
+          "answer": "A",
+          "solution": "Önce karekökün tanım koşulu yazılır: $3x + 16 \\ge 0 \\Rightarrow x \\ge -\\frac{16}{3}$. Sağ tarafın işaretine göre iki durum incelenir: Durum 1 ($x + 2 < 0 \\Rightarrow x < -2$): Sol taraf $\\sqrt{3x + 16} \\ge 0$ daima negatif olan sağ taraftan büyüktür; dolayısıyla $[-\\frac{16}{3}, -2)$ aralığının tamamı çözümdür (tam sayılar: $-5, -4, -3$). Durum 2 ($x + 2 \\ge 0 \\Rightarrow x \\ge -2$): Her iki taraf negatif olmadığından kare alınır: $3x + 16 > (x + 2)^2 = x^2 + 4x + 4 \\Rightarrow x^2 + x - 12 < 0 \\Rightarrow (x + 4)(x - 3) < 0 \\Rightarrow -4 < x < 3$. $x \\ge -2$ ile kesiştirildiğinde $[-2, 3)$ elde edilir (tam sayılar: $-2, -1, 0, 1, 2$). İki durumun birleşimi $[-\\frac{16}{3}, 3)$ olup tam sayı çözümleri $\\{-5, -4, -3, -2, -1, 0, 1, 2\\}$ ve toplamları $-12$ bulunur.",
+          "trapNote": "Doğrudan her iki tarafın karesini almak $(x+4)(x-3) < 0 \\Rightarrow (-4, 3)$ sonucunu verir ve $x+2 < 0$ durumundaki $x = -5$ ile $x = -4$ çözümlerini kaybettirir (toplam $-3$ tuzağı).",
+          "verifyRef": "verify_mat_04_12"
+        },
+        {
+          "id": "MAT-04-13",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.16",
+            "KB3.3",
+            "MAB1",
+            "E3.6"
+          ],
+          "contextTag": "Azalan Fonksiyonda f(x) = f^-1(x)",
+          "stem": "$f: [0, \\infty) \\to \\left(-\\infty, \\frac{133}{12}\\right]$ bire bir ve örten fonksiyonu $f(x) = \\frac{133 - x^2}{12}$ biçiminde tanımlanıyor. Buna göre $f(x) = f^{-1}(x)$ denklemini sağlayan tüm gerçel $x$ değerlerinin toplamı kaçtır?",
+          "options": {
+            "A": "7",
+            "B": "12",
+            "C": "18",
+            "D": "19",
+            "E": "26"
+          },
+          "answer": "D",
+          "solution": "$f(x) = f^{-1}(x) = y$ diyelim; tanım kümeleri gereği $x \\ge 0$ ve $y \\ge 0$ olmalıdır. $y = f(x)$ ve $x = f(y)$ olduğundan $y = \\frac{133 - x^2}{12}$ ve $x = \\frac{133 - y^2}{12}$ sistemi kurulur. İki denklem taraf tarafa çıkarılırsa $y - x = \\frac{y^2 - x^2}{12} = \\frac{(y - x)(y + x)}{12}$ elde edilir. Buradan $(y - x)\\left(1 - \\frac{x + y}{12}\\right) = 0$ bulunur ve iki dal ortaya çıkar: Dal 1 ($y = x$): $12x = 133 - x^2 \\Rightarrow x^2 + 12x - 133 = (x + 19)(x - 7) = 0$; $x \\ge 0$ için $x = 7$ ($f(7) = 7$). Dal 2 ($x + y = 12 \\Rightarrow y = 12 - x$): $12 - x = \\frac{133 - x^2}{12} \\Rightarrow x^2 - 12x + 11 = (x - 1)(x - 11) = 0$; buradan $x = 1$ ($y = 11 \\ge 0$) ve $x = 11$ ($y = 1 \\ge 0$) bulunur; gerçekten $f(1) = 11 = f^{-1}(1)$ ve $f(11) = 1 = f^{-1}(11)$ sağlanır. Tüm gerçel kökler $\\{1, 7, 11\\}$ olup toplamları $1 + 7 + 11 = 19$ bulunur.",
+          "trapNote": "$f$ azalan bir fonksiyon olduğundan $f(x) = f^{-1}(x)$ denklemi yalnızca $y = x$ doğrusu üzerinde ($x = 7$) değil, $x + y = 12$ simetrik çiftinde ($x = 1, 11$) de kök verir.",
+          "verifyRef": "verify_mat_04_13"
+        },
+        {
+          "id": "MAT-04-14",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.14",
+            "KB2.16",
+            "MAB1",
+            "MAB3",
+            "Görsel Okuryazarlık"
+          ],
+          "contextTag": "Bileşke Denklemde Kök Sayısı",
+          "stem": "Yukarıda grafiği verilen $f: \\mathbb{R} \\to \\mathbb{R}$ karesel fonksiyonunun tepe noktası $T(2, -2)$ olup grafik $x$-eksenini $0$ ve $4$ noktalarında kesmektedir. Buna göre $(f \\circ f)(x) = m$ denkleminin tam olarak $3$ farklı gerçel kökü olması için $m$ gerçel sayısı kaç olmalıdır?",
+          "svgSpec": {
+            "type": "coordinatePlot",
+            "title": "Tepe noktası T(2,-2) olan y = f(x) karesel fonksiyon grafiği",
+            "width": 330,
+            "height": 220,
+            "padL": 34,
+            "padR": 24,
+            "padT": 22,
+            "padB": 26,
+            "xMin": -2.5,
+            "xMax": 6.5,
+            "yMin": -3,
+            "yMax": 6.5,
+            "xStep": 1,
+            "yStep": 1,
+            "xTicks": [
+              -2,
+              -1,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "yTicks": [
+              -2,
+              -1,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "xLabel": "x",
+            "yLabel": "y",
+            "polylines": [
+              {
+                "points": [
+                  [
+                    -2.0,
+                    6.0
+                  ],
+                  [
+                    -1.75,
+                    5.0312
+                  ],
+                  [
+                    -1.5,
+                    4.125
+                  ],
+                  [
+                    -1.25,
+                    3.2812
+                  ],
+                  [
+                    -1.0,
+                    2.5
+                  ],
+                  [
+                    -0.75,
+                    1.7812
+                  ],
+                  [
+                    -0.5,
+                    1.125
+                  ],
+                  [
+                    -0.25,
+                    0.5312
+                  ],
+                  [
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.25,
+                    -0.4688
+                  ],
+                  [
+                    0.5,
+                    -0.875
+                  ],
+                  [
+                    0.75,
+                    -1.2188
+                  ],
+                  [
+                    1.0,
+                    -1.5
+                  ],
+                  [
+                    1.25,
+                    -1.7188
+                  ],
+                  [
+                    1.5,
+                    -1.875
+                  ],
+                  [
+                    1.75,
+                    -1.9688
+                  ],
+                  [
+                    2.0,
+                    -2.0
+                  ],
+                  [
+                    2.25,
+                    -1.9688
+                  ],
+                  [
+                    2.5,
+                    -1.875
+                  ],
+                  [
+                    2.75,
+                    -1.7188
+                  ],
+                  [
+                    3.0,
+                    -1.5
+                  ],
+                  [
+                    3.25,
+                    -1.2188
+                  ],
+                  [
+                    3.5,
+                    -0.875
+                  ],
+                  [
+                    3.75,
+                    -0.4688
+                  ],
+                  [
+                    4.0,
+                    0.0
+                  ],
+                  [
+                    4.25,
+                    0.5312
+                  ],
+                  [
+                    4.5,
+                    1.125
+                  ],
+                  [
+                    4.75,
+                    1.7812
+                  ],
+                  [
+                    5.0,
+                    2.5
+                  ],
+                  [
+                    5.25,
+                    3.2812
+                  ],
+                  [
+                    5.5,
+                    4.125
+                  ],
+                  [
+                    5.75,
+                    5.0312
+                  ],
+                  [
+                    6.0,
+                    6.0
+                  ]
+                ],
+                "color": "#1D4ED8",
+                "width": 2.2,
+                "label": "y = f(x)",
+                "labelPos": [
+                  5.4,
+                  3.78
+                ],
+                "labelDx": -42,
+                "labelDy": -8
+              }
+            ],
+            "points": [
+              {
+                "x": 0,
+                "y": 0,
+                "color": "#1D4ED8",
+                "label": "(0,0)",
+                "dx": -16,
+                "dy": -8
+              },
+              {
+                "x": 2,
+                "y": -2,
+                "color": "#BE123C",
+                "label": "T(2,-2)",
+                "dx": 22,
+                "dy": 10
+              },
+              {
+                "x": 4,
+                "y": 0,
+                "color": "#1D4ED8",
+                "label": "(4,0)",
+                "dx": 16,
+                "dy": -8
+              }
+            ]
+          },
+          "options": {
+            "A": "-2",
+            "B": "0",
+            "C": "2",
+            "D": "4",
+            "E": "6"
+          },
+          "answer": "E",
+          "solution": "Tepe noktası $T(2, -2)$ ve $(0, 0)$ noktasından geçen karesel fonksiyon $f(x) = a(x - 2)^2 - 2$ için $f(0) = 4a - 2 = 0 \\Rightarrow a = \\frac{1}{2}$ olduğundan $f(x) = \\frac{1}{2}(x - 2)^2 - 2$ bulunur. $f(x) = u$ denklemi $u < -2$ için $0$ kök, $u = -2$ için $1$ kök ($x = 2$) ve $u > -2$ için $2$ farklı gerçel kök verir. $f(f(x)) = m$ denklemini çözmek için $u = f(x)$ diyelim: önce $f(u) = m$ incelenir. $m < -2$ ise $0$ kök; $m = -2$ ise tek $u = 2 > -2$ değerinden $f(x) = 2$ denklemi $2$ kök verir. $m > -2$ iken $f(u) = m$ denkleminin simetrik $u_1 < 2 < u_2$ kökleri oluşur. $u_2 > 2 > -2$ daima $2$ kök ürettiğinden, toplamda tam $3$ farklı kök oluşması için $f(x) = u_1$ denklemi tam $1$ kök vermelidir; yani $u_1 = -2$ olmalıdır. Buradan $m = f(u_1) = f(-2) = \\frac{1}{2}(-2 - 2)^2 - 2 = 8 - 2 = 6$ bulunur (kökler: $\\{-2, 2, 6\\}$).",
+          "trapNote": "$m = -2$ seçildiğinde $f(u) = -2 \\Rightarrow u = 2$ ve $f(x) = 2$ denkleminden $2$ kök gelir; $3$ kök için iç fonksiyonun minimum değeri olan $u_1 = -2$ kullanılmalıdır.",
+          "verifyRef": "verify_mat_04_14"
+        },
+        {
+          "id": "MAT-04-15",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.4",
+            "KB2.16",
+            "MAB1",
+            "E3.7"
+          ],
+          "contextTag": "Bileşke Fonksiyon Tanım Kümesi",
+          "stem": "$f(x) = \\frac{\\sqrt{4 - x^2}}{x}$ ve $g(x) = \\frac{4x - 16}{x - 1}$ fonksiyonları veriliyor. Buna göre $(f \\circ g)(x)$ bileşke fonksiyonunun en geniş gerçel tanım kümesindeki tam sayıların toplamı kaçtır?",
+          "options": {
+            "A": "11",
+            "B": "15",
+            "C": "16",
+            "D": "21",
+            "E": "25"
+          },
+          "answer": "D",
+          "solution": "Önce $f$ ve $g$ fonksiyonlarının tanım kümeleri bulunur: $D_f = [-2, 2] \\setminus \\{0\\}$ (çünkü $4 - x^2 \\ge 0$ ve $x \\ne 0$) ve $D_g = \\mathbb{R} \\setminus \\{1\\}$. $x \\in D_{f \\circ g}$ olması için $x \\ne 1$ ve $g(x) \\in [-2, 2] \\setminus \\{0\\}$ sağlanmalıdır. $g(x) = \\frac{4(x - 1) - 12}{x - 1} = 4 - \\frac{12}{x - 1}$ yazılır. $-2 \\le 4 - \\frac{12}{x - 1} \\le 2 \\Rightarrow -6 \\le -\\frac{12}{x - 1} \\le -2 \\Rightarrow 2 \\le \\frac{12}{x - 1} \\le 6$. Kesir pozitif olduğundan $x - 1 > 0$ zorunludur; çarpmaya göre ters alınırsa $\\frac{1}{6} \\le \\frac{x - 1}{12} \\le \\frac{1}{2} \\Rightarrow 2 \\le x - 1 \\le 6 \\Rightarrow 3 \\le x \\le 7$. Ayrıca $g(x) \\ne 0 \\Rightarrow 4x - 16 \\ne 0 \\Rightarrow x \\ne 4$ dışlanır. Tanım kümesindeki tam sayılar $\\{3, 5, 6, 7\\}$ olup toplamları $3 + 5 + 6 + 7 = 21$ bulunur.",
+          "trapNote": "$f$'nin paydasındaki $x \\ne 0$ kısıtının bileşkede $g(x) \\ne 0 \\Rightarrow x \\ne 4$ koşuluna dönüştüğünü unutmak $x = 4$'ü ekleyerek $25$ tuzağına düşürür.",
+          "verifyRef": "verify_mat_04_15"
+        },
+        {
+          "id": "MAT-04-16",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.9",
+            "KB2.16",
+            "MAB1",
+            "E3.7"
+          ],
+          "contextTag": "Tekrarlı Rasyonel Bileşke",
+          "stem": "$f(x) = \\frac{2x - 1}{x + 1}$ rasyonel fonksiyonu için $f^{(1)}(x) = f(x)$ ve her $n \\ge 1$ pozitif tam sayısı için $f^{(n+1)}(x) = \\bigl(f \\circ f^{(n)}\\bigr)(x)$ tanımlanıyor. Buna göre $f^{(2027)}(3) + f^{(2029)}(3)$ toplamı kaçtır?",
+          "options": {
+            "A": "$-\\frac{11}{4}$",
+            "B": "$-\\frac{7}{4}$",
+            "C": "$\\frac{3}{4}$",
+            "D": "$\\frac{11}{4}$",
+            "E": "$\\frac{17}{4}$"
+          },
+          "answer": "A",
+          "solution": "$x_0 = 3$ başlangıcıyla tekrarlı bileşke değerleri hesaplanır: $f^{(1)}(3) = \\frac{2 \\cdot 3 - 1}{3 + 1} = \\frac{5}{4}$, $f^{(2)}(3) = f\\!\\left(\\frac{5}{4}\\right) = \\frac{5/2 - 1}{9/4} = \\frac{2}{3}$, $f^{(3)}(3) = f\\!\\left(\\frac{2}{3}\\right) = \\frac{4/3 - 1}{5/3} = \\frac{1}{5}$, $f^{(4)}(3) = f\\!\\left(\\frac{1}{5}\\right) = \\frac{2/5 - 1}{6/5} = -\\frac{1}{2}$, $f^{(5)}(3) = f\\!\\left(-\\frac{1}{2}\\right) = \\frac{-1 - 1}{1/2} = -4$, $f^{(6)}(3) = f(-4) = \\frac{-8 - 1}{-4 + 1} = \\frac{-9}{-3} = 3$. Böylece yörünge $6$ adımlık periyotla tekrarlanır. $2027 = 6 \\cdot 337 + 5$ olduğundan $f^{(2027)}(3) = f^{(5)}(3) = -4$; $2029 = 6 \\cdot 338 + 1$ olduğundan $f^{(2029)}(3) = f^{(1)}(3) = \\frac{5}{4}$. İstenen toplam $-4 + \\frac{5}{4} = -\\frac{11}{4}$ bulunur.",
+          "trapNote": "Mod $6$ yerine periyodu yanlış saymak veya $2027 \\equiv 4 \\pmod 6$ hatası yapmak $-\\frac{1}{2} + \\frac{5}{4} = \\frac{3}{4}$ tuzağına götürür.",
+          "verifyRef": "verify_mat_04_16"
+        },
+        {
+          "id": "MAT-04-17",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.16",
+            "KB3.3",
+            "MAB1",
+            "E3.6"
+          ],
+          "contextTag": "Rasyonel Monotonluk & İşaret",
+          "stem": "$f: \\mathbb{R} \\setminus \\{3\\} \\to \\mathbb{R} \\setminus \\{2\\}$ fonksiyonu $f(x) = \\frac{2x + m}{x - 3}$ ($m \\in \\mathbb{R}$) biçiminde tanımlanıyor. $f$ fonksiyonu $(3, \\infty)$ aralığında kesin artan olduğuna göre,\nI. $m < -6$'dır.\nII. $f$ fonksiyonu tanım kümesinin tamamında ($\\mathbb{R} \\setminus \\{3\\}$) artandır.\nIII. $f(x) > 2$ eşitsizliğinin çözüm kümesi $(-\\infty, 3)$ aralığıdır.\nifadelerinden hangileri doğrudur?",
+          "options": {
+            "A": "Yalnız I",
+            "B": "Yalnız III",
+            "C": "I ve II",
+            "D": "I ve III",
+            "E": "I, II ve III"
+          },
+          "answer": "D",
+          "solution": "Fonksiyon $f(x) = \\frac{2(x - 3) + m + 6}{x - 3} = 2 + \\frac{m + 6}{x - 3}$ biçiminde yazılır. I. $(3, \\infty)$ aralığında $3 < x_1 < x_2$ için $\\frac{1}{x_1 - 3} > \\frac{1}{x_2 - 3}$ olur. $f(x_1) < f(x_2)$ sağlanması için paydaki $m + 6 < 0 \\Rightarrow m < -6$ olmalıdır; I doğrudur. II. $x_1 = 2 < 4 = x_2$ seçilirse $m + 6 < 0$ olduğundan $f(2) = 2 - (m + 6) > 2$ ve $f(4) = 2 + (m + 6) < 2$ elde edilir. Yani $2 < 4$ iken $f(2) > f(4)$ olduğundan $f$ tanım kümesinin tamamında artan değildir (iki aralıkta ayrı ayrı artandır); II yanlıştır. III. $f(x) > 2 \\Leftrightarrow \\frac{m + 6}{x - 3} > 0$ ve $m + 6 < 0$ olduğundan $x - 3 < 0 \\Leftrightarrow x \\in (-\\infty, 3)$; III doğrudur. Yanıt I ve III'tür.",
+          "trapNote": "Bir fonksiyonun $(-\\infty, 3)$ ve $(3, \\infty)$ aralıklarında ayrı ayrı artan olması, iki aralığın birleşimi olan $\\mathbb{R} \\setminus \\{3\\}$ üzerinde artan olmasını sağlamaz.",
+          "verifyRef": "verify_mat_04_17"
+        },
+        {
+          "id": "MAT-04-18",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.10",
+            "KB3.2",
+            "MAB1",
+            "MAB2",
+            "E1.3"
+          ],
+          "contextTag": "Fonksiyonel Denklem & Ters Bileşke",
+          "stem": "$f: [1, \\infty) \\to [3, \\infty)$ bire bir ve örten fonksiyonu her $x \\ge 1$ gerçel sayısı için $f\\bigl(\\sqrt{x - 1} + 1\\bigr) = x + 4\\sqrt{x - 1} + 2$ eşitliğini sağlamaktadır. Buna göre $(f \\circ f)^{-1}(255)$ değeri kaçtır?",
+          "options": {
+            "A": "2",
+            "B": "3",
+            "C": "4",
+            "D": "5",
+            "E": "15"
+          },
+          "answer": "B",
+          "solution": "$u = \\sqrt{x - 1} + 1$ değişken dönüşümü yapılır; $x \\ge 1$ iken $\\sqrt{x - 1} \\ge 0$ olduğundan $u \\in [1, \\infty)$ olur. Buradan $\\sqrt{x - 1} = u - 1$ ve $x = (u - 1)^2 + 1 = u^2 - 2u + 2$ yazılır. Eşitlikte yerine konursa $f(u) = (u^2 - 2u + 2) + 4(u - 1) + 2 = u^2 + 2u = (u + 1)^2 - 1$ elde edilir. $u \\ge 1$ için $f(u) = (u + 1)^2 - 1$ kesin artan olup görüntü kümesi $[3, \\infty)$ olur. Ters fonksiyon için $y = (u + 1)^2 - 1 \\Rightarrow (u + 1)^2 = y + 1$ ve $u \\ge 1$ koşuluyla $f^{-1}(y) = \\sqrt{y + 1} - 1$ bulunur. $(f \\circ f)^{-1}(255) = f^{-1}\\!\\bigl(f^{-1}(255)\\bigr)$ olduğundan önce $f^{-1}(255) = \\sqrt{256} - 1 = 16 - 1 = 15$, ardından $f^{-1}(15) = \\sqrt{16} - 1 = 4 - 1 = 3$ bulunur.",
+          "trapNote": "İlk ters işlemde durmak $f^{-1}(255) = 15$ sonucunu, $f^{-1}(y) = \\sqrt{y + 1} - 1$ kuralında $-1$ ötelemesini unutmak ise $4$ sonucunu verir.",
+          "verifyRef": "verify_mat_04_18"
+        }
+      ]
+    }
+  ],
+  "openEnded": [
+    {
+      "id": "MAT-04-OE1",
+      "title": "Lazer Soğutma Sisteminde Karesel ve Rasyonel Referans Fonksiyonların Bileşkesi ve Ters Kalibrasyonu",
+      "tymmCodes": [
+        "KB2.10",
+        "KB2.14",
+        "KB3.2",
+        "MAB1",
+        "MAB2",
+        "MAB3",
+        "Görsel Okuryazarlık"
+      ],
+      "totalPoints": 12,
+      "context": "Bir optik mühendislik laboratuvarında yüksek güçlü bir lazerin çalışma gücü $P$ ($\\text{kW}$, $P \\in [2, 8]$) ile çekirdek sıcaklığı $T(P)$ ($^\\circ\\text{C}$) arasındaki ilişki karesel referans fonksiyonuyla $T: [2, 8] \\to [24, 60],\\; T(P) = (P - 2)^2 + 24$ biçiminde modellenmiştir. Otomatik soğutma pompası ise çekirdek sıcaklığına bağlı soğutma sıvısı debisini ($\\text{L/dk}$) rasyonel referans fonksiyonuyla $Q: [24, 60] \\to [0, 9],\\; Q(T) = 10 - \\frac{40}{T - 20}$ olarak ayarlamaktadır. Aşağıdaki grafikte bileşke fonksiyon $y = (Q \\circ T)(P)$ eğrisi ve $y = 10$ kesikli üst sınır doğrusu gösterilmiştir.",
+      "svgSpec": {
+        "type": "coordinatePlot",
+        "title": "Lazer gücü P ile soğutma debisi (Q o T)(P) arasındaki ilişki grafiği",
+        "width": 350,
+        "height": 225,
+        "padL": 38,
+        "padR": 26,
+        "padT": 24,
+        "padB": 28,
+        "xMin": 0,
+        "xMax": 9,
+        "yMin": 0,
+        "yMax": 11.5,
+        "xStep": 1,
+        "yStep": 2,
+        "xTicks": [
+          2,
+          4,
+          6,
+          8
+        ],
+        "yTicks": [
+          2,
+          4,
+          6,
+          8,
+          10
+        ],
+        "xLabel": "P (kW)",
+        "yLabel": "Q (L/dk)",
+        "lines": [
+          {
+            "x1": 0,
+            "y1": 10,
+            "x2": 8.8,
+            "y2": 10,
+            "color": "#DC2626",
+            "width": 1.3,
+            "dashed": true,
+            "label": "y = 10 (üst sınır)",
+            "labelT": 0.34,
+            "labelDx": 0,
+            "labelDy": -8
+          },
+          {
+            "x1": 4,
+            "y1": 0,
+            "x2": 4,
+            "y2": 5,
+            "color": "#94A3B8",
+            "width": 1.0,
+            "dashed": true
+          },
+          {
+            "x1": 0,
+            "y1": 5,
+            "x2": 4,
+            "y2": 5,
+            "color": "#94A3B8",
+            "width": 1.0,
+            "dashed": true
+          },
+          {
+            "x1": 6,
+            "y1": 0,
+            "x2": 6,
+            "y2": 8,
+            "color": "#94A3B8",
+            "width": 1.0,
+            "dashed": true
+          },
+          {
+            "x1": 0,
+            "y1": 8,
+            "x2": 6,
+            "y2": 8,
+            "color": "#94A3B8",
+            "width": 1.0,
+            "dashed": true
+          }
+        ],
+        "polylines": [
+          {
+            "points": [
+              [
+                2.0,
+                0.0
+              ],
+              [
+                2.2,
+                0.099
+              ],
+              [
+                2.4,
+                0.3846
+              ],
+              [
+                2.6,
+                0.8257
+              ],
+              [
+                2.8,
+                1.3793
+              ],
+              [
+                3.0,
+                2.0
+              ],
+              [
+                3.2,
+                2.6471
+              ],
+              [
+                3.4,
+                3.2886
+              ],
+              [
+                3.6,
+                3.9024
+              ],
+              [
+                3.8,
+                4.4751
+              ],
+              [
+                4.0,
+                5.0
+              ],
+              [
+                4.2,
+                5.4751
+              ],
+              [
+                4.4,
+                5.9016
+              ],
+              [
+                4.6,
+                6.2825
+              ],
+              [
+                4.8,
+                6.6216
+              ],
+              [
+                5.0,
+                6.9231
+              ],
+              [
+                5.2,
+                7.191
+              ],
+              [
+                5.4,
+                7.4293
+              ],
+              [
+                5.6,
+                7.6415
+              ],
+              [
+                5.8,
+                7.8308
+              ],
+              [
+                6.0,
+                8.0
+              ],
+              [
+                6.2,
+                8.1516
+              ],
+              [
+                6.4,
+                8.2877
+              ],
+              [
+                6.6,
+                8.4102
+              ],
+              [
+                6.8,
+                8.5207
+              ],
+              [
+                7.0,
+                8.6207
+              ],
+              [
+                7.2,
+                8.7113
+              ],
+              [
+                7.4,
+                8.7937
+              ],
+              [
+                7.6,
+                8.8688
+              ],
+              [
+                7.8,
+                8.9373
+              ],
+              [
+                8.0,
+                9.0
+              ]
+            ],
+            "color": "#1D4ED8",
+            "width": 2.2,
+            "label": "(Q o T)(P)",
+            "labelPos": [
+              7.0,
+              8.6207
+            ],
+            "labelDx": -18,
+            "labelDy": 15
+          }
+        ],
+        "points": [
+          {
+            "x": 2,
+            "y": 0,
+            "color": "#1D4ED8",
+            "label": "(2,0)",
+            "dx": 14,
+            "dy": -9
+          },
+          {
+            "x": 4,
+            "y": 5,
+            "color": "#1D4ED8",
+            "label": "(4,5)",
+            "dx": 16,
+            "dy": 8
+          },
+          {
+            "x": 6,
+            "y": 8,
+            "color": "#1D4ED8",
+            "label": "(6,8)",
+            "dx": 14,
+            "dy": 10
+          },
+          {
+            "x": 8,
+            "y": 9,
+            "color": "#1D4ED8",
+            "label": "(8,9)",
+            "dx": -4,
+            "dy": -10
+          }
+        ]
+      },
+      "parts": [
+        {
+          "label": "a",
+          "prompt": "$T: [2, 8] \\to [24, 60]$ ve $Q: [24, 60] \\to [0, 9]$ fonksiyonlarının bire bir ve örten olduğunu gerekçelendirerek $T^{-1}(y)$ ve $Q^{-1}(q)$ ters fonksiyonlarının kurallarını tanım kümeleriyle birlikte yazınız.",
+          "points": 3
+        },
+        {
+          "label": "b",
+          "prompt": "Bileşke fonksiyon $(Q \\circ T)(P)$ kuralını oluşturup $P = 6\\text{ kW}$ gücündeki soğutma debisini bulunuz; ayrıca $(Q \\circ T)^{-1}(5)$ değerini ters bileşke kuralıyla adım adım hesaplayarak fiziksel anlamını yorumlayınız.",
+          "points": 3
+        },
+        {
+          "label": "c",
+          "prompt": "Pompa güvenliği için soğutma debisinin $5 \\le (Q \\circ T)(P) \\le 8$ aralığında kalması istenmektedir. Bu koşulu sağlayan $P$ lazer gücü çalışma aralığını eşitsizlik çözerek bulunuz.",
+          "points": 3
+        },
+        {
+          "label": "d",
+          "prompt": "Lazer gücü teorik olarak $P > 8$ değerlerine çıkarılsa bile soğutma debisinin $10\\text{ L/dk}$ değerine asla ulaşamayacağını cebirsel olarak gösteriniz ve grafikteki $y = 10$ kesikli doğrusunun anlamını açıklayınız.",
+          "points": 3
+        }
+      ],
+      "rubric": [
+        {
+          "criterion": "1. Bire Bir-Örtenlik Gerekçesi ve Ters Fonksiyonlar (a şıkkı)",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "$T$ ve $Q$'nun belirtilen aralıklarda kesin artan ve görüntü kümelerinin değer kümelerine eşit olduğunu belirtir; $T^{-1}(y) = 2 + \\sqrt{y - 24}$ ($y \\in [24, 60]$) ve $Q^{-1}(q) = 20 + \\frac{40}{10 - q}$ ($q \\in [0, 9]$) kurallarını doğru yazar."
+            },
+            {
+              "label": "Kısmi",
+              "points": 2,
+              "descriptor": "Ters fonksiyon kurallarından ikisini doğru yazar ancak tanım kümelerini veya bire bir-örtenlik gerekçesini eksik bırakır."
+            },
+            {
+              "label": "Başlangıç",
+              "points": 1,
+              "descriptor": "Yalnızca tek bir ters fonksiyonu doğru elde eder."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Ters fonksiyonları kuramaz veya yanlış işaret/dal seçer."
+            }
+          ]
+        },
+        {
+          "criterion": "2. Bileşke Kuralı ve Ters Bileşke Hesabı (b şıkkı)",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "$(Q \\circ T)(P) = 10 - \\frac{40}{(P - 2)^2 + 4}$ kuralını kurar, $(Q \\circ T)(6) = 8\\text{ L/dk}$ ve $(Q \\circ T)^{-1}(5) = T^{-1}(Q^{-1}(5)) = T^{-1}(28) = 4\\text{ kW}$ sonucunu fiziksel yorumuyla açıklar."
+            },
+            {
+              "label": "Kısmi",
+              "points": 2,
+              "descriptor": "Bileşke değerini ($8$) ve ters bileşke değerini ($4$) doğru bulur ancak fiziksel anlamını yorumlamaz veya ara adım eksiktir."
+            },
+            {
+              "label": "Başlangıç",
+              "points": 1,
+              "descriptor": "Yalnızca $(Q \\circ T)(6) = 8$ hesabını yapar."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Bileşke sırasını karıştırır ve sonuçlara ulaşamaz."
+            }
+          ]
+        },
+        {
+          "criterion": "3. Bileşke Eşitsizlik Çözümü (c şıkkı)",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "$5 \\le 10 - \\frac{40}{(P-2)^2 + 4} \\le 8$ eşitsizliğini $4 \\le (P-2)^2 \\le 16$ adımına indirgeyip $P \\ge 2$ koşuluyla $P \\in [4, 6]$ aralığını hatasız bulur."
+            },
+            {
+              "label": "Kısmi",
+              "points": 2,
+              "descriptor": "$4 \\le (P - 2)^2 \\le 16$ aşamasına ulaşır ancak $P \\ge 2$ kısıtını dikkate almadan negatif dalı da ekler veya uç sınırda hata yapar."
+            },
+            {
+              "label": "Başlangıç",
+              "points": 1,
+              "descriptor": "Eşitsizliği kurar fakat kesirli ters çevirme yönünü hatalı uygular."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Eşitsizliği kuramaz veya grafikten gerekçesiz tahminde bulunur."
+            }
+          ]
+        },
+        {
+          "criterion": "4. Üst Sınırın Cebirsel Kanıtı ve Grafik Yorumu (d şıkkı)",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "Her $P \\ge 2$ için $(P - 2)^2 + 4 \\ge 4 > 0$ olduğundan $\\frac{40}{(P - 2)^2 + 4} > 0$ ve dolayısıyla $(Q \\circ T)(P) < 10$ olduğunu gösterir; $y = 10$ doğrusunun görüntü kümesinde yer almayan teorik debi tavanı olduğunu açıklar."
+            },
+            {
+              "label": "Kısmi",
+              "points": 2,
+              "descriptor": "$(Q \\circ T)(P) = 10$ denkleminin çözümü olmadığını belirtir ancak pozitif payda gerekçesini veya grafik yorumunu yüzeysel bırakır."
+            },
+            {
+              "label": "Başlangıç",
+              "points": 1,
+              "descriptor": "Yalnızca grafikten eğrinin $10$'u geçmediğini sözel olarak ifade eder."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Geçerli bir cebirsel gerekçe veya grafik yorumu sunmaz."
+            }
+          ]
+        }
+      ],
+      "sampleSolution": "a) $T(P) = (P - 2)^2 + 24$ fonksiyonu tepe noktası $P = 2$'nin sağında yer alan $[2, 8]$ aralığında kesin artandır (bire bir) ve uç değerleri $T(2) = 24$, $T(8) = 60$ olduğundan görüntü kümesi $[24, 60]$ değer kümesine eşittir (örten). $y = (P - 2)^2 + 24$ ve $P \\ge 2$ koşulundan $T^{-1}(y) = 2 + \\sqrt{y - 24}$ ($y \\in [24, 60]$) bulunur. $Q(T) = 10 - \\frac{40}{T - 20}$ fonksiyonunda $T \\in [24, 60]$ arttıkça $\\frac{40}{T - 20}$ azalır, dolayısıyla $Q(T)$ kesin artandır (bire bir); $Q(24) = 0$ ve $Q(60) = 9$ olduğundan görüntü kümesi $[0, 9]$ olup örtendir. $q = 10 - \\frac{40}{T - 20} \\Rightarrow T - 20 = \\frac{40}{10 - q} \\Rightarrow Q^{-1}(q) = 20 + \\frac{40}{10 - q}$ ($q \\in [0, 9]$) elde edilir. b) $(Q \\circ T)(P) = Q(T(P)) = 10 - \\frac{40}{((P - 2)^2 + 24) - 20} = 10 - \\frac{40}{(P - 2)^2 + 4}$ olur. $P = 6\\text{ kW}$ için $(Q \\circ T)(6) = 10 - \\frac{40}{16 + 4} = 10 - 2 = 8\\text{ L/dk}$ bulunur. Ters bileşke kuralıyla $(Q \\circ T)^{-1}(5) = T^{-1}(Q^{-1}(5))$ yazılır: $Q^{-1}(5) = 20 + \\frac{40}{10 - 5} = 28^\\circ\\text{C}$ ve $T^{-1}(28) = 2 + \\sqrt{28 - 24} = 4\\text{ kW}$ bulunur; bu sonuç $5\\text{ L/dk}$ soğutma debisi üreten lazer gücünün $4\\text{ kW}$ olduğunu gösterir. c) $5 \\le 10 - \\frac{40}{(P - 2)^2 + 4} \\le 8 \\Rightarrow 2 \\le \\frac{40}{(P - 2)^2 + 4} \\le 5$. Payda pozitif olduğundan ters çevrilip $40$ ile çarpılırsa $8 \\le (P - 2)^2 + 4 \\le 20 \\Rightarrow 4 \\le (P - 2)^2 \\le 16$ bulunur. $P \\ge 2$ olduğundan $2 \\le P - 2 \\le 4 \\Rightarrow 4 \\le P \\le 6$, yani $P \\in [4, 6]\\text{ kW}$ elde edilir. d) Her $P \\ge 2$ gerçel sayısı için $(P - 2)^2 \\ge 0 \\Rightarrow (P - 2)^2 + 4 \\ge 4 > 0$ olduğundan $\\frac{40}{(P - 2)^2 + 4} > 0$ daima pozitif kalır. Dolayısıyla $(Q \\circ T)(P) = 10 - \\frac{40}{(P - 2)^2 + 4} < 10$ kesin eşitsizliği her $P \\ge 2$ için geçerlidir ($10$ değerine hiçbir sonlu $P$ için ulaşılamaz). Grafikteki $y = 10$ kesikli doğrusu, pompanın güç arttıkça yaklaştığı ancak görüntü kümesine dahil olmayan teorik üst debi sınırını temsil eder.",
+      "verifyRef": "verify_mat_04_oe1"
+    }
+  ]
+}

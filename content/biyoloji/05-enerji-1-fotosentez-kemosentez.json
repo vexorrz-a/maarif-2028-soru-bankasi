@@ -1,0 +1,1324 @@
+{
+  "meta": {
+    "bookTitle": "MAARİF 2028 · Hibrit TYT Sayısal + Türkçe Soru Bankası",
+    "subject": "Biyoloji",
+    "subjectKey": "biyoloji",
+    "gradeLevels": [
+      10
+    ],
+    "themeNumber": 5,
+    "themeId": "BIY-05",
+    "title": "Enerji I: ATP, Fotosentez ve Kemosentez",
+    "accentColor": "#15803D",
+    "accentDark": "#14532D",
+    "pastelBg": "#F0FDF4",
+    "borderColor": "#BBF7D0",
+    "estimatedPages": 7
+  },
+  "pusula": {
+    "learningOutcomes": [
+      {
+        "code": "BİY.10.1.1",
+        "text": "ATP molekülünün yapısını, fosfat bağlarını ve canlılıkta gerçekleşen fosforilasyon-defosforilasyon dönüşümlerini enerji akışı bağlamında çözümleyebilme",
+        "processComponents": [
+          "Adenin, riboz ve üç fosfat grubu arasındaki bağ türlerini ayırt ederek yüksek enerjili fosfoanhidrit bağı sayısını hesaplar.",
+          "Substrat düzeyinde, oksidatif ve fotofosforilasyon süreçlerini gerçekleştikleri hücresel koşul ve canlı gruplarına göre sınıflandırır."
+        ]
+      },
+      {
+        "code": "BİY.10.1.2",
+        "text": "Kloroplast yapısını, Engelmann deneyini, ışığa bağımlı tepkimeler ile Calvin döngüsü arasındaki madde-enerji akışını ve fotosentez hızını etkileyen faktörleri veri temelli yorumlayabilme",
+        "processComponents": [
+          "İzotop işaretleme ve kontrollü deney verilerinden $\\text{H}_2\\text{O}$ fotolizi ile $\\text{CO}_2$ indirgenmesinin gerçekleştiği kloroplast bölümlerini belirler.",
+          "Işık şiddeti, $\\text{CO}_2$ derişimi, dalga boyu ve sıcaklık grafiklerinden telafi noktası, brüt-net hız farkı ve Liebig Minimum Yasası çıkarımları yapar.",
+          "Kemosentez mekanizmasını enerji kaynağı, ışık/klorofil gereksinimi ve gaz alışverişi yönünden fotosentezle karşılaştırır."
+        ]
+      }
+    ],
+    "tymmBadges": {
+      "kb": [
+        "KB2.4",
+        "KB2.5",
+        "KB2.7",
+        "KB2.10",
+        "KB2.14",
+        "KB2.16",
+        "KB2.17",
+        "KB3.2"
+      ],
+      "alan": [
+        "FBAB1",
+        "FBAB2",
+        "FBAB7",
+        "FBAB8",
+        "FBAB9",
+        "FBAB10",
+        "FBAB12"
+      ],
+      "egilim": [
+        "E1.1",
+        "E2.2",
+        "E3.6",
+        "E3.7"
+      ],
+      "sdb": [
+        "SDB1.2",
+        "SDB2.1",
+        "SDB3.3"
+      ],
+      "ede": [
+        "Duyarlılık",
+        "Dürüstlük",
+        "Sorumluluk",
+        "Tasarruf"
+      ],
+      "okuryazarlik": [
+        "Veri Okuryazarlığı",
+        "Görsel Okuryazarlık",
+        "Bilgi Okuryazarlığı",
+        "Sürdürülebilirlik Okuryazarlığı"
+      ]
+    },
+    "keyFormulas": [
+      "$1\\text{ ATP} = 1\\text{ Adenin} + 1\\text{ Riboz} + 3\\text{ Fosfat}$ (2 yüksek enerjili fosfoanhidrit bağı, 1 ester bağı, 1 N-glikozidik bağ)",
+      "$\\text{Fotosentez: } 6\\text{ CO}_2 + 12\\text{ H}_2\\text{O} \\xrightarrow{\\text{ışık, klorofil}} \\text{C}_6\\text{H}_{12}\\text{O}_6 + 6\\text{ O}_2 + 6\\text{ H}_2\\text{O}$ (Nette çıkan $\\text{O}_2$'in tamamı sudan gelir.)",
+      "$\\text{Brüt Fotosentez Hızı} = \\text{Net O}_2\\text{ Çıkışı} + \\text{Solunum Hızı}$ (Işık ve $\\text{CO}_2$ telafi noktasında net hız $= 0$'dır.)",
+      "$\\text{Liebig Minimum Yasası: } v_{\\text{gerçek}} = \\eta_{\\text{ışık rengi}} \\cdot \\min(v_I, v_C, v_T, v_{\\text{mineral}})$"
+    ],
+    "trapNotes": [
+      "ATP'de üç fosfat bulunmasına rağmen yalnızca iki adet yüksek enerjili fosfoanhidrit bağı vardır; riboz ile ilk fosfat arasındaki ester bağı yüksek enerjili sayılmaz.",
+      "Fotosentez grafiklerinde düşey eksen 'Net O2 çıkışı' olduğunda, 0'ın altındaki mutlak değer solunum hızını verir; brüt hız hesaplarken solunum hızını mutlaka ekleyin.",
+      "Kemosentezde ışık ve klorofil kullanılmaz; tepkimelerde O2 açığa çıksa bile inorganik madde oksidasyonunda tüketildiğinden atmosfere serbest O2 verilmez.",
+      "Siyanobakteriler prokaryot olduğu için kloroplast taşımaz ancak fotofosforilasyonla fotosentez yapar; kloroplast yokluğu tek başına kemosentez kanıtı değildir."
+    ]
+  },
+  "tests": [
+    {
+      "tier": 1,
+      "title": "TEST 01 · KAVRAMA VE SÜREÇ GİRİŞİ",
+      "subtitle": "ATP Yapısı, Bağ Sayıları ve Fotosentez-Kemosentez Ayrımı",
+      "questions": [
+        {
+          "id": "BIY-05-01",
+          "tier": 1,
+          "tymmCodes": [
+            "KB2.4",
+            "FBAB1",
+            "E3.7"
+          ],
+          "contextTag": "ATP Yapısı ve Bağlar",
+          "stem": "ATP molekülü adenin bazı, beş karbonlu riboz şekeri ve üç fosfat grubundan oluşur; bir ATP'de riboz ile ilk fosfat arasında $1$ ester bağı, fosfat grupları arasında ise $2$ yüksek enerjili fosfoanhidrit bağı bulunur. Bir hücrede metabolik tepkimeler sırasında $18$ mol ATP molekülü $\\text{ATP} + \\text{H}_2\\text{O} \\to \\text{ADP} + \\text{P}_i$ tepkimesiyle, $6$ mol ATP molekülü ise $\\text{ATP} + 2\\text{H}_2\\text{O} \\to \\text{AMP} + 2\\text{P}_i$ tepkimesiyle hidroliz ediliyor. Buna göre bu iki olayın toplamında (tüketilen $\\text{H}_2\\text{O}$ molü, parçalanan yüksek enerjili fosfat bağı molü, oluşan ADP ve AMP ürünlerinde kalan yüksek enerjili fosfat bağı molü) üçlüsü aşağıdakilerden hangisidir?",
+          "options": {
+            "A": "(24, 24, 24)",
+            "B": "(24, 30, 24)",
+            "C": "(30, 30, 18)",
+            "D": "(30, 48, 24)",
+            "E": "(30, 30, 42)"
+          },
+          "answer": "C",
+          "solution": "Önce tüketilen su miktarını hesaplayalım: $18$ mol ATP'nin ADP'ye dönüşümünde $18 \\times 1 = 18$ mol $\\text{H}_2\\text{O}$, $6$ mol ATP'nin AMP'ye dönüşümünde ise $6 \\times 2 = 12$ mol $\\text{H}_2\\text{O}$ harcanır; toplamda $18 + 12 = 30$ mol su tüketilir. Hidrolizle kırılan her fosfoanhidrit bağı için $1$ mol su kullanıldığından parçalanan yüksek enerjili fosfat bağı sayısı da $18 + 12 = 30$ moldür. Ürünlerdeki bağ sayısına gelince: başlangıçta $24$ mol ATP'de $24 \\times 2 = 48$ mol yüksek enerjili bağ vardı; $30$ molü kopunca geriye $48 - 30 = 18$ mol yüksek enerjili bağ kalır (doğrulama: $18$ mol ADP'de $18 \\times 1 = 18$ mol, $6$ mol AMP'de $6 \\times 0 = 0$ mol bağ bulunur). Dolayısıyla aranan üçlü $(30, 30, 18)$ olup doğru yanıt C seçeneğidir.",
+          "trapNote": "Ester bağını (24 mol) yüksek enerjili fosfat bağı sanarak ürünlerde 18 + 24 = 42 mol bağ kaldığını düşünmek veya her ATP yıkımında 1 mol su harcandığını varsaymak en sık yapılan iki hatadır.",
+          "verifyRef": "verify_biy_05_01"
+        },
+        {
+          "id": "BIY-05-02",
+          "tier": 1,
+          "tymmCodes": [
+            "KB2.5",
+            "FBAB7",
+            "E3.6"
+          ],
+          "contextTag": "Fotosentez vs Kemosentez",
+          "stem": "Fotosentez yapan canlılar (bitkiler, algler ve siyanobakteriler dahil) ile kemosentez yapan prokaryotlar karşılaştırıldığında aşağıda verilen özelliklerden hangileri **yalnızca** kemosentez için geçerlidir?\nI. $\\text{CO}_2$ karbonunun organik besin molekülünün yapısına katılması\nII. Tepkimeler sürecinde ATP sentezlenmesi ve hidrolizinin birlikte görülmesi\nIII. İndirgenmiş koenzim yardımıyla inorganik karbondan organik besin sentezlenmesi\nIV. Besin sentezi için gereken ATP'nin inorganik maddelerin oksidasyonuyla elde edilmesi\nV. Kloroplast organeli bulunmadan gerçekleşebilme",
+          "options": {
+            "A": "Yalnız IV",
+            "B": "III ve IV",
+            "C": "IV ve V",
+            "D": "I, II ve IV",
+            "E": "Yalnız V"
+          },
+          "answer": "A",
+          "solution": "Her önermeyi fotosentez (F) ve kemosentez (K) için ayrı ayrı sınayalım: (I) $\\text{CO}_2$ özümlemesi hem fotosentezin Calvin döngüsünde hem de kemosentezde gerçekleşir (ortak). (II) ATP üretimi ve tüketimi iki ototrofi yolunun da temel enerji mekanizmasıdır (ortak). (III) Organik besin sentezinde indirgenmiş koenzim kullanılması her iki süreçte de ortaktır. (IV) Işık enerjisi yerine $\\text{NH}_3$, $\\text{NO}_2^-$ veya $\\text{H}_2\\text{S}$ gibi inorganik maddelerin oksidasyonundan açığa çıkan kimyasal enerjiyle ATP üretilmesi yalnızca kemosenteze özgüdür. (V) Tüm kemosentetik canlılar prokaryottur ve kloroplast taşımaz; ancak fotosentetik siyanobakteriler de prokaryot olup kloroplast organeli olmadan fotosentez yapar (ortak). Dolayısıyla yalnızca kemosenteze ait özellik Yalnız IV'tür (A).",
+          "trapNote": "Kloroplast bulundurmama (V) özelliğini yalnızca kemosenteze özgü sanmak yaygındır; oysa prokaryot siyanobakteriler de kloroplastsız ortamda hücre zarı kıvrımlarında fotosentez yapar.",
+          "verifyRef": "verify_biy_05_02"
+        }
+      ]
+    },
+    {
+      "tier": 2,
+      "title": "TEST 02 · BAĞLAM, DENEY VE VERİ ANALİZİ",
+      "subtitle": "Grafik Yorumu, Engelmann Spektrumu, İzotop Tüpleri ve Kloroplast Akışı",
+      "questions": [
+        {
+          "id": "BIY-05-03",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.10",
+            "FBAB8",
+            "Veri Okuryazarlığı",
+            "Görsel Okuryazarlık"
+          ],
+          "contextTag": "Işık ve CO₂ Grafiği",
+          "stem": "Sabit optimum sıcaklıkta tutulan özdeş bir bitki türünün iki farklı $\\text{CO}_2$ derişiminde ($\\%0{,}03$ ve $\\%0{,}10$) ışık şiddetine bağlı **net $\\text{O}_2$ çıkış hızı** aşağıdaki grafikte verilmiştir. Her iki koşulda da bitkinin solunum hızı sabittir. Buna göre $10\\text{ klx}$ ışık şiddetinde $\\%0{,}10\\text{ CO}_2$ eğrisindeki **brüt (toplam)** fotosentez hızının, $\\%0{,}03\\text{ CO}_2$ eğrisindeki **brüt (toplam)** fotosentez hızına oranı kaçtır?",
+          "svgSpec": {
+            "type": "coordinatePlot",
+            "title": "Işık şiddeti ve CO₂ derişimine bağlı net O₂ çıkışı",
+            "width": 350,
+            "height": 215,
+            "padL": 40,
+            "padR": 44,
+            "padT": 24,
+            "padB": 30,
+            "xMin": 0,
+            "xMax": 10,
+            "yMin": -30,
+            "yMax": 100,
+            "xStep": 2,
+            "yStep": 20,
+            "xLabel": "klx",
+            "yLabel": "Net O₂ (br/dk)",
+            "polylines": [
+              {
+                "points": [
+                  [
+                    0,
+                    -20
+                  ],
+                  [
+                    2,
+                    0
+                  ],
+                  [
+                    5,
+                    30
+                  ],
+                  [
+                    6,
+                    40
+                  ],
+                  [
+                    10,
+                    40
+                  ]
+                ],
+                "color": "#64748B",
+                "dashed": true,
+                "width": 2.0,
+                "label": "%0,03 CO₂",
+                "labelPos": [
+                  10,
+                  40
+                ],
+                "labelDx": -42,
+                "labelDy": 13
+              },
+              {
+                "points": [
+                  [
+                    0,
+                    -20
+                  ],
+                  [
+                    2,
+                    0
+                  ],
+                  [
+                    4,
+                    30
+                  ],
+                  [
+                    6,
+                    60
+                  ],
+                  [
+                    8,
+                    80
+                  ],
+                  [
+                    10,
+                    80
+                  ]
+                ],
+                "color": "#15803D",
+                "width": 2.3,
+                "label": "%0,10 CO₂",
+                "labelPos": [
+                  10,
+                  80
+                ],
+                "labelDx": -42,
+                "labelDy": -9
+              }
+            ],
+            "points": [
+              {
+                "x": 0,
+                "y": -20,
+                "color": "#BE123C",
+                "label": "-20",
+                "dx": 14,
+                "dy": 4
+              },
+              {
+                "x": 2,
+                "y": 0,
+                "color": "#0F172A",
+                "hollow": true,
+                "label": "Telafi",
+                "dx": -8,
+                "dy": -12
+              },
+              {
+                "x": 10,
+                "y": 40,
+                "color": "#64748B",
+                "label": "40",
+                "dx": 11,
+                "dy": 3
+              },
+              {
+                "x": 10,
+                "y": 80,
+                "color": "#15803D",
+                "label": "80",
+                "dx": 11,
+                "dy": 3
+              }
+            ]
+          },
+          "options": {
+            "A": "$\\frac{1}{2}$",
+            "B": "$\\frac{4}{3}$",
+            "C": "$\\frac{3}{2}$",
+            "D": "$\\frac{5}{3}$",
+            "E": "2"
+          },
+          "answer": "D",
+          "solution": "Karanlıkta ($0\\text{ klx}$) fotosentez durduğundan her iki eğride de okunan $-20\\text{ br/dk}$ değeri, bitkinin sabit solunum hızının $20\\text{ br/dk}$ olduğunu gösterir ($2\\text{ klx}$ ışık telafi noktasında net $\\text{O}_2$ çıkışı $0$, brüt fotosentez hızı $20\\text{ br/dk}$'dır). $\\text{Brüt fotosentez hızı} = \\text{Net O}_2\\text{ çıkışı} + \\text{Solunum hızı}$ bağıntısından $10\\text{ klx}$ ışık şiddetinde: $\\%0{,}10\\text{ CO}_2$ eğrisi için $80 + 20 = 100\\text{ br/dk}$, $\\%0{,}03\\text{ CO}_2$ eğrisi için $40 + 20 = 60\\text{ br/dk}$ bulunur. Oran $\\frac{100}{60} = \\frac{5}{3}$ elde edilir; doğru yanıt D seçeneğidir.",
+          "trapNote": "Net çıkış değerlerini doğrudan oranlayıp 80 / 40 = 2 bulmak, solunumla tüketilen 20 br/dk'lık oksijeni hesaba katmamaktan doğan en yaygın grafik hatasıdır.",
+          "verifyRef": "verify_biy_05_03"
+        },
+        {
+          "id": "BIY-05-04",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.10",
+            "FBAB8",
+            "Görsel Okuryazarlık",
+            "E2.2"
+          ],
+          "contextTag": "Engelmann ve Spektrum",
+          "stem": "Bir araştırmacı, Engelmann deneyinden esinlenerek ipliksi yeşil algi farklı dalga boylarında monokromatik ışıklarla aydınlatmış ve aerobik bakteri birikimiyle belirlediği **bağıl $\\text{O}_2$ çıkışını**, aynı algden izole edilen **klorofil a soğurma yüzdesi** ile aşağıdaki grafikte karşılaştırmıştır. Grafikteki verilere göre aşağıdaki yargılardan hangileri doğrudur?\nI. $460\\text{--}490\\text{ nm}$ aralığında klorofil a dışındaki yardımcı pigmentlerin ışık soğurmaya katkısı belirgindir.\nII. Aerobik bakterilerin en yoğun kümelendiği bölge yeşil ışık ($550\\text{ nm}$) aralığıdır.\nIII. $430\\text{ nm}$'deki bağıl $\\text{O}_2$ çıkışı, $550\\text{ nm}$'dekinin $5$ katından fazladır.\nIV. Klorofil a'nın kırmızı ışıkta ($660\\text{ nm}$) soğurma yüzdesi, mor-mavi ışıktakinden ($430\\text{ nm}$) yüksektir.",
+          "svgSpec": {
+            "type": "coordinatePlot",
+            "title": "Dalga boyuna göre klorofil a soğurma ve Engelmann O₂ çıkışı",
+            "width": 355,
+            "height": 210,
+            "padL": 38,
+            "padR": 24,
+            "padT": 26,
+            "padB": 30,
+            "xMin": 400,
+            "xMax": 700,
+            "yMin": 0,
+            "yMax": 100,
+            "xStep": 50,
+            "yStep": 20,
+            "xLabel": "nm",
+            "yLabel": "Bağıl (%)",
+            "polylines": [
+              {
+                "points": [
+                  [
+                    400,
+                    55
+                  ],
+                  [
+                    430,
+                    92
+                  ],
+                  [
+                    460,
+                    20
+                  ],
+                  [
+                    490,
+                    8
+                  ],
+                  [
+                    550,
+                    5
+                  ],
+                  [
+                    600,
+                    12
+                  ],
+                  [
+                    660,
+                    82
+                  ],
+                  [
+                    700,
+                    8
+                  ]
+                ],
+                "color": "#475569",
+                "dashed": true,
+                "width": 1.9,
+                "label": "Klorofil a",
+                "labelPos": [
+                  490,
+                  8
+                ],
+                "labelDx": 0,
+                "labelDy": -12
+              },
+              {
+                "points": [
+                  [
+                    400,
+                    62
+                  ],
+                  [
+                    430,
+                    95
+                  ],
+                  [
+                    460,
+                    72
+                  ],
+                  [
+                    490,
+                    58
+                  ],
+                  [
+                    550,
+                    18
+                  ],
+                  [
+                    600,
+                    32
+                  ],
+                  [
+                    660,
+                    88
+                  ],
+                  [
+                    700,
+                    14
+                  ]
+                ],
+                "color": "#15803D",
+                "width": 2.3,
+                "label": "O₂ çıkışı",
+                "labelPos": [
+                  460,
+                  72
+                ],
+                "labelDx": 10,
+                "labelDy": -10
+              }
+            ],
+            "points": [
+              {
+                "x": 430,
+                "y": 95,
+                "color": "#15803D",
+                "label": "95",
+                "dx": 0,
+                "dy": -9
+              },
+              {
+                "x": 550,
+                "y": 18,
+                "color": "#BE123C",
+                "label": "18",
+                "dx": 0,
+                "dy": -9
+              },
+              {
+                "x": 660,
+                "y": 88,
+                "color": "#15803D",
+                "label": "88",
+                "dx": 0,
+                "dy": -9
+              },
+              {
+                "x": 660,
+                "y": 82,
+                "color": "#475569",
+                "label": "82",
+                "dx": -14,
+                "dy": 7
+              }
+            ]
+          },
+          "options": {
+            "A": "Yalnız I",
+            "B": "I ve III",
+            "C": "II ve III",
+            "D": "I ve IV",
+            "E": "I, III ve IV"
+          },
+          "answer": "B",
+          "solution": "Öncülleri grafik verileriyle tek tek denetleyelim: (I) $460\\text{ nm}$'de klorofil a soğurması $\\%20$'ye, $490\\text{ nm}$'de $\\%8$'e düşerken toplam $\\text{O}_2$ çıkışı sırasıyla $\\%72$ ve $\\%58$ düzeyinde kalmıştır ($52$ ve $50$ puanlık fark); bu fark klorofil b ve karotenoid gibi yardımcı pigmentlerin enerji aktarımından kaynaklanır (doğru). (II) $550\\text{ nm}$ yeşil ışıkta bağıl $\\text{O}_2$ çıkışı $\\%18$ ile en düşük bölgededir; yeşil ışık çoğunlukla yansıtıldığından bakteri birikimi azdır (yanlış). (III) $\\frac{95}{18} \\approx 5{,}28 > 5$ olduğundan $430\\text{ nm}$'deki hız $550\\text{ nm}$'dekinin $5$ katından fazladır (doğru). (IV) Klorofil a için $660\\text{ nm}$ değeri $\\%82$, $430\\text{ nm}$ değeri $\\%92$'dir ($82 < 92$, yanlış). Bu durumda doğru yargılar I ve III olup yanıt B seçeneğidir.",
+          "trapNote": "Kırmızı ışığın dalga boyu daha büyük olduğu için klorofil a'nın kırmızıda daha fazla soğurma yaptığını düşünmek veya iki eğrinin çakıştığını varsaymak yanlış sonuç verir.",
+          "verifyRef": "verify_biy_05_04"
+        },
+        {
+          "id": "BIY-05-05",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.14",
+            "FBAB9",
+            "FBAB10",
+            "Bilgi Okuryazarlığı"
+          ],
+          "contextTag": "İzotop Deney Tüpleri",
+          "stem": "Kloroplastın ışığa bağımlı tepkimeleri tilakoit (grana) zarlarında, Calvin döngüsü enzimleri ise stroma sıvısında yer alır. Bir araştırmacı, oksijeni ağır izotopla ($^{18}\\text{O}$) ve karbonu radyoaktif izotopla ($^{14}\\text{C}$) işaretlenmiş moleküller kullanarak aşağıdaki 4 kontrollü düzeneği hazırlıyor. Buna göre işaretli $\\text{O}_2$ gazının çıktığı düzenekler ile işaretli glikozun sentezlendiği düzenekler aşağıdakilerin hangisinde doğru verilmiştir?",
+          "table": {
+            "headers": [
+              "Düzenek",
+              "Kloroplast Kısımı",
+              "Işık",
+              "Verilen Gaz ve Su",
+              "Eklenen Yardımcılar"
+            ],
+            "rows": [
+              [
+                "1",
+                "Bütün kloroplast",
+                "Aydınlık",
+                "H₂¹⁸O + CO₂",
+                "Yok"
+              ],
+              [
+                "2",
+                "Bütün kloroplast",
+                "Aydınlık",
+                "H₂O + C¹⁸O₂",
+                "Yok"
+              ],
+              [
+                "3",
+                "İzole stroma",
+                "Karanlık",
+                "H₂O + ¹⁴CO₂",
+                "ATP + NADPH"
+              ],
+              [
+                "4",
+                "İzole tilakoit",
+                "Aydınlık",
+                "H₂¹⁸O + ¹⁴CO₂",
+                "ADP + Pi + NADP⁺"
+              ]
+            ]
+          },
+          "options": {
+            "A": "İşaretli O₂: 1 ve 2 | İşaretli glikoz: 2 ve 3",
+            "B": "İşaretli O₂: 1 ve 4 | İşaretli glikoz: 3 ve 4",
+            "C": "İşaretli O₂: Yalnız 1 | İşaretli glikoz: 2 ve 4",
+            "D": "İşaretli O₂: 2 ve 4 | İşaretli glikoz: 1 ve 3",
+            "E": "İşaretli O₂: 1 ve 4 | İşaretli glikoz: 2 ve 3"
+          },
+          "answer": "E",
+          "solution": "Her düzeneği tilakoit (ışığa bağımlı) ve stroma (Calvin döngüsü) gereksinimleri açısından izleyelim: Düzenek 1'de bütün kloroplast aydınlıktadır; $\\text{H}_2{}^{18}\\text{O}$ fotolizi sonucu işaretli $^{18}\\text{O}_2$ oluşur, ancak $\\text{CO}_2$ işaretsiz olduğundan glikoz işaretsizdir. Düzenek 2'de C$^{18}\\text{O}_2$ verildiğinden atmosfere salınan $\\text{O}_2$ işaretsiz sudan gelir; işaretli $^{18}\\text{O}$ ise glikozun (ve yan ürün suyun) yapısına katılır. Düzenek 3'te yalnızca stroma vardır ve ışık yoktur, bu nedenle fotoliz ve $\\text{O}_2$ çıkışı olmaz; ancak dışarıdan ATP ve NADPH eklendiğinden $^{14}\\text{CO}_2$ Calvin döngüsünde işaretli glikoza çevrilir. Düzenek 4'te aydınlıktaki izole tilakoit zarları $\\text{H}_2{}^{18}\\text{O}$'yu parçalayıp $^{18}\\text{O}_2$ üretir, fakat stroma enzimleri bulunmadığı için $^{14}\\text{CO}_2$ glikoza dönüşmez. Sonuçta işaretli $\\text{O}_2$ (1 ve 4), işaretli glikoz (2 ve 3) düzeneklerinde oluşur; doğru yanıt E'dir.",
+          "trapNote": "Glikozun oksijeninin sudan, açığa çıkan O₂ gazının ise CO₂'den geldiğini sanmak ya da izole tilakoitlerde Calvin döngüsünün sürdüğünü düşünmek yaygın kavram yanılgılarıdır.",
+          "verifyRef": "verify_biy_05_05"
+        },
+        {
+          "id": "BIY-05-06",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.4",
+            "FBAB2",
+            "Görsel Okuryazarlık"
+          ],
+          "contextTag": "Calvin ve Madde Akışı",
+          "stem": "Aşağıdaki akış şemasında bir bitki kloroplastının tilakoit (grana) zarlarında gerçekleşen ışığa bağımlı tepkimeler ile stromada gerçekleşen Calvin döngüsü arasındaki temel madde ve enerji taşıma yönleri ($X$ ve $Y$ okları) gösterilmiştir. Buna göre **$X$**, **$Y$** oklarıyla taşınan molekül grupları ve aydınlık ortamda **$\\text{CO}_2$ girişi aniden kesildiğinde** $X$ grubundaki değişim aşağıdakilerden hangisinde doğru verilmiştir?",
+          "svgSpec": {
+            "type": "flowchart",
+            "width": 390,
+            "height": 272,
+            "nodes": [
+              {
+                "id": "Giris",
+                "x": 200,
+                "y": 26,
+                "w": 116,
+                "h": 28,
+                "kind": "io",
+                "label": "Işık + H2O"
+              },
+              {
+                "id": "Grana",
+                "x": 200,
+                "y": 90,
+                "w": 144,
+                "h": 46,
+                "kind": "process",
+                "label": "Işığa Bağımlı (Grana)"
+              },
+              {
+                "id": "O2Out",
+                "x": 54,
+                "y": 90,
+                "w": 84,
+                "h": 28,
+                "kind": "end",
+                "label": "O2 (Çıkış)"
+              },
+              {
+                "id": "Calvin",
+                "x": 200,
+                "y": 188,
+                "w": 144,
+                "h": 46,
+                "kind": "process",
+                "label": "Calvin Döngüsü (Stroma)"
+              },
+              {
+                "id": "CO2In",
+                "x": 54,
+                "y": 188,
+                "w": 84,
+                "h": 28,
+                "kind": "io",
+                "label": "CO2 Girişi"
+              },
+              {
+                "id": "Glikoz",
+                "x": 200,
+                "y": 248,
+                "w": 124,
+                "h": 28,
+                "kind": "end",
+                "label": "Organik Besin"
+              }
+            ],
+            "edges": [
+              {
+                "from": "Giris",
+                "to": "Grana",
+                "fromSide": "bottom",
+                "toSide": "top"
+              },
+              {
+                "from": "Grana",
+                "to": "O2Out",
+                "fromSide": "left",
+                "toSide": "right"
+              },
+              {
+                "from": "CO2In",
+                "to": "Calvin",
+                "fromSide": "right",
+                "toSide": "left"
+              },
+              {
+                "from": "Calvin",
+                "to": "Glikoz",
+                "fromSide": "bottom",
+                "toSide": "top"
+              },
+              {
+                "from": "Grana",
+                "to": "Calvin",
+                "fromSide": "bottom",
+                "toSide": "top",
+                "label": "X",
+                "labelDx": 0,
+                "labelDy": 0
+              },
+              {
+                "from": "Calvin",
+                "to": "Grana",
+                "fromSide": "right",
+                "toSide": "right",
+                "route": "right-loop",
+                "laneX": 334,
+                "label": "Y",
+                "labelDx": -2,
+                "labelDy": 0
+              }
+            ]
+          },
+          "options": {
+            "A": "X: ADP + Pi + NADP⁺ | Y: ATP + NADPH | CO₂ kesilirse X azalır",
+            "B": "X: ATP + NADPH | Y: ADP + Pi + NADP⁺ | CO₂ kesilirse X birikir",
+            "C": "X: ATP + O₂ | Y: ADP + Pi + H₂O | CO₂ kesilirse X birikir",
+            "D": "X: ATP + NADPH | Y: ADP + Pi + NADP⁺ | CO₂ kesilirse X azalır",
+            "E": "X: Glikoz + NADPH | Y: CO₂ + NADP⁺ | CO₂ kesilirse X azalır"
+          },
+          "answer": "B",
+          "solution": "Işığa bağımlı tepkimeler (grana/tilakoit) ışık enerjisiyle suyu fotolize uğratır, $\\text{O}_2$'yi dışarı verir ve stromaya **ATP + NADPH** ($X$ oku) aktarır. Calvin döngüsü (stroma) ise $\\text{CO}_2$'yi indirgeyip organik besin üretirken bu molekülleri harcar ve oluşan **ADP + $\\text{P}_i$ + NADP⁺** ($Y$ oku) moleküllerini yeniden yüklenmek üzere tilakoite geri gönderir. Aydınlık ortamda $\\text{CO}_2$ aniden kesilirse Calvin döngüsü yavaşlayıp durduğundan ATP ve NADPH tüketimi kesilir; ancak ışık sürdüğü için başlangıçta üretilen $X$ (ATP + NADPH) stromada kısa süreli birikir (ardından $Y$ azaldığı için ışığa bağımlı tepkimeler de yavaşlar). Doğru yanıt B seçeneğidir.",
+          "trapNote": "CO₂ kesildiğinde fotosentezin hemen her şeyinin durduğunu sanıp X'in (ATP + NADPH) azalacağını işaretlemek veya X ile Y'nin yönünü ters okumak sık karşılaşılan hatalardır.",
+          "verifyRef": "verify_biy_05_06"
+        },
+        {
+          "id": "BIY-05-07",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.7",
+            "FBAB7",
+            "FBAB9",
+            "Bilgi Okuryazarlığı"
+          ],
+          "contextTag": "Fosforilasyon Matrisi",
+          "stem": "Aşağıdaki tabloda dört farklı hücre/organizma durumunun aydınlık ya da karanlık koşulda fotofosforilasyon yapma, kloroplast bulundurma, oksidatif fosforilasyon gerçekleştirme ve $\\text{CO}_2$ özümlemesi yapabilme özellikleri `+` (var) ve `-` (yok) simgeleriyle özetlenmiştir. Buna göre tablodaki `a`, `b`, `c` ve `d` boşluklarına sırasıyla gelmesi gereken simgeler aşağıdakilerin hangisinde doğru verilmiştir?",
+          "table": {
+            "headers": [
+              "Hücre / Organizma ve Koşul",
+              "Fotofosforilasyon",
+              "Kloroplast",
+              "Oksidatif Fosf.",
+              "CO₂ Özümlemesi"
+            ],
+            "rows": [
+              [
+                "I. Aydınlıkta yaprak mezofil hücresi",
+                "+",
+                "+",
+                "+",
+                "+"
+              ],
+              [
+                "II. Karanlıkta bitki kök ucu hücresi",
+                "-",
+                "a",
+                "+",
+                "-"
+              ],
+              [
+                "III. Aydınlıkta nitrit bakterisi",
+                "b",
+                "-",
+                "+",
+                "d"
+              ],
+              [
+                "IV. Aydınlıkta siyanobakteri",
+                "+",
+                "c",
+                "+",
+                "+"
+              ]
+            ]
+          },
+          "options": {
+            "A": "(a: +, b: -, c: -, d: +)",
+            "B": "(a: -, b: +, c: -, d: +)",
+            "C": "(a: -, b: -, c: +, d: +)",
+            "D": "(a: -, b: -, c: -, d: +)",
+            "E": "(a: -, b: -, c: -, d: -)"
+          },
+          "answer": "D",
+          "solution": "Her bir hücreyi hücresel yapı ve enerji metabolizmasına göre inceleyelim: (a) Bitki kök ucu hücresi toprak altında yer aldığından kloroplast bulundurmaz (`a = -`). (b) Nitrit bakterisi kemosentetiktir; ortam aydınlık olsa bile ışık ve klorofil kullanamadığı için fotofosforilasyon yapmaz (`b = -`). (c) Siyanobakteri fotosentetiktir ancak prokaryot hücre yapısına sahip olduğu için çift zarlı kloroplast organeli içermez (`c = -`); fotosentez zar kıvrımlarındaki pigmentlerde yürür. (d) Nitrit bakterisi $\\text{NH}_3$'ü $\\text{NO}_2^-$'ye okside ederek elde ettiği enerjiyle $\\text{CO}_2$ özümlemesi (organik besin üretimi) gerçekleştirir (`d = +`). Dolayısıyla doğru dörtlü `(a: -, b: -, c: -, d: +)` olup yanıt D seçeneğidir.",
+          "trapNote": "Nitrit bakterisini aydınlıkta fotofosforilasyon yapar sanmak (b = +) veya tüm fotosentetik canlılarda kloroplast bulunduğunu varsayıp siyanobakteriye (c = +) yazmak en sık düşülen iki tuzaktır.",
+          "verifyRef": "verify_biy_05_07"
+        }
+      ]
+    },
+    {
+      "tier": 3,
+      "title": "TEST 03 · 2028 ÖSYM TAVAN VE ZENGİNLEŞTİRME",
+      "subtitle": "Stokiyometri, Sıcaklık-Işık Etkileşimi, Geçici Durum Analizi ve Liebig Yasası",
+      "questions": [
+        {
+          "id": "BIY-05-08",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.16",
+            "FBAB8",
+            "E3.7",
+            "Veri Okuryazarlığı"
+          ],
+          "contextTag": "Calvin Stokiyometrisi",
+          "stem": "Fotosentezin Calvin döngüsünde $1$ mol glikoz ($\\text{C}_6\\text{H}_{12}\\text{O}_6$, $M = 180\\text{ g/mol}$) sentezlenebilmesi için $6$ mol $\\text{CO}_2$, $18$ mol ATP ve $12$ mol NADPH harcanmaktadır. Kontrollü bir büyüme kabininde tutulan bir bitki, **12 saat aydınlık** süresince saatte **brüt** $0{,}5\\text{ mmol}$ glikoz üretecek sabit hızda fotosentez yapmakta; **24 saatlik günün tamamında** (hem aydınlıkta hem karanlıkta) saatte $0{,}125\\text{ mmol}$ glikoz eşdeğeri solunum tüketimi gerçekleştirmektedir. Buna göre 24 saat sonunda bitkide oluşan **net glikoz kütle artışı (mg)** ile 12 saatlik aydınlık evrede **Calvin döngüsünde hidroliz edilen toplam ATP (mmol)** sırasıyla aşağıdakilerin hangisinde doğru verilmiştir?",
+          "options": {
+            "A": "(540, 108)",
+            "B": "(810, 108)",
+            "C": "(540, 54)",
+            "D": "(540, 72)",
+            "E": "(1080, 108)"
+          },
+          "answer": "A",
+          "solution": "Aydınlık evre (12 saat) boyunca brüt glikoz üretimi: $12 \\times 0{,}5 = 6\\text{ mmol}$'dür. Solunum 24 saat kesintisiz sürdüğünden toplam tüketim: $24 \\times 0{,}125 = 3\\text{ mmol}$ glikozdur. Bu nedenle 24 saat sonunda net glikoz birikimi $6 - 3 = 3\\text{ mmol}$, kütle artışı ise $3\\text{ mmol} \\times 180\\text{ mg/mmol} = 540\\text{ mg}$ olur. Calvin döngüsünde hidroliz edilen ATP miktarı **net** değil **brüt** glikoz üretimi üzerinden hesaplanır; çünkü solunumda yakılan glikoz da önce fotosentezle üretilmiştir: $6\\text{ mmol} \\times 18 = 108\\text{ mmol ATP}$ harcanır. Aranan ikili $(540, 108)$ olup doğru yanıt A seçeneğidir.",
+          "trapNote": "Solunumu yalnızca 12 saatlik karanlık evreye uygulayıp net kütleyi 810 mg bulmak (B) ya da Calvin ATP tüketimini brüt 6 mmol yerine net 3 mmol glikozdan 54 mmol hesaplamak (C) kritik hatalardır.",
+          "verifyRef": "verify_biy_05_08"
+        },
+        {
+          "id": "BIY-05-09",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.10",
+            "KB2.17",
+            "FBAB8",
+            "Görsel Okuryazarlık"
+          ],
+          "contextTag": "Sıcaklık × Işık Etkileşimi",
+          "stem": "Yeterli $\\text{CO}_2$ ve su bulunan bir ortamda, aynı bitki türünün **düşük ışık şiddetinde ($I_1$)** ve **yüksek ışık şiddetinde ($I_2$)** sıcaklığa bağlı brüt fotosentez hızları aşağıdaki grafikte verilmiştir. Grafikteki verilere göre aşağıdaki çıkarımlardan hangileri doğrudur?\nI. $10^\\circ\\text{C}$'den $30^\\circ\\text{C}$'ye çıkıldığında $I_2$'deki hız artışı ($\\Delta v$), $I_1$'deki hız artışının $30$ katından fazladır.\nII. Düşük ışıkta ($I_1$) $10\\text{--}30^\\circ\\text{C}$ aralığında hızın neredeyse sabit kalması, ışığa bağımlı fotokimyasal evrenin sınırlayıcı olmasından kaynaklanır.\nIII. $45^\\circ\\text{C}$'de bir süre bekletildikten sonra $30^\\circ\\text{C}$'ye soğutulan bitkinin $I_2$ ışığındaki hızı hemen $88\\text{ br/dk}$ düzeyine döner.\nIV. $0^\\circ\\text{C}$'den $30^\\circ\\text{C}$'ye çıkıldığında hızın artması, düşük sıcaklıkta enzimlerin geri dönüşsüz olarak parçalandığını kanıtlar.",
+          "svgSpec": {
+            "type": "coordinatePlot",
+            "title": "Düşük ve yüksek ışıkta sıcaklığa bağlı fotosentez hızı",
+            "width": 350,
+            "height": 212,
+            "padL": 40,
+            "padR": 24,
+            "padT": 24,
+            "padB": 30,
+            "xMin": 0,
+            "xMax": 50,
+            "yMin": 0,
+            "yMax": 100,
+            "xStep": 10,
+            "yStep": 20,
+            "xLabel": "°C",
+            "yLabel": "Hız (br/dk)",
+            "polylines": [
+              {
+                "points": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    10,
+                    18
+                  ],
+                  [
+                    20,
+                    20
+                  ],
+                  [
+                    30,
+                    20
+                  ],
+                  [
+                    35,
+                    18
+                  ],
+                  [
+                    40,
+                    10
+                  ],
+                  [
+                    45,
+                    0
+                  ]
+                ],
+                "color": "#64748B",
+                "dashed": true,
+                "width": 2.0,
+                "label": "I₁ (Düşük)",
+                "labelPos": [
+                  20,
+                  20
+                ],
+                "labelDx": -10,
+                "labelDy": 15
+              },
+              {
+                "points": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    10,
+                    24
+                  ],
+                  [
+                    20,
+                    52
+                  ],
+                  [
+                    30,
+                    88
+                  ],
+                  [
+                    35,
+                    80
+                  ],
+                  [
+                    40,
+                    36
+                  ],
+                  [
+                    45,
+                    0
+                  ]
+                ],
+                "color": "#15803D",
+                "width": 2.3,
+                "label": "I₂ (Yüksek)",
+                "labelPos": [
+                  30,
+                  88
+                ],
+                "labelDx": 8,
+                "labelDy": -2
+              }
+            ],
+            "points": [
+              {
+                "x": 10,
+                "y": 18,
+                "color": "#64748B",
+                "label": "18",
+                "dx": -10,
+                "dy": -7
+              },
+              {
+                "x": 30,
+                "y": 20,
+                "color": "#64748B",
+                "label": "20",
+                "dx": 10,
+                "dy": -5
+              },
+              {
+                "x": 10,
+                "y": 24,
+                "color": "#15803D",
+                "label": "24",
+                "dx": -10,
+                "dy": -8
+              },
+              {
+                "x": 30,
+                "y": 88,
+                "color": "#15803D",
+                "label": "88",
+                "dx": -11,
+                "dy": -8
+              }
+            ]
+          },
+          "options": {
+            "A": "Yalnız I",
+            "B": "Yalnız II",
+            "C": "I ve III",
+            "D": "II ve IV",
+            "E": "I ve II"
+          },
+          "answer": "E",
+          "solution": "Sayısal farkları ve biyolojik mekanizmaları doğrulayalım: (I) $10\\text{--}30^\\circ\\text{C}$ aralığında $I_2$'deki artış $\\Delta v_2 = 88 - 24 = 64\\text{ br/dk}$, $I_1$'deki artış $\\Delta v_1 = 20 - 18 = 2\\text{ br/dk}$'dır; oran $\\frac{64}{2} = 32 > 30$ olduğundan I doğrudur. (II) Düşük ışıkta ($I_1$) fotokimyasal evre yeterli ATP ve NADPH üretemediği için sınırlayıcı olur ve sıcaklıktaki değişim ($10\\text{--}30^\\circ\\text{C}$) enzimatik hız kapasitesini belirgin artıramaz (doğru). (III) $45^\\circ\\text{C}$'de Calvin döngüsü enzimleri yüksek ısı nedeniyle geri dönüşsüz denatürasyona uğradığından ortam soğutulsa bile hız hemen $88\\text{ br/dk}$'ya dönmez (yanlış). (IV) $0^\\circ\\text{C}$'de enzimler parçalanmaz, yalnızca moleküler kinetik enerji düştüğünden pasifleşir ve sıcaklık arttığında tersinir biçimde tekrar hızlanır (yanlış). Doğru yanıt E seçeneğidir.",
+          "trapNote": "Yüksek sıcaklıktaki geri dönüşsüz denatürasyonla düşük sıcaklıktaki tersinir yavaşlamayı birbirine karıştırmak veya her ışık şiddetinde sıcaklığın aynı oranda etki yaptığını sanmak yaygın hatalardır.",
+          "verifyRef": "verify_biy_05_09"
+        },
+        {
+          "id": "BIY-05-10",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.14",
+            "KB2.16",
+            "FBAB9",
+            "FBAB12"
+          ],
+          "contextTag": "Geçici Durum Analizi",
+          "stem": "Dengeli fotosentez yapan bir alg kültüründe Calvin döngüsü şu kuralla işlemektedir: $\\text{CO}_2$, 5 karbonlu bir alıcı bileşiğe ($\\text{5C}$) bağlanarak 3 karbonlu bir ara ürüne ($\\text{3C}$) dönüşür; ardından ışıktan gelen ATP ve NADPH harcanarak $\\text{3C}$ ara ürün hem organik besin öncülüne hem de tekrar $\\text{5C}$ alıcı bileşiğe dönüştürülür. Denge hâlindeki kültüre ayrı ayrı uygulanan iki ani müdahale sonrasında **(M1: ışık açıkken $\\text{CO}_2$'nin kesilmesi)** ve **(M2: $\\text{CO}_2$ sabitken ışığın kesilmesi)** ilk saniyelerde sırasıyla (M1'de $\\text{5C}$, M1'de $\\text{3C}$, M2'de $\\text{5C}$, M2'de $\\text{3C}$, M2'de NADPH) miktarları nasıl değişir?",
+          "options": {
+            "A": "Azalır | Artar | Artar | Azalır | Azalır",
+            "B": "Artar | Azalır | Azalır | Artar | Artar",
+            "C": "Artar | Azalır | Azalır | Artar | Azalır",
+            "D": "Artar | Artar | Azalır | Azalır | Azalır",
+            "E": "Azalır | Azalır | Artar | Artar | Artar"
+          },
+          "answer": "C",
+          "solution": "Denge anında $\\text{CO}_2$ bağlanma hızı ($v_{\\text{fix}}$), $\\text{3C}$ indirgeme hızı ($v_{\\text{red}}$) ve ışığa bağımlı ATP/NADPH üretim hızı ($v_{\\text{light}}$) eşittir. **M1 ($\\text{CO}_2$ kesilmesi, ışık açık):** $v_{\\text{fix}} = 0$ olur; $\\text{5C}$ bileşik tüketilemez ama kalan $\\text{3C}$'den ATP/NADPH ile üretilmeye devam ettiğinden **Artar**. $\\text{3C}$ ise yeni üretim olmadığı hâlde tüketilmeye devam ettiğinden **Azalır**. **M2 (Işık kesilmesi, $\\text{CO}_2$ sabit):** $v_{\\text{light}} = 0$ olur; ortamda yeni **NADPH** üretilemeyip mevcut olanlar hızla harcandığından NADPH **Azalır**. ATP ve NADPH tükenince $\\text{3C}$ indirgenip $\\text{5C}$'ye dönüşemediğinden $\\text{3C}$ birikerek **Artar**; $\\text{5C}$ ise $\\text{CO}_2$ ile tepkimeye girip tüketildiğinden **Azalır**. Sıra `Artar | Azalır | Azalır | Artar | Azalır` olup doğru yanıt C seçeneğidir.",
+          "trapNote": "M1 ile M2 müdahalelerinin etkilerini birbirinin aynısı sanmak ya da ışık kesildiğinde NADPH'ın tüketilmediği için artacağını varsaymak (B seçeneği) en sık yapılan döngü analizi hatasıdır.",
+          "verifyRef": "verify_biy_05_10"
+        },
+        {
+          "id": "BIY-05-11",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.16",
+            "FBAB8",
+            "FBAB10",
+            "Veri Okuryazarlığı"
+          ],
+          "contextTag": "Kemosentez Enerji Bilançosu",
+          "stem": "Bir nitrifikasyon bakterisi karanlık ortamda inorganik $\\text{NH}_3$'ü okside ederek $2\\text{ NH}_3 + 3\\text{ O}_2 \\to 2\\text{ NO}_2^- + 2\\text{ H}^+ + 2\\text{ H}_2\\text{O}$ tepkimesini yürütmektedir. Deneyde $1$ mol $\\text{NH}_3$'ün oksidasyonu $270\\text{ kJ}$ serbest enerji açığa çıkarır; bu enerjinin yalnızca $\\%20$'si ATP sentezinde kullanılabilir ve $1$ mol ATP sentezi için $30\\text{ kJ}$ enerji gerekir. Bu bakteri $1$ mol glikoz ($\\text{C}_6\\text{H}_{12}\\text{O}_6$) sentezlemek için $18$ mol ATP harcamaktadır. Aşağıdaki deney düzeneği verileri de dikkate alındığında, karanlıkta **1 mol glikoz** sentezlenirken (yalnızca besin sentezindeki ATP esas alındığında) okside edilen **minimum $\\text{NH}_3$ (mol)** ve bu oksidasyonda tüketilen **$\\text{O}_2$ (mol)** sırasıyla kaçtır?",
+          "table": {
+            "headers": [
+              "Kapalı Karanlık Kap",
+              "Eklenen İnorganik Madde",
+              "Organik Madde Artışı",
+              "Ortam O₂ Değişimi"
+            ],
+            "rows": [
+              [
+                "Kap X",
+                "NH₃ + CO₂ + H₂O",
+                "Var (+)",
+                "Azalır (-)"
+              ],
+              [
+                "Kap Y",
+                "CO₂ + H₂O (NH₃ yok)",
+                "Yok (0)",
+                "Değişmez"
+              ]
+            ]
+          },
+          "options": {
+            "A": "(2, 3)",
+            "B": "(10, 15)",
+            "C": "(10, 10)",
+            "D": "(15, 10)",
+            "E": "(20, 30)"
+          },
+          "answer": "B",
+          "solution": "$1$ mol $\\text{NH}_3$ oksidasyonunda ATP sentezine aktarılan enerji: $270 \\times \\frac{20}{100} = 54\\text{ kJ}$'dür. $1$ mol ATP için $30\\text{ kJ}$ gerektiğinden $1$ mol $\\text{NH}_3$ başına üretilen ATP: $\\frac{54}{30} = 1{,}8\\text{ mol ATP}$ olur. $1$ mol glikoz için $18$ mol ATP gerektiğinden okside edilmesi gereken minimum $\\text{NH}_3$: $\\frac{18}{1{,}8} = 10\\text{ mol NH}_3$ bulunur. Tepkime denklemindeki $2\\text{ NH}_3 : 3\\text{ O}_2$ oranı gereği $10$ mol $\\text{NH}_3$'ün oksidasyonunda $10 \\times \\frac{3}{2} = 15\\text{ mol O}_2$ tüketilir (Kap X'te $\\text{O}_2$'nin azalması da bunu doğrular). Doğru ikili $(10, 15)$ olup yanıt B seçeneğidir.",
+          "trapNote": "Yalnızca %20 verim katsayısını unutarak 270 / 30 = 9 mol ATP hesabıyla (2, 3) bulmak (A) ya da NH₃ ile O₂ katsayılarını ters çevirip (15, 10) seçmek (D) en yaygın stokiyometri hatalarıdır.",
+          "verifyRef": "verify_biy_05_11"
+        },
+        {
+          "id": "BIY-05-12",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.16",
+            "KB3.2",
+            "FBAB8",
+            "Veri Okuryazarlığı"
+          ],
+          "contextTag": "Liebig Minimum Optimizasyonu",
+          "stem": "Liebig Minimum Yasasına göre bir bitkinin fotosentez hızı, en düşük kapasiteyi veren sınırlayıcı çevresel faktör tarafından belirlenir. Aşağıdaki tabloda **Düzenek K**'nin başlangıç koşulları ve her bir faktörün tek başına sağlayabileceği maksimum hız kapasitesi formülleri verilmiştir. Gerçek fotosentez hızı $v = \\eta_{\\text{ışık rengi}} \\cdot \\min(v_I, v_C, v_T, v_{\\text{Mg}})$ olarak hesaplanmaktadır. Düzenek K'ye yalnızca **tek** bir müdahale uygulanacağına göre, fotosentez hızında ($\\Delta v$) **en yüksek artışı** sağlayan uygulama aşağıdakilerden hangisidir?",
+          "table": {
+            "headers": [
+              "Faktör",
+              "Düzenek K Değeri",
+              "Kapasite / Çarpan Kuralı"
+            ],
+            "rows": [
+              [
+                "Işık şiddeti (I)",
+                "8 klx",
+                "v_I = 12 · I (en fazla 120 br/dk)"
+              ],
+              [
+                "CO₂ derişimi (C)",
+                "400 ppm",
+                "v_C = 0,15 · C (en fazla 120 br/dk)"
+              ],
+              [
+                "Sıcaklık (T)",
+                "20 °C",
+                "T ≤ 25 için v_T = 4 · T; 25 < T ≤ 30 için 100"
+              ],
+              [
+                "Toprak Mg²⁺",
+                "50 mg/kg",
+                "v_Mg = 2 · Mg (en fazla 120 br/dk)"
+              ],
+              [
+                "Işık rengi (η)",
+                "Beyaz",
+                "Kırmızı/Mavi: 1,00 | Beyaz: 0,90 | Yeşil: 0,25"
+              ]
+            ]
+          },
+          "options": {
+            "A": "Işık şiddetini 8 klx'ten 12 klx'e çıkarmak",
+            "B": "Toprak Mg²⁺ derişimini 50 mg/kg'dan 70 mg/kg'a çıkarmak",
+            "C": "Beyaz ışığı kırmızı ışıkla değiştirmek",
+            "D": "CO₂ derişimini 400 ppm'den 600 ppm'ye çıkarmak",
+            "E": "Sıcaklığı 20 °C'den 28 °C'ye çıkarmak"
+          },
+          "answer": "D",
+          "solution": "Düzenek K'nin başlangıç kapasitelerini hesaplayalım: $v_I = 12 \\times 8 = 96$, $v_C = 0{,}15 \\times 400 = 60$, $v_T = 4 \\times 20 = 80$, $v_{\\text{Mg}} = 2 \\times 50 = 100$ br/dk. Minimum kapasite $\\min(96, 60, 80, 100) = 60$ olup beyaz ışık çarpanı $\\eta = 0{,}90$ ile başlangıç hızı $v_0 = 0{,}90 \\times 60 = 54\\text{ br/dk}$'dır. Her seçeneği tek başına sınayalım: (A) $v_I = 120$ olur, ancak $v_C = 60$ hâlâ minimumdur ($v = 54$, $\\Delta v = 0$). (B) $v_{\\text{Mg}} = 120$ olur, $v_C = 60$ değişmez ($v = 54$, $\\Delta v = 0$). (C) Kırmızı ışıkta $\\eta = 1{,}00$ olur: $v = 1{,}00 \\times 60 = 60$ ($\\Delta v = +6$). (D) $v_C = 0{,}15 \\times 600 = 90$ olur; yeni minimum $\\min(96, 90, 80, 100) = 80$ (sıcaklık sınırlayıcı hâle gelir!) ve $v = 0{,}90 \\times 80 = 72$ ($\\Delta v = +18$ br/dk). (E) $v_T = 100$ olur, $v_C = 60$ değişmez ($v = 54$, $\\Delta v = 0$). En büyük artış $+18$ br/dk ile D seçeneğindedir.",
+          "trapNote": "Işık rengini kırmızıya çevirmenin (C) her koşulda en büyük artışı vereceğini sanmak ya da D seçeneğinde CO₂ 600 ppm olunca hızın 90'a çıkacağını düşünüp yeni sınırlayıcı sıcaklığı (80) gözden kaçırmak hatadır.",
+          "verifyRef": "verify_biy_05_12"
+        }
+      ]
+    }
+  ],
+  "openEnded": [
+    {
+      "id": "BIY-05-OE1",
+      "title": "Kontrollü Sera Deneyi: CO₂ Derişimi, Net/Brüt O₂ Bilançosu ve Kemosentez",
+      "tymmCodes": [
+        "KB2.10",
+        "KB2.16",
+        "FBAB8",
+        "FBAB9",
+        "Veri Okuryazarlığı",
+        "Sürdürülebilirlik Okuryazarlığı"
+      ],
+      "totalPoints": 12,
+      "context": "Bir tarım araştırma serasında sabit optimum ışık şiddeti ve $25^\\circ\\text{C}$ sıcaklıkta, aynı bitki türünün **normal yapraklı (Bitki A)** ve **kısmi $\\text{Mg}^{2+}$ eksikliği yaşayan (Bitki B)** bireylerinde $\\text{CO}_2$ derişimine ($0\\text{--}1000\\text{ ppm}$) bağlı **net $\\text{O}_2$ gaz değişim hızı** ($\\mu\\text{mol/m}^2\\cdot\\text{s}$) aşağıdaki grafikte ölçülmüştür. Her iki bitkide de solunum hızı sıcaklık sabit olduğundan tüm $\\text{CO}_2$ düzeylerinde eşittir. Aynı seranın tamamen karanlık ve havalandırmalı toprak bölgesinde ise nitrifikasyon bakterileri organik besin üretmeye devam etmektedir.",
+      "svgSpec": {
+        "type": "coordinatePlot",
+        "title": "CO₂ derişimine bağlı Bitki A ve Bitki B net O₂ akışı",
+        "width": 360,
+        "height": 218,
+        "padL": 44,
+        "padR": 28,
+        "padT": 24,
+        "padB": 30,
+        "xMin": 0,
+        "xMax": 1000,
+        "yMin": -6,
+        "yMax": 12,
+        "xStep": 200,
+        "yStep": 2,
+        "xLabel": "ppm",
+        "yLabel": "O₂ (μmol/m²·s)",
+        "polylines": [
+          {
+            "points": [
+              [
+                0,
+                -4
+              ],
+              [
+                200,
+                0
+              ],
+              [
+                400,
+                2
+              ],
+              [
+                600,
+                4
+              ],
+              [
+                800,
+                4
+              ],
+              [
+                1000,
+                4
+              ]
+            ],
+            "color": "#64748B",
+            "dashed": true,
+            "width": 2.0,
+            "label": "Bitki B (Mg↓)",
+            "labelPos": [
+              1000,
+              4
+            ],
+            "labelDx": -64,
+            "labelDy": -10
+          },
+          {
+            "points": [
+              [
+                0,
+                -4
+              ],
+              [
+                200,
+                0
+              ],
+              [
+                400,
+                4
+              ],
+              [
+                600,
+                8
+              ],
+              [
+                800,
+                10
+              ],
+              [
+                1000,
+                10
+              ]
+            ],
+            "color": "#15803D",
+            "width": 2.3,
+            "label": "Bitki A (Normal)",
+            "labelPos": [
+              1000,
+              10
+            ],
+            "labelDx": -72,
+            "labelDy": -9
+          }
+        ],
+        "points": [
+          {
+            "x": 0,
+            "y": -4,
+            "color": "#BE123C",
+            "label": "-4",
+            "dx": 12,
+            "dy": 4
+          },
+          {
+            "x": 200,
+            "y": 0,
+            "color": "#0F172A",
+            "hollow": true,
+            "label": "Telafi",
+            "dx": -4,
+            "dy": -11
+          },
+          {
+            "x": 600,
+            "y": 8,
+            "color": "#15803D",
+            "label": "8",
+            "dx": -8,
+            "dy": -8
+          },
+          {
+            "x": 600,
+            "y": 4,
+            "color": "#64748B",
+            "label": "4",
+            "dx": -8,
+            "dy": -8
+          },
+          {
+            "x": 1000,
+            "y": 10,
+            "color": "#15803D",
+            "label": "10",
+            "dx": -2,
+            "dy": 13
+          }
+        ]
+      },
+      "parts": [
+        {
+          "label": "a",
+          "prompt": "Grafikten yararlanarak her iki bitkinin **solunum hızını** ($\\mu\\text{mol/m}^2\\cdot\\text{s}$) ve **$\\text{CO}_2$ telafi (dengeleme) noktasını** (ppm) belirleyiniz; telafi noktasında dış ortamla net $\\text{O}_2$ alışverişinin neden sıfır olduğunu açıklayınız.",
+          "points": 3
+        },
+        {
+          "label": "b",
+          "prompt": "$600\\text{ ppm}$ ve $1000\\text{ ppm}$ $\\text{CO}_2$ derişimlerinde **Bitki A** ve **Bitki B** için **brüt (toplam)** fotosentez hızlarını hesaplayınız; $800\\text{--}1000\\text{ ppm}$ aralığında Bitki B'nin hız platosunun Bitki A'nın altında kalma nedenini Minimum Yasası ve $\\text{Mg}^{2+}$ göreviyle açıklayınız.",
+          "points": 3
+        },
+        {
+          "label": "c",
+          "prompt": "Sabit $600\\text{ ppm}$ $\\text{CO}_2$ koşulunda **Bitki A**, **14 saat aydınlık** ve **10 saat karanlık** döngüsüne alınmaktadır ($1\\text{ saat} = 3600\\text{ s}$). $1\\text{ m}^2$ yaprak yüzeyinde 24 saat sonunda gerçekleşen **net $\\text{O}_2$ üretimini** ($\\text{mmol/m}^2$) ve buna eşdeğer **net glikoz birikimini** ($\\text{mmol/m}^2$, $6\\text{ O}_2 \\leftrightarrow 1\\text{ C}_6\\text{H}_{12}\\text{O}_6$) adım adım hesaplayınız.",
+          "points": 3
+        },
+        {
+          "label": "d",
+          "prompt": "Seranın karanlık toprak bölgesindeki nitrifikasyon bakterilerinin gerçekleştirdiği **kemosentez** olayını, Bitki A'nın fotosentezi ile (1) enerji kaynağı, (2) ışık/klorofil gereksinimi ve (3) atmosferik $\\text{O}_2$ gazı yönü bakımından karşılaştırınız.",
+          "points": 3
+        }
+      ],
+      "rubric": [
+        {
+          "criterion": "Solunum hızı ve CO₂ telafi noktası (Bölüm a)",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "Solunum hızını 4 μmol/m²·s ve telafi noktasını 200 ppm olarak doğru bulur; üretilen ve tüketilen O₂ hızlarının eşitliğini açıklar."
+            },
+            {
+              "label": "Kısmi",
+              "points": 2,
+              "descriptor": "Her iki sayısal değeri doğru yazar ancak telafi mekanizmasını eksik açıklar."
+            },
+            {
+              "label": "Başlangıç",
+              "points": 1,
+              "descriptor": "Yalnızca solunum hızını veya telafi noktasını doğru belirtir."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Sayısal değerler yanlış veya boş bırakılmıştır."
+            }
+          ]
+        },
+        {
+          "criterion": "Brüt hız hesabı ve Mg²⁺-Minimum Yasası yorumu (Bölüm b)",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "600 ppm (A:12, B:8) ve 1000 ppm (A:14, B:8) brüt hızlarını eksiksiz hesaplar; Mg²⁺ eksikliğinin klorofil sentezini kısıtlayarak Minimum Yasası gereği tavan hızı düşürdüğünü açıklar."
+            },
+            {
+              "label": "Kısmi",
+              "points": 2,
+              "descriptor": "Brüt hızların tamamını doğru bulur ancak Mg²⁺/klorofil veya Minimum Yasası bağlantısını yüzeysel kurar."
+            },
+            {
+              "label": "Başlangıç",
+              "points": 1,
+              "descriptor": "Net hızlara solunumu eklemeden yorum yapar veya yalnızca Mg²⁺ görevini yazar."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Hem hesaplar hem biyolojik gerekçe hatalı ya da boştur."
+            }
+          ]
+        },
+        {
+          "criterion": "24 saatlik net O₂ ve glikoz bilançosu (Bölüm c)",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "14 saatlik net O₂ (403,2 mmol), 10 saatlik karanlık tüketim (144 mmol), toplam net O₂ (259,2 mmol/m²) ve net glikoz (43,2 mmol/m²) değerlerini birim dönüşümüyle doğru hesaplar."
+            },
+            {
+              "label": "Kısmi",
+              "points": 2,
+              "descriptor": "Net O₂ üretimini (259,2 mmol/m²) doğru bulur ancak 6'ya bölüp glikoza çevirirken veya birim dönüşümünde küçük hata yapar."
+            },
+            {
+              "label": "Başlangıç",
+              "points": 1,
+              "descriptor": "Yalnızca aydınlık evre üretimini (403,2 mmol) hesaplar, karanlık tüketimi düşmez."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Süre ve stokiyometri bağıntıları kurulmamış veya yanlıştır."
+            }
+          ]
+        },
+        {
+          "criterion": "Kemosentez ve fotosentez karşılaştırması (Bölüm d)",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "Enerji kaynağı (inorganik oksidasyon vs ışık), ışık/klorofil gereksinimi (yok vs var) ve O₂ yönü (tüketilir/atmosfere verilmez vs üretilir/atmosfere verilir) eksenlerinin üçünü de doğru karşılaştırır."
+            },
+            {
+              "label": "Kısmi",
+              "points": 2,
+              "descriptor": "Üç eksenden ikisini eksiksiz ve bilimsel olarak doğru karşılaştırır."
+            },
+            {
+              "label": "Başlangıç",
+              "points": 1,
+              "descriptor": "Yalnızca tek bir fark eksenini doğru belirtir."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Kemosentezde ışık kullanıldığını veya atmosfere O₂ verildiğini iddia eder ya da boş bırakır."
+            }
+          ]
+        }
+      ],
+      "sampleSolution": "**(a)** $\\text{CO}_2 = 0\\text{ ppm}$ iken fotosentez durduğundan grafikteki $-4\\ \\mu\\text{mol/m}^2\\cdot\\text{s}$ değeri, her iki bitkinin sabit solunum hızının **$4\\ \\mu\\text{mol/m}^2\\cdot\\text{s}$** olduğunu gösterir. Net $\\text{O}_2$ çıkışının $0$'ı kestiği **$200\\text{ ppm}$** noktası $\\text{CO}_2$ telafi (dengeleme) noktasıdır; bu noktada birim zamanda fotosentezle üretilen $\\text{O}_2$ miktarı, solunumda tüketilen $\\text{O}_2$ miktarına eşit olduğundan dış ortamla net gaz alışverişi sıfır ölçülür. **(b)** $\\text{Brüt hız} = \\text{Net hız} + \\text{Solunum hızı}$ bağıntısıyla: $600\\text{ ppm}$'de Bitki A $= 8 + 4 = 12$ ve Bitki B $= 4 + 4 = 8\\ \\mu\\text{mol/m}^2\\cdot\\text{s}$; $1000\\text{ ppm}$'de Bitki A $= 10 + 4 = 14$ ve Bitki B $= 4 + 4 = 8\\ \\mu\\text{mol/m}^2\\cdot\\text{s}$ bulunur. $800\\text{--}1000\\text{ ppm}$ aralığında $\\text{CO}_2$ artık bol olduğundan sınırlayıcı faktör değildir; Bitki B'de $\\text{Mg}^{2+}$ eksikliği klorofil pigmenti sentezini kısıtladığından Liebig Minimum Yasası gereği fotosentez tavan hızı Bitki A'nın altında sabit kalır. **(c)** Sabit $600\\text{ ppm}$'de Bitki A'nın net hızı $8$, karanlık solunum hızı $4\\ \\mu\\text{mol/m}^2\\cdot\\text{s}$'dir. $14$ saatlik aydınlıkta net $\\text{O}_2$: $14 \\times 3600 \\times 8 = 403\\,200\\ \\mu\\text{mol} = 403{,}2\\text{ mmol/m}^2$. $10$ saatlik karanlıkta tüketilen $\\text{O}_2$: $10 \\times 3600 \\times 4 = 144\\,000\\ \\mu\\text{mol} = 144\\text{ mmol/m}^2$. 24 saat sonunda net $\\text{O}_2$ üretimi: $403{,}2 - 144 = 259{,}2\\text{ mmol/m}^2$ olur (sağlama: brüt $14 \\times 3600 \\times 12 = 604{,}8$ eksi 24 saat solunum $345{,}6 = 259{,}2$). Eşdeğer net glikoz birikimi: $\\frac{259{,}2}{6} = 43{,}2\\text{ mmol/m}^2$'dir. **(d)** (1) Enerji kaynağı: Kemosentezde inorganik maddelerin ($\\text{NH}_3$, $\\text{NO}_2^-$ gibi) oksidasyonuyla açığa çıkan kimyasal enerji kullanılırken, Bitki A fotosentezde ışık enerjisini kullanır. (2) Işık ve klorofil: Kemosentez ışık ve klorofil gerektirmez (karanlıkta da sürer), fotosentezde ışık ve klorofil zorunludur. (3) Atmosferik $\\text{O}_2$ yönü: Kemosentezde $\\text{O}_2$ oksidasyonda tüketilir ve atmosfere serbest $\\text{O}_2$ verilmez; Bitki A fotosentezinde ise $\\text{H}_2\\text{O}$ fotoliziyle üretilen $\\text{O}_2$ atmosfere salınır.",
+      "verifyRef": "verify_biy_05_oe1"
+    }
+  ]
+}

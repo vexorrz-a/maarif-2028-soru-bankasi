@@ -1,0 +1,1157 @@
+{
+  "meta": {
+    "bookTitle": "MAARİF 2028 · Hibrit TYT Sayısal + Türkçe Soru Bankası",
+    "subject": "Kimya",
+    "subjectKey": "kimya",
+    "gradeLevels": [
+      9
+    ],
+    "themeNumber": 1,
+    "themeId": "KIM-01",
+    "title": "Etkileşim I: Kimya Bilimi, Laboratuvar ve Güvenlik",
+    "accentColor": "#0F766E",
+    "accentDark": "#115E59",
+    "pastelBg": "#F0FDFA",
+    "borderColor": "#99F6E4",
+    "estimatedPages": 8
+  },
+  "pusula": {
+    "learningOutcomes": [
+      {
+        "code": "KİM.9.1.1",
+        "text": "Simyadan kimyaya geçiş sürecini, bilim insanlarının katkılarını ve kimyanın alt disiplinlerini günlük yaşam ve teknoloji bağlamında çözümleyebilme",
+        "processComponents": [
+          "Deneme-yanılmaya dayalı simya uygulamalarını sistematik ve ölçme temelli modern kimya yönteminden ayırt eder.",
+          "Cabir bin Hayyan, Robert Boyle ve Antoine Lavoisier gibi öncülerin element tanımı ve kütle korunumu katkılarını verilerle değerlendirir.",
+          "Gerçek araştırma ve üretim süreçlerini analitik, anorganik, organik, fizikokimya, biyokimya, polimer ve endüstriyel kimya disiplinleriyle eşleştirir."
+        ]
+      },
+      {
+        "code": "KİM.9.1.2",
+        "text": "Element sembolleri ile yaygın bileşiklerin formüllerini, yaygın adlarını ve içerdiği element türü/kütle oranlarını ilişkilendirebilme",
+        "processComponents": [
+          "Yaygın adları verilen asit, baz, tuz ve oksit bileşiklerinin doğru formüllerini ve element sayılarını ayırt eder.",
+          "Temel atom kütle oranlarını kullanarak karışım veya numune setlerindeki element kütlesini hesaplar."
+        ]
+      },
+      {
+        "code": "KİM.9.1.3",
+        "text": "Laboratuvar cam malzemelerini işlevlerine ve ölçüm hassasiyetlerine göre seçebilme; ölçüm belirsizliğini yoğunluk hesabı üzerinde değerlendirebilme",
+        "processComponents": [
+          "Beherglas, erlenmayer, mezür, pipet, büret, balon joje, ayırma hunisi ve kroze araçlarını doğru deney aşamasına atar.",
+          "Ölçüm aletlerinin mutlak toleranslarından kaynaklanan en kötü durum yoğunluk aralığını ve bağıl hatayı hesaplar."
+        ]
+      },
+      {
+        "code": "KİM.9.1.4",
+        "text": "GHS güvenlik piktogramlarını, etiket eşiklerini ve kimyasal uyumsuzluk kurallarını kullanarak laboratuvar risk analizi yapabilme",
+        "processComponents": [
+          "GHS02 (alevlenir), GHS03 (oksitleyici), GHS05 (aşındırıcı), GHS06 (akut toksik), GHS08 (kronik sağlık tehlikesi) ve GHS09 (çevre zararlısı) piktogramlarını ayırt eder.",
+          "Depolama uyumsuzluklarını, dökülme müdahale akış şemasını ve 5x5 risk matrisini sayısal verilerle uygular."
+        ]
+      }
+    ],
+    "tymmBadges": {
+      "kb": [
+        "KB2.4",
+        "KB2.5",
+        "KB2.7",
+        "KB2.10",
+        "KB2.14",
+        "KB2.16",
+        "KB2.18",
+        "KB3.2"
+      ],
+      "alan": [
+        "FBAB1",
+        "FBAB2",
+        "FBAB5",
+        "FBAB8",
+        "FBAB10",
+        "FBAB11",
+        "FBAB12"
+      ],
+      "egilim": [
+        "E1.3",
+        "E2.2",
+        "E3.6",
+        "E3.7",
+        "E3.10"
+      ],
+      "sdb": [
+        "SDB1.2",
+        "SDB2.1",
+        "SDB3.3"
+      ],
+      "ede": [
+        "Sorumluluk",
+        "Dürüstlük",
+        "Temizlik",
+        "Sağlıklı Yaşam",
+        "Tasarruf"
+      ],
+      "okuryazarlik": [
+        "Veri Okuryazarlığı",
+        "Görsel Okuryazarlık",
+        "Bilgi Okuryazarlığı",
+        "Sürdürülebilirlik Okuryazarlığı"
+      ]
+    },
+    "keyFormulas": [
+      "Kütle korunumu (kapalı kap): $m_{\\text{giren}} = m_{\\text{ürün}} + m_{\\text{kalan}}$; dışarı gaz sızıntısı varsa $m_{\\text{sızan}} = m_{\\text{başlangıç}} - m_{\\text{ölçülen}}$.",
+      "Yoğunluk belirsizlik aralığı ($d = m/V$): $d_{\\min} = \\frac{m_{\\min}}{V_{\\max}}$ ve $d_{\\max} = \\frac{m_{\\max}}{V_{\\min}}$ (asimetrik aralık!).",
+      "Risk puanı matrisi: $R = O \\times \\text{Ş}$ (Olasılık $\\times$ Şiddet); $R \\in [1,4]$ Düşük, $[5,9]$ Orta, $[10,15]$ Yüksek, $[16,25]$ Çok Yüksek.",
+      "Seyreltme güvenlik kuralı: Derişik asit seyreltilirken asla asit üzerine su eklenmez; soğuk suya yavaşça ve karıştırarak asit eklenir."
+    ],
+    "trapNotes": [
+      "GHS02 (alevlenir/yanıcı) ile GHS03 (oksitleyici/yakıcı) sembollerini karıştırmayın; oksitleyici kendi başına yanmaz ama yangını şiddetlendirir ve yanıcılarla aynı dolapta saklanmaz.",
+      "Sönmüş kireç Ca(OH)2 ile sönmemiş kireç CaO, yemek sodası NaHCO3 ile kireç taşı CaCO3 ve kezzap HNO3 ile tuz ruhu HCl sık karıştırılan bileşik çiftleridir.",
+      "Balon joje ve büret/pipet hassas hacim ölçümü için, beherglas ve erlenmayer ise yalnızca yaklaşık hacim ve karıştırma/ısıtma işlemleri için kullanılır."
+    ]
+  },
+  "tests": [
+    {
+      "tier": 1,
+      "title": "BASAMAK 1 · HIZLI SÜREÇ GİRİŞİ",
+      "subtitle": "Yaygın Bileşik Adları, Element Sembolleri ve Simyadan Kimyaya Geçiş",
+      "questions": [
+        {
+          "id": "KIM-01-01",
+          "tier": 1,
+          "tymmCodes": [
+            "KB2.4",
+            "FBAB1",
+            "E3.7"
+          ],
+          "contextTag": "Element Sembolleri ve Yaygın Bileşik Adları",
+          "stem": "Aşağıdaki tabloda beş kimyasal maddeye ait yaygın ad, önerilen formül/sembol ve yapısındaki farklı element türü sayısı verilmiştir.\nBuna göre hangi satırlardaki bilgilerin **tamamı** doğrudur?",
+          "table": {
+            "headers": [
+              "Satır",
+              "Yaygın / Madde Adı",
+              "Formül / Sembol",
+              "Farklı Element Sayısı"
+            ],
+            "rows": [
+              [
+                "I",
+                "Sönmüş kireç",
+                "$\\text{CaO}$",
+                "2"
+              ],
+              [
+                "II",
+                "Yemek sodası",
+                "$\\text{NaHCO}_3$",
+                "4"
+              ],
+              [
+                "III",
+                "Potas kostik",
+                "$\\text{KOH}$",
+                "3"
+              ],
+              [
+                "IV",
+                "Kezzap",
+                "$\\text{HCl}$",
+                "2"
+              ],
+              [
+                "V",
+                "Kalay elementi",
+                "$\\text{Pb}$",
+                "1"
+              ]
+            ]
+          },
+          "options": {
+            "A": "II ve III",
+            "B": "I ve II",
+            "C": "II ve IV",
+            "D": "III ve V",
+            "E": "I, II ve III"
+          },
+          "answer": "A",
+          "solution": "Her satırda ad, formül/sembol ve farklı element sayısı ayrı ayrı denetlenir: I. satırda sönmüş kirecin doğru formülü $\\text{Ca(OH)}_2$ (Ca, O, H olmak üzere 3 element) olmalıdır; $\\text{CaO}$ sönmemiş kireçtir, bu nedenle I hatalıdır. II. satırda yemek sodası $\\text{NaHCO}_3$ olup Na, H, C ve O olmak üzere 4 farklı element içerir; doğrudur. III. satırda potas kostik $\\text{KOH}$ olup K, O ve H olmak üzere 3 farklı element içerir; doğrudur. IV. satırda kezzap $\\text{HNO}_3$ (3 element) olmalıdır; $\\text{HCl}$ tuz ruhudur, bu nedenle IV hatalıdır. V. satırda kalay elementinin sembolü $\\text{Sn}$ olmalıdır; $\\text{Pb}$ kurşun elementidir. Dolayısıyla yalnızca II ve III tamamen doğrudur.",
+          "trapNote": "Sönmüş kireç Ca(OH)2 ile sönmemiş kireç CaO, kezzap HNO3 ile tuz ruhu HCl ve kalay Sn ile kurşun Pb çiftleri en sık karıştırılan adlandırmalardır.",
+          "verifyRef": "verify_kim_01_01"
+        },
+        {
+          "id": "KIM-01-02",
+          "tier": 1,
+          "tymmCodes": [
+            "KB2.16",
+            "FBAB2",
+            "E1.3"
+          ],
+          "contextTag": "Simyadan Kimyaya ve Bilimsel Yöntem",
+          "stem": "Simyadan modern kimyaya geçiş süreci ile ilgili aşağıdaki ifadeler veriliyor:\nI. Aristo'nun dört element kuramı, maddelerin kütle değişimlerini hassas teraziyle ölçen kontrollü deneylere dayanır.\nII. Cabir bin Hayyan, imbiği geliştirmiş ve zaç yağı ile kezzap gibi maddelerin eldesinde öncü çalışmalar yapmıştır.\nIII. Robert Boyle, kendisinden daha basit maddelere ayrılamayan saf maddeleri element olarak tanımlayarak dört element anlayışını eleştirmiştir.\nIV. Antoine Lavoisier, açık kapta gerçekleştirdiği yanma deneylerinde gaz kütlesini göz ardı ederek filojiston kuramını desteklemiştir.\nBuna göre yukarıdaki ifadelerden hangileri doğrudur?",
+          "options": {
+            "A": "Yalnız II",
+            "B": "I ve IV",
+            "C": "II ve III",
+            "D": "I, II ve III",
+            "E": "II, III ve IV"
+          },
+          "answer": "C",
+          "solution": "I. ifade yanlıştır: Aristo'nun toprak, su, hava ve ateş ile bunlara bağlı sıcak, soğuk, kuru ve ıslak nitelikleri felsefi gözleme dayanır; hassas teraziye ve kontrollü nicel deneye dayalı değildir. II. ifade doğrudur: Cabir bin Hayyan damıtma düzeneği olan imbiği geliştirerek zaç yağı ve kezzap gibi güçlü asitlerin eldesinde öncü olmuş, ancak çalışmaları sistematik bilimsel teori öncesinde yer almıştır. III. ifade doğrudur: Robert Boyle, kendisinden daha basit maddelere ayrılamayan saf madde tanımıyla dört element yaklaşımına karşı çıkmış ve modern element kavramına giden yolu açmıştır. IV. ifade yanlıştır: Lavoisier yanma deneylerini açık değil kapalı kaplarda ve hassas tartımla yaparak oksijenin rolünü ortaya koymuş, kütlenin korunumu yasasını bulmuş ve filojiston kuramını desteklemek yerine çürütmüştür. Doğru ifadeler II ve III'tür.",
+          "trapNote": "Lavoisier'in deneylerini açık kapta yaptığını veya filojiston kuramını savunduğunu sanmak yaygın bir tarihsel yanılgıdır; tam tersi kapalı kapta çürütmüştür.",
+          "verifyRef": "verify_kim_01_02"
+        }
+      ]
+    },
+    {
+      "tier": 2,
+      "title": "BASAMAK 2 · BAĞLAM, DENEY VE VERİ",
+      "subtitle": "Disiplin Ağı, Lavoisier Deneyi, GHS Envanteri ve Müdahale Akış Şeması",
+      "questions": [
+        {
+          "id": "KIM-01-03",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.10",
+            "FBAB8",
+            "Görsel Okuryazarlık"
+          ],
+          "contextTag": "Kimyanın Alt Disiplinleri Etkileşim Ağı",
+          "stem": "Bir biyomedikal araştırma merkezinde geliştirilen biyobozunur implant projesinde kimyanın alt disiplinleri arasındaki iş akışı yönlü ağ ile modellenmiştir. Bu ağda araştırma süreci başlangıç düğümlerinden (Biyokimya, Polimer Kim. veya Anorganik) başlayıp oklar izlenerek **Endüstriyel** düğümünde tamamlanmaktadır.\nBuna göre, **(1)** \"karbon temelli uzun zincirli esnek malzeme sentezi\", **(2)** \"malzemenin sıcaklık-basınç etkileşimi ile enerji ve faz değişimi davranışı\", **(3)** \"fabrika ölçeğinde seri ve verimli üretim\" sırasını temsil eden yönlü yol ile başlangıç düğümlerinden **Endüstriyel** düğümüne ulaşan toplam farklı yönlü yol sayısı aşağıdakilerden hangisidir?",
+          "svgSpec": {
+            "type": "dagGraph",
+            "title": "Alt Disiplin İş Akışı Ağı",
+            "width": 360,
+            "height": 220,
+            "nodes": [
+              {
+                "id": "A",
+                "label": "Biyokimya",
+                "x": 58,
+                "y": 44,
+                "pill": true,
+                "rx": 36
+              },
+              {
+                "id": "B",
+                "label": "Polimer Kim.",
+                "x": 58,
+                "y": 112,
+                "pill": true,
+                "rx": 46
+              },
+              {
+                "id": "C",
+                "label": "Anorganik",
+                "x": 58,
+                "y": 180,
+                "pill": true,
+                "rx": 36
+              },
+              {
+                "id": "D",
+                "label": "Fizikokimya",
+                "x": 192,
+                "y": 54,
+                "pill": true,
+                "rx": 43
+              },
+              {
+                "id": "E",
+                "label": "Analitik",
+                "x": 192,
+                "y": 170,
+                "pill": true,
+                "rx": 33
+              },
+              {
+                "id": "F",
+                "label": "Endüstriyel",
+                "x": 306,
+                "y": 112,
+                "pill": true,
+                "rx": 43
+              }
+            ],
+            "edges": [
+              {
+                "from": "A",
+                "to": "D"
+              },
+              {
+                "from": "A",
+                "to": "E"
+              },
+              {
+                "from": "B",
+                "to": "D"
+              },
+              {
+                "from": "B",
+                "to": "F"
+              },
+              {
+                "from": "C",
+                "to": "E"
+              },
+              {
+                "from": "C",
+                "to": "F"
+              },
+              {
+                "from": "D",
+                "to": "F"
+              },
+              {
+                "from": "E",
+                "to": "F"
+              }
+            ]
+          },
+          "options": {
+            "A": "Polimer Kim. -> Analitik -> Endüstriyel; 5 yol",
+            "B": "Polimer Kim. -> Fizikokimya -> Endüstriyel; 6 yol",
+            "C": "Biyokimya -> Fizikokimya -> Endüstriyel; 6 yol",
+            "D": "Polimer Kim. -> Fizikokimya -> Endüstriyel; 4 yol",
+            "E": "Anorganik -> Analitik -> Endüstriyel; 5 yol"
+          },
+          "answer": "B",
+          "solution": "Adım (1) uzun zincirli esnek malzeme sentezi olduğundan Polimer Kim. düğümüne; adım (2) sıcaklık-basınç ve enerji/faz davranışı incelemesi olduğundan Fizikokimya düğümüne; adım (3) fabrika ölçeğinde seri üretim olduğundan Endüstriyel düğümüne karşılık gelir. Bu nedenle hedef yol Polimer Kim. -> Fizikokimya -> Endüstriyel biçimindedir. Başlangıç düğümlerinden (A, B, C) Endüstriyel (F) düğümüne giden tüm farklı yönlü yollar sayılırsa: Biyokimya çıkışlı 2 yol (A->D->F, A->E->F), Polimer Kim. çıkışlı 2 yol (B->D->F, B->F) ve Anorganik çıkışlı 2 yol (C->E->F, C->F) olmak üzere toplam 2 + 2 + 2 = 6 farklı yönlü yol bulunur.",
+          "trapNote": "Madde bileşiminin nitel-nicel ölçümünü yapan Analitik Kimya ile sıcaklık-enerji ve faz davranışını inceleyen Fizikokimya birbirine karıştırılmamalıdır.",
+          "verifyRef": "verify_kim_01_03"
+        },
+        {
+          "id": "KIM-01-04",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.14",
+            "FBAB10",
+            "Veri Okuryazarlığı"
+          ],
+          "contextTag": "Lavoisier Kütle Korunumu ve Deneysel Veri Analizi",
+          "stem": "Bir öğrenci grubu, Lavoisier'in yanma deneyinden esinlenerek saf bir katı metal X ile yalnızca oksijen ($\\text{O}_2$) gazı içeren cam balonlarda üç ayrı deney yapıyor. Tepkime sonunda yalnızca katı bir oksit bileşiği oluşuyor ve 1. deneyin sızıntısız olduğu biliniyor.\nBuna göre, 2. deneyde dışarı sızan gaz kütlesi ile 3. deneyde tepkimeye girmeden artan X katı kütlesi aşağıdakilerin hangisinde doğru verilmiştir?",
+          "table": {
+            "headers": [
+              "Deney",
+              "Başlangıç X (g)",
+              "Başlangıç $\\text{O}_2$ (g)",
+              "Son Toplam Katı (g)",
+              "Ölçülen Toplam Son Kütle (g)"
+            ],
+            "rows": [
+              [
+                "1 (Sızıntısız)",
+                "12,8",
+                "6,4",
+                "16,0",
+                "19,2"
+              ],
+              [
+                "2 (Contası gevşek)",
+                "19,2",
+                "8,0",
+                "24,0",
+                "26,0"
+              ],
+              [
+                "3 (Sızıntısız)",
+                "25,6",
+                "5,6",
+                "31,2",
+                "31,2"
+              ]
+            ]
+          },
+          "options": {
+            "A": "0,8 g ve 2,4 g",
+            "B": "1,2 g ve 2,4 g",
+            "C": "2,0 g ve 3,2 g",
+            "D": "1,2 g ve 4,8 g",
+            "E": "1,2 g ve 3,2 g"
+          },
+          "answer": "E",
+          "solution": "1. deneyde başlangıç toplam kütlesi $12,8 + 6,4 = 19,2\\text{ g}$ olup son toplam kütleyle eşittir. Katı kütlesindeki artış $16,0 - 12,8 = 3,2\\text{ g}$ olduğundan tepkimede harcanan $\\text{O}_2$ kütlesi $3,2\\text{ g}$'dır. Buradan sabit birleşme oranı $m_X : m_{\\text{O}_2} = 12,8 : 3,2 = 4 : 1$ olarak bulunur. 2. deneyde başlangıç toplam kütlesi $19,2 + 8,0 = 27,2\\text{ g}$ olmalıdır. Katı kütlesi $24,0 - 19,2 = 4,8\\text{ g}$ arttığına göre oksijenin $4,8\\text{ g}$'ı katıya bağlanmış, kapta $8,0 - 4,8 = 3,2\\text{ g}$ gaz kalması gerekmiştir; ancak toplam kütle $26,0\\text{ g}$ ölçüldüğünden dışarı sızan gaz kütlesi $27,2 - 26,0 = 1,2\\text{ g}$'dır. 3. deneyde $25,6\\text{ g}$ X'in tamamı için $25,6 / 4 = 6,4\\text{ g}$ $\\text{O}_2$ gerekir; kapta yalnızca $5,6\\text{ g}$ $\\text{O}_2$ bulunduğundan oksijenin tamamı tükenir ve $5,6 \\times 4 = 22,4\\text{ g}$ X tepkimeye girer. Tepkimeye girmeden artan X kütlesi $25,6 - 22,4 = 3,2\\text{ g}$'dır.",
+          "trapNote": "2. deneydeki toplam kütle azalmasını kütlenin korunumunun bozulması sanmayın; kayıp 1,2 g gaz sızıntısıdır. 3. deneyde ise X'in tamamının tükendiğini varsaymak hatalıdır.",
+          "verifyRef": "verify_kim_01_04"
+        },
+        {
+          "id": "KIM-01-05",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.14",
+            "FBAB11",
+            "Veri Okuryazarlığı",
+            "Sorumluluk"
+          ],
+          "contextTag": "GHS Envanter Verisi ve Depolama Analizi",
+          "stem": "Aşağıdaki grafikte Laboratuvar K ve Laboratuvar L'de bulunan dört farklı GHS tehlike sınıfına ait kimyasal şişe sayıları gösterilmiştir. İki laboratuvarın depoları merkezi bir depoda birleştirilecektir. Güvenlik yönetmeliğine göre **Alevlenir (GHS02)** ile **Oksitleyici (GHS03)** maddeler aynı yangın dolabına konulamaz ve her bir yangın dolabı en fazla **10 şişe** alabilir.\nBuna göre, **(Alevlenir + Oksitleyici)** şişelerin laboratuvar toplam envanteri içindeki yüzdesinin Laboratuvar L ile K arasındaki farkı (puan) ve birleştirilmiş merkez depoda bu iki sınıf için gereken **en az** yangın dolabı sayısı aşağıdakilerin hangisidir?",
+          "svgSpec": {
+            "type": "groupedBarChart",
+            "title": "GHS Tehlike Sınıfı Şişe Envanteri",
+            "width": 340,
+            "height": 195,
+            "maxY": 32,
+            "stepY": 8,
+            "unit": "şişe",
+            "categories": [
+              "Alevlenir",
+              "Oksitleyici",
+              "Aşındırıcı",
+              "Toksik"
+            ],
+            "series": [
+              {
+                "name": "Lab K",
+                "color": "#0F766E",
+                "values": [
+                  20,
+                  12,
+                  28,
+                  20
+                ]
+              },
+              {
+                "name": "Lab L",
+                "color": "#0284C7",
+                "values": [
+                  11,
+                  14,
+                  15,
+                  10
+                ]
+              }
+            ]
+          },
+          "options": {
+            "A": "10 puan; 6 dolap",
+            "B": "6 puan; 7 dolap",
+            "C": "8 puan; 6 dolap",
+            "D": "10 puan; 7 dolap",
+            "E": "12 puan; 8 dolap"
+          },
+          "answer": "D",
+          "solution": "Lab K toplam şişe sayısı: $20 + 12 + 28 + 20 = 80$ şişe. Alevlenir ve oksitleyici toplamı $20 + 12 = 32$ olduğundan payı $\\frac{32}{80} = \\%40$'tır. Lab L toplam şişe sayısı: $11 + 14 + 15 + 10 = 50$ şişe. Alevlenir ve oksitleyici toplamı $11 + 14 = 25$ olduğundan payı $\\frac{25}{50} = \\%50$'dir. İki laboratuvar arasındaki yüzdelik fark $50 - 40 = 10$ puandır. Merkez depoda GHS02 toplam $20 + 11 = 31$ şişe olup en fazla 10 şişe alan dolaplardan $\\lceil 31/10 \\rceil = 4$ dolap gerekir. GHS03 toplam $12 + 14 = 26$ şişe olup $\\lceil 26/10 \\rceil = 3$ ayrı dolap gerekir. Aynı dolaba konulamadıklarından toplam en az $4 + 3 = 7$ yangın dolabı gereklidir.",
+          "trapNote": "Alevlenir ve oksitleyici şişeleri birlikte toplayıp 57/10 üzerinden 6 dolap bulmak, GHS02 ile GHS03 uyumsuzluk kuralını ihlal ettiği için hatalıdır.",
+          "verifyRef": "verify_kim_01_05"
+        },
+        {
+          "id": "KIM-01-06",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.5",
+            "FBAB5",
+            "E3.6"
+          ],
+          "contextTag": "Laboratuvar Cam Malzemeleri ve Ölçüm Hassasiyeti",
+          "stem": "Bir laboratuvar görevlisi sırasıyla aşağıdaki dört işlemi gerçekleştirecektir:\n1. Birbiri içinde çözünmeyen iki sıvının yoğunluk farkından yararlanarak ayrılması\n2. Katı bir numunenin yüksek sıcaklıkta kül edilmek üzere ısıtılması\n3. Hassas derişimli bir çözeltinin tam $250,0\\text{ mL}$ hacimde hazırlanması\n4. Bir sıvının musluk kontrolüyle damla damla ve harcanan hacmi hassas ölçekten okunarak aktarılması\nBuna göre bu işlemler için sırasıyla seçilmesi gereken en uygun laboratuvar malzemeleri hangisidir?",
+          "options": {
+            "A": "Erlenmayer - Saat camı - Beherglas - Dereceli silindir",
+            "B": "Ayırma hunisi - Saat camı - Dereceli silindir - Büret",
+            "C": "Ayırma hunisi - Kroze - Balon joje - Büret",
+            "D": "Beherglas - Kroze - Balon joje - Dereceli silindir",
+            "E": "Ayırma hunisi - Kroze - Erlenmayer - Pipet"
+          },
+          "answer": "C",
+          "solution": "1. Birbiriyle karışmayan sıvı-sıvı heterojen karışımlar musluklu konik gövdeye sahip ayırma hunisi ile ayrılır. 2. Katı örneklerin çok yüksek sıcaklıklarda yakılması veya kül edilmesi ısıya dayanıklı porselen kroze içinde yapılır; saat camı bu amaç için uygun değildir. 3. Tam $250,0\\text{ mL}$ hacimde hassas çözelti hazırlamak için ince boyunlu çizgili balon joje kullanılır; beherglas, erlenmayer ve dereceli silindir (mezür) bu hassasiyeti sağlamaz. 4. Musluk kontrolüyle damla damla aktarma ve okunan hacim farkını hassas kaydetme işi büretle yapılır. Dolayısıyla doğru sıra Ayırma hunisi - Kroze - Balon joje - Büret biçimindedir.",
+          "trapNote": "Beherglas veya erlenmayer üzerindeki çizgiler yaklaşık hacim göstergesidir; tam hacimde çözelti hazırlama işinde mutlaka balon joje seçilmelidir.",
+          "verifyRef": "verify_kim_01_06"
+        },
+        {
+          "id": "KIM-01-07",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.10",
+            "FBAB12",
+            "Görsel Okuryazarlık",
+            "Sağlıklı Yaşam"
+          ],
+          "contextTag": "Kimyasal Dökülme Müdahale Akış Şeması",
+          "stem": "Bir araştırma laboratuvarında kimyasal dökülme olaylarına uygulanacak karar akış şeması aşağıda verilmiştir. Karar düğümlerinde koşullar yukarıdan aşağıya doğru sırayla denetlenmektedir.\nAyrı zamanlarda meydana gelen **(1) derişik tuz ruhu ($\\text{HCl}$)**, **(2) derişik zaç yağı ($\\text{H}_2\\text{SO}_4$)** ve **(3) metalik potasyum ($\\text{K}$)** dökülmelerinde şemaya göre sırasıyla hangi müdahale kodları uygulanır?",
+          "svgSpec": {
+            "type": "flowchart",
+            "title": "Dökülme Müdahale Akış Şeması",
+            "width": 368,
+            "height": 362,
+            "nodes": [
+              {
+                "id": "START",
+                "kind": "start",
+                "label": "Dökülme Oldu",
+                "x": 112,
+                "y": 24,
+                "w": 112,
+                "h": 28
+              },
+              {
+                "id": "D1",
+                "kind": "decision",
+                "label": "Uçucu/toksik mi?",
+                "x": 112,
+                "y": 92,
+                "w": 132,
+                "h": 52
+              },
+              {
+                "id": "E1",
+                "kind": "end",
+                "label": "Kod K: Tahliye",
+                "x": 294,
+                "y": 92,
+                "w": 116,
+                "h": 30
+              },
+              {
+                "id": "D2",
+                "kind": "decision",
+                "label": "Kuvvetli asit mi?",
+                "x": 112,
+                "y": 176,
+                "w": 132,
+                "h": 52
+              },
+              {
+                "id": "E2",
+                "kind": "end",
+                "label": "Kod L: Asit Kiti",
+                "x": 294,
+                "y": 176,
+                "w": 116,
+                "h": 30
+              },
+              {
+                "id": "D3",
+                "kind": "decision",
+                "label": "Suyla tepkir mi?",
+                "x": 112,
+                "y": 260,
+                "w": 132,
+                "h": 52
+              },
+              {
+                "id": "E3",
+                "kind": "end",
+                "label": "Kod M: Kuru Kum",
+                "x": 294,
+                "y": 260,
+                "w": 116,
+                "h": 30
+              },
+              {
+                "id": "E4",
+                "kind": "end",
+                "label": "Kod N: Emici Bez",
+                "x": 112,
+                "y": 334,
+                "w": 124,
+                "h": 30
+              }
+            ],
+            "edges": [
+              {
+                "from": "START",
+                "to": "D1",
+                "fromSide": "bottom",
+                "toSide": "top"
+              },
+              {
+                "from": "D1",
+                "to": "E1",
+                "fromSide": "right",
+                "toSide": "left",
+                "label": "Evet"
+              },
+              {
+                "from": "D1",
+                "to": "D2",
+                "fromSide": "bottom",
+                "toSide": "top",
+                "label": "Hayır"
+              },
+              {
+                "from": "D2",
+                "to": "E2",
+                "fromSide": "right",
+                "toSide": "left",
+                "label": "Evet"
+              },
+              {
+                "from": "D2",
+                "to": "D3",
+                "fromSide": "bottom",
+                "toSide": "top",
+                "label": "Hayır"
+              },
+              {
+                "from": "D3",
+                "to": "E3",
+                "fromSide": "right",
+                "toSide": "left",
+                "label": "Evet"
+              },
+              {
+                "from": "D3",
+                "to": "E4",
+                "fromSide": "bottom",
+                "toSide": "top",
+                "label": "Hayır"
+              }
+            ]
+          },
+          "options": {
+            "A": "Kod K, Kod L, Kod M",
+            "B": "Kod L, Kod L, Kod M",
+            "C": "Kod K, Kod K, Kod M",
+            "D": "Kod K, Kod L, Kod N",
+            "E": "Kod L, Kod N, Kod M"
+          },
+          "answer": "A",
+          "solution": "(1) Derişik $\\text{HCl}$ (tuz ruhu), oda koşullarında keskin ve toksik/tahriş edici gaz buharı salan uçucu bir çözeltidir. Akış şemasında ilk karar düğümü olan 'Uçucu/toksik mi?' sorusuna 'Evet' yanıtı verildiği için Kod K: Tahliye uygulanır. (2) Derişik $\\text{H}_2\\text{SO}_4$ (zaç yağı), oda sıcaklığında belirgin uçuculuğa sahip değildir ('Hayır'), ancak kuvvetli ve aşındırıcı bir asittir ('Evet'); bu nedenle Kod L: Asit Kiti uygulanır. (3) Metalik $\\text{K}$ (potasyum), uçucu/toksik buhar veren sıvı veya asit değildir; fakat suyla şiddetli tepkimeye girerek yanıcı hidrojen gazı açığa çıkardığı için 'Suyla tepkir mi?' sorusuna 'Evet' verilir ve Kod M: Kuru Kum uygulanır. Sıra Kod K, Kod L, Kod M'dir.",
+          "trapNote": "Derişik HCl'nin de yalnızca kuvvetli asit olarak görülüp ilk düğümdeki uçucu/toksik kontrolünün atlanması en yaygın hatadır; karar şemalarında sıra esastır.",
+          "verifyRef": "verify_kim_01_07"
+        },
+        {
+          "id": "KIM-01-08",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.7",
+            "FBAB12",
+            "Sağlıklı Yaşam",
+            "Temizlik"
+          ],
+          "contextTag": "GHS Piktogramları, Tehlike Sınıfları ve Etiket Okuma",
+          "stem": "Aşağıdaki tabloda dört kimyasal kabın etiketinde yer alan GHS piktogram kodları ve tehlike bilgileri özetlenmiştir. Bu tabloya göre yapılan değerlendirmelerden hangileri doğrudur?\nI. Kap Y'deki GHS03 piktogramı, hidrojen peroksitin kendi başına yakıt olarak yanabildiğini bildirir.\nII. Kap X ile Kap Y farklı güvenlik bölmelerinde saklanmalı, ayrıca Kap Y için aşındırıcı koruma (eldiven/gözlük) sağlanmalıdır.\nIII. Kap T'deki GHS08 piktogramı, ani zehirlenmeden ziyade kanserojenlik veya genetik hasar gibi uzun vadeli ciddi sağlık tehlikelerini ifade eder.\nIV. Kap Z'nin sulu atıklarının lavaboya dökülmesi yalnızca akut zehirlenme (GHS06) açısından risk oluşturur.",
+          "table": {
+            "headers": [
+              "Kap",
+              "Madde",
+              "GHS Kodları",
+              "Etiket Açıklaması"
+            ],
+            "rows": [
+              [
+                "X",
+                "Etanol (%96)",
+                "GHS02, GHS07",
+                "Alev işareti; ünlem işareti"
+              ],
+              [
+                "Y",
+                "Hidrojen peroksit (%50)",
+                "GHS03, GHS05",
+                "Çember üzerinde alev; el/metal aşındırma"
+              ],
+              [
+                "Z",
+                "Sodyum siyanür",
+                "GHS06, GHS09",
+                "Kurukafa ve kemik; ölü balık/kuru ağaç"
+              ],
+              [
+                "T",
+                "Benzen",
+                "GHS02, GHS08",
+                "Alev işareti; göğüs yıldızlı insan silueti"
+              ]
+            ]
+          },
+          "options": {
+            "A": "Yalnız III",
+            "B": "I ve II",
+            "C": "I ve IV",
+            "D": "II ve III",
+            "E": "II, III ve IV"
+          },
+          "answer": "D",
+          "solution": "I. ifade yanlıştır: Çember üzerinde alev sembolü olan GHS03 oksitleyici (yakıcı) maddeyi temsil eder; kendi başına yanıcı yakıt değil, yanmayı başlatan veya şiddetlendiren oksijen verici maddedir. II. ifade doğrudur: Kap X (GHS02 alevlenir) ile Kap Y (GHS03 oksitleyici) yangın riskini katlayacağı için ayrı bölmelerde depolanmalıdır; ayrıca Kap Y'deki GHS05 aşındırıcı tehlikesi eldiven ve gözlük gerektirir. III. ifade doğrudur: GHS08 piktogramı kanserojen, mutajen veya solunum duyarlılığı gibi kronik sağlık tehlikesini gösterir; akut ölümcül zehirlenme ise GHS06'dır. IV. ifade yanlıştır: Kap Z'deki GHS09 etiketi maddenin sucul ekosistem için de ciddi tehlike oluşturduğunu bildirir. Dolayısıyla doğru ifadeler II ve III'tür.",
+          "trapNote": "GHS02 (alev) ile GHS03 (çember üzerinde alev) sembollerinin aynı anlama geldiğini ve GHS08'in akut zehirlenme olduğunu düşünmek ciddi etiket okuma hatalarıdır.",
+          "verifyRef": "verify_kim_01_08"
+        }
+      ]
+    },
+    {
+      "tier": 3,
+      "title": "BASAMAK 3 · 2028 ÖSYM TAVAN VE ZENGİNLEŞTİRME",
+      "subtitle": "Belirsizlik Analizi, CLP Eşik Mantığı, Risk Ağı ve Çoklu Çıkarım",
+      "questions": [
+        {
+          "id": "KIM-01-09",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.18",
+            "FBAB9",
+            "E3.10",
+            "Veri Okuryazarlığı"
+          ],
+          "contextTag": "Hacim Ölçüm Belirsizliği ve Yoğunluk Hatası",
+          "stem": "Bir öğrenci saf bir sıvının yoğunluğunu ($d = m/V$) bulmak için kütleyi $\\pm 0,4\\text{ g}$ belirsizlikli terazide $36,0\\text{ g}$, hacmi ise $\\pm 5,0\\text{ mL}$ toleranslı $50\\text{ mL}$'lik bir beherglasta $45,0\\text{ mL}$ olarak okuyor. Nominal ölçüm değeri $d_{\\text{nom}} = 0,800\\text{ g/mL}$ olduğuna göre, bu verilerden sıvının gerçek yoğunluğunun kesinlikle içinde bulunduğu en dar aralık ($\\text{g/mL}$) aşağıdakilerden hangisidir?",
+          "options": {
+            "A": "[0,720 ; 0,900]",
+            "B": "[0,712 ; 0,910]",
+            "C": "[0,728 ; 0,890]",
+            "D": "[0,701 ; 0,899]",
+            "E": "[0,750 ; 0,850]"
+          },
+          "answer": "B",
+          "solution": "Gerçek kütlenin aralığı $m \\in [36,0 - 0,4;\\; 36,0 + 0,4] = [35,6;\\; 36,4]\\text{ g}$ ve gerçek hacmin aralığı $V \\in [45,0 - 5,0;\\; 45,0 + 5,0] = [40,0;\\; 50,0]\\text{ mL}$ olur. $d = m/V$ kesrini en küçük yapmak için pay en küçük, payda en büyük alınmalıdır: $d_{\\min} = \\frac{35,6}{50,0} = 0,712\\text{ g/mL}$. Kesri en büyük yapmak için pay en büyük, payda en küçük alınmalıdır: $d_{\\max} = \\frac{36,4}{40,0} = 0,910\\text{ g/mL}$. Aralığın asimetrisine dikkat ediniz: nominal değerden aşağı sapma $0,088$, yukarı sapma ise $0,110$'dur. Bu nedenle en dar kesin aralık $[0,712;\\; 0,910]\\text{ g/mL}$'dir.",
+          "trapNote": "En küçük/büyük yoğunluğu hesaplarken m_min/V_min ve m_max/V_max oranlarını eşleştirmek veya simetrik ±0,099 aralığı varsaymak sık yapılan kesir hatasıdır.",
+          "verifyRef": "verify_kim_01_09"
+        },
+        {
+          "id": "KIM-01-10",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.14",
+            "FBAB10",
+            "E3.7"
+          ],
+          "contextTag": "Yaygın Bileşiklerde Atom Sayısı ve Kütle Oranı Analizi",
+          "stem": "Bir laboratuvarda ayrı ve kapalı beş şişede aşağıda yaygın adları ve kütleleri verilen saf bileşikler bulunmaktadır:\n• $98\\text{ g}$ zaç yağı   • $63\\text{ g}$ kezzap   • $84\\text{ g}$ yemek sodası   • $74\\text{ g}$ sönmüş kireç   • $73\\text{ g}$ tuz ruhu\nElementlerin bağıl kütle oranları $\\text{H}=1,\\ \\text{C}=12,\\ \\text{N}=14,\\ \\text{O}=16,\\ \\text{Na}=23,\\ \\text{S}=32,\\ \\text{Cl}=35,5,\\ \\text{Ca}=40$ olarak verildiğine göre, bu beş şişedeki bileşiklerin içerdiği **toplam oksijen elementi kütlesi** kaç gramdır?",
+          "options": {
+            "A": "144",
+            "B": "160",
+            "C": "176",
+            "D": "224",
+            "E": "192"
+          },
+          "answer": "E",
+          "solution": "Önce her yaygın adın doğru formülü ve formül birim kütle oranı bulunur: 1) Zaç yağı ($\\text{H}_2\\text{SO}_4$): $2(1) + 32 + 4(16) = 98$ olup oksijen payı $64/98$'dir; $98\\text{ g}$ içinde $64\\text{ g O}$ vardır. 2) Kezzap ($\\text{HNO}_3$): $1 + 14 + 3(16) = 63$ olup $63\\text{ g}$ içinde $48\\text{ g O}$ vardır. 3) Yemek sodası ($\\text{NaHCO}_3$): $23 + 1 + 12 + 3(16) = 84$ olup $84\\text{ g}$ içinde $48\\text{ g O}$ vardır. 4) Sönmüş kireç ($\\text{Ca(OH)}_2$): $40 + 2(16 + 1) = 74$ olup $74\\text{ g}$ içinde $2 \\times 16 = 32\\text{ g O}$ vardır. 5) Tuz ruhu ($\\text{HCl}$): $1 + 35,5 = 36,5$ olup yapısında oksijen bulunmaz ($0\\text{ g O}$). Toplam oksijen kütlesi $64 + 48 + 48 + 32 + 0 = 192\\text{ g}$ bulunur.",
+          "trapNote": "Ca(OH)2 formülündeki parantez dışı 2 katsayısını oksijene dağıtmamayı veya tuz ruhunun (HCl) oksijen içerdiğini sanmayı önlemek için her formülü açık yazınız.",
+          "verifyRef": "verify_kim_01_10"
+        },
+        {
+          "id": "KIM-01-11",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.16",
+            "FBAB12",
+            "E3.6",
+            "Sorumluluk"
+          ],
+          "contextTag": "CLP / GHS Karışım Tehlike Sınıflandırması",
+          "stem": "Bir kimya laboratuvarında toplam kütlesi $M = 400\\text{ g}$ olan bir temizleme karışımı aşağıdaki bileşenler ve saf suyla hazırlanmaktadır. Güvenlik Bilgi Formu (GBF) kuralları:\n• **Kural 1 (Aşındırıcı):** Tek bir aşındırıcı bileşen kütlece $\\ge \\%5$ ise **veya** $C_{\\text{aş}} = m_A + 2 m_B \\ge 0,08 M$ ise karışım **GHS05** alır; aksi durumda $C_{\\text{aş}} \\ge 0,03 M$ ise **GHS07** alır.\n• **Kural 2 (Toksik):** $T = 100 \\sum \\frac{w_i}{L_i}$ ($w_i$: kütlece yüzde, $L_i$: sınır değer) hesabı $T \\ge 100$ verirse **GHS06**, $25 \\le T < 100$ verirse **GHS07** alır.\n• **Kural 3 (Öncelik):** Karışımda **GHS05** bulunuyorsa aynı tahriş sınıfı için ayrıca **GHS07** yazılmaz; ancak **GHS05** ile **GHS06** birlikte yer alabilir.\n• **Kural 4 (Çevre):** Çevre zararlısı bileşen $m_C \\ge 0,025 M$ ise **GHS09** etiketi eklenir.\nBuna göre hazırlanan karışımın etiketinde bulunması gereken **zorunlu** GHS piktogram kümesi hangisidir?",
+          "table": {
+            "headers": [
+              "Bileşen",
+              "Karışımdaki Kütle (g)",
+              "Özellik",
+              "Toksik Sınır $L_i$ (%)"
+            ],
+            "rows": [
+              [
+                "Madde A",
+                "16",
+                "Aşındırıcı",
+                "-"
+              ],
+              [
+                "Madde B",
+                "10",
+                "Güçlü aşındırıcı + Akut toksik",
+                "4"
+              ],
+              [
+                "Madde C",
+                "16",
+                "Akut toksik + Çevre zararlısı",
+                "10"
+              ],
+              [
+                "Saf su",
+                "358",
+                "Tehlikesiz çözücü",
+                "-"
+              ]
+            ]
+          },
+          "options": {
+            "A": "GHS05 ve GHS07",
+            "B": "GHS07 ve GHS09",
+            "C": "GHS05, GHS06 ve GHS09",
+            "D": "GHS05, GHS06, GHS07 ve GHS09",
+            "E": "Yalnızca GHS06 ve GHS09"
+          },
+          "answer": "C",
+          "solution": "Tekil yüzdeler: $w_A = \\frac{16}{400} = \\%4$, $w_B = \\frac{10}{400} = \\%2,5$, $w_C = \\frac{16}{400} = \\%4$. Hiçbir bileşen tek başına $\\%5$ aşındırıcı eşiğini geçmez; ancak Kural 1'deki toplamsal koşul $C_{\\text{aş}} = 16 + 2(10) = 36\\text{ g}$ olup $0,08 \\times 400 = 32\\text{ g}$ eşiğinden büyüktür; dolayısıyla **GHS05** alınır. Kural 2 için $T = 100 \\times \\left(\\frac{2,5}{4} + \\frac{4}{10}\\right) = 62,5 + 40 = 102,5 \\ge 100$ bulunduğundan **GHS06** zorunludur. Kural 3 gereği GHS05 ve GHS06 bulunduğunda GHS07 ayrıca yazılmaz. Kural 4 için $m_C = 16\\text{ g} \\ge 0,025 \\times 400 = 10\\text{ g}$ olduğundan **GHS09** da eklenir. Sonuç olarak etiket kümesi GHS05, GHS06 ve GHS09'dur.",
+          "trapNote": "A ve B'yi yalnızca tekil %5 eşiğiyle sınamak GHS05'i kaçırmaya, Kural 3 önceliğini unutmak ise etikete gereksiz GHS07 eklemeye yol açar.",
+          "verifyRef": "verify_kim_01_11"
+        },
+        {
+          "id": "KIM-01-12",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.10",
+            "KB3.2",
+            "FBAB12",
+            "Görsel Okuryazarlık"
+          ],
+          "contextTag": "Kimyasal Depolama Uyumsuzluk ve Risk Ağı",
+          "stem": "Bir kimyasal tesiste **kezzap ($\\text{HNO}_3$)** taşıyan görevli, **A** giriş noktasından **E** çıkış noktasına yönlü koridorları izleyerek ulaşacaktır. Ok üzerindeki sayılar o koridordan geçişteki toplam maruziyet risk puanını göstermektedir. **D** düğümü, alevlenir organik çözücülerin (**GHS02**) bulunduğu bölgedir; **B** ve **C** düğümleri ise inert kuru depo ve havalandırmalı geçiş koridorlarıdır.\nGüvenlik yönetmeliğine göre oksitleyici ve aşındırıcı kimyasal taşınırken uyumsuz sınıfların bulunduğu bölgeden geçmek **yasaktır**. Buna göre **A** noktasından **E** noktasına en düşük riskli **güvenli** rota ve toplam risk puanı aşağıdakilerden hangisidir?",
+          "svgSpec": {
+            "type": "dagGraph",
+            "title": "Kimyasal Taşıma Risk Ağı",
+            "width": 356,
+            "height": 206,
+            "nodeRadius": 15,
+            "nodes": [
+              {
+                "id": "A",
+                "label": "A",
+                "x": 36,
+                "y": 103
+              },
+              {
+                "id": "B",
+                "label": "B",
+                "x": 132,
+                "y": 36
+              },
+              {
+                "id": "C",
+                "label": "C",
+                "x": 156,
+                "y": 108
+              },
+              {
+                "id": "D",
+                "label": "D",
+                "x": 244,
+                "y": 168
+              },
+              {
+                "id": "E",
+                "label": "E",
+                "x": 318,
+                "y": 94
+              }
+            ],
+            "edges": [
+              {
+                "from": "A",
+                "to": "B",
+                "weight": 2,
+                "labelT": 0.5
+              },
+              {
+                "from": "A",
+                "to": "C",
+                "weight": 7,
+                "labelT": 0.45
+              },
+              {
+                "from": "A",
+                "to": "D",
+                "weight": 3,
+                "labelT": 0.5
+              },
+              {
+                "from": "B",
+                "to": "C",
+                "weight": 3,
+                "labelT": 0.5
+              },
+              {
+                "from": "B",
+                "to": "E",
+                "weight": 10,
+                "labelT": 0.55
+              },
+              {
+                "from": "C",
+                "to": "D",
+                "weight": 2,
+                "labelT": 0.55
+              },
+              {
+                "from": "C",
+                "to": "E",
+                "weight": 6,
+                "labelT": 0.5
+              },
+              {
+                "from": "D",
+                "to": "E",
+                "weight": 4,
+                "labelT": 0.5
+              }
+            ]
+          },
+          "options": {
+            "A": "$\\text{A} \\to \\text{D} \\to \\text{E}$, puan: 7",
+            "B": "$\\text{A} \\to \\text{B} \\to \\text{E}$, puan: 12",
+            "C": "$\\text{A} \\to \\text{C} \\to \\text{E}$, puan: 13",
+            "D": "$\\text{A} \\to \\text{B} \\to \\text{C} \\to \\text{E}$, puan: 11",
+            "E": "$\\text{A} \\to \\text{C} \\to \\text{D} \\to \\text{E}$, puan: 13"
+          },
+          "answer": "D",
+          "solution": "Kezzap ($\\text{HNO}_3$), hem oksitleyici (**GHS03**) hem de aşındırıcı (**GHS05**) tehlike sınıfındadır. Alevlenir çözücülerin (**GHS02**) yer aldığı **D** düğümünden geçmek yangın ve patlama riski doğuracağından $\\text{A} \\to \\text{D} \\to \\text{E}$ (puan $7$) ve $\\text{A} \\to \\text{C} \\to \\text{D} \\to \\text{E}$ (puan $13$) yolları yasaktır. Geriye kalan tüm güvenli yönlü yollar hesaplandığında: $\\text{A} \\to \\text{B} \\to \\text{E} = 2 + 10 = 12$, $\\text{A} \\to \\text{C} \\to \\text{E} = 7 + 6 = 13$ ve $\\text{A} \\to \\text{B} \\to \\text{C} \\to \\text{E} = 2 + 3 + 6 = 11$ elde edilir. Dolayısıyla en düşük riskli güvenli rota $\\text{A} \\to \\text{B} \\to \\text{C} \\to \\text{E}$ ve toplam puan $11$'dir.",
+          "trapNote": "En kısa sayısal yolu (A->D->E = 7) seçmek GHS03-GHS02 uyumsuzluğunu ihlal eder; daha az kenarlı A->B->E (12) yolu da 3 kenarlı güvenli yoldan (11) daha risklidir.",
+          "verifyRef": "verify_kim_01_12"
+        },
+        {
+          "id": "KIM-01-13",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.18",
+            "KB3.2",
+            "FBAB12",
+            "Veri Okuryazarlığı",
+            "Sağlıklı Yaşam"
+          ],
+          "contextTag": "Laboratuvar Risk Matrisi ve KKD Müdahalesi",
+          "stem": "Bir okul laboratuvarında $R = O \\times \\text{Ş}$ (Olasılık $\\times$ Şiddet, $1 \\le O, \\text{Ş} \\le 5$) risk puanı matrisi uygulanmaktadır: $[1, 4]$ Düşük, $[5, 9]$ Orta, $[10, 15]$ Yüksek, $[16, 25]$ Çok Yüksek. Aşağıdaki tabloda dört işlemin başlangıç $(O_0, \\text{Ş}_0)$ değerleri ile alınan önlemler sonucunda oluşan azalışlar $(\\Delta O, \\Delta \\text{Ş})$ verilmiştir. Buna göre, önlemler sonrasında **toplam risk puanındaki yüzde azalış** ile önlem sonrası hâlâ **Yüksek veya üzeri** düzeyde kalan işlem(ler) hangisidir?",
+          "table": {
+            "headers": [
+              "İşlem",
+              "Laboratuvar Uygulaması ve Önlem",
+              "$(O_0, \\text{Ş}_0)$",
+              "$(\\Delta O, \\Delta \\text{Ş})$"
+            ],
+            "rows": [
+              [
+                "I",
+                "Derişik zaç yağı seyreltme -> suya yavaşça asit + buz banyosu",
+                "(4, 5)",
+                "(-2, -1)"
+              ],
+              [
+                "II",
+                "Uçucu brom aktarma -> yalnızca pencere açıp eldiven takma",
+                "(3, 5)",
+                "(-1, 0)"
+              ],
+              [
+                "III",
+                "Etanol ekstraksiyonu -> açık alevi kaldırıp su banyosu kullanma",
+                "(4, 4)",
+                "(-2, -1)"
+              ],
+              [
+                "IV",
+                "Sud kostik peleti alma -> spatül, saat camı ve gözlük kullanma",
+                "(3, 3)",
+                "(-2, 0)"
+              ]
+            ]
+          },
+          "options": {
+            "A": "%55; Yalnız II",
+            "B": "%50; Yalnız II",
+            "C": "%55; II ve III",
+            "D": "%45; I ve II",
+            "E": "%60; Yalnız II"
+          },
+          "answer": "A",
+          "solution": "Başlangıç risk puanları: I: $4 \\times 5 = 20$, II: $3 \\times 5 = 15$, III: $4 \\times 4 = 16$, IV: $3 \\times 3 = 9$. Başlangıç toplam risk puanı $\\sum R_0 = 20 + 15 + 16 + 9 = 60$'tır. Önlem sonrası yeni puanlar: I: $(4-2)(5-1) = 2 \\times 4 = 8$ (Orta), II: $(3-1)(5-0) = 2 \\times 5 = 10$ (Yüksek!), III: $(4-2)(4-1) = 2 \\times 3 = 6$ (Orta), IV: $(3-2)(3-0) = 1 \\times 3 = 3$ (Düşük). Önlem sonrası toplam $\\sum R_1 = 8 + 10 + 6 + 3 = 27$ bulunur. Yüzde azalış $\\frac{60 - 27}{60} \\times 100 = \\frac{33}{60} \\times 100 = \\%55$'tir. Yalnız II numaralı işlem (10 puan) hâlâ Yüksek sınıfındadır ve çeker ocak gerektirir.",
+          "trapNote": "Olasılık ve şiddet azalışlarını başlangıç riskinden çıkarmak (ör. $R_0 - 3$) yerine yeni ($O_1 \\times \\text{Ş}_1$) çarpımını hesaplamak zorunludur; ayrıca 10 puan Yüksek sınıfının alt sınırıdır.",
+          "verifyRef": "verify_kim_01_13"
+        },
+        {
+          "id": "KIM-01-14",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.16",
+            "KB3.2",
+            "FBAB1",
+            "E3.6"
+          ],
+          "contextTag": "Çok Aşamalı Laboratuvar Güvenlik ve Madde Tanılama Mantığı",
+          "stem": "Etiketleri düşmüş **K, L, M ve N** şişelerinde **tuz ruhu**, **kezzap**, **sud kostik** ve **kireç taşı** maddelerinden her biri tam olarak bir şişede yer almaktadır. Bu dört saf maddeden ikisi sulu asit çözeltisi, ikisi ise kuru beyaz katı hâldedir. Yapılan ön incelemede şu üç kesin ipucu elde edilmiştir:\n• **İpucu 1:** K ve L şişelerindeki bileşikler **3 farklı element** içerir.\n• **İpucu 2:** L ve M şişelerindeki maddeler oda koşullarında **kuru beyaz katıdır**.\n• **İpucu 3:** M şişesindeki bileşiğin bir formül birimindeki **toplam atom sayısı 5'tir**.\nBuna göre K, L, M ve N şişelerinin yaygın adları ile bu dört şişeden **en az kaçının** etiketinde **GHS05 (aşındırıcı/korozif)** piktogramının yer alması gerektiği aşağıdakilerin hangisinde doğru verilmiştir?",
+          "options": {
+            "A": "K: Kezzap, L: Kireç taşı, M: Sud kostik, N: Tuz ruhu; GHS05: 3",
+            "B": "K: Kezzap, L: Sud kostik, M: Kireç taşı, N: Tuz ruhu; GHS05: 3",
+            "C": "K: Tuz ruhu, L: Sud kostik, M: Kireç taşı, N: Kezzap; GHS05: 3",
+            "D": "K: Kezzap, L: Sud kostik, M: Kireç taşı, N: Tuz ruhu; GHS05: 2",
+            "E": "K: Kezzap, L: Sud kostik, M: Kireç taşı, N: Tuz ruhu; GHS05: 4"
+          },
+          "answer": "B",
+          "solution": "Bileşiklerin formülleri, fiziksel hâlleri ve atom sayıları: tuz ruhu ($\\text{HCl}$, sıvı, 2 element, 2 atom, GHS05), kezzap ($\\text{HNO}_3$, sıvı, 3 element, 5 atom, GHS03 ve GHS05), sud kostik ($\\text{NaOH}$, beyaz katı, 3 element, 3 atom, GHS05), kireç taşı ($\\text{CaCO}_3$, beyaz katı, 3 element, 5 atom, GHS05 değil). İpucu 2'ye göre {L, M} = {sud kostik, kireç taşı} ve dolayısıyla {K, N} = {tuz ruhu, kezzap} olur. İpucu 1'e göre K üç farklı element içerdiğinden K = kezzap ($\\text{HNO}_3$) ve N = tuz ruhu ($\\text{HCl}$) bulunur. İpucu 3'e göre M'nin toplam atom sayısı 5 olduğundan M = kireç taşı ($\\text{CaCO}_3$, 1+1+3=5) ve L = sud kostik ($\\text{NaOH}$, 3 atom) olarak tekil biçimde belirlenir. GHS05 piktogramı gerektiren şişeler kezzap (K), sud kostik (L) ve tuz ruhu (N) olup sayısı 3'tür.",
+          "trapNote": "Sud kostik (NaOH) güçlü bir baz olduğu için asitler gibi GHS05 (aşındırıcı) etiketi taşır; kireç taşı (CaCO3) ise aşındırıcı değildir.",
+          "verifyRef": "verify_kim_01_14"
+        }
+      ]
+    }
+  ],
+  "openEnded": [
+    {
+      "id": "KIM-01-OE1",
+      "title": "Yeşil Laboratuvar Dönüşümü, Risk Analizi ve Güvenli Depolama Planı",
+      "tymmCodes": [
+        "KB2.14",
+        "KB3.2",
+        "FBAB11",
+        "FBAB12",
+        "Veri Okuryazarlığı",
+        "Sürdürülebilirlik Okuryazarlığı",
+        "Tasarruf",
+        "Sorumluluk"
+      ],
+      "totalPoints": 12,
+      "context": "Bir lisenin kimya laboratuvarında mikro-ölçekli deneylere geçiş ve tehlikeli kimyasalların daha güvenli maddelerle ikame edilmesi amacıyla 2026 yılında bir 'Yeşil Laboratuvar' programı uygulanmıştır. Aşağıdaki sütun grafiğinde dört GHS tehlike sınıfına ait yıllık kimyasal tüketim hacimleri (L) program öncesi (2025) ve sonrası (2026) için karşılaştırılmıştır.",
+      "svgSpec": {
+        "type": "groupedBarChart",
+        "title": "Yıllık Tehlikeli Kimyasal Tüketimi (L)",
+        "width": 340,
+        "height": 195,
+        "maxY": 48,
+        "stepY": 12,
+        "unit": "L",
+        "categories": [
+          "Aşındırıcı",
+          "Alevlenir",
+          "Oksitleyici",
+          "Toksik"
+        ],
+        "series": [
+          {
+            "name": "2025",
+            "color": "#64748B",
+            "values": [
+              40,
+              30,
+              20,
+              10
+            ]
+          },
+          {
+            "name": "2026",
+            "color": "#0F766E",
+            "values": [
+              24,
+              18,
+              15,
+              3
+            ]
+          }
+        ]
+      },
+      "parts": [
+        {
+          "label": "a",
+          "prompt": "Grafikten 2025 ve 2026 yılı toplam tehlikeli kimyasal tüketimini, genel yüzde azalışı ve en yüksek yüzde azalışın gerçekleştiği GHS sınıfını işlem adımlarıyla hesaplayınız.",
+          "points": 3
+        },
+        {
+          "label": "b",
+          "prompt": "2026 yılı stoğu en fazla 10 L kapasiteli güvenlik dolaplarında saklanacaktır. GHS02 (alevlenir) ve GHS03 (oksitleyici) aynı dolaba konulamaz; GHS05 ve GHS06 da birbirinden ve diğer sınıflardan ayrı dolaplarda tutulacaktır. En az kaç dolap gerekir? 'Toplam 60 L / 10 L = 6 dolap yeterlidir' yargısının neden hatalı olduğunu açıklayınız.",
+          "points": 3
+        },
+        {
+          "label": "c",
+          "prompt": "Laboratuvarda derişik zaç yağı ($\\text{H}_2\\text{SO}_4$) ile hassas hacimde seyreltik çözelti hazırlanırken kullanılması gereken iki temel cam malzemeyi, uygulanması gereken bir temel seyreltme güvenlik kuralını ve madde etiketinde yer alması gereken GHS piktogramını (kod ve anlamıyla) yazınız.",
+          "points": 3
+        },
+        {
+          "label": "d",
+          "prompt": "Etiketi kısmen silinen üç şişenin $\\text{HNO}_3$, $\\text{CaCO}_3$ ve $\\text{NaOH}$ içerdiği belirlenmiştir. Her birinin yaygın adını ve farklı element türü sayısını yazarak, hangisinin doğrudan **GHS03 + GHS05** ikilisini gerektirdiğini gerekçesiyle belirtiniz.",
+          "points": 3
+        }
+      ],
+      "rubric": [
+        {
+          "criterion": "a) Grafik okuma ve yüzde değişim analizi",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "2025 toplamı 100 L, 2026 toplamı 60 L, genel azalış %40 ve en yüksek azalışın Toksik (GHS06) sınıfında %70 olduğu işlem adımlarıyla doğru bulunur."
+            },
+            {
+              "label": "Kısmi",
+              "points": 2,
+              "descriptor": "Toplamlar ve genel %40 azalış doğru bulunur; Toksik sınıfın %70 azalışı eksik veya işlemsiz bırakılır."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 1,
+              "descriptor": "Yalnızca toplam hacimler doğru okunur, yüzde değişim hesabı hatalıdır."
+            },
+            {
+              "label": "Yok",
+              "points": 0,
+              "descriptor": "İlgili ve doğru hesap yoktur veya boş bırakılmıştır."
+            }
+          ]
+        },
+        {
+          "criterion": "b) GHS uyumsuzluk kuralı ve dolap kapasite optimizasyonu",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "Sınıf bazlı yukarı yuvarlamalar (3 + 2 + 2 + 1 = 8 dolap) eksiksiz gösterilir ve 6 dolap hesabının kimyasal uyumsuzluk nedeniyle hatalı olduğu açıklanır."
+            },
+            {
+              "label": "Kısmi",
+              "points": 2,
+              "descriptor": "8 dolap sonucu doğru bulunur ancak gerekçe yetersizdir veya yalnız bir sınıfın yuvarlamasında hata yapılır."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 1,
+              "descriptor": "Uyumsuzluk kavramına değinilir ancak toplam dolap sayısı yanlış (ör. 6 veya 7) hesaplanır."
+            },
+            {
+              "label": "Yok",
+              "points": 0,
+              "descriptor": "Doğru dolap hesabı ve güvenlik gerekçesi yoktur."
+            }
+          ]
+        },
+        {
+          "criterion": "c) Laboratuvar malzemesi ve asit seyreltme güvenliği",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "Balon joje ve ölçülü aktarma aracı (mezür/pipet/büret), soğuk suya yavaşça asit ekleme kuralı ve GHS05 (aşındırıcı/korozif) doğru verilir."
+            },
+            {
+              "label": "Kısmi",
+              "points": 2,
+              "descriptor": "Üç alt bileşenden ikisi tam ve bilimsel olarak doğru belirtilir."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 1,
+              "descriptor": "Yalnızca bir bileşen doğru yazılır veya asit üzerine su ekleme yanılgısı içerir."
+            },
+            {
+              "label": "Yok",
+              "points": 0,
+              "descriptor": "Geçerli laboratuvar güvenlik bilgisi sunulmamıştır."
+            }
+          ]
+        },
+        {
+          "criterion": "d) Yaygın adlandırma, element sayısı ve GHS03+GHS05 eşleştirmesi",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "Kezzap, kireç taşı ve sud kostik adları ile her birinin 3 farklı element içerdiği ve yalnızca HNO3'ün GHS03 + GHS05 gerektirdiği gerekçesiyle yazılır."
+            },
+            {
+              "label": "Kısmi",
+              "points": 2,
+              "descriptor": "Adlandırmalar ve element sayıları doğrudur; GHS03 + GHS05 gerekçesi eksik bırakılır veya bir ad hatalıdır."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 1,
+              "descriptor": "Yalnızca yaygın adların bir kısmı doğru verilir, GHS eşleştirmesi hatalıdır."
+            },
+            {
+              "label": "Yok",
+              "points": 0,
+              "descriptor": "Doğru adlandırma veya GHS eşleştirmesi yoktur."
+            }
+          ]
+        }
+      ],
+      "sampleSolution": "a) 2025 yılı toplam tüketimi: $40 + 30 + 20 + 10 = 100\\text{ L}$. 2026 yılı toplam tüketimi: $24 + 18 + 15 + 3 = 60\\text{ L}$. Genel azalış $100 - 60 = 40\\text{ L}$ olup genel yüzde azalış $\\frac{40}{100} \\times 100 = \\%40$'tır. Sınıf bazında yüzde azalışlar: Aşındırıcı $\\frac{40-24}{40} = \\%40$, Alevlenir $\\frac{30-18}{30} = \\%40$, Oksitleyici $\\frac{20-15}{20} = \\%25$, Toksik $\\frac{10-3}{10} = \\%70$. En yüksek yüzde azalış %70 ile Toksik (GHS06) sınıfındadır.\nb) Her GHS sınıfı ayrı dolapta en fazla 10 L alacak şekilde saklanacağından: GHS05 (Aşındırıcı): $\\lceil 24/10 \\rceil = 3$ dolap; GHS02 (Alevlenir): $\\lceil 18/10 \\rceil = 2$ dolap; GHS03 (Oksitleyici): $\\lceil 15/10 \\rceil = 2$ dolap; GHS06 (Toksik): $\\lceil 3/10 \\rceil = 1$ dolap. Toplamda en az $3 + 2 + 2 + 1 = 8$ dolap gerekir. '60 / 10 = 6 dolap yeterlidir' yargısı hatalıdır çünkü farklı tehlike sınıfları (özellikle alevlenir GHS02 ile oksitleyici GHS03) bir arada depolanamaz ve dolaplarda artan boş hacimler başka bir sınıf tarafından kullanılamaz.\nc) Hassas hacimde çözelti hazırlamak için **balon joje** ve derişik asidi ölçülü aktarmak için **dereceli silindir (mezür) veya pipet/büret** kullanılmalıdır. Temel güvenlik kuralı gereği derişik asit üzerine kesinlikle su dökülmemeli; **soğuk suya yavaşça ve karıştırarak asit eklenmelidir** (gözlük, eldiven ve çeker ocak altında). Derişik zaç yağı etiketinde **GHS05 (aşındırıcı/korozif)** piktogramı yer alır.\nd) $\\text{HNO}_3$: **kezzap**, 3 farklı element (H, N, O). $\\text{CaCO}_3$: **kireç taşı**, 3 farklı element (Ca, C, O). $\\text{NaOH}$: **sud kostik**, 3 farklı element (Na, O, H). Doğrudan **GHS03 + GHS05** ikilisini gerektiren madde **kezzaptır ($\\text{HNO}_3$)**; çünkü hem kuvvetli aşındırıcı (GHS05) hem de yanmayı şiddetlendiren oksitleyici (GHS03) özellik gösterir. $\\text{NaOH}$ yalnızca GHS05 taşırken, $\\text{CaCO}_3$ bu iki sınıfta değildir.",
+      "verifyRef": "verify_kim_01_oe1"
+    }
+  ]
+}

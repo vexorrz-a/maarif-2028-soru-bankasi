@@ -1,0 +1,1327 @@
+{
+  "meta": {
+    "bookTitle": "MAARİF 2028 · Hibrit TYT Sayısal + Türkçe Soru Bankası",
+    "subject": "Biyoloji",
+    "subjectKey": "biyoloji",
+    "gradeLevels": [
+      9
+    ],
+    "themeNumber": 3,
+    "themeId": "BIY-03",
+    "title": "Organizasyon I: Hücre, Organeller ve Zardan Madde Geçişleri",
+    "accentColor": "#15803D",
+    "accentDark": "#14532D",
+    "pastelBg": "#F0FDF4",
+    "borderColor": "#BBF7D0",
+    "estimatedPages": 7
+  },
+  "pusula": {
+    "learningOutcomes": [
+      {
+        "code": "BİY.9.2.1",
+        "text": "Prokaryot ve ökaryot hücreleri, bitki ve hayvan hücrelerini yapısal bileşenleri ve organel çeşitliliği açısından karşılaştırabilme",
+        "processComponents": [
+          "Hücre duvarı kimyası, zarlı organel, plastit, sentrozom ve ribozom özelliklerini veri tablosundan çözümleyerek hücre tipini belirler.",
+          "Bitki kök hücresi gibi özelleşmiş hücrelerde kloroplast bulunmamasının hücre kimliğini değiştirmediğini ayırt eder."
+        ]
+      },
+      {
+        "code": "BİY.9.2.2",
+        "text": "Akıcı-mozaik zar modeli ile organeller arası metabolik iş birliğini deneysel kanıtlarla ilişkilendirebilme",
+        "processComponents": [
+          "Fosfolipit çift tabaka, kolesterol, glikoprotein ve taşıyıcı proteinlerin zar seçici geçirgenliğine ve akışkanlığına katkısını yorumlar.",
+          "Radyoaktif izleme ve seçici inhibisyon verilerinden granüllü ER, düz ER, Golgi, salgı keseciği, lizozom, peroksizom, mitokondri ve kloroplast ilişkilerini çıkarır."
+        ]
+      },
+      {
+        "code": "BİY.9.2.3",
+        "text": "Zardan madde geçiş mekanizmalarını (difüzyon, osmoz, aktif taşıma, endositoz ve ekzositoz) nicel veriler ve grafiklerle analiz edebilme",
+        "processComponents": [
+          "U-borusu osmoz düzeneklerinde yarı geçirgen zar üzerinden hacim, sıvı yüksekliği ve çözünen dağılımı hesaplarını yapar.",
+          "Osmotik basınç ($OB$), turgor basıncı ($TB$) ve emme kuvveti ($EK = OB - TB$) grafiklerinden plazmoliz, deplazmoliz ve dinamik denge durumlarını yorumlar.",
+          "ATP tüketimi, taşıyıcı protein doygunluğu, hücre duvarı engeli ve zar yüzey alanı değişim bütçesini birlikte değerlendirir."
+        ]
+      }
+    ],
+    "tymmBadges": {
+      "kb": [
+        "KB2.4",
+        "KB2.7",
+        "KB2.8",
+        "KB2.10",
+        "KB2.14",
+        "KB2.16",
+        "KB3.2",
+        "KB3.3"
+      ],
+      "alan": [
+        "FBAB2",
+        "FBAB4",
+        "FBAB5",
+        "FBAB6",
+        "FBAB8",
+        "FBAB10"
+      ],
+      "egilim": [
+        "E1.3",
+        "E3.2",
+        "E3.4",
+        "E3.6",
+        "E3.7"
+      ],
+      "sdb": [
+        "SDB1.2",
+        "SDB2.2",
+        "SDB3.3"
+      ],
+      "ede": [
+        "Sağlıklı Yaşam",
+        "Duyarlılık",
+        "Sorumluluk",
+        "Çalışkanlık"
+      ],
+      "okuryazarlik": [
+        "OB1",
+        "OB4",
+        "OB7",
+        "Veri Okuryazarlığı",
+        "Görsel Okuryazarlık"
+      ]
+    },
+    "keyFormulas": [
+      "Emme Kuvveti: $EK = OB - TB$ (Tam turgor dengesinde $OB = TB$ olur ve $EK = 0$ değerine iner.)",
+      "U-borusu osmoz dengesi (hidrostatik basınç ihmal edildiğinde): $\\dfrac{m_1}{V_1} = \\dfrac{m_2}{V_2}$ (geçemeyen çözünenler üzerinden) ve $\\Delta h_{\\text{fark}} = 2 \\cdot \\dfrac{\\Delta V}{A}$",
+      "Doğrusal izotonik enterpolasyon: $\\text{Kütle değişimi } (\\%)=0$ noktasındaki derişim ($C_{\\text{izo}}$) hücre iç derişimine eşittir.",
+      "Zar yüzey alanı dengesi: $S_{\\text{son}} = S_0 - S_{\\text{endositoz}} + S_{\\text{ekzositoz}}$ (Aktif taşıma ve difüzyon zar yüzey alanını değiştirmez.)"
+    ],
+    "trapNotes": [
+      "Osmotik dengede (EK = 0) net su geçişi sıfırdır; ancak su moleküllerinin çift yönlü geçişi tamamen durmaz, giriş ve çıkış hızları eşitlenir.",
+      "Kloroplast ve mitokondri çift zarlı olup kendi DNA ve ribozomlarına sahiptir; ancak kloroplastta üretilen ATP doğrudan sitoplazmadaki aktif taşımaya gönderilmez.",
+      "Hücre duvarı bulunan tipik bitki hücreleri endositoz (fagositoz/pinositoz) yapamaz; fakat Golgi kökenli keseciklerle ekzositoz gerçekleştirebilir.",
+      "Kontraktil kofulun hızlı kasılması her zaman hücre içi osmotik basıncın mutlak yüksek olduğunu göstermez; zar su geçirgenliği ve koful hacmi de hızı etkiler."
+    ]
+  },
+  "tests": [
+    {
+      "tier": 1,
+      "title": "Basamak 1 · Hızlı Süreç Girişi",
+      "subtitle": "Hücre tipleri ve akıcı-mozaik zar modelinde temel yapı-işlev ayırt etme",
+      "questions": [
+        {
+          "id": "BIY-03-01",
+          "tier": 1,
+          "tymmCodes": [
+            "KB2.7",
+            "KB2.10",
+            "FBAB2",
+            "OB7"
+          ],
+          "contextTag": "Hücre Tipleri Karşılaştırması",
+          "stem": "Bir araştırma grubu, dört farklı olgun hücre örneğinde (X, Y, Z ve T) belirli yapısal özellikleri mikroskop ve biyokimyasal analizlerle inceleyerek aşağıdaki tabloyu oluşturmuştur. Buna göre hücrelerle ilgili aşağıdaki ifadelerden hangisi kesinlikle doğrudur?",
+          "table": {
+            "headers": [
+              "Hücre",
+              "Hücre Duvarı Kimyası",
+              "Zarla Çevrili Organel",
+              "Kloroplast",
+              "Sentrozom",
+              "Ribozom"
+            ],
+            "rows": [
+              [
+                "X",
+                "Peptidoglikan",
+                "Yok",
+                "Yok",
+                "Yok",
+                "Var"
+              ],
+              [
+                "Y",
+                "Yok",
+                "Var",
+                "Yok",
+                "Var",
+                "Var"
+              ],
+              [
+                "Z",
+                "Selüloz",
+                "Var",
+                "Var",
+                "Yok",
+                "Var"
+              ],
+              [
+                "T",
+                "Selüloz",
+                "Var",
+                "Yok",
+                "Yok",
+                "Var"
+              ]
+            ]
+          },
+          "options": {
+            "A": "X hücresinde oksijenli solunum enzimleri mitokondri iç zarında konumlanmıştır.",
+            "B": "Y hücresi hipotonik ortama konulduğunda hücre duvarı sayesinde turgor durumuna geçer.",
+            "C": "T hücresi ışık almayan bir bitki kök hücresine ait olabilir ve ATP sentezini mitokondrisinde gerçekleştirir.",
+            "D": "Z hücresinde hücre zarından geçemeyen katı besinlerin alınımı fagositozla yürütülür.",
+            "E": "T hücresi kitin yapılı hücre duvarına sahip çok hücreli bir mantar hücresidir."
+          },
+          "answer": "C",
+          "solution": "Tablo incelendiğinde X hücresi peptidoglikan duvarlı ve zarlı organelsiz olduğundan prokaryot bir bakteridir; mitokondrisi yoktur (A yanlıştır). Y hücresi duvar içermez, zarlı organel ve sentrozom bulundurduğundan hayvan hücresidir; hipotonik ortamda turgor yerine hemoliz riski taşır (B yanlıştır). Z hücresi selüloz duvarlı ve kloroplastlı olduğundan fotosentetik bitki hücresidir; hücre duvarı nedeniyle fagositoz yapamaz (D yanlıştır). T hücresi selüloz duvarlı olduğu için mantar (kitin duvarlı) olamaz (E yanlıştır); kloroplast içermemesi ışık almayan bir bitki kök hücresine ait olabileceğini ve ATP sentezini mitokondride gerçekleştirdiğini gösterir. Bu nedenle C seçeneği kesinlikle doğrudur.",
+          "trapNote": "Kloroplast bulunmayan her ökaryot hücre hayvan ya da mantar değildir; bitki kök hücrelerinde de selüloz duvar vardır ancak kloroplast yoktur.",
+          "verifyRef": "verify_biy_03_01"
+        },
+        {
+          "id": "BIY-03-02",
+          "tier": 1,
+          "tymmCodes": [
+            "KB2.4",
+            "KB2.7",
+            "FBAB4",
+            "Bilgi Okuryazarlığı"
+          ],
+          "contextTag": "Akıcı-Mozaik Zar Modeli",
+          "stem": "Bir laboratuvarda yalnızca fosfolipit çift tabakasından oluşan (protein, kolesterol ve glikokaliks içermeyen) yapay bir zar keseciği (lipozom) ile doğal bir hayvan hücresi zarı aynı sulu ortamda karşılaştırılmaktadır. Buna göre aşağıdaki olaylardan hangisi yalnızca doğal hayvan hücresi zarında gerçekleşebilir?",
+          "options": {
+            "A": "Küçük ve apolar $\\text{CO}_2$ moleküllerinin yüksek derişimli taraftan düşük derişimli tarafa geçişi",
+            "B": "Yağda çözünen A vitamininin fosfolipit tabakadan derişim farkı yönünde pasif geçişi",
+            "C": "Sıcaklığın $4\\,^\\circ\\text{C}$ değerinden $37\\,^\\circ\\text{C}$ değerine çıkarılmasıyla fosfolipit hareketliliğinin artması",
+            "D": "Hidrofobik yağ asidi kuyruklarının sudan kaçarak zarın iç kısmında birbirine dönük dizilmesi",
+            "E": "Glikoz ve $\\text{Na}^+$ iyonlarının derişim farkına karşı ATP harcanarak taşıyıcı zar proteinleriyle içeri alınması"
+          },
+          "answer": "E",
+          "solution": "Yapay lipozom yalnızca fosfolipit çift tabakasından oluştuğu için hidrofobik kuyrukların iç kısma yönlenmesi (D), sıcaklıkla lipit akışkanlığının artması (C), apolar $\\text{CO}_2$ gazının basit difüzyonu (A) ve yağda çözünen A vitamininin pasif geçişi (B) hem lipozomda hem de doğal hücre zarında gerçekleşir. Buna karşılık glikoz ve $\\text{Na}^+$ iyonlarının derişim gradyanına karşı ATP harcanarak hücre içine alınması (aktif taşıma), zar proteinleri (taşıyıcı/pompa) ve canlı enerji kaynağı gerektirir. Protein içermeyen yapay lipozomda aktif taşıma gerçekleşemeyeceği için doğru yanıt E seçeneğidir.",
+          "trapNote": "Basit difüzyon zar proteini ve ATP gerektirmediğinden yapay fosfolipit zarlarda da olur; aktif taşıma ise mutlaka protein ve ATP ister.",
+          "verifyRef": "verify_biy_03_02"
+        }
+      ]
+    },
+    {
+      "tier": 2,
+      "title": "Basamak 2 · Bağlam, Deney ve Veri",
+      "subtitle": "U-borusu osmoz hesabı, OB-TB-EK grafiği, kinetik veriler ve organel iş birliği",
+      "questions": [
+        {
+          "id": "BIY-03-03",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.10",
+            "KB2.14",
+            "FBAB5",
+            "FBAB8",
+            "KB3.2",
+            "Görsel Okuryazarlık"
+          ],
+          "contextTag": "U-Borusu Osmoz ve Difüzyon",
+          "stem": "Şekildeki eşit kesit alanlı ($A = 20\\text{ cm}^2$) U-borusunun A ve B kolları, yalnızca su ve glikoza geçirgen, sükroza ise geçirgen olmayan seçici bir zarla ayrılmıştır. Başlangıçta her iki kolda $400\\text{ mL}$ sulu çözelti ve eşit sıvı yüksekliği vardır: A kolunda $16\\text{ g}$ sükroz ile $12\\text{ g}$ glikoz; B kolunda $48\\text{ g}$ sükroz ile $4\\text{ g}$ glikoz çözünmüştür. Hidrostatik basınç etkisi ile glikozun çözelti hacmine katkısı ihmal edildiğinde, tam denge anında B kolundaki glikoz kütlesi ve iki kol arasındaki son sıvı yüksekliği farkı sırasıyla aşağıdakilerden hangisi olur?",
+          "svgSpec": {
+            "type": "fluidDiagram",
+            "title": "U-Borusu Seçici Geçirgen Zar Düzeneği",
+            "width": 350,
+            "height": 196,
+            "rects": [
+              {
+                "x": 58,
+                "y": 62,
+                "w": 68,
+                "h": 92,
+                "fill": "#DCFCE7",
+                "stroke": "none"
+              },
+              {
+                "x": 224,
+                "y": 62,
+                "w": 68,
+                "h": 92,
+                "fill": "#BBF7D0",
+                "stroke": "none"
+              },
+              {
+                "x": 58,
+                "y": 132,
+                "w": 234,
+                "h": 26,
+                "fill": "#DCFCE7",
+                "stroke": "none"
+              },
+              {
+                "x": 170,
+                "y": 132,
+                "w": 122,
+                "h": 26,
+                "fill": "#BBF7D0",
+                "stroke": "none"
+              }
+            ],
+            "paths": [
+              {
+                "d": "M 58 34 L 58 158 L 292 158 L 292 34",
+                "stroke": "#1E293B",
+                "width": 2.4
+              },
+              {
+                "d": "M 126 34 L 126 132 L 224 132 L 224 34",
+                "stroke": "#1E293B",
+                "width": 2.4
+              },
+              {
+                "d": "M 170 132 L 170 158",
+                "stroke": "#15803D",
+                "width": 2.4,
+                "dashed": true
+              },
+              {
+                "d": "M 58 62 L 126 62",
+                "stroke": "#15803D",
+                "width": 1.3
+              },
+              {
+                "d": "M 224 62 L 292 62",
+                "stroke": "#15803D",
+                "width": 1.3
+              }
+            ],
+            "arrows": [
+              {
+                "x1": 146,
+                "y1": 145,
+                "x2": 194,
+                "y2": 145,
+                "color": "#14532D",
+                "label": "Su, glikoz",
+                "dx": 0,
+                "dy": -20
+              }
+            ],
+            "labels": [
+              {
+                "x": 92,
+                "y": 24,
+                "text": "A Kolu (400 mL)",
+                "size": 9.2,
+                "color": "#0F172A"
+              },
+              {
+                "x": 258,
+                "y": 24,
+                "text": "B Kolu (400 mL)",
+                "size": 9.2,
+                "color": "#0F172A"
+              },
+              {
+                "x": 92,
+                "y": 86,
+                "text": "16 g sükroz",
+                "size": 8.4,
+                "color": "#14532D"
+              },
+              {
+                "x": 92,
+                "y": 103,
+                "text": "12 g glikoz",
+                "size": 8.4,
+                "color": "#0369A1"
+              },
+              {
+                "x": 258,
+                "y": 86,
+                "text": "48 g sükroz",
+                "size": 8.4,
+                "color": "#14532D"
+              },
+              {
+                "x": 258,
+                "y": 103,
+                "text": "4 g glikoz",
+                "size": 8.4,
+                "color": "#0369A1"
+              },
+              {
+                "x": 170,
+                "y": 176,
+                "text": "Seçici Geçirgen Zar (Sükroz geçemez) · A = 20 cm²",
+                "size": 8.0,
+                "color": "#334155"
+              }
+            ]
+          },
+          "options": {
+            "A": "$12\\text{ g}$ ve $20\\text{ cm}$",
+            "B": "$8\\text{ g}$ ve $20\\text{ cm}$",
+            "C": "$12\\text{ g}$ ve $10\\text{ cm}$",
+            "D": "$8\\text{ g}$ ve $12\\text{ cm}$",
+            "E": "$4\\text{ g}$ ve $20\\text{ cm}$"
+          },
+          "answer": "A",
+          "solution": "Toplam sıvı hacmi $V_A + V_B = 400 + 400 = 800\\text{ mL}$ değerinde sabittir. Glikoz zardan geçebildiği için her iki kolda aynı derişime ulaşır; dolayısıyla son hacim oranını zardan geçemeyen sükroz belirler: $\\frac{16}{V_A} = \\frac{48}{800 - V_A}$ denkleminden $16(800 - V_A) = 48V_A \\Rightarrow 64V_A = 12800 \\Rightarrow V_A = 200\\text{ mL}$ ve $V_B = 600\\text{ mL}$ bulunur. A kolundan B koluna $\\Delta V = 200\\text{ mL} = 200\\text{ cm}^3$ net su geçişi gerçekleşir. Kesit alanı $A = 20\\text{ cm}^2$ olduğundan A kolu $200/20 = 10\\text{ cm}$ alçalırken B kolu $10\\text{ cm}$ yükselir; iki kol arasındaki son yükseklik farkı $10 + 10 = 20\\text{ cm}$ olur. Toplam glikoz $12 + 4 = 16\\text{ g}$ olup $800\\text{ mL}$ toplam hacimde denge derişimi $\\frac{16}{800} = 0{,}02\\text{ g/mL}$ olur. B kolunda $600\\text{ mL}$ sıvı bulunduğundan son glikoz kütlesi $600 \\times 0{,}02 = 12\\text{ g}$ olarak hesaplanır. Doğru yanıt A seçeneğidir.",
+          "trapNote": "Glikoz eşit kütlede (8 g / 8 g) değil eşit derişimde dengelenir; ayrıca su geçişinde bir kol alçalırken diğeri yükseldiğinden seviye farkı 10 cm değil 20 cm olur.",
+          "verifyRef": "verify_biy_03_03"
+        },
+        {
+          "id": "BIY-03-04",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.14",
+            "KB2.16",
+            "FBAB6",
+            "FBAB8",
+            "Veri Okuryazarlığı",
+            "Görsel Okuryazarlık"
+          ],
+          "contextTag": "Osmotik ve Turgor Basıncı Grafiği",
+          "stem": "Canlı bir bitki hücresinin $t = 0$ ile $t = 12\\text{ dk}$ aralığında hücre içi osmotik basınç ($OB$) ve turgor basıncı ($TB$) değişimleri grafikte verilmiştir ($EK = OB - TB$). $t = 4\\text{ dk}$ anında hücre bulunduğu ortamdan alınıp saf suya aktarılmış ve $t = 8\\text{ dk}$ anından sonra ortam koşulu değiştirilmemiştir. Buna göre aşağıdaki yargılardan hangileri doğrudur?\nI. $t = 2\\text{ dk}$ anındaki emme kuvveti, $t = 6\\text{ dk}$ anındakinden $1\\text{ atm}$ büyüktür.\nII. $0-4\\text{ dk}$ aralığında hücre plazmolize uğramış, merkezi koful küçülmüş ve zar-çeper aralığı artmıştır.\nIII. $8-12\\text{ dk}$ aralığında hücre zarından su moleküllerinin giriş ve çıkış hızları sıfıra inmiştir.\nIV. $t = 8\\text{ dk}$ anında hücre tam turgor dengesine ulaşmış ve hücre duvarı sayesinde patlama gerçekleşmemiştir.",
+          "svgSpec": {
+            "type": "coordinatePlot",
+            "title": "Bitki Hücresinde OB ve TB Değişimi",
+            "width": 345,
+            "height": 205,
+            "xMin": 0,
+            "xMax": 12,
+            "yMin": 0,
+            "yMax": 14,
+            "xStep": 2,
+            "yStep": 2,
+            "xLabel": "t (dk)",
+            "yLabel": "P (atm)",
+            "polylines": [
+              {
+                "points": [
+                  [
+                    0,
+                    6
+                  ],
+                  [
+                    4,
+                    12
+                  ],
+                  [
+                    8,
+                    6
+                  ],
+                  [
+                    12,
+                    6
+                  ]
+                ],
+                "color": "#15803D",
+                "width": 2.2,
+                "label": "OB",
+                "labelPos": [
+                  12,
+                  6
+                ],
+                "labelDx": -16,
+                "labelDy": -12
+              },
+              {
+                "points": [
+                  [
+                    0,
+                    4
+                  ],
+                  [
+                    4,
+                    0
+                  ],
+                  [
+                    8,
+                    6
+                  ],
+                  [
+                    12,
+                    6
+                  ]
+                ],
+                "color": "#0369A1",
+                "width": 2.1,
+                "dashed": true,
+                "label": "TB",
+                "labelPos": [
+                  12,
+                  6
+                ],
+                "labelDx": -16,
+                "labelDy": 13
+              }
+            ],
+            "points": [
+              {
+                "x": 0,
+                "y": 6,
+                "color": "#15803D"
+              },
+              {
+                "x": 4,
+                "y": 12,
+                "color": "#15803D",
+                "label": "12",
+                "dx": 0,
+                "dy": -9
+              },
+              {
+                "x": 4,
+                "y": 0,
+                "color": "#0369A1",
+                "label": "0",
+                "dx": 8,
+                "dy": -8
+              },
+              {
+                "x": 8,
+                "y": 6,
+                "color": "#0F172A",
+                "label": "(8,6)",
+                "dx": 0,
+                "dy": -12
+              }
+            ]
+          },
+          "options": {
+            "A": "Yalnız I",
+            "B": "Yalnız II",
+            "C": "I ve IV",
+            "D": "I, II ve IV",
+            "E": "I, II, III ve IV"
+          },
+          "answer": "D",
+          "solution": "Doğrusal parçalardan $t = 2\\text{ dk}$ anında $OB = \\frac{6+12}{2} = 9\\text{ atm}$ ve $TB = \\frac{4+0}{2} = 2\\text{ atm}$ olduğundan $EK(2) = 9 - 2 = 7\\text{ atm}$ olur. $t = 6\\text{ dk}$ anında $OB = \\frac{12+6}{2} = 9\\text{ atm}$ ve $TB = \\frac{0+6}{2} = 3\\text{ atm}$ olduğundan $EK(6) = 9 - 3 = 6\\text{ atm}$ bulunur. Fark $7 - 6 = 1\\text{ atm}$ olduğundan I doğrudur. $0-4\\text{ dk}$ aralığında $OB$ artıp $TB$ sıfıra indiğinden hücre su kaybederek plazmoliz olmuş, koful küçülmüş ve zar-çeper aralığı artmıştır (II doğru). $8-12\\text{ dk}$ aralığında $OB = TB = 6\\text{ atm}$ ve $EK = 0$ dengesi kurulmuştur; net su geçişi sıfırdır ancak giriş ve çıkış hızları sıfıra inmez, birbirine eşitlenir (III yanlış). $t = 8\\text{ dk}$ anında tam turgor dengesi sağlanmış ve selüloz hücre duvarı hücrenin patlamasını önlemiştir (IV doğru). Yanıt D seçeneğidir.",
+          "trapNote": "EK = 0 dengesinde su moleküllerinin hareketi durmaz; hücreye giren ve hücreden çıkan su hızı eşit olduğu için net değişim sıfır olur.",
+          "verifyRef": "verify_biy_03_04"
+        },
+        {
+          "id": "BIY-03-05",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.4",
+            "KB2.14",
+            "FBAB6",
+            "FBAB8",
+            "Veri Okuryazarlığı"
+          ],
+          "contextTag": "Taşıma Kinetiği ve Doygunluk Deneyi",
+          "stem": "Canlı bir hücrenin sitoplazmasındaki başlangıç derişimi üç farklı madde (X, Y ve Z) için de $D_{\\text{iç}} = 10\\text{ mM}$ olarak ayarlanmıştır. Dört ayrı deney koşulunda maddelerin hücreye net giriş hızları ($\\text{nmol/dk}$) grafikte gösterilmiştir (Z maddesinin basit difüzyonla zar geçişi ihmal edilebilir düzeydedir). Grafikteki veriler analiz edildiğinde aşağıdaki çıkarımlardan hangisi kesinlikle doğrudur?",
+          "svgSpec": {
+            "type": "groupedBarChart",
+            "title": "Dört Koşulda X, Y ve Z Maddelerinin Net Giriş Hızları",
+            "width": 360,
+            "height": 200,
+            "maxY": 40,
+            "stepY": 10,
+            "unit": "nmol/dk",
+            "categories": [
+              "D=5 mM",
+              "D=20 mM",
+              "D=40 mM",
+              "40+İnh."
+            ],
+            "series": [
+              {
+                "name": "Madde X",
+                "color": "#15803D",
+                "values": [
+                  0,
+                  12,
+                  36,
+                  36
+                ]
+              },
+              {
+                "name": "Madde Y",
+                "color": "#0369A1",
+                "values": [
+                  0,
+                  28,
+                  30,
+                  30
+                ]
+              },
+              {
+                "name": "Madde Z",
+                "color": "#B45309",
+                "values": [
+                  18,
+                  22,
+                  24,
+                  0
+                ]
+              }
+            ]
+          },
+          "options": {
+            "A": "X maddesinin taşınmasında görev alan kanal proteinleri yüksek derişimde doygunluğa ulaştığı için hız doğrusal artmıştır.",
+            "B": "X maddesi basit difüzyonla, Y maddesi doygunluk sergileyen kolaylaştırılmış difüzyonla, Z maddesi ise ATP bağımlı aktif taşımayla alınmıştır.",
+            "C": "ATP sentez inhibitörü eklendiğinde Y maddesinin hücreye net giriş hızı tamamen sıfırlanmıştır.",
+            "D": "Z maddesi cansız bir hücre zarında derişim farkına karşı 18 nmol/dk hızla alınmaya devam eder.",
+            "E": "Dış derişim 20 mM değerinden 40 mM değerine çıkarıldığında Y maddesindeki oransal hız artışı X maddesinkinden büyüktür."
+          },
+          "answer": "B",
+          "solution": "İç derişim $10\\text{ mM}$ iken $D = 5\\text{ mM}$ koşulunda X ve Y için net giriş $0$, Z için ise $18\\text{ nmol/dk}$ olmuştur. Ayrıca ATP inhibitörü eklendiğinde Z'nin hızı $24$ değerinden $0$ değerine düşmüş, X ve Y ise değişmemiştir. Dolayısıyla Z kesinlikle ATP bağımlı aktif taşımayla alınmıştır; cansız hücrede ATP üretilmediğinden bu geçiş süremez (D yanlış). Dış derişim $20\\text{ mM}$ ($\\Delta C = 10$) değerinden $40\\text{ mM}$ ($\\Delta C = 30$) değerine çıkarıldığında derişim farkı $3$ katına çıkar. X maddesinin hızı da $12$ değerinden $36$ değerine ($3$ kat, $\\%200$ artış) doğrusal yükseldiğinden X basit difüzyondur (A yanlış). Y maddesi başta daha hızlı ($28 > 12$) olup yalnızca $30$ değerine (%7,1 artış) çıkabilmiştir; taşıyıcı protein doygunluğu gösteren bu profil kolaylaştırılmış difüzyondur (C ve E yanlış). Doğru yanıt B seçeneğidir.",
+          "trapNote": "Kolaylaştırılmış difüzyonda ATP harcanmaz fakat taşıyıcı protein sayısı sınırlı olduğundan hız yüksek derişimde doygunluk gösterir; basit difüzyonda ise doğrusal artış sürer.",
+          "verifyRef": "verify_biy_03_05"
+        },
+        {
+          "id": "BIY-03-06",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.4",
+            "KB2.10",
+            "FBAB6",
+            "FBAB8",
+            "Veri Okuryazarlığı"
+          ],
+          "contextTag": "Radyoaktif İzleme Deneyi",
+          "stem": "Salgı proteini üreten ökaryot bir epitel hücresine kısa süreli radyoaktif işaretli ($^3\\text{H}$-lösin) amino asit verilmiş ve belirli dakikalarda dört farklı hücresel bölmedeki (K, L, M ve N) toplam radyoaktivite yüzdeleri ölçülmüştür. Tablodaki veriler incelendiğinde K, L, M ve N bölmeleri ile madde taşınması hakkında aşağıdaki yargılardan hangisi doğrudur?",
+          "table": {
+            "headers": [
+              "Bölme",
+              "3. dk (%)",
+              "15. dk (%)",
+              "40. dk (%)",
+              "80. dk (%)",
+              "120. dk (%)"
+            ],
+            "rows": [
+              [
+                "K",
+                "8",
+                "13",
+                "48",
+                "24",
+                "10"
+              ],
+              [
+                "L",
+                "72",
+                "38",
+                "12",
+                "5",
+                "2"
+              ],
+              [
+                "M",
+                "2",
+                "3",
+                "14",
+                "62",
+                "84"
+              ],
+              [
+                "N",
+                "18",
+                "46",
+                "26",
+                "9",
+                "4"
+              ]
+            ]
+          },
+          "options": {
+            "A": "K bölmesi düz endoplazmik retikulum olup salgı proteinlerini sentezleyip doğrudan L bölmesine aktarır.",
+            "B": "L bölmesinden N bölmesine madde aktarımı sırasında hücre zarının toplam yüzey alanı kalıcı olarak büyür.",
+            "C": "N bölmesi lizozomdur ve salgı proteinlerini hidroliz ederek hücre dışına basit difüzyonla çıkarır.",
+            "D": "M bölmesindeki birikimin 80-120. dakikalar arasındaki artışı ATP harcanmayan pasif taşımayla sağlanmıştır.",
+            "E": "Radyoaktif maddenin izlediği yön $L \\to N \\to K \\to M$ (Granüllü ER $\\to$ Golgi $\\to$ Salgı keseciği $\\to$ Hücre dışı) olup, $K \\to M$ aşaması ekzositoz olduğundan hücre zar yüzeyi artar."
+          },
+          "answer": "E",
+          "solution": "Her zaman diliminde yüzdelerin toplamı $\\%100$ etmektedir ($t=3$: $8+72+2+18=100$; $t=15$: $13+38+3+46=100$; $t=40$: $48+12+14+26=100$; $t=80$: $24+5+62+9=100$; $t=120$: $10+2+84+4=100$). Radyoaktivitenin zirve yaptığı zamanlara göre sıralama L ($3.\\text{ dk}$, $\\%72$) $\\to$ N ($15.\\text{ dk}$, $\\%46$) $\\to$ K ($40.\\text{ dk}$, $\\%48$) $\\to$ M ($120.\\text{ dk}$, $\\%84$) şeklindedir. Salgı proteini üretim ve gönderim hattı granüllü ER (L) $\\to$ Golgi aygıtı (N) $\\to$ salgı keseciği (K) $\\to$ hücre dışı ortam (M) olduğundan A ve C yanlıştır. L ile N arasındaki geçiş iç keseciklerle sürdüğünden hücre zar alanını büyütmez (B yanlış). Salgı proteinlerinin $K \\to M$ aktarımı büyük moleküllerin ATP harcanarak atıldığı ekzositozdur (D yanlış) ve keseciğin hücre zarıyla kaynaşması zar yüzey alanını geçici olarak artırır. Doğru yanıt E seçeneğidir.",
+          "trapNote": "Bu tür pulse-chase tablolarında bölme adlarını harf sırasına göre değil, maksimum radyoaktivite yüzdesine ulaşılan zaman sırasına göre dizmelisin.",
+          "verifyRef": "verify_biy_03_06"
+        },
+        {
+          "id": "BIY-03-07",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.7",
+            "KB2.10",
+            "FBAB2",
+            "FBAB4",
+            "KB3.3"
+          ],
+          "contextTag": "Organeller Arası Metabolik İş Birliği",
+          "stem": "Ökaryot hücrelerde görev alan dört organel (P, R, S ve T) üzerine yapılan inceleme bulguları tabloda özetlenmiştir. Buna göre bu organellerin yapısı ve metabolik iş birliği ile ilgili aşağıdaki yargılardan hangisi doğrudur?",
+          "table": {
+            "headers": [
+              "Organel",
+              "Zar Sayısı",
+              "Kendi DNA / Ribozomu",
+              "ATP Üretimi",
+              "Oksijen İlişkisi"
+            ],
+            "rows": [
+              [
+                "P",
+                "2",
+                "Var",
+                "Var",
+                "Tüketir"
+              ],
+              [
+                "R",
+                "2",
+                "Var",
+                "Var",
+                "Üretir"
+              ],
+              [
+                "S",
+                "1",
+                "Yok",
+                "Yok",
+                "Tüketir ve H2O2 parçalar"
+              ],
+              [
+                "T",
+                "1",
+                "Yok",
+                "Yok",
+                "Doğrudan ilişkisi yok"
+              ]
+            ]
+          },
+          "options": {
+            "A": "R organelinde sentezlenen glikoz ve $\\text{O}_2$ molekülleri, aynı bitki yaprak hücresindeki P organeli tarafından ATP üretiminde kullanılabilir; S organeli ise $\\text{O}_2$ tüketmesine rağmen ATP üretmez.",
+            "B": "P organeli yalnızca hayvan hücrelerinde bulunduğu için R organeline sahip bitki hücreleri karanlıkta ATP üretemez.",
+            "C": "T organeli zarsız bir yapıdır ve zarının parçalanması durumunda hücrenin kendini sindirmesi (otoliz) gerçekleşir.",
+            "D": "R organelinde ışık enerjisiyle üretilen ATP molekülleri doğrudan hücre zarındaki aktif taşımada kullanılmak üzere sitoplazmaya gönderilir.",
+            "E": "S ve T organelleri kendi DNA moleküllerine sahip olduğundan ihtiyaç anında çekirdekten bağımsız çoğalabilir."
+          },
+          "answer": "A",
+          "solution": "Tabloya göre P çift zarlı, kendi DNA'lı, ATP üreten ve $\\text{O}_2$ tüketen mitokondridir. R çift zarlı, kendi DNA'lı, ATP üreten ve $\\text{O}_2$ üreten kloroplasttır. S tek zarlı, ATP üretmeyen, $\\text{O}_2$ tüketen ve zehirli $\\text{H}_2\\text{O}_2$ molekülünü parçalayan peroksizomdur. T tek zarlı, ATP üretmeyen ve hidrolitik enzim barındıran lizozomdur. Bitki yaprak hücresi hem R (kloroplast) hem P (mitokondri) içerdiğinden B yanlıştır; R'de üretilen glikoz ve $\\text{O}_2$ aynı hücredeki P'de solunumda kullanılır, S ise katalaz tepkimesinde ATP üretmez (A doğru). T tek zarlıdır (C yanlış), kloroplastta üretilen ATP hücre zarındaki aktif taşımaya gönderilmeyip organik besin sentezinde kullanılır (D yanlış), S ve T kendi DNA'sına sahip değildir (E yanlış). Doğru yanıt A seçeneğidir.",
+          "trapNote": "Kloroplastın ürettiği ATP sitoplazmaya çıkıp aktif taşımada kullanılmaz; fotosentetik bitki hücresi bu ATP ihtiyacını kendi mitokondrisinden karşılar.",
+          "verifyRef": "verify_biy_03_07"
+        }
+      ]
+    },
+    {
+      "tier": 3,
+      "title": "Basamak 3 · 2028 ÖSYM Tavan ve Zenginleştirme",
+      "subtitle": "Enterpolasyon, iki tür kesişim analizi, zar bütçesi ve çoklu inhibisyon çıkarımları",
+      "questions": [
+        {
+          "id": "BIY-03-08",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.10",
+            "KB2.14",
+            "FBAB5",
+            "FBAB8",
+            "KB3.2",
+            "Veri Okuryazarlığı"
+          ],
+          "contextTag": "İzotonik Derişim Enterpolasyonu",
+          "stem": "Başlangıç kütleleri eşit ve $m_0 = 10{,}0\\text{ g}$ olan canlı patates silindirleri, derişimleri farklı dört sükroz çözeltisinde eşit süre bekletilmiş ve kütle değişimleri tabloya kaydedilmiştir. Tablodaki doğrusal değişim eğilimi kullanılarak patates dokusunun izotonik derişimi ($C_{\\text{izo}}$), $0{,}35\\text{ M}$ çözeltideki tahmini son kütlesi ($m$) ve başlangıç iç derişimi bu patates dokusuyla aynı olan bir memeli alyuvarı $0{,}15\\text{ M}$ çözeltiye konulduğunda patates ile alyuvarın durumu hangi seçenekte doğru verilmiştir?",
+          "table": {
+            "headers": [
+              "Sükroz Derişimi (M)",
+              "Kütle Değişimi (%)",
+              "Son Kütle (g)"
+            ],
+            "rows": [
+              [
+                "0,15",
+                "+12",
+                "11,2"
+              ],
+              [
+                "0,25",
+                "+4",
+                "10,4"
+              ],
+              [
+                "0,45",
+                "-12",
+                "8,8"
+              ],
+              [
+                "0,55",
+                "-20",
+                "8,0"
+              ]
+            ]
+          },
+          "options": {
+            "A": "$0{,}25\\text{ M}$ | $9{,}2\\text{ g}$ | İkisi de hemolize uğrar",
+            "B": "$0{,}30\\text{ M}$ | $9{,}8\\text{ g}$ | Patates plazmoliz, alyuvar turgor olur",
+            "C": "$0{,}35\\text{ M}$ | $10{,}0\\text{ g}$ | Patates hemoliz, alyuvar büzülür",
+            "D": "$0{,}30\\text{ M}$ | $9{,}6\\text{ g}$ | Patates turgor olur, alyuvar hemolize uğrayabilir",
+            "E": "$0{,}32\\text{ M}$ | $9{,}4\\text{ g}$ | İkisi de deplazmolize uğrar"
+          },
+          "answer": "D",
+          "solution": "Tablodaki artış oranına bakıldığında her $+0{,}10\\text{ M}$ derişim artışında kütle değişimi sabit biçimde $-\\%8$ kaymaktadır ($4 - 12 = -8$, $-12 - 4 = -16$ ve $-20 - (-12) = -8$); yani eğim $-80\\%/\\text{M}$ değerindedir. İzotonik nokta kütle değişiminin $\\%0$ olduğu derişimdir: $12 - 80(C_{\\text{izo}} - 0{,}15) = 0 \\Rightarrow C_{\\text{izo}} = 0{,}15 + 0{,}15 = 0{,}30\\text{ M}$ bulunur. $0{,}35\\text{ M}$ derişimde yüzde değişim $4 - 80(0{,}35 - 0{,}25) = -\\%4$ olur; dolayısıyla tahmini son kütle $10{,}0 \\times (1 - 0{,}04) = 9{,}6\\text{ g}$ değerine iner. $0{,}15\\text{ M}$ çözelti $0{,}30\\text{ M}$ iç derişime göre hipotoniktir: hücre duvarlı patates hücresi su alarak turgor durumuna geçerken duvarı olmayan memeli alyuvarı aşırı su girişiyle hemolize uğrayabilir. Doğru yanıt D seçeneğidir.",
+          "trapNote": "0% değişim noktası tabloda doğrudan verilmese de doğrusal eğimle iki ölçüm arasından bulunur; ayrıca bitki hücresi duvarı yüzünden hipotonik ortamda hemoliz olmaz.",
+          "verifyRef": "verify_biy_03_08"
+        },
+        {
+          "id": "BIY-03-09",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.14",
+            "KB2.16",
+            "FBAB6",
+            "FBAB8",
+            "KB3.3",
+            "Görsel Okuryazarlık"
+          ],
+          "contextTag": "Kontraktil Koful ve Ozmoregülasyon",
+          "stem": "Tatlı su ortamına uyum sağlamış iki farklı tek hücreli ökaryot protist türünde (Tür X ve Tür Y), dış ortamın NaCl yüzdesine bağlı olarak kontraktil koful kasılma sıklıkları ($25\\,^\\circ\\text{C}$ sabit sıcaklıkta) grafikteki gibi ölçülmüştür. Grafikteki doğrusal değişimler ve ozmoregülasyon prensipleri dikkate alındığında aşağıdaki ifadelerden hangisi kesinlikle yanlıştır?",
+          "svgSpec": {
+            "type": "coordinatePlot",
+            "title": "Dış NaCl Derişimine Göre Kontraktil Koful Kasılma Sıklığı",
+            "width": 350,
+            "height": 210,
+            "xMin": 0,
+            "xMax": 1.15,
+            "yMin": 0,
+            "yMax": 36,
+            "xStep": 0.25,
+            "yStep": 6,
+            "xTicks": [
+              0,
+              0.25,
+              0.5,
+              0.75,
+              1
+            ],
+            "yTicks": [
+              0,
+              6,
+              12,
+              18,
+              24,
+              30,
+              36
+            ],
+            "xLabel": "NaCl (%)",
+            "yLabel": "kez/dk",
+            "polylines": [
+              {
+                "points": [
+                  [
+                    0,
+                    24
+                  ],
+                  [
+                    0.25,
+                    18
+                  ],
+                  [
+                    0.5,
+                    12
+                  ],
+                  [
+                    0.75,
+                    6
+                  ],
+                  [
+                    1.0,
+                    0
+                  ]
+                ],
+                "color": "#15803D",
+                "width": 2.2,
+                "label": "Tür X",
+                "labelPos": [
+                  0.75,
+                  6
+                ],
+                "labelDx": 10,
+                "labelDy": -11
+              },
+              {
+                "points": [
+                  [
+                    0,
+                    30
+                  ],
+                  [
+                    0.25,
+                    20
+                  ],
+                  [
+                    0.5,
+                    10
+                  ],
+                  [
+                    0.75,
+                    0
+                  ]
+                ],
+                "color": "#0369A1",
+                "width": 2.1,
+                "dashed": true,
+                "label": "Tür Y",
+                "labelPos": [
+                  0.25,
+                  20
+                ],
+                "labelDx": 10,
+                "labelDy": -12
+              }
+            ],
+            "points": [
+              {
+                "x": 0,
+                "y": 30,
+                "color": "#0369A1",
+                "label": "30",
+                "dx": 10,
+                "dy": -7
+              },
+              {
+                "x": 0,
+                "y": 24,
+                "color": "#15803D",
+                "label": "24",
+                "dx": 10,
+                "dy": 9
+              },
+              {
+                "x": 0.5,
+                "y": 12,
+                "color": "#15803D",
+                "label": "12",
+                "dx": 11,
+                "dy": -9
+              },
+              {
+                "x": 0.5,
+                "y": 10,
+                "color": "#0369A1",
+                "label": "10",
+                "dx": -11,
+                "dy": 10
+              },
+              {
+                "x": 0.75,
+                "y": 0,
+                "color": "#0369A1",
+                "label": "0,75",
+                "dx": 0,
+                "dy": -10
+              },
+              {
+                "x": 1.0,
+                "y": 0,
+                "color": "#15803D",
+                "label": "1,00",
+                "dx": 0,
+                "dy": -10
+              }
+            ]
+          },
+          "options": {
+            "A": "Tür X için izotonik NaCl derişimi $\\%1{,}00$, Tür Y için ise $\\%0{,}75$ değerindedir.",
+            "B": "Saf suda ($\\%0{,}00$ NaCl) Tür Y'nin kasılma sıklığı Tür X'inkinden yüksek olduğu için, Tür Y'nin hücre içi osmotik basıncı Tür X'inkinden kesinlikle büyüktür.",
+            "C": "Doğrusal eğilimler sürerse iki türün kasılma sıklıklarının eşitlendiği dış derişim $\\%0{,}375$ NaCl ve bu noktadaki sıklık $15\\text{ kez/dk}$ olur.",
+            "D": "$\\%0{,}50$ NaCl ortamında ATP sentez inhibitörü verilirse Tür X hücre içine giren fazla suyu atamayarak şişer ve patlama riskiyle karşılaşır.",
+            "E": "$\\%1{,}00$ NaCl ortamı Tür Y için hipertonik, Tür X için izotonik olduğundan her iki türde de koful kasılması durmuştur."
+          },
+          "answer": "B",
+          "solution": "Tür X'in kasılma hızı $f_X(c) = 24 - 24c$ (sıfırlandığı nokta $c = \\%1{,}00$), Tür Y'nin kasılma hızı ise $f_Y(c) = 30 - 40c$ (sıfırlandığı nokta $c = \\%0{,}75$) doğrusuyla modellenir. Bu nedenle A ve E doğrudur. İki doğrunun kesişiminde $24 - 24c = 30 - 40c \\Rightarrow 16c = 6 \\Rightarrow c = \\%0{,}375$ NaCl ve $f = 24 - 24(0{,}375) = 15\\text{ kez/dk}$ bulunur (C doğru). $\\%0{,}50$ ortamı Tür X için hipotoniktir ve ATP engellendiğinde kontraktil koful durur, hücre patlama riski taşır (D doğru). Buna karşılık izotonik eşik Tür X'te daha yüksek ($\\%1{,}00 > \\%0{,}75$) olduğu için Tür X'in iç osmotik basıncı Tür Y'den büyüktür. Saf suda Tür Y'nin daha sık kasılması zar su geçirgenliğinin yüksekliği ya da koful hacminin küçüklüğüyle ilgilidir; B kesinlikle yanlıştır.",
+          "trapNote": "Bir protistin saf sudaki kasılma hızının yüksek olması iç osmotik basıncının yüksek olduğunu kanıtlamaz; iç derişim karşılaştırması için kasılmanın sıfırlandığı izotonik noktaya bakılır.",
+          "verifyRef": "verify_biy_03_09"
+        },
+        {
+          "id": "BIY-03-10",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.4",
+            "KB2.10",
+            "KB3.2",
+            "FBAB5",
+            "FBAB10"
+          ],
+          "contextTag": "Zar Yüzey Alanı ve ATP Bütçesi",
+          "stem": "Hücre duvarı olmayan ve başlangıç zar yüzey alanı $S_0 = 2000\\text{ }\\mu\\text{m}^2$ olan canlı bir hayvan hücresinde belirli bir süre boyunca şu madde geçişi olayları gerçekleşmiştir: $15$ adet fagositoz (her birinde $16\\text{ }\\mu\\text{m}^2$ zar alanı kopar, $20\\text{ ATP}$ harcanır), $40$ adet pinositoz (her birinde $3\\text{ }\\mu\\text{m}^2$ zar alanı kopar, $5\\text{ ATP}$ harcanır), $18$ adet ekzositoz (her birinde $12\\text{ }\\mu\\text{m}^2$ zar alanı zara eklenir, $10\\text{ ATP}$ harcanır), $500$ adet aktif taşıma döngüsü (her biri $1\\text{ ATP}$ harcar) ve $1200$ adet kolaylaştırılmış difüzyon geçişi. Buna göre sürecin sonunda hücre zarının yeni yüzey alanı ve harcanan toplam ATP miktarı sırasıyla aşağıdakilerden hangisidir?",
+          "options": {
+            "A": "$2144\\text{ }\\mu\\text{m}^2$ ve $1180\\text{ ATP}$",
+            "B": "$1856\\text{ }\\mu\\text{m}^2$ ve $2380\\text{ ATP}$",
+            "C": "$1856\\text{ }\\mu\\text{m}^2$ ve $1180\\text{ ATP}$",
+            "D": "$1856\\text{ }\\mu\\text{m}^2$ ve $680\\text{ ATP}$",
+            "E": "$1640\\text{ }\\mu\\text{m}^2$ ve $1180\\text{ ATP}$"
+          },
+          "answer": "C",
+          "solution": "Endositoz (fagositoz ve pinositoz) sırasında hücre zarından kesecik koptuğu için zar alanı küçülür: $15 \\times 16 + 40 \\times 3 = 240 + 120 = 360\\text{ }\\mu\\text{m}^2$ azalma olur. Ekzositozda salgı keseciği zara kaynaştığından zar alanı büyür: $18 \\times 12 = 216\\text{ }\\mu\\text{m}^2$ artış olur. Aktif taşıma ve kolaylaştırılmış difüzyon zar yüzey alanını değiştirmez. Son yüzey alanı $S = 2000 - 360 + 216 = 1856\\text{ }\\mu\\text{m}^2$ bulunur. ATP tüketiminde kolaylaştırılmış difüzyon $0\\text{ ATP}$ harcar; toplam enerji $15 \\times 20 + 40 \\times 5 + 18 \\times 10 + 500 \\times 1 + 1200 \\times 0 = 300 + 200 + 180 + 500 = 1180\\text{ ATP}$ olarak hesaplanır. Doğru yanıt C seçeneğidir.",
+          "trapNote": "Kolaylaştırılmış difüzyonda taşıyıcı protein kullanılsa da ATP harcanmaz; ayrıca ekzositoz zar alanını küçültmez, büyütür.",
+          "verifyRef": "verify_biy_03_10"
+        },
+        {
+          "id": "BIY-03-11",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.8",
+            "KB2.10",
+            "KB2.16",
+            "FBAB4",
+            "FBAB6",
+            "FBAB8"
+          ],
+          "contextTag": "Seçici İnhibisyon Deneyi",
+          "stem": "Hem salgı proteini sentezleyen hem de zehirli $\\text{H}_2\\text{O}_2$ molekülünü parçalayan bir ökaryot hücre kültürü beş özdeş gruba ayrılmıştır. Dört gruba tek bir organeli seçici olarak durduran K, L, M ve N inhibitörleri verilmiş; kontrol grubuyla karşılaştırılarak beş hücresel çıktının normal sürdüğü (+) veya belirgin biçimde durduğu (-) tabloya işlenmiştir. Deney verilerine göre K, L, M ve N inhibitörlerinin hedeflediği organeller hangi seçenekte doğru eşleştirilmiştir?",
+          "table": {
+            "headers": [
+              "Ölçülen Hücresel Çıktı",
+              "K",
+              "L",
+              "M",
+              "N"
+            ],
+            "rows": [
+              [
+                "ATP bağımlı aktif taşıma",
+                "-",
+                "+",
+                "+",
+                "+"
+              ],
+              [
+                "Glikoprotein eklenmesi ve salgılanması",
+                "-",
+                "-",
+                "+",
+                "+"
+              ],
+              [
+                "Fosfolipit ve steroit sentezi",
+                "-",
+                "+",
+                "-",
+                "+"
+              ],
+              [
+                "H2O2'nin katalazla H2O ve O2'ye parçalanması",
+                "+",
+                "+",
+                "+",
+                "-"
+              ],
+              [
+                "A vitamininin basit difüzyonla hücreye girişi",
+                "+",
+                "+",
+                "+",
+                "+"
+              ]
+            ]
+          },
+          "options": {
+            "A": "K: Golgi aygıtı · L: Mitokondri · M: Düz ER · N: Peroksizom",
+            "B": "K: Mitokondri · L: Golgi aygıtı · M: Düz ER · N: Peroksizom",
+            "C": "K: Mitokondri · L: Düz ER · M: Golgi aygıtı · N: Lizozom",
+            "D": "K: Ribozom · L: Golgi aygıtı · M: Mitokondri · N: Peroksizom",
+            "E": "K: Mitokondri · L: Lizozom · M: Düz ER · N: Golgi aygıtı"
+          },
+          "answer": "B",
+          "solution": "Tüm gruplarda A vitamininin basit difüzyonla girişi (+) olduğundan hücre zarının fiziksel bütünlüğü korunmuştur. K inhibitörü ATP bağımlı aktif taşımanın yanı sıra enerji gerektiren glikoprotein işlenmesini ve fosfolipit/steroit sentezini durdurmuş, ancak katalaz enzimiyle yürüyen ve ATP istemeyen $\\text{H}_2\\text{O}_2$ yıkımını etkilememiştir; bu imza kesinlikle mitokondriye aittir. L inhibitörü aktif taşımayı, lipit sentezini ve $\\text{H}_2\\text{O}_2$ yıkımını etkilemezken yalnızca glikoprotein eklenmesi ve salgılanmasını (-) durdurmuştur; bu organel Golgi aygıtıdır. M inhibitörü yalnızca fosfolipit ve steroit sentezini durdurduğu için düz ER'yi hedeflemiştir. N inhibitörü ise yalnızca katalazlı $\\text{H}_2\\text{O}_2$ parçalanmasını durdurduğundan peroksizoma özgüdür. Tek olası eşleştirme B seçeneğidir.",
+          "trapNote": "Mitokondri inhibisyonu yalnızca aktif taşımayı değil, ATP gerektiren biyosentez ve salgılama basamaklarını da etkiler; ancak katalaz tepkimesi ve basit difüzyon ATP istemeden sürer.",
+          "verifyRef": "verify_biy_03_11"
+        },
+        {
+          "id": "BIY-03-12",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.7",
+            "KB2.16",
+            "KB3.3",
+            "FBAB2",
+            "FBAB4",
+            "Sorumluluk"
+          ],
+          "contextTag": "Zar Biyofiziği ve Taşıma Sentezi",
+          "stem": "Akıcı-mozaik hücre zarı yapısı ve zardan madde geçişleri ile ilgili aşağıdaki dört değerlendirmeden hangileri doğrudur?\nI. Hayvan hücresi zarındaki kolesterol molekülleri, yüksek sıcaklıkta fosfolipit hareketliliğini sınırlayıp zarın aşırı akışkanlaşmasını önlerken düşük sıcaklıkta fosfolipit kuyruklarının sıkışıp katılaşmasını geciktirir.\nII. Canlı bir hücrede glikozun dış ortam derişimi iç ortamdan düşükse kolaylaştırılmış difüzyonla içeri alınım gerçekleşemez; ancak aynı molekül ATP harcanarak aktif taşımayla alınabilir.\nIII. Hem prokaryot bakterilerde hem de gelişmiş bitki hücrelerinde hücre duvarı bulunduğundan bu iki hücre grubu da ekzositozla hücre dışına makromolekül salgılayamaz.\nIV. Aktif taşıma ve endositoz olaylarının ikisinde de ATP harcanır; ancak endositozda zar göçmesiyle hücre zarı yüzeyi küçülür ve yalnızca zar porlarından geçemeyen büyük yapılı moleküller ya da parçacıklar alınır.",
+          "options": {
+            "A": "I ve II",
+            "B": "II ve III",
+            "C": "I, III ve IV",
+            "D": "I, II ve IV",
+            "E": "I, II, III ve IV"
+          },
+          "answer": "D",
+          "solution": "I doğrudur: Hayvan hücresi zarındaki kolesterol sıcaklık değişimlerine karşı çift yönlü bir akışkanlık tamponu görevi görür. II doğrudur: Kolaylaştırılmış difüzyon her zaman yüksekten düşüğe gerçekleşen pasif bir taşınmadır; düşük derişimden yüksek derişime geçiş yalnızca ATP harcanan aktif taşımayla sağlanabilir. III yanlıştır: Hücre duvarı bulunduran gelişmiş bitki hücreleri endositoz yapamasa da Golgi kökenli salgı kesecikleriyle ekzositoz gerçekleştirebilir (örneğin çeper öncül maddeleri, nektar ya da enzim salgılanması). IV doğrudur: Hem aktif taşıma hem endositoz ATP tüketir; ancak aktif taşıma zardan geçebilen küçük molekülleri taşırken endositoz zar yüzeyini küçülterek porlardan geçemeyen makromolekülleri içeri alır. Doğru yanıt D seçeneğidir.",
+          "trapNote": "Hücre duvarının endositozu engellemesi ekzositozu da engellediği anlamına gelmez; duvarlı bitki ve mantar hücreleri ekzositoz yapabilir.",
+          "verifyRef": "verify_biy_03_12"
+        }
+      ]
+    }
+  ],
+  "openEnded": [
+    {
+      "id": "BIY-03-OE1",
+      "title": "Bitki Dokusunda Osmotik Denge, Hücre Duvarı Etkisi ve Madde Geçişi Analizi",
+      "tymmCodes": [
+        "KB2.10",
+        "KB2.14",
+        "KB2.16",
+        "KB3.2",
+        "FBAB5",
+        "FBAB6",
+        "FBAB8",
+        "Veri Okuryazarlığı",
+        "Görsel Okuryazarlık"
+      ],
+      "totalPoints": 12,
+      "context": "Bir biyoloji laboratuvarında öğrenciler özdeş soğan zarı (canlı bitki) hücrelerini önce $0-5\\text{ dk}$ aralığında $\\%15$ sükroz çözeltisine, ardından $5-10\\text{ dk}$ aralığında saf suya aktarmış ve $15\\text{ dk}$ boyunca hücre içi osmotik basınç ($OB$) ile turgor basıncı ($TB$) değerlerini grafikteki gibi kaydetmiştir ($EK = OB - TB$). Paralel bir deneyde canlı soğan zarı hücrelerinde hücre içi $\\text{K}^+$ derişimi $120\\text{ mM}$ ve dış ortam derişimi $8\\text{ mM}$ iken $\\text{K}^+$ iyonları ATP tüketilerek içeri alınmış; hücreler ısıtılarak öldürüldüğünde ise net $\\text{K}^+$ hareketi hücre dışına doğru gerçekleşmiştir.",
+      "svgSpec": {
+        "type": "coordinatePlot",
+        "title": "Soğan Zarı Hücresinde OB ve TB Zaman Grafiği",
+        "width": 350,
+        "height": 208,
+        "xMin": 0,
+        "xMax": 15,
+        "yMin": 0,
+        "yMax": 20,
+        "xStep": 5,
+        "yStep": 4,
+        "xTicks": [
+          0,
+          5,
+          10,
+          15
+        ],
+        "yTicks": [
+          0,
+          4,
+          8,
+          12,
+          16,
+          20
+        ],
+        "xLabel": "t (dk)",
+        "yLabel": "P (atm)",
+        "polylines": [
+          {
+            "points": [
+              [
+                0,
+                8
+              ],
+              [
+                5,
+                18
+              ],
+              [
+                10,
+                9
+              ],
+              [
+                15,
+                9
+              ]
+            ],
+            "color": "#15803D",
+            "width": 2.2,
+            "label": "OB",
+            "labelPos": [
+              15,
+              9
+            ],
+            "labelDx": -18,
+            "labelDy": -11
+          },
+          {
+            "points": [
+              [
+                0,
+                5
+              ],
+              [
+                5,
+                0
+              ],
+              [
+                10,
+                9
+              ],
+              [
+                15,
+                9
+              ]
+            ],
+            "color": "#0369A1",
+            "width": 2.1,
+            "dashed": true,
+            "label": "TB",
+            "labelPos": [
+              15,
+              9
+            ],
+            "labelDx": -18,
+            "labelDy": 13
+          }
+        ],
+        "points": [
+          {
+            "x": 0,
+            "y": 8,
+            "color": "#15803D"
+          },
+          {
+            "x": 0,
+            "y": 5,
+            "color": "#0369A1",
+            "label": "5",
+            "dx": 10,
+            "dy": 4
+          },
+          {
+            "x": 5,
+            "y": 18,
+            "color": "#15803D",
+            "label": "18",
+            "dx": 0,
+            "dy": -9
+          },
+          {
+            "x": 5,
+            "y": 0,
+            "color": "#0369A1",
+            "label": "0",
+            "dx": 8,
+            "dy": -7
+          },
+          {
+            "x": 10,
+            "y": 9,
+            "color": "#0F172A",
+            "label": "(10,9)",
+            "dx": 0,
+            "dy": -12
+          }
+        ]
+      },
+      "parts": [
+        {
+          "label": "a",
+          "prompt": "Grafikteki doğrusal değişimleri kullanarak $t = 0$, $t = 3$, $t = 5$, $t = 7{,}5$ ve $t = 12\\text{ dk}$ anlarında hücrenin emme kuvveti ($EK$) değerlerini işlem adımlarıyla hesaplayınız.",
+          "points": 3
+        },
+        {
+          "label": "b",
+          "prompt": "$0-5\\text{ dk}$ ve $5-10\\text{ dk}$ aralıklarında hücrede gerçekleşen osmotik olayları adlandırınız. Aynı deney başlangıç iç derişimi özdeş bir memeli alyuvarıyla yapılsaydı $5-10\\text{ dk}$ aralığında hangi yapısal farkın ortaya çıkacağını hücre duvarı açısından açıklayınız.",
+          "points": 3
+        },
+        {
+          "label": "c",
+          "prompt": "$10-15\\text{ dk}$ aralığında $EK = 0\\text{ atm}$ ölçülmesine rağmen \\\"hücre zarından su moleküllerinin giriş ve çıkışı tamamen durmuştur\\\" iddiasının neden bilimsel olarak hatalı olduğunu dinamik denge kavramıyla açıklayınız.",
+          "points": 3
+        },
+        {
+          "label": "d",
+          "prompt": "Canlı ve ölü hücrelerde $\\text{K}^+$ iyonunun zıt yönde hareket etmesinin nedenini taşıma mekanizmalarıyla açıklayınız. Ayrıca canlı soğan zarı hücresinin dış ortamdaki büyük bir nişasta molekülünü endositozla alıp alamayacağını ve salgı proteinini ekzositozla verip veremeyeceğini gerekçelendiriniz.",
+          "points": 3
+        }
+      ],
+      "rubric": [
+        {
+          "criterion": "a) Emme kuvveti (EK = OB - TB) hesaplama",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "5 zaman noktasının tamamında OB ve TB ara değerlerini doğru bulup EK = 3, 12, 18, 9 ve 0 atm sonuçlarını eksiksiz hesaplar."
+            },
+            {
+              "label": "Kısmi",
+              "points": 2,
+              "descriptor": "EK = OB - TB formülünü doğru uygular ancak 1 ara noktada küçük aritmetik hata yapar (en az 3-4 değer doğru)."
+            },
+            {
+              "label": "Başlangıç",
+              "points": 1,
+              "descriptor": "Yalnızca köşe noktalarını (t = 0, 5, 12) doğru hesaplar, ara değerleri bulamaz."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Yanıt yok veya formül tamamen yanlış kullanılmıştır."
+            }
+          ]
+        },
+        {
+          "criterion": "b) Plazmoliz, deplazmoliz, turgor ve hücre duvarı etkisi",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "0-5 dk plazmoliz, 5-10 dk deplazmoliz/turgor süreçlerini doğru adlandırır ve duvarı olmayan alyuvarın saf suda hemolize uğrayabileceğini açıklar."
+            },
+            {
+              "label": "Kısmi",
+              "points": 2,
+              "descriptor": "Osmotik olay adlarını doğru verir ancak alyuvardaki hemoliz riskini hücre duvarı eksikliğiyle tam ilişkilendiremez."
+            },
+            {
+              "label": "Başlangıç",
+              "points": 1,
+              "descriptor": "Yalnızca olaylardan birini doğru tanımlar veya eksik kıyaslama yapar."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Yanıt yok ya da kavramlar tamamen karıştırılmıştır."
+            }
+          ]
+        },
+        {
+          "criterion": "c) Dinamik denge kavramının açıklanması",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "EK = 0 iken net su geçişinin sıfır olduğunu, buna karşılık giriş ve çıkış hızlarının eşit ve sıfırdan farklı kalarak çift yönlü geçişin sürdüğünü açıklar."
+            },
+            {
+              "label": "Kısmi",
+              "points": 2,
+              "descriptor": "Net geçişin sıfır olduğunu belirtir ancak çift yönlü hız eşitliğini yeterince net ifade etmez."
+            },
+            {
+              "label": "Başlangıç",
+              "points": 1,
+              "descriptor": "İddianın yanlış olduğunu söyler fakat bilimsel gerekçe sunmaz."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "İddianın doğru olduğunu savunur veya yanıt vermez."
+            }
+          ]
+        },
+        {
+          "criterion": "d) Aktif taşıma / pasif difüzyon ve duvarlı hücrede endositoz-ekzositoz",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "Canlıda aktif taşıma (ATP), ölüde difüzyon yönünü gerekçelendirir; selüloz duvar nedeniyle endositoz yapılamayacağını fakat ekzositoz yapılabileceğini belirtir."
+            },
+            {
+              "label": "Kısmi",
+              "points": 2,
+              "descriptor": "K+ yön değişimini doğru açıklar ancak endositoz ve ekzositoz kısımlarından yalnızca birini doğru gerekçelendirir."
+            },
+            {
+              "label": "Başlangıç",
+              "points": 1,
+              "descriptor": "Yalnızca aktif taşıma veya yalnızca hücre duvarı engelini kısmen ifade eder."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Yanıt yok veya tüm mekanizmalar hatalı yorumlanmıştır."
+            }
+          ]
+        }
+      ],
+      "sampleSolution": "a) Doğrusal parçalardan ara değerler hesaplanır ve $EK = OB - TB$ uygulanır: $t = 0\\text{ dk}$ için $OB = 8\\text{ atm}$, $TB = 5\\text{ atm}$ olduğundan $EK = 8 - 5 = 3\\text{ atm}$ olur. $0-5\\text{ dk}$ aralığında $OB$ dakikada $+2\\text{ atm}$ ve $TB$ dakikada $-1\\text{ atm}$ değişir; buna göre $t = 3\\text{ dk}$ anında $OB = 8 + 2(3) = 14\\text{ atm}$ ve $TB = 5 - 1(3) = 2\\text{ atm}$ olup $EK = 14 - 2 = 12\\text{ atm}$ bulunur. $t = 5\\text{ dk}$ anında $OB = 18\\text{ atm}$, $TB = 0\\text{ atm}$ olduğundan $EK = 18 - 0 = 18\\text{ atm}$ değerine ulaşır. $5-10\\text{ dk}$ aralığının tam ortası olan $t = 7{,}5\\text{ dk}$ anında $OB = (18 + 9)/2 = 13{,}5\\text{ atm}$ ve $TB = (0 + 9)/2 = 4{,}5\\text{ atm}$ olup $EK = 13{,}5 - 4{,}5 = 9\\text{ atm}$ bulunur. $t = 12\\text{ dk}$ anında $OB = 9\\text{ atm}$ ve $TB = 9\\text{ atm}$ olduğundan $EK = 0\\text{ atm}$ olur. b) $0-5\\text{ dk}$ aralığında hipertonik $\\%15$ sükroz çözeltisinde hücre su kaybederek plazmoliz olmuştur; $5-10\\text{ dk}$ aralığında ise saf suda su alarak deplazmoliz ve turgor durumuna geçmiştir. Memeli alyuvarında selüloz hücre duvarı bulunmadığından saf suda giren suya karşı direnç gelişemez ve alyuvar aşırı şişerek hemolize (patlamaya) uğrayabilir. c) $10-15\\text{ dk}$ aralığında $EK = 0\\text{ atm}$ olması hücre içi ve dışındaki net su alışverişinin sıfırlandığını gösterir. Ancak su moleküllerinin rastgele ısıl hareketi sürdüğünden zara giriş ve çıkış hızları sıfıra inmez; eşit hızlarda çift yönlü geçiş (dinamik denge) kesintisiz devam eder. d) Canlı hücrede $\\text{K}^+$ iyonları düşük derişimden ($8\\text{ mM}$) yüksek derişime ($120\\text{ mM}$) ATP ve taşıyıcı protein kullanılan aktif taşımayla alınır. Hücre ısıtılarak öldürüldüğünde ATP üretimi ve aktif taşıma pompaları durur; bu nedenle $\\text{K}^+$ iyonları yüksek derişimden ($120\\text{ mM}$) düşük derişime ($8\\text{ mM}$) pasif difüzyonla dışarı akar. Canlı soğan zarı hücresindeki selüloz hücre duvarı zarın içe doğru çökerek besin kofulu oluşturmasına engel olduğu için büyük nişasta molekülleri endositozla alınamaz; buna karşılık Golgi kökenli salgı kesecikleri hücre zarına kaynaşabildiği için salgı proteinleri ekzositozla dışarı verilebilir.",
+      "verifyRef": "verify_biy_03_oe1"
+    }
+  ]
+}

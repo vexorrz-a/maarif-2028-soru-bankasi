@@ -1,0 +1,1250 @@
+{
+  "meta": {
+    "bookTitle": "MAARİF 2028 · Hibrit TYT Sayısal + Türkçe Soru Bankası",
+    "subject": "Fizik",
+    "subjectKey": "fizik",
+    "gradeLevels": [
+      10
+    ],
+    "themeNumber": 7,
+    "themeId": "FIZ-07",
+    "title": "Elektrik: Devreler, Ohm Yasası ve Topraklama",
+    "accentColor": "#0369A1",
+    "accentDark": "#0C4A6E",
+    "pastelBg": "#F0F9FF",
+    "borderColor": "#BAE6FD",
+    "estimatedPages": 7
+  },
+  "pusula": {
+    "learningOutcomes": [
+      {
+        "code": "FIZ.10.3.1",
+        "text": "Elektrik akımı ($I = q/t$), iletken direnci ($R = \\rho L/A$) ve Ohm yasasını ($V = IR$) deneysel veriler ve grafikler üzerinden çözümleyebilme",
+        "processComponents": [
+          "Elektrolit gibi çift yönlü yük taşıyan ortamlarda net yük geçişinden akım şiddetini ve kabul edilen akım yönünü belirler.",
+          "Hacim korunumlu tel çekme ve bölme işlemlerinde özdirenç, uzunluk ve kesit alanı ilişkisini SI biriminde hesaplar.",
+          "Omik ve omik olmayan devre elemanlarının V-I grafiklerini okuyarak çalışma noktasına göre direnç ve güç çıkarımı yapar."
+        ]
+      },
+      {
+        "code": "FIZ.10.3.2",
+        "text": "Seri-paralel direnç ve üreteç bağlanmalarını, ideal ampermetre-voltmetre davranışını ve düğüm potansiyeli farklarını analiz edebilme",
+        "processComponents": [
+          "İdeal ampermetrenin sıfır direnç (kısa devre riski) ve ideal voltmetrenin sonsuz direnç (açık devre) etkisini kullanarak devreleri yeniden indirger.",
+          "Köprü ve çok kollu devrelerde düğüm potansiyellerinden voltmetre/ampermetre okumalarını ve akım yönünü belirler.",
+          "Düz seri, ters seri ve paralel bağlı özdeş üreteçlerde toplam gerilim ile üreteç tükenme süresini karşılaştırır."
+        ]
+      },
+      {
+        "code": "FIZ.10.3.3",
+        "text": "Elektriksel güç, kWh enerji tüketimi, enerji verimliliği ve ısıl verim ilişkilerini günlük yaşam ve mühendislik bağlamında modelleyebilme",
+        "processComponents": [
+          "Cihaz güçleri ve kademeli tarife verilerinden aylık enerji tasarrufunu ve dönüşüm yatırımının geri ödeme süresini hesaplar.",
+          "Seri ve paralel rezistans kademelerinde ısıl verimi dahil ederek ısıtma sürelerini nicel olarak sentezler."
+        ]
+      },
+      {
+        "code": "FIZ.10.3.4",
+        "text": "Elektrik tehlikelerini, sigorta (MCB), kaçak akım rölesi (RCD) ve koruma topraklamasını hata akımı ve dokunma gerilimi ilkeleriyle değerlendirebilme",
+        "processComponents": [
+          "Termik-manyetik sigortanın aşırı akım koruması ile 30 mA kaçak akım rölesinin faz-nötr farkı algılama ilkesini ayırt eder.",
+          "Faz-gövde temasında topraklama direnci, hat direnci ve insan vücut direncinin oluşturduğu paralel devreden dokunma gerilimini ve vücut akımını hesaplar."
+        ]
+      }
+    ],
+    "tymmBadges": {
+      "kb": [
+        "KB2.4",
+        "KB2.7",
+        "KB2.10",
+        "KB2.14",
+        "KB2.16",
+        "KB3.2"
+      ],
+      "alan": [
+        "FBAB4",
+        "FBAB7",
+        "FBAB8",
+        "FBAB9",
+        "FBAB11",
+        "FBAB12"
+      ],
+      "egilim": [
+        "E1.1",
+        "E2.2",
+        "E3.6",
+        "E3.7",
+        "E3.8"
+      ],
+      "sdb": [
+        "SDB1.2",
+        "SDB3.3"
+      ],
+      "ede": [
+        "Sorumluluk",
+        "Tasarruf",
+        "Sağlıklı Yaşam",
+        "Duyarlılık"
+      ],
+      "okuryazarlik": [
+        "Bilgi Okuryazarlığı",
+        "Finansal Okuryazarlık",
+        "Görsel Okuryazarlık",
+        "Veri Okuryazarlığı",
+        "Sürdürülebilirlik Okuryazarlığı"
+      ]
+    },
+    "keyFormulas": [
+      "Elektrik akımı: $I = \\frac{|q_+| + |q_-|}{t}$ (çift yönlü iyon akışında büyüklükler toplanır, yön $+$ yüklerin hareket yönüdür).",
+      "İletken direnci ve hacim korunumu: $R = \\rho \\frac{L}{A}$, $L' \\cdot A' = L \\cdot A \\Rightarrow R' = \\left(\\frac{L'}{L}\\right)^2 R = \\left(\\frac{r}{r'}\\right)^4 R$.",
+      "Ohm yasası ve güç: $V = I \\cdot R$, $P = V \\cdot I = I^2 R = \\frac{V^2}{R}$; enerji $E = P \\cdot t$ ($1\\text{ kWh} = 3{,}6 \\times 10^6\\text{ J}$).",
+      "Isıl verim ve enerji aktarımı: $Q = m c \\Delta T = \\eta \\cdot P \\cdot t$ ($0 < \\eta \\le 1$).",
+      "Topraklama hata devresi: $R_{ti} = \\frac{R_t \\cdot R_i}{R_t + R_i}$, $V_d = V \\cdot \\frac{R_{ti}}{R_{\\text{faz}} + R_{ti}}$ ve $I_i = \\frac{V_d}{R_i}$."
+    ],
+    "trapNotes": [
+      "Zıt yönlerde hareket eden $+$ ve $-$ yüklü iyonların akıma katkısı çıkarılmaz; $|q_+| + |q_-|$ olarak toplanır.",
+      "Omik olmayan elemanlarda (ör. flamanlı lamba) direnç $R = V/I$ olarak yalnızca ilgili çalışma noktasından okunur; grafik eğimi ($\\Delta V/\\Delta I$) sabit direnç yerine kullanılamaz.",
+      "İdeal ampermetre sıfır dirençlidir ($R_A = 0$); paralel bağlandığı kolu kısa devre edebilir. İdeal voltmetre ise açık devre gibi davranır ($R_V \\to \\infty$).",
+      "Sigorta ($10\\text{ A}, 16\\text{ A}$) tesisatı aşırı akım ve yangına karşı korur; insanı $30\\text{ mA}$ üzerindeki kaçak çarpılmalardan koruyan eleman kaçak akım rölesidir (RCD)."
+    ]
+  },
+  "tests": [
+    {
+      "tier": 1,
+      "title": "Basamak 1 · Hızlı Süreç Girişi",
+      "subtitle": "Akım şiddeti, iyon yük toplamı, güç ve standart sigorta seçimi",
+      "questions": [
+        {
+          "id": "FIZ-07-01",
+          "tier": 1,
+          "tymmCodes": [
+            "KB2.4",
+            "FBAB4",
+            "E3.7",
+            "Veri Okuryazarlığı"
+          ],
+          "contextTag": "Elektrokimya / Akım Şiddeti",
+          "stem": "İçinde sulu çözelti (elektrolit) bulunan yatay bir cam tüpün dik kesitinden $t = 40\\text{ s}$ süresince $+x$ yönünde $+2$ değerlikli $\\text{Cu}^{2+}$ iyonlarından $N_+ = 5 \\times 10^{19}$ tane, $-x$ yönünde ise $-1$ değerlikli $\\text{Cl}^{-}$ iyonlarından $N_- = 1{,}5 \\times 10^{20}$ tane geçmektedir. Elementer yük büyüklüğü $e = 1{,}6 \\times 10^{-19}\\text{ C}$ olduğuna göre, tüpten geçen net elektrik akımının büyüklüğü ve kabul edilen yönü aşağıdakilerden hangisidir?",
+          "options": {
+            "A": "$0{,}2\\text{ A}$, $-x$ yönünde",
+            "B": "$0{,}6\\text{ A}$, $+x$ yönünde",
+            "C": "$1{,}0\\text{ A}$, $+x$ yönünde",
+            "D": "$1{,}0\\text{ A}$, $-x$ yönünde",
+            "E": "$0{,}8\\text{ A}$, $+x$ yönünde"
+          },
+          "answer": "C",
+          "solution": "Bir kesitten geçen elektrik akımı, kesitten zıt yönlerde geçen pozitif ve negatif yüklerin büyüklüklerinin toplamının süreye bölünmesiyle bulunur: $q_+ = N_+ \\cdot 2e = (5 \\times 10^{19}) \\cdot 2 \\cdot (1{,}6 \\times 10^{-19}) = 16\\text{ C}$. Negatif iyonların yük büyüklüğü ise $q_- = N_- \\cdot 1e = (1{,}5 \\times 10^{20}) \\cdot (1{,}6 \\times 10^{-19}) = 24\\text{ C}$ olur. $-x$ yönünde hareket eden negatif iyonlar, kabul edilen akım yönü açısından $+x$ yönünde akım oluşturur; bu nedenle toplam yük $q_{\\text{top}} = 16 + 24 = 40\\text{ C}$ bulunur. Akım şiddeti $I = \\frac{40}{40} = 1{,}0\\text{ A}$ ve yönü $+x$ yönündedir.",
+          "trapNote": "Pozitif ve negatif iyonların zıt yönde hareket etmesi yükleri çıkarmayı gerektirmez; akım yönü $+$ yüklerin hareket yönü kabul edildiği için her iki katkı da $+x$ yönünde toplanır.",
+          "verifyRef": "verify_fiz_07.py::verify_fiz_07_01"
+        },
+        {
+          "id": "FIZ-07-02",
+          "tier": 1,
+          "tymmCodes": [
+            "KB2.4",
+            "KB3.2",
+            "FBAB12",
+            "Sorumluluk",
+            "Sağlıklı Yaşam"
+          ],
+          "contextTag": "Ev Güvenliği / Güç ve Sigorta",
+          "stem": "Etkin çalışma gerilimi $V = 220\\text{ V}$ olan bir ev şebeke hattına paralel bağlanmış omik (saf dirençli) üç cihazın güçleri $P_1 = 1320\\text{ W}$ (elektrikli fırın), $P_2 = 660\\text{ W}$ (kahve makinesi) ve $P_3 = 330\\text{ W}$ (ışıldak ısıtıcısı) olarak verilmiştir. Bu hattın ana koluna, üç cihaz aynı anda çalışırken oluşan toplam akımı kesmeden taşıyabilen en küçük standart nominal değerli sigorta ($6\\text{ A},\\; 10\\text{ A},\\; 16\\text{ A},\\; 20\\text{ A}$) bağlanacaktır. Buna göre ana koldan geçen toplam akım ve seçilmesi gereken sigorta aşağıdakilerden hangisidir?",
+          "options": {
+            "A": "$10{,}5\\text{ A}$ ve $16\\text{ A}$",
+            "B": "$10{,}5\\text{ A}$ ve $10\\text{ A}$",
+            "C": "$9{,}0\\text{ A}$ ve $10\\text{ A}$",
+            "D": "$10{,}5\\text{ A}$ ve $20\\text{ A}$",
+            "E": "$12{,}0\\text{ A}$ ve $16\\text{ A}$"
+          },
+          "answer": "A",
+          "solution": "Paralel bağlı cihazların her biri $220\\text{ V}$ gerilim altında çalıştığından toplam güç $P_{\\text{top}} = 1320 + 660 + 330 = 2310\\text{ W}$ olur. Her bir kolun akımı $I_1 = \\frac{1320}{220} = 6\\text{ A}$, $I_2 = \\frac{660}{220} = 3\\text{ A}$ ve $I_3 = \\frac{330}{220} = 1{,}5\\text{ A}$ olarak bulunur. Ana kol akımı $I_{\\text{top}} = \\frac{2310}{220} = 6 + 3 + 1{,}5 = 10{,}5\\text{ A}$ değerindedir. Standart sigortalardan $10\\text{ A}$ olan $10{,}5\\text{ A}$ akımda devreyi açar; bu nedenle yükü kesmeden taşıyabilen en küçük sigorta $16\\text{ A}$ seçilmelidir.",
+          "trapNote": "Sigorta nominal akımı toplam çalışma akımından küçük ($10\\text{ A} < 10{,}5\\text{ A}$) seçilirse cihazlar normal çalışırken bile devre kesilir; en küçük üst standart değer seçilmelidir.",
+          "verifyRef": "verify_fiz_07.py::verify_fiz_07_02"
+        }
+      ]
+    },
+    {
+      "tier": 2,
+      "title": "Basamak 2 · Bağlam, Deney ve Veri",
+      "subtitle": "Özdirenç deneyi, ideal ölçü aleti devresi, omik olmayan V-I grafiği, kademeli tarife ve koruma elemanları",
+      "questions": [
+        {
+          "id": "FIZ-07-03",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.7",
+            "KB3.2",
+            "FBAB7",
+            "Veri Okuryazarlığı"
+          ],
+          "contextTag": "Malzeme Fiziği / Özdirenç Deneyi",
+          "stem": "Aynı laboratuvar sıcaklığında tutulan düzgün kesitli homojen K, L ve M tellerinin özdirenç, uzunluk ve kesit alanı verileri aşağıdaki tabloda verilmiştir ($1\\text{ mm}^2 = 10^{-6}\\text{ m}^2$). Sabit sıcaklıkta K teli hacmi korunarak sündürülüp boyu ilk boyunun $2$ katına çıkarılıyor; M teli tam ortadan iki eşit parçaya bölünüp bu iki parça birbirine paralel bağlanıyor; L teli ise değiştirilmeden bırakılıyor. Son durumda yeni $\\text{K}'$ teli ile L teli birbirine paralel bağlanıp bu paralel gruba yeni $\\text{M}'$ direnç grubu seri eklenirse, elde edilen devrenin toplam eşdeğer direnci kaç $\\Omega$ olur?",
+          "table": {
+            "headers": [
+              "Tel",
+              "Malzeme",
+              "Özdirenç (Ω·m)",
+              "Uzunluk (m)",
+              "Kesit Alanı (mm²)"
+            ],
+            "rows": [
+              [
+                "K",
+                "Nikrom",
+                "1,0 × 10⁻⁶",
+                "3",
+                "0,5"
+              ],
+              [
+                "L",
+                "Manganin",
+                "4,0 × 10⁻⁷",
+                "5",
+                "0,25"
+              ],
+              [
+                "M",
+                "Bakır-nikel",
+                "5,0 × 10⁻⁷",
+                "4",
+                "1,0"
+              ]
+            ]
+          },
+          "options": {
+            "A": "$5{,}3$",
+            "B": "$5{,}8$",
+            "C": "$7{,}0$",
+            "D": "$6{,}5$",
+            "E": "$8{,}0$"
+          },
+          "answer": "D",
+          "solution": "SI birimlerine çevrilerek ($A$ değerleri $10^{-6}\\text{ m}^2$ cinsinden) başlangıç dirençleri $R = \\rho \\frac{L}{A}$ ile hesaplanır: $R_K = \\frac{1{,}0 \\times 10^{-6} \\cdot 3}{0{,}5 \\times 10^{-6}} = 6\\;\\Omega$, $R_L = \\frac{4{,}0 \\times 10^{-7} \\cdot 5}{0{,}25 \\times 10^{-6}} = 8\\;\\Omega$ ve $R_M = \\frac{5{,}0 \\times 10^{-7} \\cdot 4}{1{,}0 \\times 10^{-6}} = 2\\;\\Omega$ bulunur. K teli hacim korunumuyla boyu $2$ katına çıktığında kesit alanı yarıya iner ($A'_K = A_K/2$), dolayısıyla $R'_K = 2^2 R_K = 4 \\cdot 6 = 24\\;\\Omega$ olur. M teli iki eşit parçaya bölündüğünde her parça $1\\;\\Omega$ olur; paralel bağlandıklarında $R'_M = \\frac{1 \\cdot 1}{1 + 1} = 0{,}5\\;\\Omega$ bulunur. $\\text{K}'$ ile L paralel bağlandığında $R_{K'L} = \\frac{24 \\cdot 8}{24 + 8} = \\frac{192}{32} = 6\\;\\Omega$ eder. Buna $\\text{M}'$ seri eklendiğinde $R_{\\text{eş}} = 6 + 0{,}5 = 6{,}5\\;\\Omega$ bulunur.",
+          "trapNote": "Hacmi sabit tutularak boyu $2$ katına çıkarılan telde kesit alanının da yarıya indiği unutulup $R'_K = 12\\;\\Omega$ alınırsa $5{,}3\\;\\Omega$ çeldiricisine düşülür.",
+          "verifyRef": "verify_fiz_07.py::verify_fiz_07_03"
+        },
+        {
+          "id": "FIZ-07-04",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.4",
+            "KB2.10",
+            "FBAB9",
+            "Görsel Okuryazarlık"
+          ],
+          "contextTag": "Devre Analizi / İdeal Ölçü Aletleri",
+          "stem": "Şekildeki doğru akım devresinde iç direnci önemsiz $\\varepsilon = 36\\text{ V}$ üreteç ile ideal bir ampermetre (A, iç direnci $R_A = 0$) ve ideal bir voltmetre (V, iç direnci $R_V \\to \\infty$) kullanılmıştır. İlk durumda ampermetrenin okuduğu değer $I_1$, voltmetrenin okuduğu değer $V_1$ oluyor. Daha sonra yalnızca A ve V ölçü aletlerinin yerleri birbirleriyle değiştirilerek yeni ölçüm yapıldığında ampermetrenin okuduğu değer $I_2$ olduğuna göre, $I_1$, $V_1$ ve $I_2$ değerleri sırasıyla aşağıdakilerden hangisidir?",
+          "svgSpec": {
+            "type": "circuitDiagram",
+            "title": "İdeal Ampermetre ve Voltmetre Devresi",
+            "width": 376,
+            "height": 212,
+            "wires": [
+              [
+                40,
+                170,
+                40,
+                65
+              ],
+              [
+                40,
+                65,
+                268,
+                65
+              ],
+              [
+                135,
+                65,
+                135,
+                118
+              ],
+              [
+                135,
+                118,
+                268,
+                118
+              ],
+              [
+                268,
+                118,
+                268,
+                65
+              ],
+              [
+                268,
+                65,
+                312,
+                65
+              ],
+              [
+                312,
+                65,
+                312,
+                170
+              ],
+              [
+                312,
+                170,
+                40,
+                170
+              ],
+              [
+                40,
+                65,
+                40,
+                26
+              ],
+              [
+                40,
+                26,
+                268,
+                26
+              ],
+              [
+                268,
+                26,
+                268,
+                65
+              ]
+            ],
+            "resistors": [
+              {
+                "x": 88,
+                "y": 65,
+                "orient": "h",
+                "label": "R₁ = 4 Ω",
+                "labelDy": -14
+              },
+              {
+                "x": 176,
+                "y": 65,
+                "orient": "h",
+                "label": "R₂ = 6 Ω",
+                "labelDy": -14
+              },
+              {
+                "x": 202,
+                "y": 118,
+                "orient": "h",
+                "label": "R₃ = 12 Ω",
+                "labelDy": 15
+              },
+              {
+                "x": 312,
+                "y": 118,
+                "orient": "v",
+                "label": "R₄ = 4 Ω",
+                "labelDx": 28,
+                "labelDy": 0
+              }
+            ],
+            "batteries": [
+              {
+                "x": 176,
+                "y": 170,
+                "orient": "h",
+                "label": "ε = 36 V",
+                "labelDy": 21
+              }
+            ],
+            "meters": [
+              {
+                "x": 232,
+                "y": 65,
+                "kind": "A"
+              },
+              {
+                "x": 154,
+                "y": 26,
+                "kind": "V"
+              }
+            ],
+            "nodes": [
+              {
+                "x": 40,
+                "y": 65,
+                "label": "K",
+                "dx": -11,
+                "dy": 0
+              },
+              {
+                "x": 135,
+                "y": 65,
+                "label": "L",
+                "dx": -8,
+                "dy": -12
+              },
+              {
+                "x": 268,
+                "y": 65,
+                "label": "M",
+                "dx": 9,
+                "dy": -12
+              },
+              {
+                "x": 312,
+                "y": 170,
+                "label": "N",
+                "dx": 11,
+                "dy": 0
+              }
+            ]
+          },
+          "options": {
+            "A": "$3\\text{ A},\\; 24\\text{ V},\\; 9\\text{ A}$",
+            "B": "$2\\text{ A},\\; 24\\text{ V},\\; 9\\text{ A}$",
+            "C": "$2\\text{ A},\\; 12\\text{ V},\\; 9\\text{ A}$",
+            "D": "$2\\text{ A},\\; 24\\text{ V},\\; 3\\text{ A}$",
+            "E": "$1\\text{ A},\\; 24\\text{ V},\\; 6\\text{ A}$"
+          },
+          "answer": "B",
+          "solution": "İlk durumda ideal voltmetre açık devre gibi davrandığından $K$ ile $M$ arasına bağlı üst hat akım çekmez. $L$ ve $M$ arasında $R_2 = 6\\;\\Omega$ ile $R_3 = 12\\;\\Omega$ paraleldir: $R_{LM} = \\frac{6 \\cdot 12}{6 + 12} = 4\\;\\Omega$. Toplam eşdeğer direnç $R_{\\text{eş}} = R_1 + R_{LM} + R_4 = 4 + 4 + 4 = 12\\;\\Omega$ ve ana kol akımı $I_{\\text{ana}} = \\frac{36}{12} = 3\\text{ A}$ bulunur. $L$-$M$ arası gerilim $V_{LM} = 3 \\cdot 4 = 12\\text{ V}$ olduğundan $R_2$ kolundaki ideal ampermetre $I_1 = \\frac{12}{6} = 2\\text{ A}$ değerini okur. Voltmetre $K$-$M$ arasını ölçtüğü için $V_1 = I_{\\text{ana}} \\cdot (R_1 + R_{LM}) = 3 \\cdot 8 = 24\\text{ V}$ olur. A ve V yer değiştirdiğinde ideal ampermetre ($R_A = 0$) $K$ ile $M$ düğümlerini doğrudan kısa devre yapar; böylece $R_1$, $R_2$ ve $R_3$ üzerinden akım geçmez, devrede yalnızca $R_4 = 4\\;\\Omega$ kalır ve $I_2 = \\frac{36}{4} = 9\\text{ A}$ okunur.",
+          "trapNote": "İdeal ampermetrenin K-M üst koluna alınması yalnızca R₂'yi değil, K ile M arasındaki tüm direnç grubunu (R₁, R₂ ve R₃) kısa devre eder; direncin 12 Ω kaldığı sanılırsa I₂ = 3 A hatası yapılır.",
+          "verifyRef": "verify_fiz_07.py::verify_fiz_07_04"
+        },
+        {
+          "id": "FIZ-07-05",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.14",
+            "KB2.16",
+            "FBAB7",
+            "Görsel Okuryazarlık",
+            "Veri Okuryazarlığı"
+          ],
+          "contextTag": "Deneysel Grafik / Omik ve Omik Olmayan Elemanlar",
+          "stem": "Doğrusal (omik) X direnci ile ısındıkça direnci artan (omik olmayan) flamanlı Y lambasına ait gerilim-akım ($V$-$I$) grafiği şekilde verilmiştir. X ve Y elemanları önce iç dirençsiz $30\\text{ V}$'luk bir üretece seri bağlanıyor ve devrede harcanan toplam güç $P_{\\text{seri}}$ olarak ölçülüyor. Ardından aynı elemanlar iç dirençsiz $18\\text{ V}$'luk bir üretece paralel bağlanıyor ve toplam güç $P_{\\text{par}}$ oluyor. Buna göre $\\frac{P_{\\text{seri}}}{P_{\\text{par}}}$ oranı kaçtır?",
+          "svgSpec": {
+            "type": "coordinatePlot",
+            "title": "X (Omik) ve Y (Omik Olmayan) Elemanlarının V-I Grafiği",
+            "width": 340,
+            "height": 222,
+            "padL": 40,
+            "padR": 28,
+            "padT": 28,
+            "padB": 32,
+            "xMin": 0,
+            "xMax": 4,
+            "yMin": 0,
+            "yMax": 24,
+            "xStep": 1,
+            "yStep": 4,
+            "xLabel": "I (A)",
+            "yLabel": "V (V)",
+            "lines": [
+              {
+                "x1": 0,
+                "y1": 0,
+                "x2": 4,
+                "y2": 16,
+                "color": "#0369A1",
+                "width": 2.1,
+                "label": "X (omik)",
+                "labelT": 0.25,
+                "labelDx": -2,
+                "labelDy": -14
+              }
+            ],
+            "polylines": [
+              {
+                "points": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    0.5,
+                    0.5
+                  ],
+                  [
+                    1,
+                    2
+                  ],
+                  [
+                    1.5,
+                    4.5
+                  ],
+                  [
+                    2,
+                    8
+                  ],
+                  [
+                    2.5,
+                    12.5
+                  ],
+                  [
+                    3,
+                    18
+                  ]
+                ],
+                "color": "#BE123C",
+                "width": 2.1,
+                "label": "Y (lamba)",
+                "labelPos": [
+                  3,
+                  18
+                ],
+                "labelDx": -32,
+                "labelDy": -12
+              }
+            ],
+            "points": [
+              {
+                "x": 1,
+                "y": 2,
+                "color": "#BE123C",
+                "label": "(1, 2)",
+                "dx": 19,
+                "dy": -4
+              },
+              {
+                "x": 2,
+                "y": 8,
+                "color": "#0F172A",
+                "label": "(2, 8)",
+                "dx": -20,
+                "dy": -8
+              },
+              {
+                "x": 3,
+                "y": 12,
+                "color": "#0369A1",
+                "label": "(3, 12)",
+                "dx": 22,
+                "dy": 9
+              },
+              {
+                "x": 3,
+                "y": 18,
+                "color": "#BE123C",
+                "label": "(3, 18)",
+                "dx": 22,
+                "dy": 2
+              }
+            ]
+          },
+          "options": {
+            "A": "$\\frac{25}{36}$",
+            "B": "$\\frac{5}{6}$",
+            "C": "$1$",
+            "D": "$\\frac{3}{2}$",
+            "E": "$\\frac{2}{3}$"
+          },
+          "answer": "E",
+          "solution": "X doğrusal (omik) olduğundan direnci her noktada sabittir: $R_X = \\frac{8}{2} = \\frac{12}{3} = 4\\;\\Omega$. Seri bağlantıda her iki elemandan aynı $I$ akımı geçer ve $V_X(I) + V_Y(I) = 30\\text{ V}$ eşitliği sağlanmalıdır. Grafikte $I = 3\\text{ A}$ için $V_X = 12\\text{ V}$ ve $V_Y = 18\\text{ V}$ olup toplamları $12 + 18 = 30\\text{ V}$ eder (her iki eğri de kesin artan olduğu için çözüm tektir). Bu durumda $P_{\\text{seri}} = 30 \\cdot 3 = 90\\text{ W}$ bulunur. Paralel bağlantıda her iki eleman $18\\text{ V}$ altındadır: omik X için $I_X = \\frac{18}{4} = 4{,}5\\text{ A}$, grafikteki $(3,\\; 18)$ noktasından Y için $I_Y = 3\\text{ A}$ okunur. Toplam güç $P_{\\text{par}} = 18 \\cdot (4{,}5 + 3) = 18 \\cdot 7{,}5 = 135\\text{ W}$ olur. İstenen oran $\\frac{P_{\\text{seri}}}{P_{\\text{par}}} = \\frac{90}{135} = \\frac{2}{3}$ bulunur.",
+          "trapNote": "Grafiklerin kesişim noktası $(2,\\; 8)$ esas alınarak Y lambasının direnci hep $4\\;\\Omega$ sabit sanılırsa $25/36$ çeldiricisi bulunur; omik olmayan elemanda çalışma noktasındaki değer okunmalıdır.",
+          "verifyRef": "verify_fiz_07.py::verify_fiz_07_05"
+        },
+        {
+          "id": "FIZ-07-06",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.7",
+            "KB3.2",
+            "FBAB12",
+            "Tasarruf",
+            "Finansal Okuryazarlık",
+            "Sürdürülebilirlik Okuryazarlığı"
+          ],
+          "contextTag": "Enerji Verimliliği / kWh ve Kademeli Tarife",
+          "stem": "Bir atölyede enerji verimliliği dönüşümü kapsamında üç cihaz grubu daha verimli modellerle değiştirilmiş ve günlük kullanım süreleri sabit tutulmuştur (tabloya bakınız). Atölyenin tabi olduğu aylık kademeli elektrik tarifesinde (1 ay = 30 gün) ilk $240\\text{ kWh}$ tüketim $2\\text{ TL/kWh}$, $240\\text{ kWh}$ üzerindeki tüketim ise $4\\text{ TL/kWh}$ üzerinden faturalandırılmaktadır (ek vergi veya sabit ücret yoktur). Dönüşümün toplam ilk yatırım maliyeti $2070\\text{ TL}$ olduğuna göre, aylık parasal tasarruf ve yatırımın kendini tamamen geri ödediği (amorti ettiği) en küçük tam ay sayısı aşağıdakilerden hangisidir?",
+          "table": {
+            "headers": [
+              "Cihaz Grubu",
+              "Eski Güç (W)",
+              "Yeni Güç (W)",
+              "Günlük Süre (saat)",
+              "Adet"
+            ],
+            "rows": [
+              [
+                "Aydınlatma (Halojen → LED)",
+                "60",
+                "10",
+                "5",
+                "8"
+              ],
+              [
+                "Sirkülasyon Pompası",
+                "400",
+                "250",
+                "10",
+                "1"
+              ],
+              [
+                "Su Isıtıcısı",
+                "2000",
+                "1500",
+                "2",
+                "1"
+              ]
+            ]
+          },
+          "options": {
+            "A": "$414\\text{ TL}$ ve $5\\text{ ay}$",
+            "B": "$270\\text{ TL}$ ve $8\\text{ ay}$",
+            "C": "$540\\text{ TL}$ ve $4\\text{ ay}$",
+            "D": "$183\\text{ TL}$ ve $12\\text{ ay}$",
+            "E": "$354\\text{ TL}$ ve $6\\text{ ay}$"
+          },
+          "answer": "A",
+          "solution": "Eski sistemin günlük tüketimi: aydınlatma $8 \\cdot 60 \\cdot 5 = 2400\\text{ Wh} = 2{,}4\\text{ kWh}$, pompa $1 \\cdot 400 \\cdot 10 = 4{,}0\\text{ kWh}$, ısıtıcı $1 \\cdot 2000 \\cdot 2 = 4{,}0\\text{ kWh}$; toplam $10{,}4\\text{ kWh/gün}$ ve 30 günde $E_{\\text{eski}} = 312\\text{ kWh}$ olur. Yeni sistemin günlük tüketimi: aydınlatma $8 \\cdot 10 \\cdot 5 = 0{,}4\\text{ kWh}$, pompa $2{,}5\\text{ kWh}$, ısıtıcı $3{,}0\\text{ kWh}$; toplam $5{,}9\\text{ kWh/gün}$ ve 30 günde $E_{\\text{yeni}} = 177\\text{ kWh}$ olur. Eski fatura $240 \\cdot 2 + (312 - 240) \\cdot 4 = 480 + 288 = 768\\text{ TL}$ iken yeni tüketim ilk kademede kaldığından yeni fatura $177 \\cdot 2 = 354\\text{ TL}$ olur. Aylık tasarruf $768 - 354 = 414\\text{ TL}$ ve amorti süresi $\\frac{2070}{414} = 5\\text{ ay}$ bulunur.",
+          "trapNote": "Tasarruf edilen $135\\text{ kWh}$ enerjinin tamamını tek bir tarife diliminden ($2\\text{ TL}$ veya $4\\text{ TL}$) çarpmak yanlış amorti süresi verir; $240\\text{ kWh}$ sınırını aşan $72\\text{ kWh}$ üst dilimden, kalan $63\\text{ kWh}$ alt dilimden hesaplanmalıdır.",
+          "verifyRef": "verify_fiz_07.py::verify_fiz_07_06"
+        },
+        {
+          "id": "FIZ-07-07",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.10",
+            "KB2.16",
+            "FBAB11",
+            "SDB3.3",
+            "Sağlıklı Yaşam"
+          ],
+          "contextTag": "Elektrik Güvenliği / Sigorta, RCD ve Topraklama",
+          "stem": "Metal gövdeli sanayi tipi bir çamaşır makinesinin gövdesine yalıtım hatası sonucu faz iletkeni temas etmiştir. Makinenin topraklama hattının kopuk olduğu başlangıç durumu da dahil olmak üzere elektriksel güvenlik düzenekleri hakkında aşağıdaki dört yargı ileri sürülmektedir:\nI. $16\\text{ A}$'lik termik-manyetik sigorta, gövdeye dokunan bir kişinin vücudundan $100\\text{ mA}$ ($0{,}1\\text{ A}$) akım geçtiğinde devreyi açarak kişiyi korur.\nII. $30\\text{ mA}$'lik kaçak akım rölesi (RCD), faz iletkeninden giden akım ile nötr iletkeninden dönen akım arasındaki fark $30\\text{ mA}$ eşiğine ulaştığında devreyi keser.\nIII. Topraklama hattı sağlam olsaydı, fazın gövdeye değmesiyle düşük dirençli toprak hattından geçen hata akımı, kişi gövdeye dokunmadan önce koruma elemanını tetiklerdi.\nIV. Yerden tamamen yalıtılmış (yalıtkan ayakkabılı) bir kişi aynı anda bir eliyle faza, diğer eliyle nötre dokunduğunda, faz ve nötr akımları eşit kalacağından kaçak akım rölesi bu çarpılmayı kaçak olarak algılayıp açma yapmaz.\nBuna göre yukarıdaki yargılardan hangileri fiziksel güvenlik ilkelerine göre doğrudur?",
+          "options": {
+            "A": "Yalnız II",
+            "B": "I ve II",
+            "C": "II ve III",
+            "D": "II, III ve IV",
+            "E": "I, II, III ve IV"
+          },
+          "answer": "D",
+          "solution": "I. yargı yanlıştır: $16\\text{ A}$'lik sigorta yalnızca aşırı akım ($I > 16\\text{ A}$) veya kısa devre koşulunda açar; insan için ölümcül olan $0{,}1\\text{ A}$ ($100\\text{ mA}$), $16\\text{ A}$ eşiğinin yüzde birinden bile küçüktür ve sigorta devreyi kesmez. II. yargı doğrudur: RCD, akım trafosu mantığıyla $|I_{\\text{faz}} - I_{\\text{nötr}}|$ farkını ölçer ve $30\\text{ mA}$ eşiğinde devreyi açarak ağır çarpılmayı önler. III. yargı doğrudur: Sağlam koruma topraklaması, hata akımını düşük dirençli yoldan toprağa aktararak RCD'yi (ve yeterli akımda sigortayı) kullanıcı teması olmadan önce devreye sokar. IV. yargı doğrudur: Toprağa kaçak akım ($I_k = 0$) oluşmadığında fazdan giren akımın tamamı insan vücudu üzerinden nötre döner; $I_{\\text{faz}} = I_{\\text{nötr}}$ olduğu için RCD fark göremez ve açma yapmaz. Dolayısıyla doğru yargılar II, III ve IV'tür.",
+          "trapNote": "Kaçak akım rölesinin her türlü elektrik çarpılmasını önlediği sanılarak IV. yargının yanlış olduğu düşünülür; oysa faz-nötr arası yalıtık temas, toprağa kaçak oluşturmadığı için RCD tarafından algılanmaz.",
+          "verifyRef": "verify_fiz_07.py::verify_fiz_07_07"
+        }
+      ]
+    },
+    {
+      "tier": 3,
+      "title": "Basamak 3 · 2028 ÖSYM Tavan ve Zenginleştirme",
+      "subtitle": "Düğüm potansiyeli ve köprü devresi, hacim korunumlu çok adımlı direnç sentezi, üreteç ömrü, ısıl verim ve topraklama dokunma gerilimi",
+      "questions": [
+        {
+          "id": "FIZ-07-08",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.10",
+            "KB2.16",
+            "FBAB8",
+            "FBAB9",
+            "Görsel Okuryazarlık"
+          ],
+          "contextTag": "Köprü Devresi / Düğüm Potansiyeli",
+          "stem": "İç direnci önemsiz $\\varepsilon = 72\\text{ V}$ üreteçle beslenen şekildeki köprü devresinde $X$ ve $Y$ düğümleri arasına önce ideal bir voltmetre (V) bağlanarak $V_{XY}$ gerilim değeri okunuyor. Ardından ideal voltmetre sökülüp yerine aynı $X$ ve $Y$ düğümleri arasına ideal bir ampermetre (A) bağlanıyor. Buna göre voltmetrenin ilk durumda okuduğu değer ile ampermetreden geçen akımın büyüklüğü ve yönü aşağıdakilerden hangisidir?",
+          "svgSpec": {
+            "type": "circuitDiagram",
+            "title": "Dengesiz Köprü Devresi",
+            "width": 350,
+            "height": 226,
+            "wires": [
+              [
+                45,
+                45,
+                305,
+                45
+              ],
+              [
+                45,
+                45,
+                45,
+                192
+              ],
+              [
+                305,
+                45,
+                305,
+                192
+              ],
+              [
+                45,
+                145,
+                305,
+                145
+              ],
+              [
+                45,
+                192,
+                305,
+                192
+              ],
+              [
+                175,
+                45,
+                175,
+                145
+              ]
+            ],
+            "resistors": [
+              {
+                "x": 110,
+                "y": 45,
+                "orient": "h",
+                "label": "R₁ = 6 Ω",
+                "labelDy": -15
+              },
+              {
+                "x": 240,
+                "y": 45,
+                "orient": "h",
+                "label": "R₂ = 12 Ω",
+                "labelDy": -15
+              },
+              {
+                "x": 110,
+                "y": 145,
+                "orient": "h",
+                "label": "R₃ = 12 Ω",
+                "labelDy": 15
+              },
+              {
+                "x": 240,
+                "y": 145,
+                "orient": "h",
+                "label": "R₄ = 6 Ω",
+                "labelDy": 15
+              }
+            ],
+            "batteries": [
+              {
+                "x": 175,
+                "y": 192,
+                "orient": "h",
+                "label": "ε = 72 V",
+                "labelDy": 20
+              }
+            ],
+            "meters": [
+              {
+                "x": 175,
+                "y": 95,
+                "kind": "V"
+              }
+            ],
+            "nodes": [
+              {
+                "x": 45,
+                "y": 95,
+                "label": "K",
+                "dx": -11,
+                "dy": 0
+              },
+              {
+                "x": 305,
+                "y": 95,
+                "label": "L",
+                "dx": 11,
+                "dy": 0
+              },
+              {
+                "x": 175,
+                "y": 45,
+                "label": "X",
+                "dx": 0,
+                "dy": -12
+              },
+              {
+                "x": 175,
+                "y": 145,
+                "label": "Y",
+                "dx": 0,
+                "dy": 13
+              }
+            ]
+          },
+          "options": {
+            "A": "$24\\text{ V}$; $3\\text{ A}$, $Y \\to X$",
+            "B": "$24\\text{ V}$; $3\\text{ A}$, $X \\to Y$",
+            "C": "$24\\text{ V}$; $6\\text{ A}$, $X \\to Y$",
+            "D": "$12\\text{ V}$; $3\\text{ A}$, $X \\to Y$",
+            "E": "$48\\text{ V}$; $4\\text{ A}$, $X \\to Y$"
+          },
+          "answer": "B",
+          "solution": "$L$ düğümü referans ($V_L = 0$) alındığında $K$ düğümünün potansiyeli $V_K = 72\\text{ V}$ olur. İdeal voltmetre ($R_V \\to \\infty$) akım geçirmez; üst kol direnci $6 + 12 = 18\\;\\Omega$ olduğundan $I_{\\text{üst}} = \\frac{72}{18} = 4\\text{ A}$ ve $V_X = 72 - 4 \\cdot 6 = 48\\text{ V}$ bulunur. Alt kol direnci $12 + 6 = 18\\;\\Omega$ olduğundan $I_{\\text{alt}} = 4\\text{ A}$ ve $V_Y = 72 - 4 \\cdot 12 = 24\\text{ V}$ olur. Voltmetre $|V_X - V_Y| = |48 - 24| = 24\\text{ V}$ okur. Yerine ideal ampermetre ($R_A = 0$) bağlandığında $X$ ve $Y$ tek düğüm hâline gelir. Sol grup $R_1 \\parallel R_3 = \\frac{6 \\cdot 12}{6 + 12} = 4\\;\\Omega$, sağ grup $R_2 \\parallel R_4 = 4\\;\\Omega$, toplam eşdeğer $R_{\\text{eş}} = 8\\;\\Omega$ ve $I_{\\text{ana}} = \\frac{72}{8} = 9\\text{ A}$ olur. Ortak düğüm potansiyeli $V_{XY}' = 72 - 9 \\cdot 4 = 36\\text{ V}$ olduğundan $I_1 = \\frac{72 - 36}{6} = 6\\text{ A}$, $I_2 = \\frac{36 - 0}{12} = 3\\text{ A}$ bulunur. $X$ düğümünde $I_A = I_1 - I_2 = 6 - 3 = 3\\text{ A}$ ve akım yönü $X \\to Y$ yönündedir.",
+          "trapNote": "Ampermetre bağlandıktan sonra ilk durumdaki 4 A kol akımlarının korunduğunu sanmak veya V_X > V_Y olmasına rağmen akımı düşük potansiyelden yükseğe (Y → X) yönlendirmek en sık yapılan hatadır.",
+          "verifyRef": "verify_fiz_07.py::verify_fiz_07_08"
+        },
+        {
+          "id": "FIZ-07-09",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.16",
+            "KB3.2",
+            "FBAB4",
+            "FBAB8",
+            "E3.6"
+          ],
+          "contextTag": "Rezistans Tasarımı / Hacim Korunumlu Yeniden Şekillendirme",
+          "stem": "Homojen ve düzgün silindirik kesitli bir ısıtıcı teli, sabit $V_1 = 120\\text{ V}$ gerilim altında $P_1$ gücüyle çalışmaktadır. Bu tel sıcaklık değişmeden ve kütlesi/hacmi korunarak tek parça hâlinde çekilip yarıçapı ilk yarıçapının yarısına ($r' = r/2$) indiriliyor. Elde edilen bu ince tel, boyca birbirine eşit $k$ parçaya kesilip tüm parçalar birbirine paralel bağlanarak yeni bir ısıtıcı modül oluşturuluyor. Yeni modül $V_2 = 60\\text{ V}$ sabit gerilim kaynağına bağlandığında harcadığı toplam güç $P_2 = \\frac{9}{4} P_1$ olduğuna göre, telin bölündüğü parça sayısı $k$ kaçtır?",
+          "options": {
+            "A": "$3$",
+            "B": "$4$",
+            "C": "$6$",
+            "D": "$8$",
+            "E": "$12$"
+          },
+          "answer": "E",
+          "solution": "Başlangıçtaki telin direnci $R_1 = \\rho \\frac{L}{A}$ ($A = \\pi r^2$) ve gücü $P_1 = \\frac{V_1^2}{R_1} = \\frac{120^2}{R_1}$ değerindedir. Yarıçap $r' = r/2$ yapıldığında kesit alanı $A' = \\pi (r/2)^2 = \\frac{A}{4}$ olur. Hacim korunumundan ($L' A' = L A$) telin yeni boyu $L' = 4L$ bulunur. İnce telin tüm direnci $R' = \\rho \\frac{4L}{A/4} = 16 R_1$ eder. Bu tel $k$ eşit parçaya kesildiğinde her parça $R_{\\text{parça}} = \\frac{16 R_1}{k}$ olur; $k$ özdeş parça paralel bağlandığında ise eşdeğer direnç $R_2 = \\frac{R_{\\text{parça}}}{k} = \\frac{16 R_1}{k^2}$ bulunur. $V_2 = 60\\text{ V} = \\frac{V_1}{2}$ olduğundan güç oranı: $\\frac{P_2}{P_1} = \\frac{V_2^2 / R_2}{V_1^2 / R_1} = \\left(\\frac{1}{2}\\right)^2 \\cdot \\frac{k^2}{16} = \\frac{k^2}{64}$ olur. $\\frac{k^2}{64} = \\frac{9}{4} \\Rightarrow k^2 = 144 \\Rightarrow k = 12$ bulunur.",
+          "trapNote": "Kesit yarıçapı yarıya inince yalnızca alanın 1/4'e indiği varsayılıp boyun 4 katına çıktığı unutulursa $R' = 4 R_1$ bulunur ve $k = 6$ çeldiricisi elde edilir.",
+          "verifyRef": "verify_fiz_07.py::verify_fiz_07_09"
+        },
+        {
+          "id": "FIZ-07-10",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.4",
+            "KB2.10",
+            "KB3.2",
+            "FBAB8",
+            "Görsel Okuryazarlık"
+          ],
+          "contextTag": "Üreteç Bağlanması / Tükenme Süresi",
+          "stem": "Şekildeki doğru akım devresinde iç dirençleri önemsiz, yük kapasiteleri özdeş $\\varepsilon_1 = \\varepsilon_2 = 18\\text{ V}$ üreteçleri ile $\\varepsilon_3 = 12\\text{ V}$ üreteci kullanılmıştır (yatay üreteçlerde uzun çizgi $+$ kutbunu gösterir). İlk durumda $R_3$ direncinden geçen akım $I_1$ ve $\\varepsilon_1$ üretecinin tükenme süresi $t_1$ oluyor. Daha sonra $\\varepsilon_3$ üreteci devreden çıkarılıp yeri düz bir iletkenle kapatılıyor ve $\\varepsilon_1$ ile $\\varepsilon_2$ üreteçleri direnç ağına aynı yönde birbirine paralel olacak biçimde bağlanıyor; bu yeni durumda $\\varepsilon_1$ üretecinin tükenme süresi $t_2$ oluyor. Buna göre $I_1$ ve $\\frac{t_2}{t_1}$ oranı aşağıdakilerden hangisidir?",
+          "svgSpec": {
+            "type": "circuitDiagram",
+            "title": "Düz ve Ters Seri Üreteçli Devre",
+            "width": 396,
+            "height": 222,
+            "wires": [
+              [
+                62,
+                45,
+                313,
+                45
+              ],
+              [
+                62,
+                45,
+                62,
+                172
+              ],
+              [
+                313,
+                45,
+                313,
+                65
+              ],
+              [
+                280,
+                65,
+                346,
+                65
+              ],
+              [
+                280,
+                65,
+                280,
+                152
+              ],
+              [
+                346,
+                65,
+                346,
+                152
+              ],
+              [
+                280,
+                152,
+                346,
+                152
+              ],
+              [
+                313,
+                152,
+                313,
+                172
+              ],
+              [
+                62,
+                172,
+                313,
+                172
+              ]
+            ],
+            "resistors": [
+              {
+                "x": 62,
+                "y": 108,
+                "orient": "v",
+                "label": "R₃ = 3 Ω",
+                "labelDx": -28,
+                "labelDy": 0
+              },
+              {
+                "x": 280,
+                "y": 108,
+                "orient": "v",
+                "label": "R₁ = 6 Ω",
+                "labelDx": -27,
+                "labelDy": 0
+              },
+              {
+                "x": 346,
+                "y": 108,
+                "orient": "v",
+                "label": "R₂ = 6 Ω",
+                "labelDx": 27,
+                "labelDy": 0
+              }
+            ],
+            "batteries": [
+              {
+                "x": 188,
+                "y": 45,
+                "orient": "h",
+                "label": "ε₃ = 12 V",
+                "labelDy": -23
+              },
+              {
+                "x": 133,
+                "y": 172,
+                "orient": "h",
+                "label": "ε₁ = 18 V",
+                "labelDy": 21
+              },
+              {
+                "x": 243,
+                "y": 172,
+                "orient": "h",
+                "label": "ε₂ = 18 V",
+                "labelDy": 21
+              }
+            ],
+            "nodes": [
+              {
+                "x": 313,
+                "y": 65,
+                "label": "M",
+                "dx": 0,
+                "dy": -11
+              },
+              {
+                "x": 313,
+                "y": 152,
+                "label": "N",
+                "dx": 0,
+                "dy": 12
+              }
+            ]
+          },
+          "options": {
+            "A": "$4\\text{ A}$ ve $\\frac{4}{3}$",
+            "B": "$8\\text{ A}$ ve $\\frac{16}{3}$",
+            "C": "$4\\text{ A}$ ve $\\frac{8}{3}$",
+            "D": "$6\\text{ A}$ ve $4$",
+            "E": "$4\\text{ A}$ ve $\\frac{3}{8}$"
+          },
+          "answer": "C",
+          "solution": "$M$-$N$ arasındaki özdeş $R_1 = 6\\;\\Omega$ ve $R_2 = 6\\;\\Omega$ paralel olduğundan $R_{MN} = \\frac{6 \\cdot 6}{6 + 6} = 3\\;\\Omega$ ve toplam yük direnci $R_{\\text{eş}} = R_3 + R_{MN} = 3 + 3 = 6\\;\\Omega$ bulunur. İlk devrede alt koldaki $\\varepsilon_1$ ve $\\varepsilon_2$ aynı yönde (saat yönünde) seri olduğundan toplamları $18 + 18 = 36\\text{ V}$ olur; üst koldaki $\\varepsilon_3 = 12\\text{ V}$ ise $+$ kutbu sola baktığı için zıt yönde (saat yönünün tersine) etki eder. Net gerilim $\\varepsilon_{\\text{net}} = 36 - 12 = 24\\text{ V}$ ve ana kol akımı $I_1 = \\frac{24}{6} = 4\\text{ A}$ bulunur. $\\varepsilon_1$ seri ana kolda olduğundan tükenme süresi $t_1 = \\frac{Q}{4}$ değerindedir. İkinci durumda $\\varepsilon_3$ kaldırılıp $\\varepsilon_1$ ve $\\varepsilon_2$ paralel bağlandığında toplam gerilim $18\\text{ V}$ ve ana kol akımı $I_{\\text{ana}}' = \\frac{18}{6} = 3\\text{ A}$ olur. Özdeş iki paralel üreteç akımı eşit paylaşacağından $\\varepsilon_1$'den $1{,}5\\text{ A}$ çekilir ve $t_2 = \\frac{Q}{1{,}5}$ bulunur. Oran $\\frac{t_2}{t_1} = \\frac{4}{1{,}5} = \\frac{8}{3}$ olur.",
+          "trapNote": "Üstteki ε₃ üretecinin + kutbunun da sola bakması seri ekleme değil zıt yönlü bağlanma demektir (çevre boyunca ε₁, ε₂ saat yönünde, ε₃ ise ters yönde sürer); ayrıca paralel bağlamada her üretecin ana kol akımının yalnızca yarısını çektiği unutulmamalıdır.",
+          "verifyRef": "verify_fiz_07.py::verify_fiz_07_10"
+        },
+        {
+          "id": "FIZ-07-11",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.16",
+            "KB3.2",
+            "FBAB8",
+            "Tasarruf",
+            "Sürdürülebilirlik Okuryazarlığı"
+          ],
+          "contextTag": "Elektriksel Güç ve Isıl Verim Sentezi",
+          "stem": "Sabit $V = 200\\text{ V}$ gerilim kaynağında çalışan elektrikli bir su ısıtıcısında dirençleri $R_1 = 20\\;\\Omega$ ve $R_2 = 30\\;\\Omega$ olan iki rezistans teli bulunmaktadır (sıcaklıkla direnç değişimi ihmal edilecektir). Bu ısıtıcıyla başlangıç sıcaklığı $20\\,^\\circ\\text{C}$ olan $m = 3\\text{ kg}$ su ($c_{\\text{su}} = 4000\\text{ J/(kg}\\cdot^\\circ\\text{C)}$), kaynama sıcaklığı $100\\,^\\circ\\text{C}$'a çıkarılacaktır. Harcanan elektriksel enerjinin yalnızca $\\eta = \\%80$'inin suya ısı olarak aktarıldığı (kalan $\\%20$'nin kayba uğradığı) biliniyor. Rezistanslar birinci kademede birbirine seri ($t_{\\text{seri}}$), ikinci kademede ise birbirine paralel ($t_{\\text{par}}$) bağlanarak su ısıtılırsa, $t_{\\text{seri}} - t_{\\text{par}}$ süre farkı kaç dakikadır?",
+          "options": {
+            "A": "$12{,}16$",
+            "B": "$15{,}2$",
+            "C": "$25$",
+            "D": "$19$",
+            "E": "$31$"
+          },
+          "answer": "D",
+          "solution": "Suyun sıcaklığını $20\\,^\\circ\\text{C}$'tan $100\\,^\\circ\\text{C}$'a çıkarmak için gereken faydalı ısı $Q = m c \\Delta T = 3 \\cdot 4000 \\cdot 80 = 960\\,000\\text{ J}$ olur. Isıl verim $\\eta = 0{,}80 = \\frac{4}{5}$ olduğundan kaynaktan çekilmesi gereken toplam elektrik enerjisi $E_{\\text{el}} = \\frac{Q}{\\eta} = 960\\,000 \\cdot \\frac{5}{4} = 1\\,200\\,000\\text{ J}$ bulunur. Seri kademede $R_{\\text{seri}} = 20 + 30 = 50\\;\\Omega$ ve $P_{\\text{seri}} = \\frac{200^2}{50} = 800\\text{ W}$ olduğundan $t_{\\text{seri}} = \\frac{1\\,200\\,000}{800} = 1500\\text{ s} = 25\\text{ dakika}$ sürer. Paralel kademede $R_{\\text{par}} = \\frac{20 \\cdot 30}{20 + 30} = 12\\;\\Omega$ ve $P_{\\text{par}} = \\frac{200^2}{12} = \\frac{10\\,000}{3}\\text{ W}$ olduğundan $t_{\\text{par}} = \\frac{1\\,200\\,000}{10\\,000/3} = 360\\text{ s} = 6\\text{ dakika}$ sürer. Süre farkı $t_{\\text{seri}} - t_{\\text{par}} = 25 - 6 = 19\\text{ dakika}$ bulunur.",
+          "trapNote": "Isıl kayıp nedeniyle gereken elektriksel enerji faydalı ısıdan büyüktür ($E = Q/\\eta$); $\\eta$ ile çarpmak ($12{,}16\\text{ dk}$) veya kaybı tamamen yok saymak ($15{,}2\\text{ dk}$) yaygın bir hatadır.",
+          "verifyRef": "verify_fiz_07.py::verify_fiz_07_11"
+        },
+        {
+          "id": "FIZ-07-12",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.10",
+            "KB2.16",
+            "KB3.2",
+            "FBAB12",
+            "Sorumluluk",
+            "Sağlıklı Yaşam"
+          ],
+          "contextTag": "Topraklama Fiziği / Dokunma Gerilimi ve Hata Akımı",
+          "stem": "Etkin gerilimi $V = 220\\text{ V}$ olan bir şebeke hattıyla beslenen metal gövdeli makinenin faz hattı direnci $R_{\\text{faz}} = 1{,}1\\;\\Omega$, koruma topraklamasının toplam direnci ise $R_t = 10\\;\\Omega$ değerindedir (nötr hattı $0\\text{ V}$ toprak potansiyelindedir). Yalıtım hatası sonucu faz iletkeni metal gövdeye doğrudan temas ettiğinde, vücut direnci $R_i = 990\\;\\Omega$ olan bir teknisyen çıplak elle makine gövdesine dokunuyor. Bu anda teknisyenin vücudundan geçen akım $I_i$ ve gövdede oluşan dokunma gerilimi $V_d$ değerleri sırasıyla aşağıdakilerden hangisidir?",
+          "options": {
+            "A": "$100\\text{ mA}$ ve $99\\text{ V}$",
+            "B": "$200\\text{ mA}$ ve $198\\text{ V}$",
+            "C": "$20\\text{ mA}$ ve $19{,}8\\text{ V}$",
+            "D": "$200\\text{ mA}$ ve $220\\text{ V}$",
+            "E": "$220\\text{ mA}$ ve $198\\text{ V}$"
+          },
+          "answer": "B",
+          "solution": "Arıza anında koruma topraklama direnci ($R_t = 10\\;\\Omega$) ile teknisyenin vücut direnci ($R_i = 990\\;\\Omega$), metal gövde ile toprak ($0\\text{ V}$) arasında paralel bağlıdır. Bu paralel grubun eşdeğer direnci $R_{ti} = \\frac{10 \\cdot 990}{10 + 990} = \\frac{9900}{1000} = 9{,}9\\;\\Omega$ olur. Faz hattı direnci bu gruba seri olduğundan devrenin toplam direnci $R_{\\text{top}} = R_{\\text{faz}} + R_{ti} = 1{,}1 + 9{,}9 = 11\\;\\Omega$ ve toplam hata akımı $I_{\\text{faz}} = \\frac{220}{11} = 20\\text{ A}$ bulunur. Gövdede oluşan dokunma gerilimi $V_d = I_{\\text{faz}} \\cdot R_{ti} = 20 \\cdot 9{,}9 = 198\\text{ V}$ (hatta $20 \\cdot 1{,}1 = 22\\text{ V}$ düşüm oluşur). Teknisyenin vücudundan geçen akım ise $I_i = \\frac{V_d}{R_i} = \\frac{198}{990} = 0{,}2\\text{ A} = 200\\text{ mA}$ bulunur ($I_t = 19{,}8\\text{ A}$ toprağa akar; $19{,}8 + 0{,}2 = 20\\text{ A}$).",
+          "trapNote": "Faz hattındaki 22 V gerilim düşümü ihmal edilerek doğrudan şebeke gerilimi 220 V dokunma gerilimi sanılabilir; oysa devrede R_faz ile paralel R_ti grubu bir gerilim bölücü oluşturur.",
+          "verifyRef": "verify_fiz_07.py::verify_fiz_07_12"
+        }
+      ]
+    }
+  ],
+  "openEnded": [
+    {
+      "id": "FIZ-07-OE1",
+      "title": "Sanayi Tipi Makinede Topraklama, Dokunma Gerilimi ve Kaçak Akım Rölesi Tasarımı",
+      "tymmCodes": [
+        "KB2.10",
+        "KB2.16",
+        "KB3.2",
+        "FBAB9",
+        "FBAB12",
+        "SDB3.3",
+        "Sorumluluk",
+        "Sağlıklı Yaşam"
+      ],
+      "totalPoints": 12,
+      "context": "Etkin gerilimi $V = 220\\text{ V}$ olan bir atölye hattında çalışan metal gövdeli sanayi tipi makine, direnci $R_{\\text{faz}} = 2\\;\\Omega$ olan bir faz iletkeniyle beslenmekte ve toplam direnci $R_t$ olan koruma topraklaması hattıyla toprağa ($V_{\\text{toprak}} = 0$) bağlanmaktadır. Yalıtım bozulması sonucu faz iletkeninin makinenin metal gövdesine doğrudan temas ettiği arıza durumu şekilde modellenmiştir (gövde içi temas direnci $0\\;\\Omega$). Atölyede $16\\text{ A}$'lik bir termik-manyetik sigorta (MCB), $30\\text{ mA}$'lik bir kaçak akım rölesi (RCD) ve $V_{\\text{sınır}} = 50\\text{ V}$ güvenli dokunma gerilimi sınırı kullanılmaktadır.",
+      "svgSpec": {
+        "type": "circuitDiagram",
+        "title": "Topraklanmış Metal Gövde Hata Akımı Devresi",
+        "width": 380,
+        "height": 215,
+        "wires": [
+          [
+            45,
+            165,
+            45,
+            55
+          ],
+          [
+            45,
+            55,
+            290,
+            55
+          ],
+          [
+            208,
+            55,
+            208,
+            165
+          ],
+          [
+            290,
+            55,
+            290,
+            165
+          ],
+          [
+            45,
+            165,
+            290,
+            165
+          ]
+        ],
+        "resistors": [
+          {
+            "x": 126,
+            "y": 55,
+            "orient": "h",
+            "label": "R_faz = 2 Ω",
+            "labelDy": -16
+          },
+          {
+            "x": 208,
+            "y": 110,
+            "orient": "v",
+            "label": "R_t",
+            "labelDx": -18,
+            "labelDy": 0
+          },
+          {
+            "x": 290,
+            "y": 110,
+            "orient": "v",
+            "label": "R_i = 1000 Ω",
+            "labelDx": 38,
+            "labelDy": 0
+          }
+        ],
+        "batteries": [
+          {
+            "x": 95,
+            "y": 165,
+            "orient": "h",
+            "label": "V = 220 V",
+            "labelDy": 22
+          }
+        ],
+        "nodes": [
+          {
+            "x": 208,
+            "y": 55,
+            "label": "Gövde",
+            "dx": 0,
+            "dy": -13
+          },
+          {
+            "x": 155,
+            "y": 165,
+            "label": "Nötr (0 V)",
+            "dx": 0,
+            "dy": -13
+          },
+          {
+            "x": 45,
+            "y": 110,
+            "label": "Faz",
+            "dx": -16,
+            "dy": 0
+          }
+        ],
+        "grounds": [
+          {
+            "x": 208,
+            "y": 165
+          },
+          {
+            "x": 290,
+            "y": 165
+          }
+        ]
+      },
+      "parts": [
+        {
+          "label": "a",
+          "prompt": "Makinenin topraklama direnci $R_t = 20\\;\\Omega$ olarak ölçülmüşken gövdeye kimse dokunmadığı ($R_i$ kolu açık) arıza anında hata akımını ($I_t$) ve gövdedeki dokunma gerilimini ($V_d$) hesaplayınız. Yalnızca $16\\text{ A}$'lik sigorta kullanılırsa devrenin açılıp açılmayacağını gerekçesiyle açıklayınız.",
+          "points": 3
+        },
+        {
+          "label": "b",
+          "prompt": "Kimse gövdeye dokunmazken ($R_i$ kolu açık): (i) hata akımının $16\\text{ A}$'lik sigorta sınırını aşabilmesi için $R_t$ kaç $\\Omega$'dan küçük olmalıdır? (ii) gövde geriliminin $V_{\\text{sınır}} = 50\\text{ V}$ değerini aşmaması için $R_t$ en çok kaç $\\Omega$ (tam kesir ve yaklaşık değer) olmalıdır?",
+          "points": 3
+        },
+        {
+          "label": "c",
+          "prompt": "$R_t = 20\\;\\Omega$ durumunda vücut direnci $R_i = 1000\\;\\Omega$ olan bir teknisyen çıplak elle gövdeye dokunduğunda, paralel direnç modeliyle teknisyenin üzerinden geçen akım $I_i$'yi (kesir ve yaklaşık $\\text{mA}$ olarak) ve devrenin toplam kaçak akımını hesaplayarak $30\\text{ mA}$'lik RCD'nin koruma kararını değerlendiriniz.",
+          "points": 3
+        },
+        {
+          "label": "d",
+          "prompt": "Fiziksel güvenlik ilkelerini kullanarak aşağıdaki üç düzeni koruma yeterliliği bakımından karşılaştırınız: (1) sadece $16\\text{ A}$ MCB + topraklama, (2) RCD olmadan kopuk topraklama, (3) $30\\text{ mA}$ RCD + sağlam topraklama (ek olarak faz-nötr doğrudan temas sınırını belirtiniz).",
+          "points": 3
+        }
+      ],
+      "rubric": [
+        {
+          "criterion": "a) Dokunmasız Hata Akımı, Gövde Gerilimi ve MCB Yorumu",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Hata akımı veya gövde gerilimi hesaplanmamış ya da tamamen hatalıdır."
+            },
+            {
+              "label": "Kısmi",
+              "points": 1,
+              "descriptor": "Yalnızca toplam direnç ($22\\;\\Omega$) veya akım ($10\\text{ A}$) doğru bulunmuş; $V_d$ ya da sigorta yorumu eksiktir."
+            },
+            {
+              "label": "İyi",
+              "points": 2,
+              "descriptor": "$I_t = 10\\text{ A}$ ve $V_d = 200\\text{ V}$ doğru bulunmuş ancak $10\\text{ A} < 16\\text{ A}$ gerekçesi eksiktir."
+            },
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "$I_t = 10\\text{ A}$, $V_d = 200\\text{ V}$ eksiksiz hesaplanmış ve $10\\text{ A} < 16\\text{ A}$ olduğu için sigortanın açmayacağı açıklanmıştır."
+            }
+          ]
+        },
+        {
+          "criterion": "b) Sigorta ve 50 V Güvenlik Sınırı İçin R_t Eşikleri",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Her iki eşitsizlik de kurulmamış veya hatalı sonuçlanmıştır."
+            },
+            {
+              "label": "Kısmi",
+              "points": 1,
+              "descriptor": "Eşitsizliklerden yalnızca biri doğru kurulup çözülmüştür."
+            },
+            {
+              "label": "İyi",
+              "points": 2,
+              "descriptor": "$R_t < 11{,}75\\;\\Omega$ ve $R_t \\le \\frac{10}{17}\\;\\Omega$ değerlerinden biri birim/yuvarlama hatasıyla verilmiştir."
+            },
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "Her iki sınır da ($R_t < 11{,}75\\;\\Omega$ ve $R_t \\le \\frac{10}{17}\\;\\Omega \\approx 0{,}59\\;\\Omega$) tam kesir/birimlerle doğru bulunmuştur."
+            }
+          ]
+        },
+        {
+          "criterion": "c) Paralel Hata Devresi ve RCD Karşılaştırması",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "$R_t$ ve $R_i$ paralel indirgenmemiş veya $I_i$ yanlış modellenmiştir."
+            },
+            {
+              "label": "Kısmi",
+              "points": 1,
+              "descriptor": "$R_{ti} = \\frac{1000}{51}\\;\\Omega$ doğru yazılmış ancak $I_i$ ya da $I_{\\text{faz}}$ hesaplanmamıştır."
+            },
+            {
+              "label": "İyi",
+              "points": 2,
+              "descriptor": "$I_i$ ve $I_{\\text{faz}}$ doğru bulunmuş ancak $30\\text{ mA}$ RCD eşiğiyle karşılaştırma yapılmamıştır."
+            },
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "$I_i = \\frac{110}{551}\\text{ A} \\approx 199{,}6\\text{ mA}$ ve $I_{\\text{faz}} \\approx 10{,}18\\text{ A}$ bulunarak RCD'nin $30\\text{ mA}$ eşiğinin çok üzerinde olduğundan açacağı açıklanmıştır."
+            }
+          ]
+        },
+        {
+          "criterion": "d) Güvenlik Mimarisi Sentezi ve Faz-Nötr Sınırı",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Güvenlik düzenekleri arasında fiziksel gerekçeli karşılaştırma yapılmamıştır."
+            },
+            {
+              "label": "Kısmi",
+              "points": 1,
+              "descriptor": "Yalnızca tek bir düzenek hakkında yüzeysel doğru açıklama vardır."
+            },
+            {
+              "label": "İyi",
+              "points": 2,
+              "descriptor": "Üç düzenek doğru karşılaştırılmış ancak yalıtık faz-nötr temasının RCD tarafından algılanamadığı belirtilmemiştir."
+            },
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "Üç düzenek tam gerekçelendirilmiş; RCD + sağlam topraklamanın en güvenli mimari olduğu ve yalıtık faz-nötr temasında $I_{\\text{faz}} = I_{\\text{nötr}}$ nedeniyle RCD'nin açmayacağı belirtilmiştir."
+            }
+          ]
+        }
+      ],
+      "sampleSolution": "a) Teknisyen dokunmadığında $R_{\\text{faz}} = 2\\;\\Omega$ ve $R_t = 20\\;\\Omega$ seridir; toplam direnç $R_{\\text{top}} = 2 + 20 = 22\\;\\Omega$ olur. Hata akımı $I_t = \\frac{220}{22} = 10\\text{ A}$ ve gövdedeki dokunma gerilimi $V_d = I_t \\cdot R_t = 10 \\cdot 20 = 200\\text{ V}$ bulunur. $10\\text{ A} < 16\\text{ A}$ olduğu için yalnızca $16\\text{ A}$'lik termik-manyetik sigorta (MCB) devreyi açmaz ve metal gövde $200\\text{ V}$ tehlikeli gerilimde kalır.\nb) (i) Sigorta eşiğinin aşılması için $\\frac{220}{2 + R_t} > 16 \\Rightarrow 2 + R_t < \\frac{220}{16} = 13{,}75 \\Rightarrow R_t < 11{,}75\\;\\Omega$ ($\\frac{47}{4}\\;\\Omega$) olmalıdır. (ii) Dokunma geriliminin $50\\text{ V}$ altında kalması için $220 \\cdot \\frac{R_t}{2 + R_t} \\le 50 \\Rightarrow 220 R_t \\le 100 + 50 R_t \\Rightarrow 170 R_t \\le 100 \\Rightarrow R_t \\le \\frac{10}{17}\\;\\Omega \\approx 0{,}59\\;\\Omega$ olmalıdır (sınırda $I_t = \\frac{170}{2} = 85\\text{ A}$ akar).\nc) Teknisyen dokunduğunda $R_t = 20\\;\\Omega$ ile $R_i = 1000\\;\\Omega$ paraleldir: $R_{ti} = \\frac{20 \\cdot 1000}{1020} = \\frac{1000}{51}\\;\\Omega \\approx 19{,}61\\;\\Omega$. Toplam direnç $R_{\\text{top}} = 2 + \\frac{1000}{51} = \\frac{1102}{51}\\;\\Omega$ olduğundan toplam hata (kaçak) akımı $I_{\\text{faz}} = \\frac{220 \\cdot 51}{1102} = \\frac{5610}{551}\\text{ A} \\approx 10{,}18\\text{ A}$, gövde gerilimi $V_d = \\frac{110000}{551}\\text{ V} \\approx 199{,}64\\text{ V}$ ve insan vücudundan geçen akım $I_i = \\frac{V_d}{1000} = \\frac{110}{551}\\text{ A} \\approx 199{,}6\\text{ mA}$ bulunur. Toplam kaçak akım ($\\approx 10\\,180\\text{ mA}$) ve tek başına vücut akımı ($\\approx 199{,}6\\text{ mA}$), $30\\text{ mA}$ eşiğini katbekat aştığından RCD devreyi açar.\nd) (1) Sadece $16\\text{ A}$ MCB + topraklama sisteminde $R_t = 20\\;\\Omega$ gibi yüksek dirençte sigorta hiç açmaz; $R_t < 11{,}75\\;\\Omega$ olsa dahi açma süresine kadar gövdede $50\\text{ V}$ üzeri tehlikeli gerilim oluşabilir. (2) RCD olmadan topraklama koparsa gövde $220\\text{ V}$ potansiyelde kalır ve ilk temasta ölümcül akım geçer. (3) $30\\text{ mA}$ RCD + sağlam topraklama en güvenli düzendir; kullanıcı gövdeye dokunmadan önce kaçak akım toprak üzerinden RCD'yi açar. Ancak yalıtkan ayakkabıyla aynı anda faz ve nötre dokunulursa $I_{\\text{faz}} = I_{\\text{nötr}}$ kalacağından RCD bu çarpılmayı kaçak olarak algılayıp açma yapmaz.",
+      "verifyRef": "verify_fiz_07.py::verify_fiz_07_oe1"
+    }
+  ]
+}

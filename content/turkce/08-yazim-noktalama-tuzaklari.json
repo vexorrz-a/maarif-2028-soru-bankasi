@@ -1,0 +1,1034 @@
+{
+  "meta": {
+    "bookTitle": "MAARİF 2028 · Hibrit TYT Sayısal + Türkçe Soru Bankası",
+    "subject": "TYT Türkçe",
+    "subjectKey": "turkce",
+    "gradeLevels": [
+      9,
+      10
+    ],
+    "themeNumber": 8,
+    "themeId": "TRK-08",
+    "title": "Yüksek Tuzaklı Yazım Kuralları ve Noktalama İşaretleri",
+    "accentColor": "#BE123C",
+    "accentDark": "#881337",
+    "pastelBg": "#FFF1F2",
+    "borderColor": "#FECDD3",
+    "estimatedPages": 10
+  },
+  "pusula": {
+    "learningOutcomes": [
+      {
+        "code": "T.Y.9.2 / T.Y.10.2",
+        "text": "Bilimsel ve teknik metinlerde TDK yazım kurallarını (bağlaç/ek ayrımı, kısaltmalar, sayılar, birleşik sözcükler ve büyük harfler) hatasız uygulayabilme",
+        "processComponents": [
+          "de/da, ki ve mi yapılarını cümle içi işlev, sertleşme yasağı ve kalıplaşmış istisna (SOMBaHÇeMi) testleriyle ayırt eder.",
+          "Büyük harfli, küçük harfli, noktalı ve üslü kısaltmalara gelen ekleri okunuş esasına göre denetler.",
+          "Sayı ekleri, saat yazımı, kurum adı istisnaları ve somut/soyut anlamlı birleşik sözcüklerdeki gizli hataları yakalar."
+        ]
+      },
+      {
+        "code": "T.O.9.4 / T.Y.10.3",
+        "text": "Noktalama işaretlerini (virgül, noktalı virgül, iki nokta, kesme, tırnak, yay ayraç ve kısa çizgi) anlam ve öge yapısına göre çözümleyebilme",
+        "processComponents": [
+          "Virgülün yasaklı olduğu bağlaç, zarf-fiil ve tek şart eki konumlarını ile anlam belirsizliğini önleme görevini ayırt eder.",
+          "Noktalı virgül ile iki noktanın tür/takım ayırma, açıklama ve örnekleme işlevlerini metin içi veri analizleriyle birleştirir."
+        ]
+      }
+    ],
+    "tymmBadges": {
+      "kb": [
+        "KB2.4",
+        "KB2.7",
+        "KB2.10",
+        "KB2.14",
+        "KB2.16",
+        "KB2.19",
+        "KB3.2"
+      ],
+      "alan": [
+        "T.O",
+        "T.Y"
+      ],
+      "egilim": [
+        "E1.3",
+        "E3.6",
+        "E3.7",
+        "E3.9"
+      ],
+      "sdb": [
+        "SDB1.2",
+        "SDB3.3"
+      ],
+      "ede": [
+        "Dürüstlük",
+        "Sorumluluk"
+      ],
+      "okuryazarlik": [
+        "Veri Okuryazarlığı",
+        "Görsel Okuryazarlık",
+        "Bilgi Okuryazarlığı",
+        "Dijital Okuryazarlık"
+      ]
+    },
+    "keyFormulas": [
+      "Kısaltma eki kuralı: noktalı/üslüde kesme yok ($\\text{vb.ne}$, $\\text{cm}^2\\text{ye}$); küçük harflide açılım ($\\text{kg'dan}$); kelime gibi okunmayanda son harf ($\\text{TDK'nin}$).",
+      "Bağlaç $de/da$ asla sertleşmez ($-te/-ta$ olmaz) ve kesmeyle ayrılmaz; kalıplaşmış $ki$'ler (sanki, oysaki, mademki, belki, halbuki, çünkü, meğerki, illaki) bitişiktir.",
+      "Noktalı virgül (`;`) virgülle ayrılmış tür/takım veya ögeleri ayırır; açıklama ve örneklemeden önce ise daima iki nokta (`:`) gelir.",
+      "Mutlak hata farkı ($a - b$) ile oransal hata azalması ($\\frac{a - b}{a}$) farklıdır; kategori sayısı düşerken toplam içindeki pay ($\\frac{k}{T}$) artabilir."
+    ],
+    "trapNotes": [
+      "Saatlerde dakika `00` ise ek saate göre getirilir (`13.00'da` yanlış, `13.00'te` doğru); üleştirme sayıları rakamla değil yazıyla (`ikişer`) yazılır.",
+      "Kurum ve kuruluş adlarına gelen ekler kesmeyle ayrılmaz (`Sağlık Bakanlığının`); bilinen tek istisna `Avrupa Birliği'ne` biçimidir.",
+      "Özel ada ait çekim eki yay ayraçtan önce yazılır (`Einstein'ın (1879-1955)`); yapım eki ve `-lar` sonrası gelen ekler kesmeyle ayrılmaz (`Türkçenin`).",
+      "Tek şart ekinden (`-sa/-se`), `olsa da` bağlaç öbeğinden ve tek zarf-fiilden sonra virgül konmaz; ara söz ve eş görevli ögelerle karıştırılmamalıdır."
+    ]
+  },
+  "tests": [
+    {
+      "tier": 1,
+      "title": "BASAMAK 1 · HIZLI SÜREÇ GİRİŞİ",
+      "subtitle": "Kısaltma/Sayı Ekleri, Bağlaç-Ek Ayrımı ve Virgülün Yasaklı Konumları",
+      "questions": [
+        {
+          "id": "TRK-08-01",
+          "tier": 1,
+          "tymmCodes": [
+            "KB2.14",
+            "T.Y",
+            "Bilgi Okuryazarlığı"
+          ],
+          "contextTag": "Klinik Biyokimya · Sayı & Kısaltma",
+          "stem": "Bir klinik biyokimya laboratuvarının analiz raporundan alınan aşağıdaki cümlelerin hangisinde **yazım yanlışı** vardır?",
+          "options": {
+            "A": "Saat 13.00'da alınan kan örneğindeki glikoz yoğunluğu 92 mg/dL olarak ölçüldü.",
+            "B": "Klinik veriler 2'nci faz çalışmasının sonunda TDK'nin önerdiği terimlerle raporlandı.",
+            "C": "Deney tüpüne eklenen 0,5 mL'lik çözelti, 7'nci ölçümde belirgin bir renk değişimi oluşturdu.",
+            "D": "Numune kütlesi 4 kg'dan fazla olmadığı için paketleme işlemi 14.30'da tamamlandı.",
+            "E": "Yüzey alanı 12 cm²ye ulaşan biyofilm tabakası, TÜBİTAK'ın desteklediği mikroskopla incelendi."
+          },
+          "answer": "A",
+          "solution": "TDK kuralına göre saatlerde dakika bölümü sıfır (`00`) olduğunda okuma saat sayısına göre yapılır ve sıfırlar okunmaz. `13.00` sayısı 'on üç' biçiminde okunduğu ve sert ünsüz 'ç' ile bittiği için eklenecek bulunma eki benzeşmeye uğrayarak `13.00'te` şeklinde yazılmalıdır; A seçeneğindeki `13.00'da` yazımı yanlıştır. Diğer seçeneklerde `2'nci`, `7'nci`, `TDK'nin` ('ke' sesi), `kg'dan` ('kilogramdan'), `14.30'da` ('otuzda'), `cm²ye` (üslü kısaltmada kesme yok) ve `TÜBİTAK'ın` (kelime gibi okunuş) biçimlerinin tümü TDK'ye uygundur.",
+          "trapNote": "Öğrenciler `13.00` ifadesindeki çift sıfırı 'sıfırda' diye okuyup `-da` getirir; oysa ek daima saatin (`on üç`) son sesine göre `13.00'te` olur.",
+          "verifyRef": "verify_trk_08_01"
+        },
+        {
+          "id": "TRK-08-02",
+          "tier": 1,
+          "tymmCodes": [
+            "KB2.14",
+            "T.Y",
+            "Bilgi Okuryazarlığı"
+          ],
+          "contextTag": "İklim Bilimi · de/da, ki, mi",
+          "stem": "Marmara Denizi'ndeki oksijen ölçümlerini özetleyen aşağıdaki cümlelerin hangisinde **yazım yanlışı** vardır?",
+          "options": {
+            "A": "Marmara Denizi'ndeki oksijen azalması, dip akıntısının da yavaşlamasıyla hızlanmıştır.",
+            "B": "Bugünkü sensör kaydı gösterdi ki yüzey sıcaklığı beklediğimizden yüksek seyrediyor.",
+            "C": "Oysa ki araştırma gemisindeki veriler doğrulansa da modelin tahmin aralığı geniş kalmıştır.",
+            "D": "Kıyı istasyonlarından gelen veriler toplandı mı derinlik grafikleri otomatik güncellenecektir.",
+            "E": "Sanki bütün ekosistem tek bir değişkenle açıklanabilirmiş gibi davranmak bilimsel değildir."
+          },
+          "answer": "C",
+          "solution": "Türkçede bağlaç olan `ki` genel olarak ayrı yazılsa da kalıplaşmış sekiz sözcükte (`sanki, oysaki, mademki, belki, halbuki, çünkü, meğerki, illaki` - SOMBaHÇeMi) bitişik yazılır. C seçeneğindeki `Oysa ki` yazımı yanlıştır; doğru biçim `Oysaki` olmalıdır. A seçeneğinde `-deki` sıfat eki bitişik, `akıntısının da` bağlacı ayrıdır; B seçeneğinde `Bugünkü` sıfat eki bitişik, `gösterdi ki` bağlacı ayrıdır; D seçeneğinde zaman anlamı katan `mı` edatı ayrıdır; E seçeneğinde kalıplaşmış `Sanki` bitişiktir.",
+          "trapNote": "`ki` bağlacını her zaman ayrı yazma alışkanlığı, `oysaki`, `mademki` ve `halbuki` gibi kalıplaşmış bitişik biçimleri gözden kaçırmaya yol açar.",
+          "verifyRef": "verify_trk_08_02"
+        },
+        {
+          "id": "TRK-08-03",
+          "tier": 1,
+          "tymmCodes": [
+            "KB2.10",
+            "T.O",
+            "Dijital Okuryazarlık"
+          ],
+          "contextTag": "Yapay Zekâ · Virgül İşlevleri",
+          "stem": "\"Görüntü işleme hattı,(I) mikroskop karelerindeki hücre sınırlarını hızlıca saptar. Uzman ekip,(II) iki farklı merkezden gelen biyologlar, gürültülü örnekleri ikinci kez gözden geçirir. Ham veriler temizlenir,(III) özellik vektörleri çıkarılır ve sınıflandırma başlatılır. Modelin hata oranı eğitim sonunda düşerse,(IV) doğrulama kümesinde yeniden ölçüm alınır. Bu aşama; doğruluk,(V) duyarlılık ve özgüllük metrikleriyle raporlanır.\" Bu parçadaki numaralanmış virgüllerden hangisi **yanlış** kullanılmıştır?",
+          "options": {
+            "A": "I",
+            "B": "II",
+            "C": "III",
+            "D": "IV",
+            "E": "V"
+          },
+          "answer": "D",
+          "solution": "TDK noktalama kurallarına göre cümlede tek bir şart eki (`-sa/-se`) bulunduğunda bu ekin ardından virgül konmaz. IV numaralı virgül `düşerse,` şart kipinden hemen sonra geldiği için yanlıştır ve kaldırılmalıdır. Diğer virgüllerin görevleri doğrudur: (I) yüklemden uzak düşen özneyi ayırma, (II) ara sözün (`iki farklı merkezden gelen biyologlar`) başlangıcını gösterme, (III) sıralı cümleleri ayırma, (V) eş görevli ögeleri (`doğruluk, duyarlılık ve özgüllük`) sıralama.",
+          "trapNote": "Uzun bir koşul yan cümlesinde soluklanma ihtiyacı hissetmek, şart ekinden (`-se/-sa`) sonra gereksiz virgül koyma hatasına neden olur.",
+          "verifyRef": "verify_trk_08_03"
+        }
+      ]
+    },
+    {
+      "tier": 2,
+      "title": "BASAMAK 2 · BAĞLAM, DENEY VE VERİ",
+      "subtitle": "Akış Şemalı TDK Karar Algoritmaları, Grafik Verisi ve Kurumsal Tuzaklar",
+      "questions": [
+        {
+          "id": "TRK-08-04",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.4",
+            "T.Y",
+            "Dijital Okuryazarlık"
+          ],
+          "contextTag": "Kısaltma Karar Akışı · SVG",
+          "stem": "Bir fizik-kimya laboratuvarında kısaltmalara getirilen eklerin denetimi için yandaki karar akış şeması kullanılmaktadır. Laboratuvar raporunda yer alan dört ifade şunlardır:\n(I) `m²ye`  (II) `kg'den`  (III) `BOTAŞ'a`  (IV) `TDK'nın`\nBuna göre bu dört ifadenin akış şemasından ürettiği **çıktı sırası** ile TDK'ye göre **yazımı hatalı olanlar** aşağıdakilerin hangisinde doğru verilmiştir?",
+          "svgSpec": {
+            "type": "flowchart",
+            "width": 440,
+            "height": 370,
+            "nodes": [
+              {
+                "id": "S",
+                "kind": "start",
+                "x": 155,
+                "y": 26,
+                "w": 130,
+                "h": 28,
+                "label": "Kısaltma + Ek"
+              },
+              {
+                "id": "D1",
+                "kind": "decision",
+                "x": 155,
+                "y": 92,
+                "w": 156,
+                "h": 54,
+                "label": "Nokta veya üs var mı?"
+              },
+              {
+                "id": "E1",
+                "kind": "end",
+                "x": 345,
+                "y": 128,
+                "w": 136,
+                "h": 30,
+                "label": "Ç1: Kesme yok"
+              },
+              {
+                "id": "D2",
+                "kind": "decision",
+                "x": 155,
+                "y": 178,
+                "w": 156,
+                "h": 52,
+                "label": "Küçük harfli mi?"
+              },
+              {
+                "id": "E2",
+                "kind": "end",
+                "x": 345,
+                "y": 210,
+                "w": 146,
+                "h": 30,
+                "label": "Ç2: Açılıma göre + '"
+              },
+              {
+                "id": "D3",
+                "kind": "decision",
+                "x": 155,
+                "y": 264,
+                "w": 162,
+                "h": 54,
+                "label": "Kelime gibi okunur mu?"
+              },
+              {
+                "id": "E3",
+                "kind": "end",
+                "x": 345,
+                "y": 286,
+                "w": 148,
+                "h": 30,
+                "label": "Ç3: Sözcüğe göre + '"
+              },
+              {
+                "id": "E4",
+                "kind": "end",
+                "x": 155,
+                "y": 342,
+                "w": 152,
+                "h": 30,
+                "label": "Ç4: Son harfe göre + '"
+              }
+            ],
+            "edges": [
+              {
+                "from": "S",
+                "to": "D1",
+                "fromSide": "bottom",
+                "toSide": "top"
+              },
+              {
+                "from": "D1",
+                "to": "E1",
+                "fromSide": "right",
+                "toSide": "top",
+                "label": "Evet"
+              },
+              {
+                "from": "D1",
+                "to": "D2",
+                "fromSide": "bottom",
+                "toSide": "top",
+                "label": "Hayır"
+              },
+              {
+                "from": "D2",
+                "to": "E2",
+                "fromSide": "right",
+                "toSide": "top",
+                "label": "Evet"
+              },
+              {
+                "from": "D2",
+                "to": "D3",
+                "fromSide": "bottom",
+                "toSide": "top",
+                "label": "Hayır"
+              },
+              {
+                "from": "D3",
+                "to": "E3",
+                "fromSide": "right",
+                "toSide": "top",
+                "label": "Evet"
+              },
+              {
+                "from": "D3",
+                "to": "E4",
+                "fromSide": "bottom",
+                "toSide": "top",
+                "label": "Hayır"
+              }
+            ]
+          },
+          "options": {
+            "A": "Ç1 - Ç2 - Ç3 - Ç4 | Yalnızca IV",
+            "B": "Ç1 - Ç2 - Ç3 - Ç4 | II ve IV",
+            "C": "Ç2 - Ç2 - Ç4 - Ç4 | I ve II",
+            "D": "Ç1 - Ç3 - Ç4 - Ç4 | II ve III",
+            "E": "Ç1 - Ç2 - Ç4 - Ç3 | Yalnızca II"
+          },
+          "answer": "B",
+          "solution": "Akış şeması her örneğe sırayla uygulandığında: (I) `m²ye` üs işareti içerdiğinden `D1: Evet` ile `Ç1` (kesme yok) çıktısına gider; 'metrekareye' okunuşuyla yazım doğrudur. (II) `kg'den` küçük harfli ve noktasız olduğundan `D1: Hayır -> D2: Evet -> Ç2` çıktısına gider; açılım 'kilogram' olduğu için doğru ek `kg'dan` olmalıdır, yani `kg'den` yanlıştır. (III) `BOTAŞ'a` büyük harfli ve kelime gibi okunduğundan `Ç3` çıktısına gider; yazım doğrudur. (IV) `TDK'nın` kelime gibi okunmadığından `Ç4` çıktısına gider; son harf 'ke' olduğu için doğru ek `TDK'nin` olmalıdır, yani `TDK'nın` yanlıştır. Çıktı dizisi `Ç1 - Ç2 - Ç3 - Ç4` ve hatalı örnekler `II ve IV` olur (B).",
+          "trapNote": "`kg'den` biçimini 'kegeden' gibi harf harf okumak, küçük harfli ölçülerde açılımın (`kilogramdan`) esas alındığı `Ç2` kuralını atlatır.",
+          "verifyRef": "verify_trk_08_04"
+        },
+        {
+          "id": "TRK-08-05",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.14",
+            "T.Y",
+            "Sürdürülebilirlik Okuryazarlığı"
+          ],
+          "contextTag": "Çevre Mevzuatı · Kesme İstisnaları",
+          "stem": "İklim ve sağlık raporlarından derlenen aşağıdaki cümlelerin hangisinde kesme işaretinin (`'`) kullanımında **yanlışlık yapılmıştır**?",
+          "options": {
+            "A": "Türkiye Büyük Millet Meclisine sunulan iklim raporunda karbon salınımı verileri paylaşıldı.",
+            "B": "Avrupa Birliği'ne üye ülkelerin güneş enerjisi payı son beş yılda hızla yükseldi.",
+            "C": "Çalışmada kullanılan terimlerin Türkçenin ses uyumuna uygunluğu uzmanlarca denetlendi.",
+            "D": "Ankaralı mühendislerin tasarladığı sensör ağı, Tuz Gölü'ndeki su seviyesini ölçüyor.",
+            "E": "Sağlık Bakanlığı'nın yayımladığı 2026 yılı kılavuzunda aşı saklama koşulları güncellendi."
+          },
+          "answer": "E",
+          "solution": "TDK kuralına göre kurum, kuruluş, kurul, birleşim, oturum ve iş yeri adlarına gelen ekler kesme işaretiyle ayrılmaz. Bu nedenle E seçeneğindeki `Sağlık Bakanlığı'nın` yazımı yanlıştır; doğru biçim `Sağlık Bakanlığının` olmalıdır. A seçeneğinde `Türkiye Büyük Millet Meclisine` kesmesiz olduğu için doğrudur. B seçeneğindeki `Avrupa Birliği'ne` bu kuralın bilinen ünlü istisnasıdır ve kesmeyle yazılır. C'de yapım eki alan `Türkçenin`, D'de yapım eki alan `Ankaralı` kesmesiz; coğrafi özel ad olan `Tuz Gölü'ndeki` ise çekim eki nedeniyle kesmeli yazıldığı için doğrudur.",
+          "trapNote": "B seçeneğindeki `Avrupa Birliği'ne` ifadesini hata sanmak çok yaygındır; TDK'de bu ad kurum istisnası olarak kesme işaretiyle ayrılır.",
+          "verifyRef": "verify_trk_08_05"
+        },
+        {
+          "id": "TRK-08-06",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.14",
+            "T.Y",
+            "Dijital Okuryazarlık"
+          ],
+          "contextTag": "Mühendislik Sözlüğü · Birleşik Sözcük",
+          "stem": "Aşağıdaki teknik metin cümlelerinin hangisinde birleşik sözcüklerin yazımıyla ilgili **bir yanlışlık vardır**?",
+          "options": {
+            "A": "Çevrim içi sınav platformunun altyapısı, eş zamanlı kırk bin bağlantıyı kaldıracak biçimde yenilendi.",
+            "B": "Araştırmacılar, ön yargı içermeyen bir örnekleme tasarlayarak sonuçların olağanüstü sapmalarını açıkladı.",
+            "C": "Yapay zekâ destekli radar sistemi, yeraltı su hatlarındaki sızıntıları iş birliği içinde tespit etti.",
+            "D": "Üretim hattında beklenmedik bir arıza öngören yazılım, tüm verileri disk belleğine kaydetti.",
+            "E": "Yurt dışı laboratuvarlarla yürütülen deneyde sıra dışı bir katalizör tepkimesi fark edildi."
+          },
+          "answer": "C",
+          "solution": "TDK kuralına göre `alt` ve `üst` sözcükleri somut olarak yer bildiriyorsa ayrı, somut yer bildirmiyorsa (`bilinçaltı, gözaltı, olağanüstü, suçüstü`) bitişik yazılır. C seçeneğindeki `yeraltı su hatları` tamlamasında sözcük gerçek, fiziksel olarak toprağın altını belirttiğinden `yer altı` şeklinde ayrı yazılmalıdır. Diğer seçeneklerde `çevrim içi`, `eş zamanlı`, `ön yargı`, `iş birliği`, `yurt dışı`, `sıra dışı`, `fark edildi` (ayrı) ve `altyapı`, `olağanüstü`, `öngören`, `kaydetti` (bitişik) sözcüklerinin tamamı TDK'ye uygundur.",
+          "trapNote": "`bilinçaltı` ve `altyapı` bitişik yazıldığı için tüm `alt` birleşiklerini bitişik sanmak `yer altı` örneğinde yanılgı doğurur.",
+          "verifyRef": "verify_trk_08_06"
+        },
+        {
+          "id": "TRK-08-07",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.7",
+            "KB2.10",
+            "T.O",
+            "Veri Okuryazarlığı"
+          ],
+          "contextTag": "TDK Hata Analizi · Sütun Grafiği",
+          "stem": "Bir popüler bilim dergisi editörlüğü, 2024 ve 2026 yıllarında gönderilen 200'er hakemli makalede saptanan yazım ve noktalama hata sayılarını aşağıdaki sütun grafiğinde göstermiştir. Bu grafikteki verilere göre aşağıdakilerden hangisi **kesinlikle doğrudur**?",
+          "svgSpec": {
+            "type": "groupedBarChart",
+            "title": "TDK Hata Kategorileri (2024 vs 2026)",
+            "width": 360,
+            "height": 195,
+            "maxY": 70,
+            "stepY": 14,
+            "unit": "hata sayısı",
+            "categories": [
+              "de/da ve ki",
+              "Kısaltma/Sayı",
+              "Birleşik Söz.",
+              "Noktalama"
+            ],
+            "series": [
+              {
+                "name": "2024",
+                "color": "#64748B",
+                "values": [
+                  40,
+                  25,
+                  35,
+                  60
+                ]
+              },
+              {
+                "name": "2026",
+                "color": "#BE123C",
+                "values": [
+                  24,
+                  20,
+                  28,
+                  36
+                ]
+              }
+            ]
+          },
+          "options": {
+            "A": "2024'ten 2026'ya toplam hata sayısı %40 azalmıştır.",
+            "B": "2026 yılında toplam hatalar içindeki payı en düşük olan kategori birleşik sözcüklerdir.",
+            "C": "Oransal olarak en düşük düşüş yalnızca kısaltma ve sayı ekleri kategorisinde görülmüştür.",
+            "D": "Kısaltma ve sayı ekleri hata sayısı 2026'da azalmasına rağmen, bu kategorinin toplam hatalar içindeki payı 2024'e göre artmıştır.",
+            "E": "Noktalama hatalarındaki mutlak azalma, diğer üç kategorinin toplam mutlak azalmasından fazladır."
+          },
+          "answer": "D",
+          "solution": "2024 toplam hata sayısı $40+25+35+60=160$, 2026 toplamı ise $24+20+28+36=108$'dir. Toplam düşüş $\\frac{160-108}{160}=\\frac{52}{160}=\\frac{13}{40}=\\%32{,}5$'tir; bu nedenle A (%40) yanlıştır. 2026'da en düşük sayı `Kısaltma/Sayı` (20) olduğu için B yanlıştır. Oransal düşüşler `de/da ve ki`: $\\frac{16}{40}=\\%40$, `Kısaltma/Sayı`: $\\frac{5}{25}=\\%20$, `Birleşik Söz.`: $\\frac{7}{35}=\\%20$, `Noktalama`: $\\frac{24}{60}=\\%40$ olduğundan en düşük düşüş iki kategoride ortaktır; `yalnızca` diyen C yanlıştır. Noktalama mutlak düşüşü $24$, diğer üç kategorinin toplam mutlak düşüşü $16+5+7=28$'dir ($24<28$); E yanlıştır. `Kısaltma/Sayı` payı 2024'te $\\frac{25}{160}=\\frac{5}{32}=\\%15{,}625$ iken 2026'da $\\frac{20}{108}=\\frac{5}{27}\\approx\\%18{,}52$'ye yükseldiği için D kesinlikle doğrudur.",
+          "trapNote": "Bir kategorinin ham hata sayısı düşerken (`25 -> 20`), toplam havuz daha hızlı küçülürse (`160 -> 108`) o kategorinin oransal payı tersine artabilir.",
+          "verifyRef": "verify_trk_08_07"
+        },
+        {
+          "id": "TRK-08-08",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.10",
+            "T.Y",
+            "Bilgi Okuryazarlığı"
+          ],
+          "contextTag": "Hücre Biyolojisi · Noktalı Virgül / İki Nokta",
+          "stem": "Bir hücre biyolojisi makalesinden alınan aşağıdaki cümlelerin hangisinde **noktalı virgül (`;`) veya iki nokta (`:`) yanlış** kullanılmıştır?",
+          "options": {
+            "A": "Deneyde ölçülen temel parametreler şunlardır; sıcaklık, basınç ve pH düzeyi.",
+            "B": "Hücre zarında pasif taşıma; difüzyon, osmoz ve kolaylaştırılmış geçişle gerçekleşir.",
+            "C": "Birinci grup deneylerde enzim hızı artar, substrat hızla tükenir; ikinci grup deneylerde tepkime yavaşlar, denge korunur.",
+            "D": "Laboratuvar envanterinde optik araçlar olarak mikroskop, spektrofotometre; ısıl araçlar olarak etüv, inkülatör bulunur.",
+            "E": "Örneklem büyüklüğü yetersiz olduğunda tek bir sonuç kaçınılmazdır: İstatistiksel güven aralığı genişler."
+          },
+          "answer": "A",
+          "solution": "Kendisinden sonra açıklama yapılacak veya örnekler sıralanacak yargıların sonuna noktalı virgül (`;`) değil iki nokta (`:`) konur. A seçeneğinde `şunlardır;` sonrasında üç ölçüm parametresi sıralandığı için noktalı virgül yanlıştır; doğrusu `şunlardır:` biçimidir. B'de ikiden fazla eş değer ögesi virgülle ayrılan cümlede özneden sonra `;` kullanımı, C'de ögeleri arasında virgül bulunan sıralı cümleleri ayırmada `;` kullanımı, D'de virgülle ayrılmış tür ve takımları ayırmada `;` kullanımı ve E'de bağımsız bir açıklama cümlesinden önce `:` + büyük harf kullanımı TDK'ye uygundur.",
+          "trapNote": "`şunlardır`, `şöyledir` ve `buna göre örnekler` gibi listeleme başlatan ifadelerin ardından `:` yerine `;` koymak en sık yapılan noktalama hatasıdır.",
+          "verifyRef": "verify_trk_08_08"
+        },
+        {
+          "id": "TRK-08-09",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.7",
+            "KB2.10",
+            "T.O",
+            "Veri Okuryazarlığı"
+          ],
+          "contextTag": "Dil Modeli · Çizgi Grafiği",
+          "stem": "Otomatik Türkçe düzeltme yapan bir yapay zekâ modelinin dört ardışık sürümünde 1000 sözcük başına düşen `Virgül` ve `Kesme/Ek` hata oranları aşağıdaki çizgi grafiğinde verilmiştir. Grafikteki verilere göre aşağıdakilerden hangisi **kesinlikle doğrudur**?",
+          "svgSpec": {
+            "type": "lineChart",
+            "title": "Dil Modeli Sürümlerinde Yazım/Noktalama Hataları",
+            "width": 355,
+            "height": 190,
+            "minY": 0,
+            "maxY": 32,
+            "stepY": 8,
+            "unit": "hata / 1000 sözcük",
+            "categories": [
+              "Sürüm 1",
+              "Sürüm 2",
+              "Sürüm 3",
+              "Sürüm 4"
+            ],
+            "series": [
+              {
+                "name": "Virgül",
+                "color": "#BE123C",
+                "values": [
+                  28,
+                  21,
+                  14,
+                  10
+                ]
+              },
+              {
+                "name": "Kesme/Ek",
+                "color": "#0F766E",
+                "dashed": true,
+                "values": [
+                  20,
+                  16,
+                  12,
+                  8
+                ]
+              }
+            ]
+          },
+          "options": {
+            "A": "Virgül hata oranı her sürüm geçişinde sabit bir miktar azalmıştır.",
+            "B": "Sürüm 1'den Sürüm 4'e toplam hata oranı %62,5 azalmış ve son iki sürümde iki hata türü arasındaki fark sabit kalmıştır.",
+            "C": "Sürüm 4'teki birleşik hata oranı, Sürüm 1'in üçte birinden daha azdır.",
+            "D": "Kesme/Ek hatalarındaki toplam oransal azalma (%60), virgül hatalarındaki toplam oransal azalmadan büyüktür.",
+            "E": "Sürüm 2'den Sürüm 3'e geçilirken iki hata türündeki toplam azalma 10 hatadan azdır."
+          },
+          "answer": "B",
+          "solution": "Sürüm toplamları (birleşik hata): $S_1=28+20=48$, $S_2=21+16=37$, $S_3=14+12=26$, $S_4=10+8=18$'dir. `Sürüm 1`'den `Sürüm 4`'e toplam azalma $\\frac{48-18}{48}=\\frac{30}{48}=\\frac{5}{8}=\\%62{,}5$ olup iki seri arasındaki fark `Sürüm 3`'te $14-12=2$, `Sürüm 4`'te $10-8=2$ olarak sabit kalmıştır; B doğrudur. Virgül azalmaları $7, 7, 4$ olduğundan sabit değildir (A yanlış; sabit azalan `Kesme/Ek`'tir). `Sürüm 4` toplamı $\\frac{18}{48}=\\frac{3}{8}=0{,}375 > \\frac{1}{3}$ olduğundan C yanlıştır. `Kesme/Ek` düşüşü $\\frac{12}{20}=\\%60$, `Virgül` düşüşü $\\frac{18}{28}=\\frac{9}{14}\\approx\\%64{,}29$ olduğundan D yanlıştır. $S_2 - S_3 = 37 - 26 = 11 > 10$ olduğundan E yanlıştır.",
+          "trapNote": "Sürüm geçişlerinde sabit azalan seri (`Kesme/Ek`: 20-16-12-8) ile son aralıkta yavaşlayan seriyi (`Virgül`: 28-21-14-10) karıştırmak A seçeneğine götürür.",
+          "verifyRef": "verify_trk_08_09"
+        },
+        {
+          "id": "TRK-08-10",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.14",
+            "T.Y",
+            "Bilgi Okuryazarlığı"
+          ],
+          "contextTag": "Astronomi ve Yer Bilimi · Büyük Harfler",
+          "stem": "Aşağıdaki popüler bilim cümlelerinin hangisinde büyük harflerin yazımıyla ilgili **bir yanlışlık vardır**?",
+          "options": {
+            "A": "Astronomi gözlemlerinde Dünya'nın Güneş'e uzaklığı, ışık yılıyla birlikte temel referans alınır.",
+            "B": "Kuzey Anadolu'daki sismik sensörler, 14 Mayıs 2027 Cuma günü eş zamanlı olarak devreye alınacak.",
+            "C": "Araştırma ekibi, Konya Ovası'nın güneyindeki gözlem noktasından Van Gölü'ne doğru veri aktarımı yaptı.",
+            "D": "Bu keşif, Bilim ve Teknik dergisinin ekim sayısında yayımlanan makalede ayrıntılı biçimde tartışıldı.",
+            "E": "Elde edilen jeolojik örnekler, Taşköprü Köyü yakınlarındaki ocaktan alınarak Ankara'nın batısına taşındı."
+          },
+          "answer": "E",
+          "solution": "TDK kuralına göre özel ada dahil olmayan ve tamlama kuran `il, ilçe, belde, köy` gibi şehir/kırsal yönetim sözcükleri küçük harfle başlar. E seçeneğindeki `Taşköprü Köyü` yazımı yanlıştır; doğru biçim `Taşköprü köyü` olmalıdır (`Ankara'nın batısına` ise yön sonda olduğundan doğru). A'da terim anlamlı `Dünya'nın` ve `Güneş'e`, B'de önde gelen yön `Kuzey Anadolu'daki` ve belirli tarih `14 Mayıs 2027 Cuma`, C'de `Konya Ovası'nın güneyindeki` ve `Van Gölü'ne`, D'de bağlacı ve tür adı küçük yazılan `Bilim ve Teknik dergisinin ekim sayısında` ifadelerinin tamamı doğrudur.",
+          "trapNote": "`Ova, Göl, Dağ, Cadde, Mahalle` sözcükleri büyük yazıldığı için `il, ilçe, köy` sözcüklerini de büyük yazmak en klasik büyük harf tuzağıdır.",
+          "verifyRef": "verify_trk_08_10"
+        }
+      ]
+    },
+    {
+      "tier": 3,
+      "title": "BASAMAK 3 · 2028 ÖSYM TAVAN VE ZENGİNLEŞTİRME",
+      "subtitle": "Çok Katmanlı Akış Algoritmaları, Hata Sayma, Anlam Değişimi ve Tam Onarım",
+      "questions": [
+        {
+          "id": "TRK-08-11",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.4",
+            "KB2.16",
+            "T.Y",
+            "Dijital Okuryazarlık"
+          ],
+          "contextTag": "Bağlaç/Ek Algoritması · SVG",
+          "stem": "Yandaki karar akış şeması `[de/da]`, `[ki]` ve `[mi]` biçimlerinin bitişik/ayrı yazımını denetlemek için tasarlanmıştır. Köşeli ayraçla işaretlenen dört ifade şöyledir:\n(I) `[Halbuki]` deney koşulları aynıydı.\n(II) Ölçüm bitti `[mi]` raporu imzala.\n(III) Sonuçlar `[tüpteki]` ısıya bağlıdır.\n(IV) Örnek `[te]` yeterince soğumamış.\nBu dört ifadenin akış şeması çıktıları ile yazım kuralı denetimi aşağıdakilerin hangisinde **eksiksiz ve doğru** verilmiştir?",
+          "svgSpec": {
+            "type": "flowchart",
+            "width": 440,
+            "height": 370,
+            "nodes": [
+              {
+                "id": "S",
+                "kind": "start",
+                "x": 155,
+                "y": 26,
+                "w": 152,
+                "h": 28,
+                "label": "[de/da], [ki] veya [mi]"
+              },
+              {
+                "id": "D1",
+                "kind": "decision",
+                "x": 155,
+                "y": 92,
+                "w": 162,
+                "h": 54,
+                "label": "SOMBaHÇeMi kalıbı mı?"
+              },
+              {
+                "id": "E1",
+                "kind": "end",
+                "x": 345,
+                "y": 128,
+                "w": 146,
+                "h": 30,
+                "label": "Ç1: Kalıplaşmış bitişik"
+              },
+              {
+                "id": "D2",
+                "kind": "decision",
+                "x": 155,
+                "y": 178,
+                "w": 156,
+                "h": 52,
+                "label": "Yapı [mi] biçimi mi?"
+              },
+              {
+                "id": "E2",
+                "kind": "end",
+                "x": 345,
+                "y": 210,
+                "w": 146,
+                "h": 30,
+                "label": "Ç2: Her zaman ayrı"
+              },
+              {
+                "id": "D3",
+                "kind": "decision",
+                "x": 155,
+                "y": 264,
+                "w": 172,
+                "h": 56,
+                "label": "Atınca yargı bozulur mu?"
+              },
+              {
+                "id": "E3",
+                "kind": "end",
+                "x": 345,
+                "y": 288,
+                "w": 146,
+                "h": 30,
+                "label": "Ç3: Ek (bitişik)"
+              },
+              {
+                "id": "E4",
+                "kind": "end",
+                "x": 155,
+                "y": 342,
+                "w": 146,
+                "h": 30,
+                "label": "Ç4: Bağlaç (ayrı)"
+              }
+            ],
+            "edges": [
+              {
+                "from": "S",
+                "to": "D1",
+                "fromSide": "bottom",
+                "toSide": "top"
+              },
+              {
+                "from": "D1",
+                "to": "E1",
+                "fromSide": "right",
+                "toSide": "top",
+                "label": "Evet"
+              },
+              {
+                "from": "D1",
+                "to": "D2",
+                "fromSide": "bottom",
+                "toSide": "top",
+                "label": "Hayır"
+              },
+              {
+                "from": "D2",
+                "to": "E2",
+                "fromSide": "right",
+                "toSide": "top",
+                "label": "Evet"
+              },
+              {
+                "from": "D2",
+                "to": "D3",
+                "fromSide": "bottom",
+                "toSide": "top",
+                "label": "Hayır"
+              },
+              {
+                "from": "D3",
+                "to": "E3",
+                "fromSide": "right",
+                "toSide": "top",
+                "label": "Evet"
+              },
+              {
+                "from": "D3",
+                "to": "E4",
+                "fromSide": "bottom",
+                "toSide": "top",
+                "label": "Hayır"
+              }
+            ]
+          },
+          "options": {
+            "A": "I: Ç4 (ayrı) | II: Ç2 (ayrı) | III: Ç3 (bitişik) | IV: Ç4 (ayrı; 'te' doğru)",
+            "B": "I: Ç1 (bitişik) | II: Ç3 (bitişik) | III: Ç3 (bitişik) | IV: Ç4 (ayrı; 'te' değil 'de')",
+            "C": "I: Ç1 (bitişik) | II: Ç2 (ayrı) | III: Ç4 (ayrı) | IV: Ç4 (ayrı; 'te' doğru)",
+            "D": "I: Ç1 (bitişik) | II: Ç2 (ayrı) | III: Ç3 (bitişik) | IV: Ç3 (bitişik; 'te' doğru)",
+            "E": "I: Ç1 (bitişik) | II: Ç2 (ayrı) | III: Ç3 (bitişik) | IV: Ç4 (ayrı; 'te' değil 'de' yazılmalı)"
+          },
+          "answer": "E",
+          "solution": "Akış şeması karar düğümleri sırayla izlendiğinde: (I) `Halbuki` SOMBaHÇeMi listesinde olduğundan `D1: Evet -> Ç1` (kalıplaşmış bitişik) çıkar; atılma testinden önce kontrol edilmesi kritiktir. (II) `mi` zaman/şart anlamı taşısa da `D2: Evet -> Ç2` (her zaman ayrı) çıkar. (III) `tüpteki` yapısında `-ki` çıkarıldığında `'Sonuçlar tüpte ısıya bağlıdır'` gibi bozuk bir yapı oluştuğundan `D3: Evet -> Ç3` (ek, bitişik) çıkar. (IV) `Örnek [te] yeterince soğumamış` cümlesinden `[te]` atıldığında `'Örnek yeterince soğumamış'` anlamca sağlam kaldığından `D3: Hayır -> Ç4` (bağlaç, ayrı) çıkar; ayrıca bağlaç olan `de/da` ünsüz benzeşmesine uğramadığı için `'te'` değil `'de'` yazılmalıdır. Tüm koşulları sağlayan seçenek E'dir.",
+          "trapNote": "`Örnek te` biçiminde bağlaç `de`'yi 'ayrı ama sertleşmiş' bırakmak ya da `mi` zaman işlevindeyken ek sanmak çok katmanlı sınavların klasik tuzağıdır.",
+          "verifyRef": "verify_trk_08_11"
+        },
+        {
+          "id": "TRK-08-12",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.14",
+            "KB2.19",
+            "T.Y",
+            "Bilgi Okuryazarlığı"
+          ],
+          "contextTag": "Farmakoloji · Çoklu Hata Sayma",
+          "stem": "Aşağıdaki beş cümlelik farmakoloji metninde TDK kurallarına aykırı **toplam kaç yazım yanlışı** vardır?\n(I) Türk Dil Kurumunun önerdiği terimlere uyulan çalışmada 15 mg'lık numuneler kullanıldı.\n(II) Ancak Avrupa Birliğine gönderilen ilk raporun 3'üncü bölümünde ki sapma gözlendi.\n(III) İkinci faz deneyleri 14.00'da başlayıp beşer dakikalık aralıklarla sürdürüldü.\n(IV) Enzim hızı yüksekken, yani 2'nci saatten itibaren, tepkime kararlı biçimde ilerler.\n(V) Sonuç olarak ekip, yeni bir ön yargı oluşturmadan 7'inci testi tamamladı.",
+          "options": {
+            "A": "4",
+            "B": "2",
+            "C": "3",
+            "D": "5",
+            "E": "6"
+          },
+          "answer": "A",
+          "solution": "Her cümle bağımsız denetlendiğinde: (I) `Türk Dil Kurumunun` (kurum adı, kesmesiz) ve `15 mg'lık` ('miligramlık') doğrudur -> $0$ hata. (II) `Avrupa Birliğine` istisna olduğu için kesmeli `Avrupa Birliği'ne` yazılmalıdır (1); `bölümünde ki` sıfat yapan `-ki` olduğundan bitişik `bölümündeki` yazılmalıdır (2); `3'üncü` doğrudur -> $2$ hata. (III) `14.00'da` yerine `14.00'te` yazılmalıdır (3); `beşer` yazıyla doğrudur -> $1$ hata. (IV) ara söz virgülleri ve `2'nci` doğrudur -> $0$ hata. (V) `ön yargı` ayrı yazılır (doğru), fakat `7'inci` ('yedi-inci' çift ünlü) yerine `7'nci` yazılmalıdır (4) -> $1$ hata. Toplam hata sayısı $0+2+1+0+1=4$'tür (A).",
+          "trapNote": "`Türk Dil Kurumunun`, `ön yargı` ve `beşer` biçimlerini hatalı sanıp sayıyı 5 ya da 6 bulmak; ya da `Avrupa Birliğine` istisnasını kaçırıp 3 bulmak temel çeldiricilerdir.",
+          "verifyRef": "verify_trk_08_12"
+        },
+        {
+          "id": "TRK-08-13",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.10",
+            "KB2.16",
+            "T.O",
+            "Bilgi Okuryazarlığı"
+          ],
+          "contextTag": "Mantık ve Dil Bilimi · Virgül & Öge",
+          "stem": "Aşağıdaki cümlelerin hangisinde virgül kaldırıldığında cümlenin **anlamı ve öge yapısı değişmez**?",
+          "options": {
+            "A": "Genç, mühendisin hazırladığı rapordaki formülü hızlıca düzeltti.",
+            "B": "Spektrometre, yalnızca belirli dalga boylarındaki fotonları yüksek duyarlılıkla sayar.",
+            "C": "Hasta, yakınının getirdiği tahlil sonuçlarını doktora uzattı.",
+            "D": "Yaşlı, araştırmacının kurduğu teleskop düzeneğini merakla inceledi.",
+            "E": "Yabancı, maddenin çözünürlüğünü etkileyen tüm değişkenleri listeledi."
+          },
+          "answer": "B",
+          "solution": "A, C, D ve E seçeneklerinde virgülden önceki adlaşmış sıfat (`Genç`, `Hasta`, `Yaşlı`, `Yabancı`) virgülden sonraki tamlayan ekli isimle (`mühendisin`, `yakınının`, `araştırmacının`, `maddenin`) tamlama kurmaya elverişlidir. Virgül kaldırıldığında bu sözcükler özne olmaktan çıkıp tamlamanın sıfatına dönüşür ve özne gizli özneye (`o`) geçer; yani hem anlam hem öge yapısı değişir. B seçeneğinde ise `Spektrometre` öznesi ile ardından gelen `yalnızca` edatı hiçbir tamlama ilişkisi kuramayacağından virgül kaldırılsa da cümlenin anlamı ve öge dizilişi tamamen aynı kalır.",
+          "trapNote": "Bir cümlede özne sonrasında virgül görünce her durumda anlam karışıklığı olduğunu varsaymak yerine, sonraki sözcükle tamlama kurulup kurulamayacağını sınamak gerekir.",
+          "verifyRef": "verify_trk_08_13"
+        },
+        {
+          "id": "TRK-08-14",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.14",
+            "T.Y",
+            "Bilgi Okuryazarlığı"
+          ],
+          "contextTag": "İstatistik ve Fizik · Anlama Göre Yazım",
+          "stem": "Türkçede bazı sözcüklerin ayrı/bitişik ya da düzeltme işaretli (`^`) yazımı, cümledeki anlamına göre farklılaşır. Buna göre aşağıdaki cümlelerin hangisinde bu ilkeye aykırı bir **yazım yanlışı** vardır?",
+          "options": {
+            "A": "Yeni algoritma, gerçek saha ölçümleriyle bire bir örtüşen bir hata dağılımı üretti.",
+            "B": "Bu istatistiksel yöntem, yüksek gürültülü sensör verilerini temizlemede birebir çözümdür.",
+            "C": "Elektrik alanının şiddetini ölçen genç bilim insanı, bu alandaki en dahi gözlemcilerden biriydi.",
+            "D": "İki yıl önceki hipotez hâlâ geçerliliğini koruyor olsa da yeni veri seti onu dar bir aralığa taşıdı.",
+            "E": "Laboratuvarın enerji verimliliğindeki artış, yıllık işletme maliyetinden elde edilen kârı büyüttü."
+          },
+          "answer": "C",
+          "solution": "TDK'ye göre üstün zekâ ve deha sahibi kişi anlamında kullanılan sözcük düzeltme işaretiyle `dâhi` şeklinde yazılır; düzeltme işaretsiz `dahi` ise 'bile, de/da' anlamındaki bağlaçtır. C seçeneğinde 'en ... gözlemcilerden' yapısında üstün zekâlı kişi kastedildiği hâlde `dahi` yazıldığı için anlam-yazım yanlışı yapılmıştır; doğrusu `dâhi` olmalıdır. A'da karşılıklı/eşit ölçü anlamındaki `bire bir` (ayrı), B'de kesin etkili anlamındaki `birebir` (bitişik), D'de 'henüz' anlamındaki `hâlâ` ve E'de 'kazanç' anlamındaki `kâr` biçimlerinin tümü doğrudur.",
+          "trapNote": "`bire bir` (ölçü/karşılıklı) ile `birebir` (etkili çözüm) farkı bilinmediğinde A veya B hatalı sanılabilir; oysa gerçek hata bağlaç-isim ayrımını bozan `dahi` -> `dâhi` kullanımıdır.",
+          "verifyRef": "verify_trk_08_14"
+        },
+        {
+          "id": "TRK-08-15",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.10",
+            "KB2.14",
+            "T.Y",
+            "Bilgi Okuryazarlığı"
+          ],
+          "contextTag": "Optik ve Kuantum · Ayraç, Tırnak, Çizgi",
+          "stem": "Aşağıdaki bilimsel cümlelerin hangisinde yay ayraç `( )`, tırnak `\" \"` veya kısa çizgi `-` kullanımında **yanlışlık yapılmıştır**?",
+          "options": {
+            "A": "Işık hızının (yaklaşık 299.792 km/s) boşluktaki değişmezliğinin ölçülmesi yüzlerce yıl sürdü.",
+            "B": "Optik deneylerde \"girişim deseni\" kavramı, dalgaların üst üste binerek oluşturduğu parlak ve karanlık bantları anlatır.",
+            "C": "Kuramsal fizikte 1865-1873 yılları arasındaki çalışmalar, elektrik ve manyetizma yasalarını tek çerçevede birleştirdi.",
+            "D": "Albert Einstein (1879-1955)'ın fotoelektrik etkiyi açıkladığı çalışma, kuantum kuramının temellerinden biridir.",
+            "E": "Araştırmacının \"Kuantum Mekaniğine Giriş\" adlı eserindeki üçüncü bölümde ölçüm problemi özetleniyor."
+          },
+          "answer": "D",
+          "solution": "TDK noktalama kurallarına göre özel veya cins isme ait çekim eki, yay ayraçtan önce yazılır. D seçeneğinde `Albert Einstein (1879-1955)'ın` biçiminde kesme ve ek yay ayraçtan sonraya bırakıldığı için noktalama yanlışı vardır; doğru yazım `Albert Einstein'ın (1879-1955)` olmalıdır. A'da ek sayısal açıklama yay ayraç içinde, B'de vurgulanan bilimsel terim tırnak içinde, C'de iki tarih aralığı kısa çizgiyle (`1865-1873`), E'de eser adı tırnak içinde doğru biçimde verilmiştir.",
+          "trapNote": "Ek getirilecek tarihli özel adlarda `(1879-1955)'ın` şeklinde parantez dışına kesme koymak, sesli okuma kolaylığı yüzünden çok sık gözden kaçar.",
+          "verifyRef": "verify_trk_08_15"
+        },
+        {
+          "id": "TRK-08-16",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.10",
+            "KB2.16",
+            "T.O",
+            "Bilgi Okuryazarlığı"
+          ],
+          "contextTag": "Sismoloji · 5'li Noktalama Dizisi",
+          "stem": "\"Deprem dalgaları iki ana gruba ayrılır( ) cisim dalgaları ve yüzey dalgaları. P dalgası önce ulaşır, kayacı sıkıştırır( ) S dalgası sonra gelir, zemini enine sarsar. Peki tek bir istasyonla merkez üssü bulunabilir mi( ) Uzmanların yanıtı kesindir( ) Kesişim hesabı için zaman farkı, dalga hızı( ) istasyon konumu ve zemin türü gerekir.\" Bu parçada yay ayraçla `( )` belirtilen yerlere sırasıyla aşağıdaki noktalama işaretlerinden hangisi getirilmelidir?",
+          "options": {
+            "A": "(:) (;) (?) (:) (,)",
+            "B": "(;) (,) (?) (:) (,)",
+            "C": "(:) (,) (?) (;) (,)",
+            "D": "(;) (;) (?) (:) (;)",
+            "E": "(:) (;) (.) (:) (,)"
+          },
+          "answer": "A",
+          "solution": "Boşluklar sırasıyla TDK işlevlerine göre doldurulur: (1) İki ana grup (`cisim dalgaları ve yüzey dalgaları`) örneklenip sayıldığından iki nokta (`:`) ve ardından küçük harf gelir. (2) Ögeleri arasında virgül bulunan iki sıralı cümle (`P dalgası... sıkıştırır` ve `S dalgası... sarsar`) ayrıldığından noktalı virgül (`;`) gelir. (3) Doğrudan soru yargısı (`bulunabilir mi`) soru işareti (`?`) ile biter. (4) Ardından bağımsız bir açıklama cümlesi (`Kesişim hesabı için...`) geldiği için iki nokta (`:`) ve büyük harf kullanılır. (5) Eş görevli ögeleri (`zaman farkı, dalga hızı, istasyon konumu ve zemin türü`) ayırmak için virgül (`,`) gelir. Doğru sıra `(:) (;) (?) (:) (,)` olur (A).",
+          "trapNote": "Birinci boşlukta `;` ile `:` işaretini karıştırmak veya ikinci boşlukta iç virgülleri fark etmeyip `,` koymak B, C ve D seçeneklerine yönlendirir.",
+          "verifyRef": "verify_trk_08_16"
+        },
+        {
+          "id": "TRK-08-17",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.14",
+            "KB2.19",
+            "T.Y",
+            "Sürdürülebilirlik Okuryazarlığı"
+          ],
+          "contextTag": "Enerji Mühendisliği · Öncüllü TDK Denetimi",
+          "stem": "Bir hidrojen yakıt hücresi raporundan alınan aşağıdaki dört öncülü TDK kurallarına göre inceleyen bir araştırmacı, hangilerinin **yazım açısından doğru** olduğunu saptar?\nI. Hücre verimi %45'in üzerine çıkınca da soğutma devresi 2'şer dakika arayla çalıştırıldı.\nII. İkinci prototipteki basınç valfi, 10 mm'den küçük çatlakları dahi anında kapatmaktadır.\nIII. Raporun 1'inci ekinde yer alan değerler, TBMM'ye sunulan enerji taslağıyla uyumludur.\nIV. Madem ki yeni elektrotlar korozyona dirençlidir, ömrün 5.000 saati aşması öngörülmektedir.",
+          "options": {
+            "A": "I ve II",
+            "B": "II ve III",
+            "C": "I ve IV",
+            "D": "II, III ve IV",
+            "E": "Yalnız II"
+          },
+          "answer": "B",
+          "solution": "Her öncül ayrı ayrı sınandığında: I. öncülde `2'şer` yazımı yanlıştır; TDK'ye göre üleştirme sayıları rakamla değil yazıyla (`ikişer`) yazılır (`çıkınca da` doğrudur). II. öncülde `prototipteki` sıfat eki, `10 mm'den` ('milimetreden') ve bağlaç `dahi` (düzeltme işaretsiz ve ayrı) tamamen doğrudur. III. öncülde `1'inci` ('bir-inci'), `TBMM'ye` ('te-be-me-me-ye') biçimlerinin tümü doğrudur. IV. öncülde `Madem ki` yazımı yanlıştır; kalıplaşmış bağlaç `Mademki` bitişik yazılmalıdır (`5.000` ve `öngörülmektedir` doğrudur). Dolayısıyla doğru olan öncüller yalnızca `II ve III` olur (B).",
+          "trapNote": "`dahi` bağlacını `dâhi` sanarak II'yi elemek veya `1'inci` yerine `1'nci` beklemek, öncül kümesini daraltan en yaygın çeldiricilerdir.",
+          "verifyRef": "verify_trk_08_17"
+        },
+        {
+          "id": "TRK-08-18",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.14",
+            "KB2.19",
+            "KB3.2",
+            "T.Y",
+            "Dijital Okuryazarlık"
+          ],
+          "contextTag": "Kuantum Kriptografi · Çok Katmanlı Onarım",
+          "stem": "Bir kuantum kriptografi makalesinin ham taslağından alınan aşağıdaki cümle hem yazım hem de noktalama açısından hatalar içermektedir:\n\"Kuantum anahtar dağıtımı, kuramsal açıdan güvenli olsada; 12,5 km'lik fiber hatlarda ve yeraltı tünellerinde ısıl gürültü nedeniyle TDK'nın önerdiği ölçütlere göre yeniden değerlendirilmelidir.\"\nBu cümlenin TDK yazım ve noktalama kurallarına göre **eksiksiz düzeltilmiş** biçimi aşağıdakilerin hangisidir?",
+          "options": {
+            "A": "Kuantum anahtar dağıtımı, kuramsal açıdan güvenli olsa da 12,5 km'lik fiber hatlarda ve yer altı tünellerinde ısıl gürültü nedeniyle TDK'nın önerdiği ölçütlere göre yeniden değerlendirilmelidir.",
+            "B": "Kuantum anahtar dağıtımı, kuramsal açıdan güvenli olsa da 12,5 km'lık fiber hatlarda ve yeraltı tünellerinde ısıl gürültü nedeniyle TDK'nin önerdiği ölçütlere göre yeniden değerlendirilmelidir.",
+            "C": "Kuantum anahtar dağıtımı, kuramsal açıdan güvenli olsa da 12,5 km'lik fiber hatlarda ve yer altı tünellerinde ısıl gürültü nedeniyle TDK'nin önerdiği ölçütlere göre yeniden değerlendirilmelidir.",
+            "D": "Kuantum anahtar dağıtımı, kuramsal açıdan güvenli olsa da, 12,5 km'lik fiber hatlarda ve yer altı tünellerinde ısıl gürültü nedeniyle TDK'nin önerdiği ölçütlere göre yeniden değerlendirilmelidir.",
+            "E": "Kuantum anahtar dağıtımı, kuramsal açıdan güvenli olsada 12,5 km'lik fiber hatlarda ve yer altı tünellerinde ısıl gürültü nedeniyle TDK'nin önerdiği ölçütlere göre yeniden değerlendirilmelidir."
+          },
+          "answer": "C",
+          "solution": "Ham cümlede dört ayrı TDK hatası bulunmaktadır: (1) `olsada` ifadesindeki `da` bağlaçtır ve ayrı (`olsa da`) yazılmalıdır; (2) şart kipinden ve `da` bağlacından sonra `;` (veya `,`) konmaz; (3) somut yer bildiren `yeraltı` tamlaması ayrı (`yer altı`) yazılmalıdır; (4) büyük harfli kısaltmada son harf 'ke' okunduğu için `TDK'nın` değil `TDK'nin` olmalıdır. `12,5 km'lik` ('kilometrelik') ve özne sonrasındaki `dağıtımı,` virgülü doğrudur. A'da `TDK'nın`, B'de `km'lık` ve `yeraltı`, D'de yasaklı `olsa da,` virgülü, E'de `olsada` hatası kaldığından eksiksiz onarım C seçeneğidir.",
+          "trapNote": "Noktalı virgülü kaldırıp yerine virgül koyan D seçeneği (`güvenli olsa da,`), akıcı okuma yanılsamasıyla öğrencilerin en sık düştüğü çok katmanlı tuzaktır.",
+          "verifyRef": "verify_trk_08_18"
+        }
+      ]
+    }
+  ],
+  "openEnded": [
+    {
+      "id": "TRK-08-OE1",
+      "title": "Akademik Hakem Kurulu Yazım ve Noktalama Denetim Raporu",
+      "tymmCodes": [
+        "KB2.7",
+        "KB2.14",
+        "KB2.19",
+        "KB3.2",
+        "T.O",
+        "T.Y",
+        "Veri Okuryazarlığı"
+      ],
+      "totalPoints": 12,
+      "context": "Bir fen bilimleri dergisinin hakem kurulu, toplam 400 bilimsel paragraftan oluşan derlemede `İlk Tarama` ve düzeltme eğitimi sonrası yapılan `Son Tarama` aşamalarında saptanan yazım-noktalama hatalarını dört kategoride aşağıdaki sütun grafiğinde raporlamıştır. Ayrıca kurul, iki örnek ham cümleyi yazım ve noktalama denetimi için açık bırakmıştır.",
+      "svgSpec": {
+        "type": "groupedBarChart",
+        "title": "Hakem Kurulu TDK Hata Denetimi (400 Paragraf)",
+        "width": 365,
+        "height": 195,
+        "maxY": 48,
+        "stepY": 12,
+        "unit": "hata sayısı",
+        "categories": [
+          "Büyük Harf",
+          "Kesme/Kısaltma",
+          "Virgül/N.V.",
+          "Birleşik/Ayrı"
+        ],
+        "series": [
+          {
+            "name": "İlk Tarama",
+            "color": "#64748B",
+            "values": [
+              24,
+              36,
+              40,
+              20
+            ]
+          },
+          {
+            "name": "Son Tarama",
+            "color": "#BE123C",
+            "values": [
+              12,
+              9,
+              16,
+              11
+            ]
+          }
+        ]
+      },
+      "parts": [
+        {
+          "label": "a",
+          "prompt": "Grafikteki verilere göre toplam hata sayısındaki mutlak ve oransal azalmayı, oransal düşüşün en yüksek olduğu kategoriyi ve 400 paragraf üzerinden paragraf başına düşen hata yoğunluğundaki değişimi (kesirli ve ondalıklı) hesaplayınız.",
+          "points": 3
+        },
+        {
+          "label": "b",
+          "prompt": "`Virgül/N.V.` kategorisinin İlk Tarama ve Son Tarama toplam hataları içindeki paylarını ayrı ayrı hesaplayarak karşılaştırınız ve sayısal düşüşe rağmen payın neden değişmediğini matematiksel gerekçesiyle açıklayınız.",
+          "points": 3
+        },
+        {
+          "label": "c",
+          "prompt": "Şu ham cümledeki üç yazım yanlışını tespit edip gerekçeleriyle düzeltiniz ve cümlede doğru yazılmış olan kurum kısaltması tuzağını belirtiniz: \"TÜBİTAK'a sunulan raporda, 13.00'da alınan 3 kg'den hafif numunelerin yeraltı deposunda saklandığı belirtildi.\"",
+          "points": 3
+        },
+        {
+          "label": "d",
+          "prompt": "Şu cümledeki üç noktalama yanlışını bularak gerekçeleriyle düzeltiniz ve doğru bırakılması gereken düzeltme işaretli sözcüğü belirtiniz: \"Ölçümlerde iki grup ayrıldı; yüksek frekanslı ve düşük frekanslı sinyaller. Veri sayısı arttıkça, gürültü oranı düşüyor ancak, kalibrasyon hâlâ gerekiyor.\"",
+          "points": 3
+        }
+      ],
+      "rubric": [
+        {
+          "criterion": "Grafik verilerinden toplam azalma, kategori yüzdesi ve paragraf yoğunluğu hesabı",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Eksiksiz",
+              "points": 3,
+              "descriptor": "Toplam mutlak (72) ve oransal (%60) azalma, en yüksek kategori düşüşü (Kesme/Kısaltma: %75) ve yoğunluk değişimi (0,3 -> 0,12) hatasız hesaplanır."
+            },
+            {
+              "label": "Kısmi",
+              "points": 2,
+              "descriptor": "Üç alt hesaptan ikisi doğru yapılmış, birinde basit işlem veya gösterim eksikliği vardır."
+            },
+            {
+              "label": "Sınırlı",
+              "points": 1,
+              "descriptor": "Yalnızca toplam fark veya tek bir kategori oranı doğru belirlenmiştir."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Hiçbir sayısal değer doğru hesaplanmamış veya yanıt verilmemiştir."
+            }
+          ]
+        },
+        {
+          "criterion": "Virgül/N.V. paylarının karşılaştırılması ve değişmezlik gerekçesi",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Eksiksiz",
+              "points": 3,
+              "descriptor": "40/120 = 1/3 ve 16/48 = 1/3 payları doğru bulunur; hem kategori hem toplam %60 azaldığı için payın eşit kaldığı net açıklanır."
+            },
+            {
+              "label": "Kısmi",
+              "points": 2,
+              "descriptor": "Her iki pay doğru hesaplanmış ancak değişmeme gerekçesi eksik bırakılmıştır."
+            },
+            {
+              "label": "Sınırlı",
+              "points": 1,
+              "descriptor": "Yalnızca bir tarama payı doğru hesaplanmış veya oransal yorum yüzeysel kalmıştır."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Pay hesapları yanlış yapılmış veya soru yanıtsız bırakılmıştır."
+            }
+          ]
+        },
+        {
+          "criterion": "Ham cümledeki üç TDK yazım yanlışının ve tuzak kısaltmanın analizi",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Eksiksiz",
+              "points": 3,
+              "descriptor": "13.00'da -> 13.00'te, kg'den -> kg'dan ve yeraltı -> yer altı düzeltmeleri gerekçeli verilir; TÜBİTAK'a biçiminin doğru olduğu belirtilir."
+            },
+            {
+              "label": "Kısmi",
+              "points": 2,
+              "descriptor": "İki hata gerekçesiyle doğru düzeltilmiş ve TÜBİTAK'a kısmen doğru yorumlanmıştır."
+            },
+            {
+              "label": "Sınırlı",
+              "points": 1,
+              "descriptor": "Yalnızca bir yazım yanlışı doğru gerekçeyle düzeltilmiştir."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Hatalar saptanamamış veya doğru kısaltma yanlışlıkla bozulmuştur."
+            }
+          ]
+        },
+        {
+          "criterion": "Üç noktalama hatasının gerekçeli düzeltimi ve düzeltme işareti kontrolü",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Eksiksiz",
+              "points": 3,
+              "descriptor": "ayrıldı; -> ayrıldı:, arttıkça, ve ancak, virgüllerinin silinmesi gerekçelendirilir; hâlâ sözcüğünün doğru olduğu vurgulanır."
+            },
+            {
+              "label": "Kısmi",
+              "points": 2,
+              "descriptor": "Üç hatadan ikisi doğru gerekçelendirilerek düzeltilmiştir."
+            },
+            {
+              "label": "Sınırlı",
+              "points": 1,
+              "descriptor": "Yalnızca tek bir noktalama hatası doğru saptanmıştır."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Noktalama hataları tespit edilememiştir."
+            }
+          ]
+        }
+      ],
+      "sampleSolution": "(a) İlk Tarama toplamı $24+36+40+20=120$, Son Tarama toplamı ise $12+9+16+11=48$'dir. Toplam mutlak azalma $120-48=72$, oransal azalma $\\frac{72}{120}=\\frac{3}{5}=\\%60$'tır. Kategori bazında oransal düşüşler: Büyük Harf $\\frac{12}{24}=\\%50$, Kesme/Kısaltma $\\frac{27}{36}=\\frac{3}{4}=\\%75$, Virgül/N.V. $\\frac{24}{40}=\\%60$, Birleşik/Ayrı $\\frac{9}{20}=\\%45$ olduğundan en yüksek düşüş `Kesme/Kısaltma` kategorisindedir (%75). 400 paragrafta hata yoğunluğu $\\frac{120}{400}=\\frac{3}{10}=0{,}3$ değerinden $\\frac{48}{400}=\\frac{3}{25}=0{,}12$ değerine inmiştir.\n(b) `Virgül/N.V.` payı İlk Tarama'da $\\frac{40}{120}=\\frac{1}{3}$ (%33,33), Son Tarama'da ise $\\frac{16}{48}=\\frac{1}{3}$ (%33,33) olup eşittir. Bunun nedeni hem kategori sayısının hem toplam hata sayısının aynı oranda (%60) azalmasıdır; pay ve payda $0{,}4$ ile çarpıldığı için oran değişmez.\n(c) Üç yazım yanlışı: `13.00'da` -> `13.00'te` (sıfırlar okunmaz, 'on üçte'), `kg'den` -> `kg'dan` (küçük harfli ölçü açılımı 'kilogramdan'), `yeraltı` -> `yer altı` (somut yer anlamında ayrı). `TÜBİTAK'a` biçimi ise kelime gibi okunduğu için doğrudur ve kesmeyle ayrılması gerekir.\n(d) Üç noktalama yanlışı: `ayrıldı;` -> `ayrıldı:` (iki grup örnekleniyor), `arttıkça,` -> `arttıkça` (tek zarf-fiilden sonra virgül konmaz), `ancak,` -> `ancak` (bağlaçtan sonra virgül konmaz). `hâlâ` sözcüğü 'henüz' anlamında düzeltme işaretiyle doğru yazılmıştır.",
+      "verifyRef": "verify_trk_08_oe1"
+    }
+  ]
+}

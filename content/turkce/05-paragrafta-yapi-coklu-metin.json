@@ -1,0 +1,1075 @@
+{
+  "meta": {
+    "bookTitle": "MAARİF 2028 · Hibrit TYT Sayısal + Türkçe Soru Bankası",
+    "subject": "TYT Türkçe",
+    "subjectKey": "turkce",
+    "gradeLevels": [
+      9,
+      10
+    ],
+    "themeNumber": 5,
+    "themeId": "TRK-05",
+    "title": "Paragrafta Yapı, Akış ve Çoklu Bilimsel Metin Sentezi",
+    "accentColor": "#BE123C",
+    "accentDark": "#881337",
+    "pastelBg": "#FFF1F2",
+    "borderColor": "#FECDD3",
+    "estimatedPages": 10
+  },
+  "pusula": {
+    "learningOutcomes": [
+      {
+        "code": "T.O.9.5 / T.O.10.5",
+        "text": "Bilimsel ve teknik metinlerde paragraf yapısını, düşünce akışını, gönderim zincirlerini ve çoklu metinler arası karşılaştırmalı ilişkileri çözümleyebilme",
+        "processComponents": [
+          "Paragraf tamamlama, düşünce akışını bozan cümle ve ikiye bölme sorularında konu odağı ile bağlayıcı gönderim ögelerini ('bu', 'söz konusu', 'bununla birlikte') izler.",
+          "Karışık verilen bilimsel süreç cümlelerini nedensel-kronolojik öncelik sırasına ve akış şemalarına göre tekil biçimde düzenler.",
+          "Çift bilimsel metni grafik, tablo ve karar akışıyla sentezleyerek ortaklık, kısıt, ödünleşim ve çelişki yargıları kurar."
+        ]
+      },
+      {
+        "code": "T.Y.9.3 / T.Y.10.2",
+        "text": "Yapılandırılmış bilimsel metinlerde TDK yazım kurallarını, noktalama işaretlerini ve cümle içi işlevsel ilişkileri anlam açıklığını koruyacak biçimde denetleyebilme",
+        "processComponents": [
+          "Ayrı ve bitişik yazılan kalıplaşmış birleşik sözcükleri (altyapı, göz ardı, yanı sıra, sıra dışı, art arda) bilimsel metin bağlamında ayırt eder.",
+          "Zarf-fiil eki sonrası virgül yasağı, noktalı virgül ve iki noktanın işlevsel sınırlarını metin akışı içinde uygular."
+        ]
+      }
+    ],
+    "tymmBadges": {
+      "kb": [
+        "KB2.4",
+        "KB2.7",
+        "KB2.10",
+        "KB2.14",
+        "KB2.16",
+        "KB2.19",
+        "KB2.20",
+        "KB3.2",
+        "KB3.3"
+      ],
+      "alan": [
+        "T.O",
+        "T.Y",
+        "TAB2",
+        "TAB3"
+      ],
+      "egilim": [
+        "E1.3",
+        "E3.4",
+        "E3.6",
+        "E3.7",
+        "E3.9",
+        "E3.10"
+      ],
+      "sdb": [
+        "SDB1.2",
+        "SDB3.2",
+        "SDB3.3"
+      ],
+      "ede": [
+        "Dürüstlük",
+        "Sorumluluk",
+        "Çalışkanlık"
+      ],
+      "okuryazarlik": [
+        "Bilgi Okuryazarlığı",
+        "Veri Okuryazarlığı",
+        "Görsel Okuryazarlık",
+        "Dijital Okuryazarlık",
+        "Sürdürülebilirlik Okuryazarlığı"
+      ]
+    },
+    "keyFormulas": [
+      "Bir cümlede $b_i$ yerine geçen gönderim zamiri veya sıfatı, kendinden hemen önceki $b_{i-1}$ cümlesindeki kavramı karşılamıyorsa o noktada akış kırılması ya da yer değiştirme hatası vardır.",
+      "İkiye bölme sorularında doğru başlangıç cümlesi, önceki paragrafa yaslanan bağlaç ('bu yüzden', 'ancak', 'söz konusu') barındırmaz; aynı konunun yeni bir boyutunu açar.",
+      "İki metinli veri sentezinde mutlak fark ($y_2 - y_1$) ile göreli oran farkı ($\\frac{y_2 - y_1}{y_1}$) mutlaka ayrı ayrı hesaplanmalıdır.",
+      "Akış şemalı süreç sorularında her karar düğümünün 'Evet' ve 'Hayır' kolları tüm girdi durumları $(p, q, r)$ için eksiksiz izlenmelidir."
+    ],
+    "trapNotes": [
+      "Akış bozan cümle, çoğu zaman aynı bilimsel anahtar sözcüğü paylaşır; asıl kopukluk odaklanan alt boyutun (örneğin mekanik ilkeden tarihsel/altyapısal bilgiye) değişmesindedir.",
+      "Süreç sıralamasında 'ardından', 'buna bağlı olarak', 'son aşamada' gibi ipuçları kadar bir cümledeki belirsiz ad öbeğinin hangi cümlede tanımlandığına da bakılmalıdır.",
+      "Çift metin sorularında Metin I'deki tekil bilgiyi Metin II'nin teziyle birleştirip 'ikisi de onaylamaktadır' diye sunan şıklar en yaygın kapsam tuzağıdır.",
+      "Tekil zarf-fiil eki ('-arak', '-ıp', '-ınca') almış sözcükten sonra virgül konması TDK'ye göre yanlıştır; virgül yalnızca eş görevli ardışık zarf-fiiller arasında kullanılır."
+    ]
+  },
+  "tests": [
+    {
+      "tier": 1,
+      "title": "TEST 01 · KAVRAMA VE SÜREÇ GİRİŞİ",
+      "subtitle": "Paragraf İçi Akış, Yapı Bağlayıcıları ve Temel İkiye Bölme",
+      "questions": [
+        {
+          "id": "TRK-05-01",
+          "tier": 1,
+          "tymmCodes": [
+            "KB2.10",
+            "T.O",
+            "Bilgi Okuryazarlığı"
+          ],
+          "contextTag": "Biyomimetik & Akış Bozan Cümle",
+          "stem": "(I) Yusufçuk kanatlarının yüzeyi, çıplak gözle düz görünmesine karşın elektron mikroskobunda nanometre ölçeğinde dizilmiş sık sütunlar içerir. (II) Bu mikroskobik sütunlar, kanada konan bakterilerin hücre zarını tek bir noktadan delmek yerine farklı yönlere doğru gerer. (III) Zarın sütunlar arasında kalan kısımları eşik dayanımını aştığında yırtılır ve bakteri herhangi bir kimyasal madde kullanılmadan etkisiz hâle gelir. (IV) Karbonifer dönemindeki yüksek atmosferik oksijen oranı ise tarih öncesi yusufçuk akrabalarının kanat açıklığının yetmiş santimetreye ulaşmasına imkân tanımıştır. (V) Kimyasal direnç geliştirmeyen bu mekanik gerilim ilkesi, günümüzde hastane içi antibakteriyel implant kaplamalarına esin vermektedir.\n\nBu parçadaki numaralanmış cümlelerden hangisi düşüncenin akışını bozmaktadır?",
+          "options": {
+            "A": "II",
+            "B": "IV",
+            "C": "III",
+            "D": "I",
+            "E": "V"
+          },
+          "answer": "B",
+          "solution": "Parçanın I, II ve III. cümleleri sırasıyla yusufçuk kanadındaki nano-sütunların yapısını, bakteri zarını germe biçimini ve kimyasal madde olmadan mekanik yırtılma sonucunu açıklamaktadır. V. cümledeki 'bu mekanik gerilim ilkesi' ifadesi doğrudan III. cümledeki zar gerilmesi ve kimyasal kullanılmadan etkisiz hâle gelme olayına gönderim yapmaktadır. Buna karşılık IV. cümle ('Karbonifer dönemindeki yüksek atmosferik oksijen oranı...') kanat açıklığının evrimsel tarihine geçerek nano-mekanik bakterisidal odak dışına çıkar. Bu nedenle akışı bozan cümle IV'tür (B).",
+          "trapNote": "IV. cümlede 'yusufçuk' ve 'kanat' sözcüklerinin geçmesi yüzeysel konu benzerliği yaratır; V. cümlenin III. cümleye gönderim bağı görülmezse V yanlışlıkla elenebilir.",
+          "verifyRef": "verify_trk_05_01"
+        },
+        {
+          "id": "TRK-05-02",
+          "tier": 1,
+          "tymmCodes": [
+            "KB2.4",
+            "T.O",
+            "Sürdürülebilirlik Okuryazarlığı"
+          ],
+          "contextTag": "Termodinamik & Paragraf İkiye Bölme",
+          "stem": "(I) Pasif radyatif soğutma boyaları, güneş ışığının büyük bölümünü yansıtarak gündüz vakti bile yüzey sıcaklığını çevre havasının altına düşürebilir. (II) Bu etki, malzemenin ısı enerjisini atmosferin saydam olduğu $8\\text{-}13\\,\\mu\\text{m}$ dalga boyu aralığında kızılötesi ışıma olarak doğrudan uzaya göndermesine dayanır. (III) Böylece bina çatılarında elektrik harcamadan çalışan bir ısı tahliye penceresi oluşturulmuş olur. (IV) Ticari yapılarda pasif soğutma kaplamalarının uzun vadeli başarısı, yalnızca optik verime değil çevresel dayanıklılığa da bağlıdır. (V) Morötesi güneş ışınımı, yağmur suyundaki asidik kalıntılar ve şehir tozu, birkaç yıl içinde bağlayıcı polimeri sarartıp yansıtıcılığı azaltabilir. (VI) Bu nedenle mühendislik ekipleri artık kendi kendini temizleyen floropolimer tabakaları standart saha testlerine dâhil etmektedir.\n\nBu parça iki paragrafa ayrılmak istense ikinci paragraf numaralanmış cümlelerin hangisiyle başlar?",
+          "options": {
+            "A": "II",
+            "B": "III",
+            "C": "IV",
+            "D": "V",
+            "E": "VI"
+          },
+          "answer": "C",
+          "solution": "I, II ve III. cümleler pasif radyatif soğutma boyalarının fiziksel çalışma mekanizmasını (yansıtma, atmosferik pencereden kızılötesi ışıma ve elektrik gerektirmeyen ısı tahliyesi) ele almaktadır. IV. cümle ise geriye yaslanan bir zamir veya bağlaç taşımadan konuyu yeni bir eksene taşır: ticari yapılarda çevresel dayanıklılık sorunu. V. cümle bu dayanıklılığı bozan etkenleri (morötesi ışınım, asidik kalıntı, şehir tozu), VI. cümle ise buna karşı geliştirilen saha testi çözümünü aktarır. Dolayısıyla ikinci paragraf IV. cümleyle başlar (C).",
+          "trapNote": "VI. cümledeki 'Bu nedenle' ve III. cümledeki 'Böylece' ifadeleri önceki cümleye sıkı bağ kurar; oysa II. paragrafın başı bağımsız bir konu giriş cümlesi olmalıdır.",
+          "verifyRef": "verify_trk_05_02"
+        },
+        {
+          "id": "TRK-05-03",
+          "tier": 1,
+          "tymmCodes": [
+            "KB2.16",
+            "T.O",
+            "Dijital Okuryazarlık"
+          ],
+          "contextTag": "Bilişim & Paragraf Tamamlama",
+          "stem": "Sayısal veriler gürültülü bir iletişim kanalından gönderilirken tek bir bitin 0'dan 1'e ya da 1'den 0'a dönmesi alıcıdaki mesajı bozabilir. Bu sorunu fark etmek için kullanılan en temel yöntem, veri bloğunun sonuna toplam bir sayısını çift tutan tek bir eşlik (parite) biti eklemektir. İletim sırasında yalnızca bir bit tersine döndüğünde toplam tek sayıya çıktığı için alıcı hatayı hemen yakalar. ---- Dolayısıyla iki bitin aynı anda bozulduğu durumlarda bu basit kontrol hiçbir uyarı üretmeden hatalı veriyi geçerli sayar.",
+          "options": {
+            "A": "Bu nedenle parite biti, bozulan bitin konumunu belirleyip otomatik olarak düzeltebilir.",
+            "B": "Özellikle fiber optik hatlarda gönderim hızı arttıkça veri paketlerinin boyutu kısaltılır.",
+            "C": "Oysa tek bir eşlik biti eklemek, kanalın bant genişliğini yarı yarıya düşüren ağır bir yüktür.",
+            "D": "Üstelik tek bitlik hatalar dahi yalnızca toplam bir sayısı sıfıra indiğinde algılanabilmektedir.",
+            "E": "Ancak çift sayıdaki bit değişimi parite toplamını koruduğundan, eşzamanlı bozulmalar birbirini gizler."
+          },
+          "answer": "E",
+          "solution": "Boşluktan önceki cümle tek bitlik hatanın toplamı tek sayıya çevirerek yakalandığını belirtir. Boşluktan sonraki 'Dolayısıyla iki bitin aynı anda bozulduğu durumlarda bu basit kontrol hiçbir uyarı üretmeden...' cümlesi ise çift sayıda bozulmanın yakalanamama nedenini istemektedir. E seçeneği ('Ancak çift sayıdaki bit değişimi parite toplamını koruduğundan...') hem 'Ancak' zıtlık bağlacıyla önceki başarıyı sınırlar hem de sonraki 'Dolayısıyla' sonucunun mantıksal gerekçesini eksiksiz kurar. Diğer seçenekler düzeltme yeteneği, hız/bant genişliği veya yanlış algılama koşulu iddia ederek metinle çelişir.",
+          "trapNote": "A seçeneğindeki 'otomatik olarak düzeltebilir' ifadesi, hata sezme (detection) ile hata düzeltme (correction) kavramlarını karıştıran tipik bilişim çeldiricisidir.",
+          "verifyRef": "verify_trk_05_03"
+        }
+      ]
+    },
+    {
+      "tier": 2,
+      "title": "TEST 02 · BAĞLAM, DENEY VE VERİ",
+      "subtitle": "Süreç Sıralaması, Cümle Yer Değiştirme, Veri Grafikleri ve Metin İçi İşlevsel Dil",
+      "questions": [
+        {
+          "id": "TRK-05-04",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.10",
+            "T.O",
+            "E3.6"
+          ],
+          "contextTag": "Biyofizik & Cümle Yer Değiştirme",
+          "stem": "(I) Göçmen kuşların binlerce kilometrelik gece uçuşlarında Dünya'nın zayıf manyetik alanını nasıl algıladığı uzun yıllar yalnızca gözdeki demir kristalleriyle açıklanmaya çalışıldı. (II) Oluşan bu eşleşmemiş elektron çiftleri, manyetik alanın eğim açısına duyarlı kimyasal tepkime oranları üreterek retinaya farklı ışık-gölge desenleri biçiminde sinyal gönderir. (III) Mavi foton bu proteindeki bir molekülü uyardığında, spinleri birbiriyle bağlantılı iki serbest elektron yani radikal çift oluşur. (IV) Yakın dönemdeki biyofizik araştırmaları ise odak noktasını göz ağ tabakasındaki kriptokrom proteinlerine ve mavi ışığın tetiklediği kuantum olaylarına kaydırdı. (V) Böylece kuş, manyetik kuzeyi soyut bir sayı olarak değil, doğrudan görüş alanı üzerine binen yönelim çizgisi olarak algılar.\n\nBu parçadaki numaralanmış cümlelerden hangi ikisinin yer değiştirmesi anlam akışını düzeltir?",
+          "options": {
+            "A": "II ile IV",
+            "B": "I ile III",
+            "C": "II ile III",
+            "D": "III ile IV",
+            "E": "IV ile V"
+          },
+          "answer": "A",
+          "solution": "II. cümledeki 'Oluşan bu eşleşmemiş elektron çiftleri' ifadesi, daha önce elektron çiftinin oluşumunu anlatan bir cümlenin varlığını zorunlu kılar. Oysa II. cümleden önce yalnızca I. cümlede demir kristallerinden söz edilmektedir. IV. cümle mavi ışık ve kriptokrom proteinlerini sahneye çıkarır; III. cümle ('Mavi foton bu proteindeki...') ise doğrudan IV. cümledeki 'mavi ışık' ve 'kriptokrom proteini'ne bağlanıp radikal çiftin oluşumunu tanımlar. II. cümle de III'ten sonra gelerek 'bu eşleşmemiş elektron çiftleri' gönderimini karşılar ve V. cümledeki 'Böylece' sonucunu hazırlar. II ile IV yer değiştirildiğinde doğru sıralama I-IV-III-II-V olur (A).",
+          "trapNote": "II ile III yer değiştirilirse 'I-III-II-IV-V' dizisi doğar; 'Mavi foton bu proteindeki' ifadesi kriptokrom proteini (IV) henüz tanıtılmadan kullanıldığı için gönderim hatası oluşur.",
+          "verifyRef": "verify_trk_05_04"
+        },
+        {
+          "id": "TRK-05-05",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.14",
+            "TAB2",
+            "Görsel Okuryazarlık"
+          ],
+          "contextTag": "Astronomi & Akış Şeması Sıralaması",
+          "stem": "Bir uzay teleskobunda ham dedektör karesi aşağıdaki kalibrasyon akış şemasına göre işlenmektedir. Buna göre bir pikseli $3\\sigma$ eşiğini aşan anormal bir kare için bu süreci eksiksiz ve mantıklı biçimde anlatan aşağıdaki numaralanmış cümlelerin doğru sıralaması hangisidir?\n\n(I) Ardından piksel duyarlılığındaki bölgesel eşitsizlikler düz alan kalibrasyonuyla dengelenir.\n(II) Yığılma havuzunda toplanan tüm düzeltilmiş kareler, son aşamada astrometrik hizalamadan geçirilir.\n(III) İşlem, sensörün ışıksız ortamda ürettiği karanlık akım gürültüsünün ham kareden çıkarılmasıyla başlar.\n(IV) Eşiği aşan piksel önce medyan filtrelemeden geçirilir, düzeltildikten sonra yığılma havuzuna eklenir.\n(V) Sonraki adımda sinyal düzeyi $3\\sigma$ eşiğini aşıp aşmadığı bakımından test edilir.",
+          "svgSpec": {
+            "type": "flowchart",
+            "width": 390,
+            "height": 340,
+            "nodes": [
+              {
+                "id": "S",
+                "kind": "start",
+                "x": 195,
+                "y": 24,
+                "label": "Başla"
+              },
+              {
+                "id": "P1",
+                "kind": "process",
+                "x": 195,
+                "y": 74,
+                "w": 152,
+                "h": 30,
+                "label": "Karanlık Akım Çıkarımı"
+              },
+              {
+                "id": "P2",
+                "kind": "process",
+                "x": 195,
+                "y": 124,
+                "w": 152,
+                "h": 30,
+                "label": "Düz Alan Kalibrasyonu"
+              },
+              {
+                "id": "D1",
+                "kind": "decision",
+                "x": 195,
+                "y": 184,
+                "w": 126,
+                "h": 48,
+                "label": "Sinyal > 3σ?"
+              },
+              {
+                "id": "P3",
+                "kind": "process",
+                "x": 86,
+                "y": 246,
+                "w": 116,
+                "h": 32,
+                "label": "Medyan Filtrele"
+              },
+              {
+                "id": "P4",
+                "kind": "process",
+                "x": 294,
+                "y": 246,
+                "w": 116,
+                "h": 32,
+                "label": "Yığılmaya Ekle"
+              },
+              {
+                "id": "P5",
+                "kind": "process",
+                "x": 195,
+                "y": 308,
+                "w": 152,
+                "h": 30,
+                "label": "Astrometrik Hizalama"
+              }
+            ],
+            "edges": [
+              {
+                "from": "S",
+                "to": "P1",
+                "fromSide": "bottom",
+                "toSide": "top"
+              },
+              {
+                "from": "P1",
+                "to": "P2",
+                "fromSide": "bottom",
+                "toSide": "top"
+              },
+              {
+                "from": "P2",
+                "to": "D1",
+                "fromSide": "bottom",
+                "toSide": "top"
+              },
+              {
+                "from": "D1",
+                "to": "P3",
+                "fromSide": "left",
+                "toSide": "top",
+                "label": "Evet",
+                "labelDx": -10,
+                "labelDy": -8
+              },
+              {
+                "from": "D1",
+                "to": "P4",
+                "fromSide": "right",
+                "toSide": "top",
+                "label": "Hayır",
+                "labelDx": 10,
+                "labelDy": -8
+              },
+              {
+                "from": "P3",
+                "to": "P4",
+                "fromSide": "right",
+                "toSide": "left",
+                "label": "Düzelt",
+                "labelDy": -13
+              },
+              {
+                "from": "P4",
+                "to": "P5",
+                "fromSide": "bottom",
+                "toSide": "right",
+                "label": "Hazır",
+                "labelDx": 16,
+                "labelDy": 10
+              }
+            ]
+          },
+          "options": {
+            "A": "III - I - IV - V - II",
+            "B": "III - V - I - IV - II",
+            "C": "I - III - V - IV - II",
+            "D": "III - I - V - IV - II",
+            "E": "III - I - V - II - IV"
+          },
+          "answer": "D",
+          "solution": "Akış şeması doğrudan izlendiğinde başlangıç düğümünden sonraki ilk işlem karanlık akım çıkarımıdır (III). Bunu düz alan kalibrasyonu (I) izler. Sonrasında karar elmasında 'Sinyal > 3σ?' kontrolü yapılır (V). Soruda sinyalin 3σ eşiğini aştığı belirtildiğinden 'Evet' kolu izlenir: önce medyan filtreleme uygulanır, ardından düzeltilmiş kare yığılma havuzuna eklenir (IV). Son işlem ise astrometrik hizalamadır (II). Dolayısıyla tek geçerli sıralama III - I - V - IV - II olup doğru yanıt D'dir.",
+          "trapNote": "A seçeneği test (V) ile müdahale (IV) sırasını tersine çevirir; E seçeneği ise yığılmaya ekleme tamamlanmadan astrometrik hizalamaya geçerek şemadaki P4 -> P5 ok yönünü bozar.",
+          "verifyRef": "verify_trk_05_05"
+        },
+        {
+          "id": "TRK-05-06",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.7",
+            "T.O",
+            "Sorumluluk"
+          ],
+          "contextTag": "Genetik & Paragraf İkiye Bölme",
+          "stem": "(I) Hücre çekirdeğindeki DNA dizisi değişmese de belirli gen bölgelerine eklenen metil grupları yaşla birlikte düzenli örüntüler oluşturur. (II) İstatistiksel modeller bu metilasyon izlerini okuyarak kişinin kronolojik yaşından bağımsız biyolojik yaşını birkaç yıllık hata payıyla tahmin edebilmektedir. (III) Ticari laboratuvarların sunduğu biyolojik yaş raporları, klinik alanın dışında sigorta fiyatlandırması ve işe alım süreçlerinde ciddi mahremiyet sorunları yaratmaktadır. (IV) Çevresel yaşam koşullarını ve ekonomik eşitsizlikleri yansıtan bu skorlar, bireylerin kontrolü dışındaki etkenler nedeniyle ayrımcılığa uğramasına zemin hazırlayabilir. (V) Üstelik farklı laboratuvarların kullandığı algoritmalar şeffaf olmadığından aynı örnek iki farklı raporda birbirinden belirgin biçimde sapabilir. (VI) Bu tablo, genetik verilerin yalnızca bilimsel geçerlilik değil açık rıza ve yasal koruma ölçütleriyle de düzenlenmesini zorunlu kılmaktadır.\n\nBu parça iki paragrafa ayrılmak istense ikinci paragraf numaralanmış cümlelerin hangisiyle başlar?",
+          "options": {
+            "A": "II",
+            "B": "III",
+            "C": "IV",
+            "D": "V",
+            "E": "VI"
+          },
+          "answer": "B",
+          "solution": "I ve II. cümleler epigenetik saatlerin biyolojik mekanizmasını (DNA metilasyonu) ve istatistiksel tahmin başarısını tanımlayarak birinci paragrafı oluşturur. III. cümleden itibaren metnin konusu temel bilim ölçümünden toplumsal-etik/yasal riske (sigorta, işe alım ve mahremiyet sorunları) geçmektedir. IV. cümle bu risklerin ayrımcılık boyutunu, V. cümle algoritma şeffafsızlığını, VI. cümle ise yasal düzenleme gereğini sürdürür. İkinci paragraf III. cümleyle başlamalıdır (B).",
+          "trapNote": "İlk paragrafın yalnızca iki cümleden oluşması bazı öğrencileri III'ü seçmekten alıkoyar ve V'teki 'Üstelik' geçişine yöneltir; oysa paragraf uzunluğu değil anlam odağındaki kırılma belirleyicidir.",
+          "verifyRef": "verify_trk_05_06"
+        },
+        {
+          "id": "TRK-05-07",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.14",
+            "TAB3",
+            "Veri Okuryazarlığı"
+          ],
+          "contextTag": "Biyopolimerler & Çift Metin Grafiği",
+          "stem": "Metin I, mısır nişastasından üretilen PLA ambalaj filminin yüksek sıcaklık ve nem içeren endüstriyel kompost dışında yavaş parçalandığını savunmaktadır. Metin II ise selüloz ve kitosan bileşenli kompozit filmin doğal mikroorganizmalarca çok daha kolay sindirildiğini ileri sürmektedir. Aşağıdaki grafik, iki malzemenin dört farklı ortamda 90 gün sonunda kaybettiği kütle yüzdelerini göstermektedir.\n\nİki metin ve grafik verileri birlikte değerlendirildiğinde aşağıdakilerden hangisine **ulaşılamaz**?",
+          "svgSpec": {
+            "type": "groupedBarChart",
+            "title": "90 Günlük Biyobozunma Oranı (%)",
+            "width": 360,
+            "height": 190,
+            "maxY": 100,
+            "stepY": 20,
+            "unit": "Birim: %",
+            "categories": [
+              "Kompost",
+              "Toprak",
+              "Tatlı Su",
+              "Deniz"
+            ],
+            "series": [
+              {
+                "name": "Metin I (PLA)",
+                "values": [
+                  72,
+                  24,
+                  16,
+                  8
+                ],
+                "color": "#475569"
+              },
+              {
+                "name": "Metin II (Kitosan)",
+                "values": [
+                  84,
+                  52,
+                  40,
+                  36
+                ],
+                "color": "#BE123C"
+              }
+            ]
+          },
+          "options": {
+            "A": "Test edilen dört ortamın tamamında kitosan film, PLA filmden daha yüksek kütle kaybına uğramıştır.",
+            "B": "İki malzeme arasındaki en büyük mutlak puan farkı (28 puan), toprak ve deniz ortamlarında eşitlenmiştir.",
+            "C": "Kitosan filmin PLA filmine kıyasla ulaştığı en yüksek göreli bozunma katı deniz ortamında (4,5 kat) gözlenmiştir.",
+            "D": "Dört ortamın eşit ağırlıklı ortalaması alındığında PLA %30, kitosan kompozit ise %53 kütle kaybına ulaşmıştır.",
+            "E": "Eşit ağırlıklı ortalamada PLA filmin 90 günlük bozunma oranı, kitosan kompozitin üçte ikisinden fazladır."
+          },
+          "answer": "E",
+          "solution": "Grafik değerleri PLA = [72, 24, 16, 8] ve Kitosan = [84, 52, 40, 36] şeklindedir. Her dört ortamda da Kitosan > PLA olduğundan A doğrudur. Mutlak farklar sırasıyla 84-72 = 12, 52-24 = 28, 40-16 = 24 ve 36-8 = 28 puan olduğundan en yüksek mutlak fark 28 puanla toprak ve denizde eşitlenmiştir (B doğru). Göreli oranlar (Kitosan/PLA) Kompostta 84/72 ≈ 1,17; Toprakta 52/24 ≈ 2,17; Tatlı Suda 40/16 = 2,5 ve Denizde 36/8 = 4,5 kattır (C doğru). Eşit ağırlıklı ortalamalar PLA için (72+24+16+8)/4 = 120/4 = %30, Kitosan için (84+52+40+36)/4 = 212/4 = %53'tür (D doğru). E seçeneği 30 > (2/3)·53 iddiasını öne sürer; oysa 3·30 = 90 < 106 = 2·53 (yani (2/3)·53 = 106/3 ≈ 35,33 > 30) olduğundan bu oran 30/53 < 2/3 biçimindedir ve E'ye ulaşılamaz.",
+          "trapNote": "30 ile 53 sayıları zihinsel yuvarlamayla 30/45 = 2/3 sanılabilir; kesin karşılaştırmada 3 · 30 = 90 ile 2 · 53 = 106 çarpımları kontrol edilmelidir.",
+          "verifyRef": "verify_trk_05_07"
+        },
+        {
+          "id": "TRK-05-08",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.10",
+            "T.Y",
+            "Bilgi Okuryazarlığı"
+          ],
+          "contextTag": "TDK Yazım & Metin İçi İşlev",
+          "stem": "Yerçekimi dalgası gözlemevleri, uzay-zamandaki atom çekirdeğinden bile küçük titreşimleri yakalayabilmek için uluslararası bir **iş birliği** (I) içinde çalışır. Bu düzeneklerde **sıra dışı** (II) bir hassasiyet gerektiğinden kilometrelerce uzanan vakum tünelleri yer sarsıntılarından yalıtılır. Ne var ki veri temizleme aşamasında düşük genlikli termal gürültüleri **gözardı** (III) etmek tüm ölçüm zincirini geçersiz kılabilir. Bu nedenle modern gözlemevlerinin **altyapı** (IV) yatırımları kadar sayısal filtreleme yazılımları da önem taşır ve sinyaller iki uzak istasyonda **art arda** (V) doğrulanır.\n\nBu parçada numaralanmış sözlerden hangisinin yazımı TDK kurallarına göre **yanlıştır**?",
+          "options": {
+            "A": "I",
+            "B": "II",
+            "C": "III",
+            "D": "IV",
+            "E": "V"
+          },
+          "answer": "C",
+          "solution": "TDK Güncel Türkçe Sözlük kurallarına göre 'iş birliği' (I), 'sıra dışı' (II) ve ikileme niteliğindeki 'art arda' (V) sözleri ayrı; 'altyapı' (IV) sözcüğü ise kalıplaşmış bir kavram olarak bitişik yazılır. Buna karşılık III numaralı 'gözardı' yazımı yanlıştır; deyimleşmiş bu söz öbeği TDK'ye göre mutlaka 'göz ardı' biçiminde ayrı yazılmalıdır. Doğru yanıt C'dir.",
+          "trapNote": "'Altyapı' bitişik yazıldığı için öğrenciler benzer yapıdaki 'göz ardı' ifadesini de bitişik, 'iş birliği' ile 'sıra dışı' ifadelerini ise yanlışlıkla bitişik sanabilmektedir.",
+          "verifyRef": "verify_trk_05_08"
+        },
+        {
+          "id": "TRK-05-09",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.14",
+            "T.O",
+            "Dijital Okuryazarlık"
+          ],
+          "contextTag": "Yapay Zekâ & Süreç Sıralaması",
+          "stem": "Erişim destekli üretim (RAG) mimarisinin çalışma aşamalarını açıklayan aşağıdaki numaralanmış cümleler anlamlı ve kurallı bir paragraf oluşturacak biçimde sıralandığında **doğru dizi** aşağıdakilerden hangisi olur?\n\n(I) Bu gömme vektörleri, daha sonra bir vektör veri tabanında hızlı arama yapılabilecek biçimde dizinlenir.\n(II) Kullanıcıdan gelen soru da aynı matematiksel modele aktarılarak sorgu vektörüne dönüştürülür ve en yakın metin parçaları geri çağrılır.\n(III) Büyük dil modellerinde kaynak dışı bilgi üretimini azaltmak amacıyla belgeler önce örtüşen küçük metin parçalarına bölünür.\n(IV) Son aşamada dil modeli, hem orijinal soruyu hem de getirilen kanıt parçalarını birlikte okuyarak dayanaklı bir yanıt sentezler.\n(V) Bölünen her parça, anlamsal içeriğini sayısal koordinatlarla temsil eden bir gömme vektörüne çevrilir.",
+          "options": {
+            "A": "III - V - I - II - IV",
+            "B": "III - I - V - II - IV",
+            "C": "III - V - II - I - IV",
+            "D": "V - III - I - II - IV",
+            "E": "III - V - I - IV - II"
+          },
+          "answer": "A",
+          "solution": "Giriş cümlesi amacı ve ilk adımı ('belgeler önce... bölünür') veren III'tür. V. cümle 'Bölünen her parça' bağıyla III'ten hemen sonra gelip gömme vektörünü tanımlar. I. cümle 'Bu gömme vektörleri' gönderimini alarak dizinleme aşamasını kurar. II. cümle kullanıcı sorusunu 'aynı matematiksel modele' sokup en yakın parçaları veri tabanından geri çağırır. IV. cümle ise 'Son aşamada' ve 'getirilen kanıt parçalarını' ifadeleriyle süreci sonlandırır. Bu nedenle tek tutarlı dizi III - V - I - II - IV'tür (A).",
+          "trapNote": "B seçeneğinde 'Bu gömme vektörleri' (I) ifadesi vektör kavramını üreten V. cümleden önceye gelerek gönderim hatası oluşturur; C seçeneğinde ise dizinleme yapılmadan geri çağırma gerçekleşmez.",
+          "verifyRef": "verify_trk_05_09"
+        },
+        {
+          "id": "TRK-05-10",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.14",
+            "TAB3",
+            "Veri Okuryazarlığı"
+          ],
+          "contextTag": "Biyomalzeme & Çift Metin Trendi",
+          "stem": "İki farklı araştırma makalesi, ağız yoluyla alınan bir etken maddeyi taşıyan akıllı hidrojelleri incelemektedir. Metin I'deki **kitosan** hidrojel asidik ortamda şişip ilacı hızla salarken nötr/bazik ortamda büzüşmektedir. Metin II'deki **aljinat** hidrojel ise mide asidinde ilacı sıkıca koruyup bağırsak pH'sinde (pH 7-8) yüksek salım gerçekleştirmektedir. Grafik, beş farklı pH değerinde 6 saatlik kümülatif ilaç salım yüzdelerini vermektedir.\n\nİki metin ve grafik verileri birlikte değerlendirildiğinde aşağıdaki yargılardan hangisi **kesin olarak doğrudur**?",
+          "svgSpec": {
+            "type": "lineChart",
+            "title": "6 Saatte Kümülatif İlaç Salımı (%)",
+            "width": 360,
+            "height": 195,
+            "minY": 0,
+            "maxY": 100,
+            "stepY": 20,
+            "unit": "Birim: %",
+            "categories": [
+              "pH 2",
+              "pH 4",
+              "pH 6",
+              "pH 7",
+              "pH 8"
+            ],
+            "series": [
+              {
+                "name": "Metin II (Aljinat)",
+                "values": [
+                  12,
+                  20,
+                  62,
+                  80,
+                  92
+                ],
+                "color": "#BE123C"
+              },
+              {
+                "name": "Metin I (Kitosan)",
+                "values": [
+                  86,
+                  72,
+                  42,
+                  26,
+                  16
+                ],
+                "color": "#334155",
+                "dashed": true
+              }
+            ]
+          },
+          "options": {
+            "A": "İki hidrojelin doğrusal salım eğrilerinin kesiştiği pH değeri 2 ile 4 arasındadır.",
+            "B": "pH 2'den pH 8'e geçildiğinde kitosan ve aljinat taşıyıcıların mutlak salım değişimi eşit (70 puan) olmuştur.",
+            "C": "Tüm pH değerlerinde aljinatın salım yüzdesi kitosandan daha yüksek kalmıştır.",
+            "D": "Mide asidinde ilacı koruyup bağırsakta serbest bırakmak için pH 6'dan itibaren kitosanı geçen aljinat taşıyıcı uygundur.",
+            "E": "pH 6'dan pH 8'e geçildiğinde kitosan taşıyıcıdaki salım düşüşü, aljinattaki salım artışından daha fazladır."
+          },
+          "answer": "D",
+          "solution": "Veriler incelendiğinde Aljinat = [12, 20, 62, 80, 92] (sürekli artış, pH 2->8 toplam +80 puan) ve Kitosan = [86, 72, 42, 26, 16] (sürekli düşüş, pH 2->8 toplam -70 puan) şeklindedir. Eğriler pH 4'te (Aljinat 20 < Kitosan 72) ve pH 6'da (Aljinat 62 > Kitosan 42) yön değiştirdiğinden kesişim pH 4 ile pH 6 arasındadır (doğrusal ara değerle yaklaşık 5,44; A yanlıştır). Mutlak toplam değişimler 80 ve 70 puan olup eşit değildir (B yanlıştır). pH 2 ve pH 4'te Kitosan > Aljinat olduğundan C yanlıştır. pH 6->8 aralığında Kitosan 42-16 = 26 puan düşerken Aljinat 92-62 = 30 puan artmıştır (E yanlıştır). pH 2'de yalnızca %12 salıp pH 7'de %80 ve pH 8'de %92 salım sağlayan aljinat bağırsak hedefli salıma uygundur; doğru yanıt D'dir.",
+          "trapNote": "A ve E şıkları, grafiğin yön değişimi noktasını ve sağ uçtaki eğimi göz kararı okuyup çıkarma işlemi yapmayan öğrencileri hedefleyen sayısal okuma tuzaklarıdır.",
+          "verifyRef": "verify_trk_05_10"
+        }
+      ]
+    },
+    {
+      "tier": 3,
+      "title": "TEST 03 · 2028 ÖSYM TAVAN VE ZENGİNLEŞTİRME",
+      "subtitle": "Çift Bilimsel Metin Sentezi, Çoklu Akış Denetimi ve İleri Karşılaştırmalı Yargılar",
+      "questions": [
+        {
+          "id": "TRK-05-11",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.19",
+            "KB3.3",
+            "T.O"
+          ],
+          "contextTag": "Çift Metin · CRISPR & Prime Editing",
+          "stem": "**Metin I:** Klasik CRISPR-Cas9 sistemi, hedef DNA bölgesinin her iki zincirini birden keserek çalışır. Hücre bu çift zincir kırığını çoğu zaman hata eğilimli bir onarım mekanizmasıyla kapatmaya çalıştığından hedeflenmeyen ekleme veya silme mutasyonları ortaya çıkabilmektedir.\n\n**Metin II:** Birincil düzenleme (prime editing) tekniğinde ise Cas9 enziminin yalnızca tek zincirde çentik açacak biçimde uyarlanmış bir sürümü ters transkriptaz enzimiyle birleştirilir. Bu yapı çift zincir kırığı yaratmadan istenen baz değişimini doğrudan yazar; ancak birleşik molekülün büyük kütlesi nedeniyle hedef hücre içine virüssüz veya virüslü taşıyıcıyla iletim verimi klasik sisteme göre belirgin biçimde düşer.\n\nMetin II'nin Metin I ile olan yapısal ve bilimsel ilişkisi aşağıdakilerin hangisinde en doğru özetlenmiştir?",
+          "options": {
+            "A": "Metin I'deki çift zincir kesimi bulgusunun tamamen yanlış anlaşıldığını öne sürüp eski yöntemin tüm kullanım alanlarını reddetmektedir.",
+            "B": "Metin I'deki güvenlik kısıtını azaltan daha kontrollü bir mekanizma tanıtmakta, ancak bu iyileştirmenin yeni bir mühendislik ödünleşimi getirdiğini vurgulamaktadır.",
+            "C": "Metin I'in ulaştığı verimlilik sonuçlarını bağımsız bir hücre hattında doğrulayarak taşıyıcı boyutunun önemli olmadığını kanıtlamaktadır.",
+            "D": "Metin I ile aynı onarım mekanizmasını kullanarak mutasyon hızını artırmayı hedefleyen tamamlayıcı bir protokol sunmaktadır.",
+            "E": "Metin I'de sözü edilmeyen etik tartışmalara odaklanarak teknik karşılaştırmayı bütünüyle hukuki bir zemine çekmektedir."
+          },
+          "answer": "B",
+          "solution": "Metin I, klasik CRISPR-Cas9'un çift zincir kesiminden doğan istenmeyen mutasyon riskini tanımlamaktadır. Metin II bu riski azaltan tek zincir çentiği ve ters transkriptaz tabanlı bir yöntem önerir; ancak hemen ardından büyük molekül boyutunun hücre içi iletim verimini düşürdüğünü belirterek tipik bir güvenlik-iletim ödünleşimini (trade-off) ortaya koyar. B seçeneği bu iki yönlü ilişkiyi eksiksiz yansıtır. A aşırı genelleme, C ters sonuç, D hedef çarpıtması, E ise metin dışı konu kayması nedeniyle elenir.",
+          "trapNote": "Öğrenciler genellikle yeni teknolojiyi anlatan Metin II'yi 'önceki yöntemi bütünüyle geçersiz kıldı' şeklinde okumaya meyillidir; oysa 'ancak' sonrasındaki taşıyıcı boyutu kısıtı mutlak üstünlük yorumunu engeller.",
+          "verifyRef": "verify_trk_05_11"
+        },
+        {
+          "id": "TRK-05-12",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.10",
+            "KB2.16",
+            "T.O"
+          ],
+          "contextTag": "Mantık & Akış Bozan Cümle",
+          "stem": "(I) En az üç adayın yer aldığı sıralama sistemlerinde bireysel tercihleri tutarlı ve adil bir toplumsal karara dönüştürmek sezgilerin öngördüğünden çok daha zordur. (II) Büyük ölçekli elektronik oylama altyapılarında oyların iletim güvenliğini korumak için asimetrik anahtar yönetimi ve yedekli sunucu mimarileri tercih edilmektedir. (III) İktisatçı ve mantıkçı Kenneth Arrow, ideal bir oylama kuralının en azından oybirliği, diktatörlüksüzlük ve alakasız seçeneklerin bağımsızlığı gibi makul aksiyomları birlikte sağlamasını beklemiştir. (IV) Matematiksel ispatlar ise bu koşulların tamamını aynı anda yerine getiren hiçbir evrensel sıralama kuralının var olamayacağını göstermiştir. (V) Dolayısıyla seçim kuramı, kusursuz bir yöntem arayışından çok hangi adalet ölçütünden ödün verileceğini şeffaf biçimde belirleme sanatına dönüşür.\n\nBu parçadaki numaralanmış cümlelerden hangisi düşüncenin akışını bozmaktadır?",
+          "options": {
+            "A": "II",
+            "B": "I",
+            "C": "III",
+            "D": "IV",
+            "E": "V"
+          },
+          "answer": "A",
+          "solution": "I. cümle üç veya daha fazla adaylı sıralama sistemlerinin matematiksel-mantıksal zorluğunu ortaya koyar. III. cümle bu zorluğu Arrow'un aksiyomlarıyla somutlaştırır; IV. cümle 'bu koşulların tamamını' diyerek doğrudan III. cümledeki aksiyomlara gönderim yapar ve imkânsızlık sonucunu verir; V. cümle ise bu sonucun çıkarımını sunar. II. cümle ise siber güvenlik ve sunucu yedekliliği gibi donanımsal/altyapısal bir soruna saparak aksiyomatik seçim kuramı akışını kırar. Doğru yanıt A'dır.",
+          "trapNote": "II. cümledeki 'oylama' ve 'oyların' sözcükleri I. cümlenin doğrudan devamı izlenimi verebilir; oysa konu tercihin toplanma mantığı değil veri güvenliği mühendisliğidir.",
+          "verifyRef": "verify_trk_05_12"
+        },
+        {
+          "id": "TRK-05-13",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.19",
+            "TAB3",
+            "Veri Okuryazarlığı"
+          ],
+          "contextTag": "Yapay Zekâ & Çift Metin Sentezi",
+          "stem": "**Metin I:** Dil modelleri daha düşük perpleksite (şaşkınlık skoru) ürettiğinde sonraki sözcüğü daha isabetli tahmin ediyor kabul edilir ve genel kıyaslamalarda metin akıcılığı artmış görünür.\n\n**Metin II:** Modeller art arda önceki nesillerin ürettiği sentetik verilerle yeniden eğitildiğinde 'model çöküşü' yaşanabilir; bu süreçte sık rastlanan kalıplar güçlenirken dağılımın kuyruğundaki nadir bilgi ve olgular hızla silinir.\n\nAşağıdaki tablo, bir dil modelinin artan sentetik veri oranıyla dört farklı eğitim neslindeki performans ölçümlerini özetlemektedir. İki metin ve tablo birlikte değerlendirildiğinde aşağıdakilerden hangisine **kesin olarak ulaşılır**?",
+          "table": {
+            "headers": [
+              "Eğitim Nesli",
+              "Sentetik Veri (%)",
+              "Ana Akım Doğruluk (%)",
+              "Nadir Örnek Yakalama (%)",
+              "Perpleksite (düşük = iyi)"
+            ],
+            "rows": [
+              [
+                "Nesil 0",
+                "0",
+                "88",
+                "72",
+                "12"
+              ],
+              [
+                "Nesil 1",
+                "50",
+                "89",
+                "60",
+                "11"
+              ],
+              [
+                "Nesil 2",
+                "75",
+                "87",
+                "45",
+                "10"
+              ],
+              [
+                "Nesil 4",
+                "100",
+                "84",
+                "18",
+                "9"
+              ]
+            ]
+          },
+          "options": {
+            "A": "Perpleksite skorunun düşmesi her nesilde nadir örnek yakalama başarısını da eşzamanlı olarak artırmaktadır.",
+            "B": "Nesil 0'dan Nesil 4'e ana akım doğruluktaki göreli düşüş, nadir örnek yakalamadaki göreli düşüşten daha büyüktür.",
+            "C": "Metin II'nin model çöküşü uyarısı tablodaki verilerle tamamen çürütülmüştür çünkü Nesil 4 en düşük perpleksiteye sahiptir.",
+            "D": "Sentetik veri oranı %50'ye çıktığında hem ana akım doğruluk hem de nadir örnek yakalama oranı birlikte yükselmiştir.",
+            "E": "Nesil 0'dan Nesil 4'e perpleksite %25 iyileşirken nadir örnek yakalamanın %75 düşmesi, Metin II'nin kuyruk kaybı uyarısını doğrulamaktadır."
+          },
+          "answer": "E",
+          "solution": "Tablodan Nesil 0 ve Nesil 4 karşılaştırıldığında: Perpleksite 12'den 9'a inerek (12-9)/12 = 3/12 = %25 oranında iyileşmiştir. Ana akım doğruluk 88'den 84'e düşmüştür (mutlak 4 puan, göreli 4/88 ≈ %4,55 düşüş). Buna karşılık nadir örnek yakalama oranı 72'den 18'e gerilemiştir (mutlak 54 puan, göreli 54/72 = 3/4 = %75 düşüş). Ayrıca Nesil 1'de (%50 sentetik) ana akım 88->89 artsa da nadir örnek 72->60 düşmüştür (D yanlış). Dolayısıyla tek başına düşük perpleksite (Metin I ölçütü) sağlıklı genellemeyi garanti etmez; veriler Metin II'deki kuyruk kaybını nicel olarak doğrular (E).",
+          "trapNote": "B seçeneği ana akım ve nadir düşüş oranlarını karıştırır; C seçeneği ise perpleksite iyileşmesini (Metin I) tek başarı ölçütü sayarak Metin II'nin uyardığı kör noktaya düşer.",
+          "verifyRef": "verify_trk_05_13"
+        },
+        {
+          "id": "TRK-05-14",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.14",
+            "KB3.2",
+            "Görsel Okuryazarlık"
+          ],
+          "contextTag": "Radyoastronomi & Akış-Metin Sentezi",
+          "stem": "**Metin I:** Uzay kaynaklı bir radyo sinyali arayan ekip, ilk aşamada sinyalin dar bantlı olmasını bekler; geniş bantlı sinyaller genellikle yerel elektronik parazit (RFI) sayılır. Adayın onaylanması için aynı gökyüzü koordinatında tekrarlanması şarttır.\n\n**Metin II:** Geliştirilen protokolde ana gözlem ışınına ek olarak bir de gökyüzünün farklı noktasına bakan yan referans ışını eklenir. Aynı anda yan ışında da beliren sinyaller atmosfer veya yer kaynaklı RFI kabul edilerek tekrar testine bile alınmadan elenir.\n\nBir gözlem gecesinde kaydedilen K, L, M, N sinyalleri şu özelliktedir:\n• **K:** Dar bantlı, yan ışında yok, tekrarlandı.\n• **L:** Dar bantlı, yan ışında var, tekrarlandı.\n• **M:** Dar bantlı, yan ışında yok, tekrarlanmadı.\n• **N:** Geniş bantlı, yan ışında yok, tekrarlandı.\n\nİki metin ve akış şeması birlikte değerlendirildiğinde bir analiz paragrafının sonuç cümlesine aşağıdakilerden hangisi getirilmelidir?",
+          "svgSpec": {
+            "type": "flowchart",
+            "width": 440,
+            "height": 340,
+            "nodes": [
+              {
+                "id": "S",
+                "kind": "start",
+                "x": 205,
+                "y": 24,
+                "w": 96,
+                "h": 28,
+                "label": "Sinyal Al"
+              },
+              {
+                "id": "D1",
+                "kind": "decision",
+                "x": 205,
+                "y": 82,
+                "w": 124,
+                "h": 46,
+                "label": "Dar bantlı mı?"
+              },
+              {
+                "id": "E1",
+                "kind": "end",
+                "x": 376,
+                "y": 82,
+                "w": 100,
+                "h": 28,
+                "label": "Geniş Bant RFI"
+              },
+              {
+                "id": "D2",
+                "kind": "decision",
+                "x": 205,
+                "y": 158,
+                "w": 134,
+                "h": 48,
+                "label": "Yan ışında var mı?"
+              },
+              {
+                "id": "E2",
+                "kind": "end",
+                "x": 376,
+                "y": 158,
+                "w": 100,
+                "h": 28,
+                "label": "Yerel RFI (Ele)"
+              },
+              {
+                "id": "D3",
+                "kind": "decision",
+                "x": 205,
+                "y": 236,
+                "w": 128,
+                "h": 46,
+                "label": "Tekrarlandı mı?"
+              },
+              {
+                "id": "E3",
+                "kind": "end",
+                "x": 55,
+                "y": 236,
+                "w": 92,
+                "h": 28,
+                "label": "Geçici Aday"
+              },
+              {
+                "id": "P1",
+                "kind": "process",
+                "x": 205,
+                "y": 308,
+                "w": 150,
+                "h": 30,
+                "label": "Aday Arşivine Kaydet"
+              }
+            ],
+            "edges": [
+              {
+                "from": "S",
+                "to": "D1",
+                "fromSide": "bottom",
+                "toSide": "top"
+              },
+              {
+                "from": "D1",
+                "to": "E1",
+                "fromSide": "right",
+                "toSide": "left",
+                "label": "Hayır",
+                "labelDy": -12
+              },
+              {
+                "from": "D1",
+                "to": "D2",
+                "fromSide": "bottom",
+                "toSide": "top",
+                "label": "Evet",
+                "labelDx": 22
+              },
+              {
+                "from": "D2",
+                "to": "E2",
+                "fromSide": "right",
+                "toSide": "left",
+                "label": "Evet",
+                "labelDy": -12
+              },
+              {
+                "from": "D2",
+                "to": "D3",
+                "fromSide": "bottom",
+                "toSide": "top",
+                "label": "Hayır",
+                "labelDx": 24
+              },
+              {
+                "from": "D3",
+                "to": "E3",
+                "fromSide": "left",
+                "toSide": "right",
+                "label": "Hayır",
+                "labelDy": -12
+              },
+              {
+                "from": "D3",
+                "to": "P1",
+                "fromSide": "bottom",
+                "toSide": "top",
+                "label": "Evet",
+                "labelDx": 22
+              }
+            ]
+          },
+          "options": {
+            "A": "Dar bantlı olup tekrarlanan K ve L sinyalleri aday arşivine alınmış, M geçici aday, N ise geniş bant RFI sayılmıştır.",
+            "B": "Yan ışın testi yalnızca geniş bantlı N sinyalini elemiş; K ve M sinyalleri birlikte aday arşivine kaydedilmiştir.",
+            "C": "Yalnızca K aday arşivine kaydedilirken L yerel RFI, M geçici aday ve N geniş bant RFI olarak sınıflandırılmıştır.",
+            "D": "L sinyali tekrarlandığı için geçici aday, M sinyali ise yan ışında görülmediği için aday arşivine alınmıştır.",
+            "E": "K dışındaki üç sinyalin tamamı ikinci karar düğümü olan yan ışın denetiminde elenmiştir."
+          },
+          "answer": "C",
+          "solution": "Akış şeması 4 sinyal üzerinde tek tek yürütülür:\n- K (dar=E, yan=H, tekrar=E): D1(Evet)->D2(Hayır)->D3(Evet) => 'Aday Arşivine Kaydet'.\n- L (dar=E, yan=E, tekrar=E): D1(Evet)->D2(Evet) => 'Yerel RFI (Ele)' (tekrar testine hiç girmez!).\n- M (dar=E, yan=H, tekrar=H): D1(Evet)->D2(Hayır)->D3(Hayır) => 'Geçici Aday'.\n- N (dar=H, yan=H, tekrar=E): D1(Hayır) => 'Geniş Bant RFI'.\nSonuç: yalnızca K arşivlenir, L yerel RFI, M geçici aday ve N geniş bant RFI olur. Bu eksiksiz eşleştirme C seçeneğindedir. Tüm 8 olası doğru-yanlış bileşiminden yalnızca (E, H, E) yani 1/8 durum arşive ulaşmaktadır.",
+          "trapNote": "En sık hata, Metin I'deki tekrar şartına kapılarak L sinyalini kurtarmaya çalışmaktır; oysa Metin II ve D2 karar düğümü L'yi D3'e ulaşmadan 'Yerel RFI (Ele)' çıkışına yönlendirir.",
+          "verifyRef": "verify_trk_05_14"
+        },
+        {
+          "id": "TRK-05-15",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.16",
+            "T.O",
+            "E3.7"
+          ],
+          "contextTag": "Biyokimya & Paragraf Tamamlama",
+          "stem": "Yarışmalı enzim inhibitörleri, substratla aynı aktif bölge için yarıştığından ortama çok yüksek miktarda substrat eklendiğinde inhibitörün etkisi bastırılabilir ve tepkime yine eski en yüksek hızına ($V_{\\max}$) yaklaşabilir. Yarışmasız (allosterik) inhibitörler ise aktif bölgeden ayrı bir düzenleyici cebe bağlanarak enzimin üç boyutlu geometrisini ve katalitik dönüşüm gücünü değiştirir. ---- Bu nedenle ortamda ne kadar fazla substrat bulunursa bulunsun, ulaşılabilecek en yüksek tepkime hızı ($V_{\\max}$) kalıcı olarak düşer.",
+          "options": {
+            "A": "Çünkü allosterik inhibitör, substrat derişimi arttığında aktif bölgeden uzaklaşarak enzimin serbest kalmasını sağlar.",
+            "B": "Bu yüzden yarışmalı inhibitörler hücre içi enerji üretiminde katalitik dönüşüm hızını tamamen sıfırlar.",
+            "C": "Aynı biçimde ortam sıcaklığı yükseltildiğinde substrat molekülleri bozularak tepkimeyi ters yöne çevirir.",
+            "D": "Dolayısıyla substrat moleküllerinin aktif bölgeyi doldurması, ayrı cepten kaynaklanan yapısal engeli ortadan kaldırmaz.",
+            "E": "Oysa enzim derişimi yarıya indirilse bile allosterik bağlanmanın yarattığı etki substrat fazlasıyla dengelenebilir."
+          },
+          "answer": "D",
+          "solution": "Paragraf iki mekanizmayı karşıtlık içinde kurar: (1) yarışmalı inhibisyonda yüksek substrat aynı aktif bölgeyi kazanıp $V_{\\max}$ hızını korur; (2) allosterik inhibisyonda bağlanma ayrı bir düzenleyici cepte gerçekleşir. Boşluktan sonraki 'Bu nedenle ortamda ne kadar fazla substrat bulunursa bulunsun, $V_{\\max}$ kalıcı olarak düşer.' yargısını mantıksal olarak doğuran tek köprü D seçeneğidir: substratın aktif bölgeyi doldurması başka bir bölgedeki yapısal engeli kaldırmadığı için yüksek substrat derişimi çare olmaz. A, B ve E mekanizmayı tersine çevirir; C ise metinde hiç geçmeyen sıcaklık değişkenini ekler.",
+          "trapNote": "A ve E seçeneklerinde 'substrat fazlasıyla dengelenebilir / serbest kalmasını sağlar' ifadeleri yarışmalı inhibitöre ait özelliği allosterik inhibitöre taşıyan kavramsal kaymadır.",
+          "verifyRef": "verify_trk_05_15"
+        },
+        {
+          "id": "TRK-05-16",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.4",
+            "T.O",
+            "Sürdürülebilirlik Okuryazarlığı"
+          ],
+          "contextTag": "İklim & İleri İkiye Bölme",
+          "stem": "(I) Kuzey enlemlerindeki donmuş toprak katmanları olan permafrostlar, binlerce yıldır çürümeden birikmiş devasa miktarda organik karbonu kilit altında tutmaktadır. (II) Buna karşın ortalama sıcaklıklar arttıkça bu topraklar çözülmekte ve uykudaki mikroorganizmalar yeniden etkinleşerek organik maddeyi hızla parçalamaktadır. (III) Açığa çıkan metan ve karbon dioksit sera etkisini büyüttüğünden ısınmanın kendi kendini hızlandıran bir pozitif geri besleme döngüsüne dönüşme riski doğmaktadır. (IV) Geniş tundra alanlarındaki salım hızını kesin olarak ölçmek, kullanılan gözlem yöntemlerinin uzamsal ve mevsimsel kör noktaları nedeniyle günümüzde en çetin bilimsel sorunlardan biridir. (V) Öte yandan uydu tabanlı kızılötesi algılayıcılar, kış aylarındaki kar örtüsü ve kutup karanlığı altında gerçekleşen yerel metan patlamalarını çoğu zaman eksik kaydetmektedir. (VI) Akı kuleleri ise çok hassas zamansal veri üretse de yalnızca birkaç yüz metrelik dar bir alanı temsil ettiği için tüm havzaya genellenirken ciddi belirsizlik taşır. (VII) İklim modelleme ekipleri bu açığı kapatmak amacıyla uydu verilerini yer tabanlı sensör ağları ve uçuş ölçümleriyle eşzamanlı kalibre etmektedir.\n\nBu parça iki paragrafa ayrılmak istense ikinci paragraf numaralanmış cümlelerin hangisiyle başlar?",
+          "options": {
+            "A": "III",
+            "B": "IV",
+            "C": "V",
+            "D": "VI",
+            "E": "VII"
+          },
+          "answer": "B",
+          "solution": "I, II ve III. cümleler permafrost çözülmesinin biyokimyasal sürecini ve pozitif geri besleme döngüsünü anlatmaktadır. IV. cümle ('Geniş tundra alanlarındaki salım hızını kesin olarak ölçmek...') geriye yaslanan bir bağlayıcı olmadan konuyu bütünüyle ölçüm metodolojisine ve algılayıcıların kör noktalarına taşır. V. cümledeki uydu sınırı ('Öte yandan...') ve VI. cümledeki akı kulesi sınırı ('ise...') IV. cümlede ilan edilen kör noktaların iki somut örneğidir. VII. cümle ('bu açığı kapatmak') çözümü verir. Doğru bölünme noktası IV'tür (B).",
+          "trapNote": "II. cümledeki 'Buna karşın' ve V. cümledeki 'Öte yandan' bağlaçları tuzak olarak konmuştur; bağlaçlı cümleler kendinden önceki önermeye bağlı kaldığı için yeni paragraf başı olamaz.",
+          "verifyRef": "verify_trk_05_16"
+        },
+        {
+          "id": "TRK-05-17",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.10",
+            "KB2.20",
+            "T.O"
+          ],
+          "contextTag": "Klinik Tıp & Cümle Yer Değiştirme",
+          "stem": "(I) Geleneksel klinik araştırmalarda plasebo etkisi, hastanın etkisiz bir maddeyi gerçek ilaç sanmasından doğan beklenti kaynaklı iyileşme olarak tanımlanır. (II) Çift kör deney tasarımında hem hastanın hem de hekimin hangi grubun gerçek ilaç aldığını bilmemesi bu beklenti farkını iki grup arasında eşitlemeye yarar. (III) Bu beklenmedik bulgu, etkinin yalnızca kandırmacaya değil, düzenli bakım ve tedavi ritüelinin sinirsel ağları harekete geçirmesine dayandığını düşündürür. (IV) Üstelik hastanın 'gerçek ilaç almıyorum' bilgisini taşımasına karşın klinik ölçeklerdeki bu azalma tesadüf sınırını aşmaktadır. (V) Ne var ki yakın dönemde yürütülen açık etiketli plasebo çalışmaları, hastaya hapın etkisiz olduğu açıkça söylense bile bazı ağrı ve stres belirtilerinde iyileşme görüldüğünü ortaya koymuştur. (VI) Dolayısıyla tıbbi etik açısından yanıltma içermeyen bakım protokollerinin tedaviye nasıl eklemleneceği yeniden tartışmaya açılmıştır.\n\nBu parçadaki anlam ve mantık akışının sağlanması için hangi iki cümle yer değiştirmelidir?",
+          "options": {
+            "A": "II ile IV",
+            "B": "III ile IV",
+            "C": "III ile V",
+            "D": "IV ile V",
+            "E": "II ile III"
+          },
+          "answer": "C",
+          "solution": "V. cümle ('Ne var ki... açık etiketli plasebo çalışmaları... iyileşme görüldüğünü ortaya koymuştur.') çift kör tasarımın (II) klasik varsayımına karşı çıkan yeni bulguyu ilk kez tanıtır. IV. cümledeki 'Üstelik hastanın gerçek ilaç almıyorum bilgisini taşımasına karşın bu azalma...' ifadesi V'i doğrudan pekiştirir. III. cümle ise 'Bu beklenmedik bulgu...' diyerek hem V'teki açık etiketli sonucu hem IV'teki tesadüf sınırını aşan azalmayı yorumlayıp VI. cümledeki etik tartışmaya ('Dolayısıyla yanıltma içermeyen...') köprü kurar. III ile V yer değiştirildiğinde doğru sıra I-II-V-IV-III-VI olur (C).",
+          "trapNote": "III ile IV yer değiştirilirse 'I-II-IV-III-V-VI' dizisi oluşur; bu durumda 'Üstelik' pekiştirmesi kendinden önceki açık etiketli bulgu (V) henüz verilmeden gelerek akışı bozar.",
+          "verifyRef": "verify_trk_05_17"
+        },
+        {
+          "id": "TRK-05-18",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.10",
+            "T.Y",
+            "E3.9"
+          ],
+          "contextTag": "Kuantum Fiziği & İşlevsel Noktalama",
+          "stem": "Enerjisi bir potansiyel engelin yüksekliğinden küçük olan bir parçacık engele yaklaşarak **,** (I) klasik mekanikte kesinlikle geri yansımak zorundadır. Kuantum mekaniğinde ise durum temel bir ilkeyle özetlenir **:** (II) Dalga fonksiyonu engel içinde sıfıra inmez, üstel olarak sönümlenerek karşı tarafa sızabilir. Klasik kuram tekil yörünge, kesin konum ve hız tanımlar **;** (III) kuantum kuramı ise dalga genliği **(olasılık yoğunluğunun kare kökü)** (IV) üzerinden yalnızca bulunma olasılığını hesaplar. Bu üstel sönümlenme oranı **,** (V) engel kalınlığına ve parçacığın kütlesine bağlıdır.\n\nBu parçada numaralanmış noktalama işaretlerinden hangisi TDK kurallarına göre **yanlış** kullanılmıştır?",
+          "options": {
+            "A": "I",
+            "B": "II",
+            "C": "III",
+            "D": "IV",
+            "E": "V"
+          },
+          "answer": "A",
+          "solution": "I numaralı virgül tek bir zarf-fiil eki almış 'yaklaşarak' sözcüğünden hemen sonra konmuştur. TDK kurallarına göre metin içinde ardışık eş görevli zarf-fiiller sıralanmadıkça tekil zarf-fiil ekinden ('-arak', '-ıp', '-ınca' vb.) sonra virgül konmaz; bu nedenle I yanlıştır. II numaralı iki nokta açıklanacak yargıdan önce kullanılmıştır (doğru). III numaralı noktalı virgül, kendi içinde virgül barındıran iki sıralı cümleyi ayırmaktadır (doğru). IV numaralı yay ayraç teknik açıklama vermektedir (doğru). V numaralı virgül ise uzun özneyi yüklemden uzak düştüğünde ayıran doğru kullanımdır. Doğru yanıt A'dır.",
+          "trapNote": "III numaralı noktalı virgülü 'gereksiz' veya V numaralı virgülü 'özne ayrılmaz' diye işaretlemek sık düşülen bir tuzaktır; ilk cümledeki virgül III'ü meşru kılar, tekil zarf-fiil sonrası virgül (I) ise kesin kural ihlalidir.",
+          "verifyRef": "verify_trk_05_18"
+        }
+      ]
+    }
+  ],
+  "openEnded": [
+    {
+      "id": "TRK-05-OE1",
+      "title": "Mikroalg Biyoreaktörleri: Çift Metin Sentezi, Akış Denetimi ve Yazım Analizi",
+      "tymmCodes": [
+        "KB2.14",
+        "KB2.19",
+        "T.O",
+        "T.Y",
+        "TAB3",
+        "Veri Okuryazarlığı",
+        "Sürdürülebilirlik Okuryazarlığı"
+      ],
+      "totalPoints": 12,
+      "context": "**Metin I (Taslak):** (1) Kapalı mikroalg biyoreaktörlerinde sürekli yanan LED paneller, düşük karbondioksit ($\\text{CO}_2$) düzeylerinde kararlı fotosentez sağlar. (2) Bununla birlikte yüksek ışık ve $\\text{CO}_2$ birleştiğinde hücrelerde fotoinhibisyon adı verilen ışık stresi başlar ve büyüme verimi sert biçimde düşer. (3) İlk mikroskop çizimleri on yedinci yüzyılda Hollanda'da basit cam merceklerle yapılmıştır. (4) Bu stres tablosu, sürekli aydınlatmalı sistemlerin endüstriyel baca gazı tutma kapasitesini sınırlandırmaktadır.\n\n**Metin II (Taslak):** Darbeli flaş LED rejimi, kısa ışık patlamalarının **yanısıra** düzenli karanlık dinlenme aralıkları sunarak fotosistem merkezlerinin toparlanmasına olanak tanır. Mikroalg kültürlerinin enerji verimliliğini **işbirliği** içinde inceleyen mühendislik ekipleri, bu döngünün yüksek $\\text{CO}_2$ derişiminde stresi belirgin biçimde hafiflettiğini raporlamıştır. ----\n\nAşağıdaki grafik, dört farklı $\\text{CO}_2$ derişiminde iki rejimin günlük biyokütle verimini ($\\text{g/m}^2\\cdot\\text{gün}$) karşılaştırmaktadır.",
+      "svgSpec": {
+        "type": "groupedBarChart",
+        "title": "Mikroalg Günlük Biyokütle Verimi",
+        "width": 370,
+        "height": 195,
+        "maxY": 50,
+        "stepY": 10,
+        "unit": "g/m²·gün",
+        "categories": [
+          "%0,04",
+          "%1,0",
+          "%2,5",
+          "%5,0"
+        ],
+        "series": [
+          {
+            "name": "Metin I (Sürekli)",
+            "values": [
+              12,
+              24,
+              30,
+              20
+            ],
+            "color": "#475569"
+          },
+          {
+            "name": "Metin II (Darbeli)",
+            "values": [
+              15,
+              36,
+              45,
+              40
+            ],
+            "color": "#BE123C"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "label": "a",
+          "prompt": "Grafik verilerini kullanarak dört $\\text{CO}_2$ derişiminin her birinde darbeli LED rejiminin sürekli LED rejimine göre sağladığı göreli yüzde verim artışını hesaplayınız. Ayrıca $\\text{CO}_2$ derişimi %2,5'ten %5,0'e çıktığında iki rejimde görülen göreli verim kayıplarını (fotoinhibisyon oranlarını) karşılaştırınız.",
+          "points": 3
+        },
+        {
+          "label": "b",
+          "prompt": "Metin I'deki numaralanmış cümlelerden hangisi düşünce akışını bozmaktadır? Kararınızı konu odağı ve (4). cümledeki gönderim ifadesi üzerinden gerekçelendiriniz.",
+          "points": 3
+        },
+        {
+          "label": "c",
+          "prompt": "Metin II'nin sonundaki boşluğa (`----`), Metin I'in kısıtını, Metin II'nin çözüm mekanizmasını ve %5,0 $\\text{CO}_2$ düzeyindeki sayısal grafik kanıtını birlikte sentezleyen tek bir akademik sonuç cümlesi yazınız.",
+          "points": 3
+        },
+        {
+          "label": "d",
+          "prompt": "Metin II taslağında kalın yazılmış iki sözcüğün TDK'ye göre yazım yanlışını saptayıp doğru biçimlerini yazınız ve gerekçelerini kısaca açıklayınız.",
+          "points": 3
+        }
+      ],
+      "rubric": [
+        {
+          "criterion": "a) Sayısal Oran ve Fotoinhibisyon Hesabı",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "Dört göreli artış (%25, %50, %50, %100) ile %2,5->%5,0 kayıpları (%33,3 ve %11,1; 3 kat oran) eksiksiz hesaplanmış."
+            },
+            {
+              "label": "Kısmi",
+              "points": 2,
+              "descriptor": "Göreli artışların veya fotoinhibisyon kayıplarının en az biri eksiksiz doğru, diğerinde küçük işlem/ifade eksiği var."
+            },
+            {
+              "label": "Sınırlı",
+              "points": 1,
+              "descriptor": "Yalnızca mutlak farkları yazmış ya da yalnızca bir iki derişim için doğru oran vermiş."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Doğru sayısal karşılaştırma yapılmamış veya veri yanlış okunmuş."
+            }
+          ]
+        },
+        {
+          "criterion": "b) Akış Bozan Cümle ve Gönderim Gerekçesi",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "(3). cümle doğru belirlenmiş; tarihsel odak sapması ve (4). cümledeki 'Bu stres tablosu'nun (2). cümleye gönderimi açıkça gösterilmiş."
+            },
+            {
+              "label": "Kısmi",
+              "points": 2,
+              "descriptor": "(3). cümle doğru seçilmiş ancak gönderim zinciri açıklanmadan yalnızca konu farkı belirtilmiş."
+            },
+            {
+              "label": "Sınırlı",
+              "points": 1,
+              "descriptor": "(3). cümle işaret edilmiş fakat gerekçe yetersiz veya çelişkili."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Yanlış cümle seçilmiş veya boş bırakılmış."
+            }
+          ]
+        },
+        {
+          "criterion": "c) Çift Metin ve Veri Sentezi Cümlesi",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "Tek ve akıcı bir sonuç cümlesinde sürekli LED kısıtı, karanlık dinlenme mekanizması ve %5,0 verisi (40 vs. 20 / %100 artış) bütünleştirilmiş."
+            },
+            {
+              "label": "Kısmi",
+              "points": 2,
+              "descriptor": "Üç unsurdan ikisi tutarlı biçimde birleştirilmiş."
+            },
+            {
+              "label": "Sınırlı",
+              "points": 1,
+              "descriptor": "Yalnızca genel bir özet yazılmış, sayısal veri veya karşıtlık kurulmamış."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Boş bırakılmış veya metin/veriyle çelişen bir cümle yazılmış."
+            }
+          ]
+        },
+        {
+          "criterion": "d) TDK Yazım Denetimi ve Düzeltme",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "'yanısıra -> yanı sıra' ve 'işbirliği -> iş birliği' düzeltmelerinin ikisi de TDK gerekçesiyle doğru verilmiş."
+            },
+            {
+              "label": "Kısmi",
+              "points": 2,
+              "descriptor": "İki hata da doğru düzeltilmiş ancak gerekçe eksik veya yalnızca biri tam açıklanmış."
+            },
+            {
+              "label": "Sınırlı",
+              "points": 1,
+              "descriptor": "Yalnızca tek sözcüğün doğru yazımı verilmiş."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Hatalar saptanamamış veya yanlış düzeltilmiş."
+            }
+          ]
+        }
+      ],
+      "sampleSolution": "a) Göreli verim artışları (Darbeli - Sürekli) / Sürekli formülüyle hesaplanır:\n- %0,04 CO2: (15 - 12) / 12 = 3/12 = %25 artış.\n- %1,0 CO2: (36 - 24) / 24 = 12/24 = %50 artış.\n- %2,5 CO2: (45 - 30) / 30 = 15/30 = %50 artış.\n- %5,0 CO2: (40 - 20) / 20 = 20/20 = %100 artış (iki katı verim).\nGenel ortalamada sürekli LED 86/4 = 21,5 iken darbeli LED 136/4 = 34 g/m²·gün üretmiştir. %2,5'ten %5,0'e çıkışta ise sürekli rejim (30 - 20) / 30 = 1/3 (yaklaşık %33,3) kayıp yaşarken darbeli rejim yalnızca (45 - 40) / 45 = 1/9 (yaklaşık %11,1) kayıp yaşamıştır. Dolayısıyla sürekli LED'deki oransal fotoinhibisyon kaybı darbeli LED'in 3 katıdır.\n\nb) Metin I'de düşünce akışını bozan cümle (3). cümledir. (1) ve (2). cümleler yüksek ışık ile CO2 altında gelişen fotoinhibisyon stresini anlatırken (3). cümle 17. yüzyıl mikroskop tarihine saparak biyoreaktör stres mekanizmasının dışına çıkar. (4). cümledeki 'Bu stres tablosu' gönderimi doğrudan (2). cümledeki fotoinhibisyon olgusuna bağlandığı için (3) çıkarıldığında akış kusursuz biçimde kurulur.\n\nc) Örnek sentez cümlesi: 'Dolayısıyla sürekli aydınlatmanın yüksek CO2 altında yol açtığı sert fotoinhibisyon düşüşüne karşın darbeli flaş LED rejiminin sunduğu karanlık dinlenme aralıkları, %5,0 CO2 derişiminde verimi 20'den 40 g/m²·gün düzeyine taşıyarak %100'lük üstünlük sağlamaktadır.'\n\nd) 'yanısıra' sözü TDK'ye göre 'yanı sıra' biçiminde ayrı yazılır; 'işbirliği' birleşik sözü de anlam kayması olmadığı için TDK kurallarına göre 'iş birliği' biçiminde ayrı yazılmalıdır.",
+      "verifyRef": "verify_trk_05_oe1"
+    }
+  ]
+}

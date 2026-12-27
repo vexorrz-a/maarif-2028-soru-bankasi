@@ -1,0 +1,1502 @@
+{
+  "meta": {
+    "bookTitle": "MAARİF 2028 · Hibrit TYT Sayısal + Türkçe Soru Bankası",
+    "subject": "Biyoloji",
+    "subjectKey": "biyoloji",
+    "gradeLevels": [
+      10
+    ],
+    "themeNumber": 8,
+    "themeId": "BIY-08",
+    "title": "Ekoloji: Madde Döngüleri, Süksesyon ve Popülasyon Dinamikleri",
+    "accentColor": "#15803D",
+    "accentDark": "#14532D",
+    "pastelBg": "#F0FDF4",
+    "borderColor": "#BBF7D0",
+    "estimatedPages": 7
+  },
+  "pusula": {
+    "learningOutcomes": [
+      {
+        "code": "BİY.10.2.1",
+        "text": "Ekosistemde besin ağlarını, trofik düzeylerde enerji akışını (%10 yasası), biyolojik birikimi, madde döngülerini (karbon ve azot) ve simbiyotik ilişkileri analiz edebilme",
+        "processComponents": [
+          "Besin ağı diyagramındaki enerji yollarını, kilit taşı tür etkisini ve trofik düzey geçişlerini çözümleyerek enerji kaybı ile biyolojik birikimi hesaplar.",
+          "Karbon ve azot döngülerindeki üretici, tüketici, ayrıştırıcı, kemoototrof ve denitrifikasyon basamaklarını kontrollü deney ve akış bütçesi verileriyle yorumlar.",
+          "Çift kültür deney verilerindeki (+, -, 0) etkileşim örüntülerinden mutualizm, kommensalizm, parazitizm, amensalizm ve rekabeti ayırt eder."
+        ]
+      },
+      {
+        "code": "BİY.10.2.2",
+        "text": "Komünitelerde birincil ve ikincil süksesyonu, popülasyon büyüme eğrilerini (S ve J), yaş piramitlerini, hayatta kalma eğrilerini ve ekolojik ayak izini değerlendirebilme",
+        "processComponents": [
+          "Taşıma kapasitesi ($K$), çevre direnci ve $K/2$ bükülme noktasını grafik ve sayısal aralıklar üzerinden analiz eder; av-avcı faz gecikmesini yorumlar.",
+          "Yaş kohortu yüzdeleri ile mutlak birey sayılarını karşılaştırır; kohort yaşam tablosundaki ölüm olasılığı ($q_x$) verisinden Tip I, II ve III eğrilerini sınıflandırır.",
+          "Ekolojik ayak izi, biyokapasite, aşım günü ve süksesyon verileriyle sürdürülebilir ekosistem yönetimi için kanıta dayalı çözümler üretir."
+        ]
+      }
+    ],
+    "tymmBadges": {
+      "kb": [
+        "KB2.4",
+        "KB2.7",
+        "KB2.10",
+        "KB2.14",
+        "KB2.16",
+        "KB2.18",
+        "KB3.2",
+        "KB3.3"
+      ],
+      "alan": [
+        "FBAB1",
+        "FBAB4",
+        "FBAB5",
+        "FBAB6",
+        "FBAB7",
+        "FBAB8",
+        "FBAB9",
+        "FBAB12",
+        "FBAB13"
+      ],
+      "egilim": [
+        "E1.1",
+        "E3.2",
+        "E3.5",
+        "E3.6",
+        "E3.7",
+        "E3.10"
+      ],
+      "sdb": [
+        "SDB1.2",
+        "SDB2.2",
+        "SDB3.3"
+      ],
+      "ede": [
+        "Sorumluluk",
+        "Duyarlılık",
+        "Tasarruf",
+        "Temizlik",
+        "Sağlıklı Yaşam"
+      ],
+      "okuryazarlik": [
+        "Veri Okuryazarlığı",
+        "Görsel Okuryazarlık",
+        "Sürdürülebilirlik Okuryazarlığı",
+        "Bilgi Okuryazarlığı"
+      ]
+    },
+    "keyFormulas": [
+      "$\\text{\\%10 Yasası: } E_n = E_1 \\cdot (0{,}1)^{n-1} \\quad\\text{ve}\\quad \\text{Toplam kayıp} = E_1 - E_n$",
+      "Lojistik Büyüme: $\\frac{dN}{dt} = rN\\left(1 - \\frac{N}{K}\\right)$, maksimum hız $\\left(\\frac{dN}{dt}\\right)_{\\max} = \\frac{rK}{4}$ ($N = K/2$ iken)",
+      "$\\text{Aralık Ölüm Olasılığı: } q_x = \\frac{N_x - N_{x+1}}{N_x} \\quad\\text{(Tip II'de sabit; Tip I'de artan; Tip III'te azalan)}$",
+      "$\\text{Net Atmosferik Karbon} = \\sum \\text{Salım} - \\sum \\text{Yutak} \\quad\\text{ve}\\quad \\text{Aşım Günü} = 360 \\cdot \\frac{\\text{Biyokapasite}}{\\text{Ayak İzi}}$"
+    ],
+    "trapNotes": [
+      "Enerji piramidinde yukarı çıkıldıkça aktarılan enerji ve biyokütle genellikle azalır; ancak yağda biriken kalıcı kirleticilerin (biyolojik birikim) derişimi katlanarak artar.",
+      "Lojistik (S) eğrisinde N değeri büyüdükçe çevre direnci artmaya devam eder; en yüksek büyüme hızı K yakınında değil, taşıma kapasitesinin yarısında (N = K/2) görülür.",
+      "Tip II hayatta kalma eğrisi lineer grafikte değil yarı-logaritmik grafikte doğrusaldır; azalan mutlak ölüm sayıları sabit oransal ölüm olasılığıyla (q_x) karıştırılmamalıdır.",
+      "Yaş piramidinde genç birey yüzdesi en yüksek olan popülasyon, toplam birey sayısı küçükse mutlak olarak en fazla genç bireye sahip olmak zorunda değildir."
+    ]
+  },
+  "tests": [
+    {
+      "tier": 1,
+      "title": "TEST 01 · BASAMAK 1 · HIZLI SÜREÇ GİRİŞİ",
+      "subtitle": "Enerji Piramidi, Biyolojik Birikim ve Azot Döngüsü Süzgeci",
+      "questions": [
+        {
+          "id": "BIY-08-01",
+          "tier": 1,
+          "tymmCodes": [
+            "KB2.4",
+            "FBAB4",
+            "FBAB8",
+            "E3.7",
+            "Görsel Okuryazarlık"
+          ],
+          "contextTag": "Enerji Piramidi ve Biyolojik Birikim",
+          "stem": "Aşağıdaki ekolojik piramit bir göl ekosistemindeki dört trofik düzeyin kullanılabilir enerjilerini göstermektedir. Her trofik düzey geçişinde kullanılabilir enerjinin yalnızca $\\%10$'u bir üst düzeye aktarılırken, metabolize edilemeyen ve yağ dokusunda biriken kalıcı bir X kirleticisinin doku derişimi her geçişte $10$ katına çıkmaktadır. Üreticilerde X derişimi $0{,}04\\text{ ppm}$ ve $3.\\text{ tüketicide } 40\\text{ ppm}$ olduğuna göre; (I) $3.\\text{ tüketiciye aktarılan enerji}$, (II) $1.\\text{ tüketicideki X derişimi}$ ve (III) üreticiden $2.\\text{ tüketiciye}$ geçişte ısı/metabolizma yoluyla kaybedilen toplam enerji aşağıdakilerin hangisinde doğru verilmiştir?",
+          "svgSpec": {
+            "type": "ecoPyramid",
+            "title": "Göl Ekosistemi Trofik Enerji Piramidi",
+            "width": 380,
+            "height": 196,
+            "sideNote": "%10 yasası",
+            "levels": [
+              {
+                "label": "Üretici",
+                "value": "500 bin kJ",
+                "color": "#DCFCE7"
+              },
+              {
+                "label": "1. Tüketici",
+                "value": "50 bin kJ",
+                "color": "#BBF7D0"
+              },
+              {
+                "label": "2. Tüketici",
+                "value": "5 bin kJ",
+                "color": "#86EFAC"
+              },
+              {
+                "label": "3. Tük.",
+                "value": "? kJ",
+                "color": "#4ADE80"
+              }
+            ]
+          },
+          "options": {
+            "A": "500 kJ; 4 ppm; 495 000 kJ",
+            "B": "5 000 kJ; 0,4 ppm; 450 000 kJ",
+            "C": "500 kJ; 0,4 ppm; 495 000 kJ",
+            "D": "50 kJ; 0,04 ppm; 499 500 kJ",
+            "E": "500 kJ; 0,4 ppm; 450 000 kJ"
+          },
+          "answer": "C",
+          "solution": "%10 yasası uyarınca trofik basamaklarda yukarı çıkıldıkça enerji her geçişte $10$'a bölünür: Üreticilerde $500\\,000\\text{ kJ}$, $1.\\text{ tüketicide } 50\\,000\\text{ kJ}$, $2.\\text{ tüketicide } 5\\,000\\text{ kJ}$ ve $3.\\text{ tüketicide } 5\\,000 \\times 0{,}1 = 500\\text{ kJ}$ olur. Biyolojik birikimde ise X kirleticisi her basamak geçişinde $10$ kat arttığından: $0{,}04\\text{ ppm} \\to 0{,}4\\text{ ppm} \\to 4\\text{ ppm} \\to 40\\text{ ppm}$ dizisi elde edilir; dolayısıyla $1.\\text{ tüketicideki}$ derişim $0{,}4\\text{ ppm}$'dir (sondaki $40\\text{ ppm}$ değeri bu hesabı doğrular). Üreticiden $2.\\text{ tüketiciye}$ kadar geçen iki basamakta kaybedilen toplam enerji $500\\,000 - 5\\,000 = 495\\,000\\text{ kJ}$ olur (ilk geçişteki $450\\,000\\text{ kJ}$ kayıp ile karıştırılmamalıdır). Bu nedenle doğru seçenek C'dir.",
+          "trapNote": "Öğrenciler sıklıkla üreticiden 2. tüketiciye toplam kaybı yalnızca ilk basamaktaki kayıp olan 450 000 kJ ile karıştırır veya biyolojik birikim çarpanını bir basamak kaydırarak 1. tüketici için 4 ppm seçer.",
+          "verifyRef": "verify_biy_08_01"
+        },
+        {
+          "id": "BIY-08-02",
+          "tier": 1,
+          "tymmCodes": [
+            "KB2.4",
+            "KB2.7",
+            "FBAB1",
+            "E3.2",
+            "Bilgi Okuryazarlığı"
+          ],
+          "contextTag": "Azot Döngüsü Basamakları",
+          "stem": "Doğal bir karasal ekosistemde azotun farklı kimyasal formlar arasındaki mikrobiyal dönüşümleri (K, L, M ve N) aşağıdaki tabloda özetlenmiştir. Tablodaki bilgilerden hareketle bu dört sürecin topraktaki kullanılabilir inorganik azot ($\\text{NH}_4^+,\\ \\text{NO}_3^-$) havuzuna ve enerji biçimine etkileri hakkında aşağıdaki ifadelerden hangisi kesinlikle doğrudur?",
+          "table": {
+            "headers": [
+              "Süreç",
+              "Dönüşüm",
+              "Canlı Grubu",
+              "Oksijen Koşulu",
+              "Beslenme"
+            ],
+            "rows": [
+              [
+                "K",
+                "N2 -> NH3 / NH4+",
+                "Rhizobium ve siyanobakteri",
+                "O2'siz / özelleşmiş",
+                "Biyotik fiksasyon"
+              ],
+              [
+                "L",
+                "Organik N -> NH3 / NH4+",
+                "Ayrıştırıcı bakteri ve mantar",
+                "O2'li veya O2'siz",
+                "Heterotrof"
+              ],
+              [
+                "M",
+                "NH4+ -> NO2- -> NO3-",
+                "Nitrit ve nitrat bakterileri",
+                "O2'li",
+                "Kemoototrof"
+              ],
+              [
+                "N",
+                "NO3- -> N2 (gaz)",
+                "Denitrifikasyon bakterileri",
+                "O2'siz",
+                "Heterotrof"
+              ]
+            ]
+          },
+          "options": {
+            "A": "K ve L süreçleri topraktaki amonyum ($\\text{NH}_4^+$) havuzunu besler, M süreci kimyasal enerjiyle bitkilerin doğrudan kullanabildiği nitratı ($\\text{NO}_3^-$) üretir; yalnızca N süreci kullanılabilir toprak azotunu atmosfere geri döndürerek azaltır.",
+            "B": "L süreci (amonifikasyon) kemoototrof bakterilerce gerçekleştirilir ve atmosferdeki serbest $\\text{N}_2$ gazını doğrudan proteinlere bağlar.",
+            "C": "M süreci (nitrifikasyon) oksijensiz ortamda gerçekleşir ve topraktaki nitratı ($\\text{NO}_3^-$) atmosferik $\\text{N}_2$ gazına indirgeyerek toprağın verimini düşürür.",
+            "D": "N süreci (denitrifikasyon) ışık enerjisi kullanarak toprakta nitrat biriktirir ve baklagil kökleriyle simbiyotik azot bağlamayı gerçekleştirir.",
+            "E": "Bitkiler K sürecinde oluşan $\\text{N}_2$ gazını doğrudan stomalarından alarak amino asit sentezler; bu nedenle L süreci topraktaki amonyum miktarını sürekli azaltır."
+          },
+          "answer": "A",
+          "solution": "Tablodaki dönüşümler tek tek incelendiğinde: K (biyotik azot fiksasyonu) atmosferik $\\text{N}_2$'yi $\\text{NH}_3 / \\text{NH}_4^+$ formuna dönüştürerek toprağa azot kazandırır; L (amonifikasyon) organik atıkları ayrıştırıp yine $\\text{NH}_3 / \\text{NH}_4^+$ açığa çıkarır. Bu nedenle K ve L amonyum havuzunu büyütür. M (nitrifikasyon) $\\text{O}_2$'li ortamda kemoototrof nitrit ve nitrat bakterilerinin yükseltgeme tepkimeleriyle elde ettikleri kimyasal enerjiyi kullanarak $\\text{NH}_4^+ \\to \\text{NO}_2^- \\to \\text{NO}_3^-$ dönüşümünü sağlar ve bitkilerin en verimli kullandığı nitratı üretir. Yalnızca N (denitrifikasyon) $\\text{O}_2$'siz koşulda $\\text{NO}_3^-$'ü $\\text{N}_2$ gazına çevirip atmosfere geri gönderdiğinden kullanılabilir toprak azotunu azaltır. B, C, D ve E seçeneklerinde beslenme biçimi, oksijen koşulu veya net yön hatalı verilmiştir. Doğru yanıt A'dır.",
+          "trapNote": "Nitrifikasyon (O2'li, kemoototrof, NO3- artırır) ile denitrifikasyon (O2'siz, NO3- azaltır) basamaklarını ters eşleştirmek ve bitkilerin atmosferik N2 gazını doğrudan özümseyebildiğini sanmak en yaygın hatadır.",
+          "verifyRef": "verify_biy_08_02"
+        }
+      ]
+    },
+    {
+      "tier": 2,
+      "title": "TEST 02 · BASAMAK 2 · BAĞLAM, DENEY VE VERİ",
+      "subtitle": "Besin Ağı, Büyüme Eğrileri, Simbiyoz, Süksesyon ve Karbon Bütçesi",
+      "questions": [
+        {
+          "id": "BIY-08-03",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.10",
+            "KB2.14",
+            "FBAB6",
+            "E3.6",
+            "Görsel Okuryazarlık"
+          ],
+          "contextTag": "Besin Ağı ve Trofik Kaskad",
+          "stem": "Bir çayır ekosistemine ait besin ağı aşağıda okların enerji akış yönünü gösterecek biçimde modellenmiştir. Bu besin ağıyla ilgili yapılan aşağıdaki yorumlardan hangileri doğrudur? (I) Üretici olan Bitki ile başlayıp Şahin ile biten toplam $6$ farklı besin zinciri vardır. (II) Şahin türü, izlenen enerji yoluna göre $3.$, $4.$ ve $5.\\text{ trofik düzeylerde}$ yer alabilir. (III) Ortamdan Yılan türü tamamen çıkarılırsa kısa vadede Tavşan ve Fare sayısı artar; ancak Şahin yalnızca Yılan'la beslendiği için popülasyonu hızla sıfırlanır. (IV) $\\text{Bitki} \\to \\text{Çekirge} \\to \\text{Kurbağa} \\to \\text{Yılan} \\to \\text{Şahin}$ zincirinde Bitki'nin bu yola aktardığı enerji $100\\,000\\text{ kJ}$ ise $\\%10$ yasasına göre Şahin'e $10\\text{ kJ}$ ulaşır.",
+          "svgSpec": {
+            "type": "dagGraph",
+            "title": "Çayır Ekosistemi Besin Ağı",
+            "width": 360,
+            "height": 204,
+            "nodes": [
+              {
+                "id": "Bitki",
+                "label": "Bitki",
+                "x": 180,
+                "y": 180,
+                "pill": true
+              },
+              {
+                "id": "Çekirge",
+                "label": "Çekirge",
+                "x": 64,
+                "y": 128,
+                "pill": true
+              },
+              {
+                "id": "Tavşan",
+                "label": "Tavşan",
+                "x": 154,
+                "y": 128,
+                "pill": true
+              },
+              {
+                "id": "Fare",
+                "label": "Fare",
+                "x": 304,
+                "y": 128,
+                "pill": true
+              },
+              {
+                "id": "Kurbağa",
+                "label": "Kurbağa",
+                "x": 64,
+                "y": 74,
+                "pill": true
+              },
+              {
+                "id": "Yılan",
+                "label": "Yılan",
+                "x": 232,
+                "y": 74,
+                "pill": true
+              },
+              {
+                "id": "Şahin",
+                "label": "Şahin",
+                "x": 154,
+                "y": 22,
+                "pill": true
+              }
+            ],
+            "edges": [
+              {
+                "from": "Bitki",
+                "to": "Çekirge"
+              },
+              {
+                "from": "Bitki",
+                "to": "Tavşan"
+              },
+              {
+                "from": "Bitki",
+                "to": "Fare"
+              },
+              {
+                "from": "Çekirge",
+                "to": "Kurbağa"
+              },
+              {
+                "from": "Kurbağa",
+                "to": "Yılan"
+              },
+              {
+                "from": "Kurbağa",
+                "to": "Şahin"
+              },
+              {
+                "from": "Tavşan",
+                "to": "Yılan"
+              },
+              {
+                "from": "Tavşan",
+                "to": "Şahin"
+              },
+              {
+                "from": "Fare",
+                "to": "Yılan"
+              },
+              {
+                "from": "Fare",
+                "to": "Şahin",
+                "curve": 84
+              },
+              {
+                "from": "Yılan",
+                "to": "Şahin"
+              }
+            ]
+          },
+          "options": {
+            "A": "Yalnız I ve II",
+            "B": "Yalnız I ve IV",
+            "C": "Yalnız II ve III",
+            "D": "I, II ve IV",
+            "E": "I, II, III ve IV"
+          },
+          "answer": "D",
+          "solution": "Yönlü ağda Bitki'den Şahin'e uzanan tüm basit yollar sistematik olarak sayıldığında $6$ farklı zincir bulunur: (1) $\\text{Bitki} \\to \\text{Çekirge} \\to \\text{Kurbağa} \\to \\text{Yılan} \\to \\text{Şahin}$ ($5.\\text{ düzey}$), (2) $\\text{Bitki} \\to \\text{Çekirge} \\to \\text{Kurbağa} \\to \\text{Şahin}$ ($4.\\text{ düzey}$), (3) $\\text{Bitki} \\to \\text{Tavşan} \\to \\text{Yılan} \\to \\text{Şahin}$ ($4.\\text{ düzey}$), (4) $\\text{Bitki} \\to \\text{Tavşan} \\to \\text{Şahin}$ ($3.\\text{ düzey}$), (5) $\\text{Bitki} \\to \\text{Fare} \\to \\text{Yılan} \\to \\text{Şahin}$ ($4.\\text{ düzey}$), (6) $\\text{Bitki} \\to \\text{Fare} \\to \\text{Şahin}$ ($3.\\text{ düzey}$). Dolayısıyla I doğrudur. Şahin'in yer aldığı trofik düzeyler kümesi $\\{3, 4, 5\\}$ olduğundan II doğrudur. III yanlıştır; çünkü Şahin'e oklar Kurbağa, Tavşan ve Fare'den de doğrudan gelmektedir, Yılan yok olsa bile Şahin alternatif avlara yönelebilir. IV'te $4$ aktarım vardır: $100\\,000 \\times (0{,}1)^4 = 10\\text{ kJ}$ olduğundan IV doğrudur. Doğru seçenek D'dir.",
+          "trapNote": "Trofik düzey sayısı hesaplanırken ok sayısı ile düğüm sayısını karıştırmak (5 halkalı zincirde 4 aktarım vardır) ve çoklu besin bağlantılı yırtıcıyı tek bir ava bağımlı sanmak sık yapılan hatalardır.",
+          "verifyRef": "verify_biy_08_03"
+        },
+        {
+          "id": "BIY-08-04",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.10",
+            "KB2.16",
+            "FBAB4",
+            "FBAB8",
+            "E3.6",
+            "Veri Okuryazarlığı"
+          ],
+          "contextTag": "S ve J Büyüme Eğrileri",
+          "stem": "Aynı başlangıç birey sayısına ($N_0 = 100$) sahip iki ayrı bakteri popülasyonundan biri kapalı ve kaynakları sınırlı ortamda lojistik ($S$ eğrisi, taşıma kapasitesi $K = 1000$), diğeri ise sürekli besin yenilenen açık ortamda üstel ($J$ eğrisi, $N_J(t) = 100 \\cdot 2^{t/2}$) büyüme göstermiştir. Grafik ve aşağıdaki $S$ eğrisi ölçüm tablosuna göre hangi değerlendirme kesinlikle doğrudur?",
+          "svgSpec": {
+            "type": "coordinatePlot",
+            "title": "Lojistik (S) ve Üstel (J) Popülasyon Büyümesi",
+            "width": 360,
+            "height": 210,
+            "xMin": 0,
+            "xMax": 10.5,
+            "yMin": 0,
+            "yMax": 1200,
+            "xStep": 2,
+            "yStep": 200,
+            "padL": 44,
+            "padR": 24,
+            "padT": 22,
+            "padB": 30,
+            "xLabel": "t (gün)",
+            "yLabel": "N",
+            "lines": [
+              {
+                "x1": 0,
+                "y1": 1000,
+                "x2": 10,
+                "y2": 1000,
+                "color": "#64748B",
+                "width": 1.3,
+                "dashed": true,
+                "label": "K = 1000",
+                "labelT": 0.14,
+                "labelDx": 14,
+                "labelDy": -8
+              }
+            ],
+            "polylines": [
+              {
+                "points": [
+                  [
+                    0.0,
+                    100.0
+                  ],
+                  [
+                    0.5,
+                    135.8
+                  ],
+                  [
+                    1.0,
+                    181.8
+                  ],
+                  [
+                    1.5,
+                    239.1
+                  ],
+                  [
+                    2.0,
+                    307.7
+                  ],
+                  [
+                    2.5,
+                    386.0
+                  ],
+                  [
+                    3.0,
+                    470.6
+                  ],
+                  [
+                    3.5,
+                    556.9
+                  ],
+                  [
+                    4.0,
+                    640.0
+                  ],
+                  [
+                    4.5,
+                    715.4
+                  ],
+                  [
+                    5.0,
+                    780.5
+                  ],
+                  [
+                    5.5,
+                    834.1
+                  ],
+                  [
+                    6.0,
+                    876.7
+                  ],
+                  [
+                    6.5,
+                    909.6
+                  ],
+                  [
+                    7.0,
+                    934.3
+                  ],
+                  [
+                    7.5,
+                    952.6
+                  ],
+                  [
+                    8.0,
+                    966.0
+                  ],
+                  [
+                    8.5,
+                    975.7
+                  ],
+                  [
+                    9.0,
+                    982.7
+                  ],
+                  [
+                    9.5,
+                    987.7
+                  ],
+                  [
+                    10.0,
+                    991.3
+                  ]
+                ],
+                "color": "#15803D",
+                "width": 2.2,
+                "label": "S eğrisi",
+                "labelPos": [
+                  8.4,
+                  920
+                ],
+                "labelDx": -2,
+                "labelDy": 18
+              },
+              {
+                "points": [
+                  [
+                    0.0,
+                    100.0
+                  ],
+                  [
+                    0.5,
+                    118.9
+                  ],
+                  [
+                    1.0,
+                    141.4
+                  ],
+                  [
+                    1.5,
+                    168.2
+                  ],
+                  [
+                    2.0,
+                    200.0
+                  ],
+                  [
+                    2.5,
+                    237.8
+                  ],
+                  [
+                    3.0,
+                    282.8
+                  ],
+                  [
+                    3.5,
+                    336.4
+                  ],
+                  [
+                    4.0,
+                    400.0
+                  ],
+                  [
+                    4.5,
+                    475.7
+                  ],
+                  [
+                    5.0,
+                    565.7
+                  ],
+                  [
+                    5.5,
+                    672.7
+                  ],
+                  [
+                    6.0,
+                    800.0
+                  ],
+                  [
+                    6.5,
+                    951.4
+                  ],
+                  [
+                    7.0,
+                    1131.4
+                  ]
+                ],
+                "color": "#B91C1C",
+                "width": 2.0,
+                "dashed": true,
+                "label": "J eğrisi",
+                "labelPos": [
+                  6.4,
+                  1080
+                ],
+                "labelDx": -38,
+                "labelDy": -2
+              }
+            ],
+            "points": [
+              {
+                "x": 0,
+                "y": 100,
+                "color": "#15803D",
+                "dx": 10,
+                "dy": -8
+              },
+              {
+                "x": 2,
+                "y": 308,
+                "color": "#15803D",
+                "dx": 0,
+                "dy": 0
+              },
+              {
+                "x": 4,
+                "y": 640,
+                "color": "#15803D",
+                "dx": 0,
+                "dy": 0
+              },
+              {
+                "x": 6,
+                "y": 877,
+                "color": "#15803D",
+                "dx": 0,
+                "dy": 0
+              },
+              {
+                "x": 8,
+                "y": 966,
+                "color": "#15803D",
+                "dx": 0,
+                "dy": 0
+              },
+              {
+                "x": 10,
+                "y": 991,
+                "color": "#15803D",
+                "dx": 0,
+                "dy": 0
+              }
+            ]
+          },
+          "table": {
+            "headers": [
+              "t (gün)",
+              "0",
+              "2",
+              "4",
+              "6",
+              "8",
+              "10"
+            ],
+            "rows": [
+              [
+                "S eğrisi N(t)",
+                "100",
+                "308",
+                "640",
+                "877",
+                "966",
+                "991"
+              ],
+              [
+                "J eğrisi N_J(t)",
+                "100",
+                "200",
+                "400",
+                "800",
+                ">1200",
+                ">1200"
+              ]
+            ]
+          },
+          "options": {
+            "A": "$S$ eğrisinde ortalama büyüme hızı, birey sayısının en büyük olduğu $[8, 10]$ gün aralığında en yüksektir ve değer $166\\text{ birey/gün}$ olarak hesaplanır.",
+            "B": "$S$ eğrisinde ortalama büyüme hızı $[2, 4]$ aralığında en yüksektir ($166\\text{ birey/gün}$); $[4, 6]$ aralığından sonra çevre direnci artmaya devam ettiği için popülasyon büyüklüğü artsa da büyüme hızı düşer ve $t = 10$'da $N$ değeri $K$'ya yaklaşarak taşıma kapasitesi içinde kalır.",
+            "C": "$S$ eğrisinde $N = K/2 = 500$ düzeyi aşıldıktan sonra çevre direnci tamamen sıfırlanır ve popülasyon yalnızca içsel üreme hızıyla dengede kalır.",
+            "D": "Kapalı ve kaynakları sınırlı doğal bir habitatta $J$ eğrisi sonsuza dek sürer ve taşıma kapasitesi bu tip popülasyonlar için hiçbir zaman geçerli olmaz.",
+            "E": "$S$ eğrisinde $[6, 8]$ aralığında ortalama büyüme hızı $[4, 6]$ aralığına göre düştüğü için popülasyondaki toplam birey sayısı $6.\\text{ günden } 8.\\text{ güne}$ azalmıştır."
+          },
+          "answer": "B",
+          "solution": "Tablodaki $S$ eğrisi verilerinden $2$ günlük aralıklar için ortalama büyüme hızı $\\frac{\\Delta N}{\\Delta t}$ hesaplanırsa: $[0, 2]$ için $(308 - 100)/2 = 104$, $[2, 4]$ için $(640 - 308)/2 = 166$, $[4, 6]$ için $(877 - 640)/2 = 118{,}5$, $[6, 8]$ için $(966 - 877)/2 = 44{,}5$ ve $[8, 10]$ için $(991 - 966)/2 = 12{,}5\\text{ birey/gün}$ bulunur. Bükülme noktası $N = K/2 = 500$ değeri $[2, 4]$ aralığına düştüğünden maksimum artış hızı bu aralıktadır. $N$ değeri $K = 1000$'e yaklaştıkça kaynak kıtlığı ve atık birikimi gibi çevre direnci etkenleri büyür; bu yüzden büyüme hızı yavaşlar ancak hız hâlâ pozitif olduğu için ($44{,}5 > 0$) birey sayısı artmaya devam eder ($877 \\to 966 \\to 991$). $J$ eğrisi kapalı doğal ortamda sonsuza dek süremez; kaynaklar tükendiğinde sert düşüş yaşar. Dolayısıyla kesin doğru ifade B'dir.",
+          "trapNote": "Büyüme hızının (ΔN/Δt) düşmesini popülasyon büyüklüğünün (N) azalmasıyla karıştırmak ve en yüksek büyüme hızını K yakınında aramak lojistik eğri sorularındaki iki temel kavram yanılgısıdır.",
+          "verifyRef": "verify_biy_08_04"
+        },
+        {
+          "id": "BIY-08-05",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.7",
+            "KB2.14",
+            "FBAB6",
+            "FBAB7",
+            "E3.2",
+            "Veri Okuryazarlığı"
+          ],
+          "contextTag": "Simbiyotik İlişkiler ve Çift Kültür Deneyi",
+          "stem": "Bir ekoloji laboratuvarında beş farklı canlı çifti (A–B, C–D, E–F, G–H ve K–L) aynı sabit hacim ve besin ortamlarında önce ayrı ayrı (tek kültür), sonra birlikte (çift kültür) $20$ gün boyunca yetiştirilmiş ve ulaştıkları ortalama biyokütleler (mg) tabloya kaydedilmiştir. Buna göre simbiyotik ve türler arası etkileşim tanımlamalarından hangisi kesinlikle doğrudur?",
+          "table": {
+            "headers": [
+              "Çift",
+              "1. Tür (Tek)",
+              "1. Tür (Birlikte)",
+              "2. Tür (Tek)",
+              "2. Tür (Birlikte)"
+            ],
+            "rows": [
+              [
+                "A - B",
+                "40 mg",
+                "75 mg",
+                "35 mg",
+                "68 mg"
+              ],
+              [
+                "C - D",
+                "50 mg",
+                "50 mg",
+                "20 mg",
+                "42 mg"
+              ],
+              [
+                "E - F",
+                "80 mg",
+                "32 mg",
+                "0 mg",
+                "38 mg"
+              ],
+              [
+                "G - H",
+                "60 mg",
+                "60 mg",
+                "45 mg",
+                "15 mg"
+              ],
+              [
+                "K - L",
+                "70 mg",
+                "28 mg",
+                "65 mg",
+                "22 mg"
+              ]
+            ]
+          },
+          "options": {
+            "A": "A–B çifti zorunlu mutualizm, C–D çifti amensalizm örneğidir; çünkü C türü birliktelikten hiç etkilenmemiştir.",
+            "B": "E–F çifti türler arası rekabet, K–L çifti ise parazitizm örneğidir; çünkü K ve L'nin her ikisinin de biyokütlesi düşmüştür.",
+            "C": "G–H çifti kommensalizm örneğidir; G türü salgıladığı maddelerle H'yi desteklerken kendisi bundan yarar görmez.",
+            "D": "C–D çiftinde C türü zarar gördüğü için D parazittir; E–F çiftinde ise F türü tek başına yaşayabildiğinden E ile rekabet hâlindedir.",
+            "E": "G–H çifti amensalizm, E–F çifti zorunlu parazitizm ve K–L çifti türler arası rekabet örneğidir; A–B çifti birlikte yararlandığı hâlde tek başlarına da yaşayabildiği için gevşek mutualizm (protokooperasyon) sergiler."
+          },
+          "answer": "E",
+          "solution": "Her çift için etkileşim işareti $\\Delta = (\\text{birlikte} - \\text{tek})$ hesaplandığında: A–B: $(+35, +33) \\implies (+, +)$ ve tek başına her ikisi de $> 0$ olduğundan gevşek mutualizm (protokooperasyon). C–D: $(0, +22) \\implies (0, +)$ olduğundan kommensalizm (C etkilenmez, D yararlanır). E–F: $(-48, +38) \\implies (-, +)$ ve F tek başına $0\\text{ mg}$ olup konak E olmadan yaşayamadığından zorunlu parazitizm. G–H: $(0, -30) \\implies (0, -)$ olduğundan amensalizm (G etkilenmez, H zarar görür; örneğin antibiyotik salgılayan mantar ve bakteri). K–L: $(-42, -43) \\implies (-, -)$ olduğundan türler arası rekabet. Tüm beş çiftin işaret örüntüsüyle eksiksiz örtüşen tek seçenek E'dir.",
+          "trapNote": "Amensalizm (0, -) ile kommensalizmi (0, +) ve her iki türün zarar gördüğü rekabeti (-, -) tek taraflı sömürü olan parazitizmle (-, +) karıştırmak sık rastlanan kavram hatasıdır.",
+          "verifyRef": "verify_biy_08_05"
+        },
+        {
+          "id": "BIY-08-06",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.7",
+            "KB2.10",
+            "FBAB4",
+            "FBAB12",
+            "E1.1",
+            "Sürdürülebilirlik Okuryazarlığı"
+          ],
+          "contextTag": "Birincil ve İkincil Süksesyon",
+          "stem": "Büyük doğa olaylarının ardından aynı iklim kuşağında bulunan iki bölgenin $200$ yıllık değişim verileri tabloda verilmiştir. Alan I, volkanik lav akıntısının soğumasıyla oluşan çıplak bazalt yüzeyidir; Alan II ise tarımdan terk edilmiş fakat toprak yapısı ve tohum bankası korunmuş bir alandır. Tablodaki veriler ve süksesyon ilkeleri birlikte değerlendirildiğinde hangi çıkarım kesinlikle doğrudur?",
+          "table": {
+            "headers": [
+              "Ölçüt",
+              "Alan I (0 / 20 / 80 / 200. yıl)",
+              "Alan II (0 / 20 / 80 / 200. yıl)"
+            ],
+            "rows": [
+              [
+                "Toprak kalınlığı (cm)",
+                "0 / 2 / 14 / 34",
+                "28 / 30 / 36 / 40"
+              ],
+              [
+                "Organik madde (%)",
+                "0 / 0,6 / 2,4 / 4,5",
+                "3,2 / 3,9 / 4,8 / 5,2"
+              ],
+              [
+                "Tür çeşitliliği (sayı)",
+                "0 / 9 / 32 / 68",
+                "18 / 46 / 74 / 78"
+              ],
+              [
+                "Taban ışığı (%)",
+                "100 / 88 / 42 / 12",
+                "94 / 52 / 16 / 11"
+              ]
+            ]
+          },
+          "options": {
+            "A": "Alan I'de öncü liken ve yosunlarla başlayan süreç birincil, Alan II'deki süreç ikincil süksesyondur; ilk $20$ yıldaki tür sayısı artışı Alan II'de ($+28$) Alan I'den ($+9$) belirgin biçimde hızlıdır ve taban ışığının $\\%11\\text{–}12$'ye düşmesi gölgeye dayanıklı klimaks türlerinin baskınlaşmasını açıklar.",
+            "B": "Alan I'de başlangıçta toprak bulunmadığından süreç ikincil süksesyondur ve klimaksa Alan II'den daha kısa sürede ulaşması beklenir.",
+            "C": "Her iki alanda da süksesyon ilerledikçe toprak organik maddesi sürekli azalmış, buna bağlı olarak tabana ulaşan ışık şiddeti düzenli biçimde artmıştır.",
+            "D": "Alan II'de $80.\\text{ yıldan } 200.\\text{ yıla}$ tür sayısındaki artışın $+4$'e yavaşlaması, ekosistemin kararlı klimaksa yaklaşmadığını ve rekabetin tamamen bittiğini kanıtlar.",
+            "E": "Alan I'de $20.\\text{ yılda}$ ölçülen $9$ tür arasında öncelikle gölgeye dayanıklı yüksek boylu ağaçların yer alması, toprak kalınlığının $2\\text{ cm}$ olmasıyla doğrudan desteklenir."
+          },
+          "answer": "A",
+          "solution": "Alan I'de başlangıçta toprak ($0\\text{ cm}$), organik madde ($\\%0$) ve canlı ($0$ tür) bulunmadığı için süreç birincil süksesyondur; kayaları parçalayan liken ve yosun gibi öncü türlerle toprak zamanla $0 \\to 2 \\to 14 \\to 34\\text{ cm}$ kalınlığına ulaşır. Alan II'de toprak ($28\\text{ cm}$), organik madde ($\\%3{,}2$) ve tohum bankası korunduğu için süreç ikincil süksesyondur. İlk $20$ yılda tür artışı Alan II'de $46 - 18 = +28$, Alan I'de $9 - 0 = +9$ olup ikincil süksesyon çok daha hızlı ilerler. Uzun boylu bitkiler taç tabakası oluşturdukça taban ışığı Alan I'de $\\%100 \\to \\%12$'ye, Alan II'de $\\%94 \\to \\%11$'e düşer; bu da ışık isteyen öncü türlerin yerini gölgeye dayanıklı klimaks türlerine bırakmasına yol açar. $80\\text{–}200.\\text{ yıl}$ aralığında Alan II'de değişimin $+4$ türe yavaşlaması kararlı klimaksa yaklaşıldığının göstergesidir. Doğru yanıt A'dır.",
+          "trapNote": "Toprak ve tohum bankası korunan alanı birincil süksesyon sanmak ya da gölgelenmenin tür değişimini (öncüden klimaksa geçişi) tetiklediğini gözden kaçırmak sık yapılan yorum hatalarıdır.",
+          "verifyRef": "verify_biy_08_06"
+        },
+        {
+          "id": "BIY-08-07",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.4",
+            "KB2.16",
+            "FBAB4",
+            "FBAB8",
+            "E3.7",
+            "Sürdürülebilirlik Okuryazarlığı"
+          ],
+          "contextTag": "Karbon Döngüsü ve Atmosfer Bütçesi",
+          "stem": "Küresel karbon döngüsünün sadeleştirilmiş yıllık akış bütçesi ($\\text{Gt C/yıl}$) tabloda verilmiştir. Pozitif (+) akışlar atmosfere karbon girişini, negatif (-) akışlar atmosferden karbon çıkışını temsil etmektedir. Tablodaki değerler esas alındığında mevcut net atmosferik birikim, yalnızca fosil yakıt salımının sıfırlanması hâlindeki yıllık değişim ve kara/okyanus yutak durumları için hangisi doğrudur?",
+          "table": {
+            "headers": [
+              "Karbon Akış Süreci",
+              "Yıllık Akış (Gt C/yıl)",
+              "Yön"
+            ],
+            "rows": [
+              [
+                "Karasal hücresel solunum",
+                "+60",
+                "Atmosfere giriş"
+              ],
+              [
+                "Ayrıştırıcı solunumu",
+                "+58",
+                "Atmosfere giriş"
+              ],
+              [
+                "Okyanus yüzeyinden çıkış",
+                "+90",
+                "Atmosfere giriş"
+              ],
+              [
+                "Fosil yakıt ve sanayi yanması",
+                "+9",
+                "Atmosfere giriş"
+              ],
+              [
+                "Arazi kullanımı / ormansızlaşma",
+                "+1",
+                "Atmosfere giriş"
+              ],
+              [
+                "Karasal fotosentez",
+                "-121",
+                "Atmosferden çıkış"
+              ],
+              [
+                "Okyanusta çözünme ve fitoplankton",
+                "-92",
+                "Atmosferden çıkış"
+              ]
+            ]
+          },
+          "options": {
+            "A": "Mevcut bütçede atmosferde yılda net $10\\text{ Gt C}$ birikir; okyanus ekosistemi net karbon kaynağı olup fosil yakıt sıfırlanırsa atmosfer değişimi $0$ olur.",
+            "B": "Mevcut bütçede atmosfer yılda net $5\\text{ Gt C}$ azalır; çünkü fotosentez tek başına tüm solunum ve insan kaynaklı salımları aşmaktadır.",
+            "C": "Mevcut bütçede atmosferde yılda net $4\\text{ Gt C}$ birikir; ormansızlaşma dâhil kara ekosistemi atmosfere net karbon veren kaynak konumundadır.",
+            "D": "Mevcut bütçede atmosferde yılda net $5\\text{ Gt C}$ birikir; yalnızca fosil yakıt salımı sıfırlanıp diğer tüm akışlar sabit kalsa atmosfer karbonu yılda $4\\text{ Gt C}$ azalır; ormansızlaşma dâhil kara ekosistemi de ($+2\\text{ Gt C/yıl}$) okyanus gibi ($+2\\text{ Gt C/yıl}$) net yutaktır.",
+            "E": "Mevcut bütçede atmosferde yılda net $5\\text{ Gt C}$ birikir; fosil yakıt sıfırlansa bile ormansızlaşma sürdüğü için atmosferik karbon yılda $1\\text{ Gt C}$ artmaya devam eder."
+          },
+          "answer": "D",
+          "solution": "Atmosfere toplam giriş: $60 + 58 + 90 + 9 + 1 = 218\\text{ Gt C/yıl}$. Atmosferden toplam çıkış: $121 + 92 = 213\\text{ Gt C/yıl}$. Mevcut net atmosferik karbon değişimi: $218 - 213 = +5\\text{ Gt C/yıl}$ (birikim). Yalnızca fosil yakıt ve sanayi yanması ($+9$) sıfırlanırsa yeni giriş $218 - 9 = 209$ olur ve net değişim $209 - 213 = -4\\text{ Gt C/yıl}$ (yıllık $4\\text{ Gt C}$ azalış) olarak bulunur. Yutak kontrolü: Ormansızlaşma dâhil kara dengesi $121 - (60 + 58 + 1) = +2\\text{ Gt C/yıl}$ net yutak; okyanus dengesi $92 - 90 = +2\\text{ Gt C/yıl}$ net yutaktır (ikisi birlikte insan kaynaklı $9 + 1 = 10\\text{ Gt C}$ salımın $5$'lik doğal payından ormansızlaşma sonrası net $4$'ünü dengeler; $9 - 4 = +5\\text{ Gt C}$). Doğru seçenek D'dir.",
+          "trapNote": "Ayrıştırıcı solunumunu unutmak ya da yalnızca insan kaynaklı salımlara (+9 ve +1 = 10 Gt C) bakarak kara ve okyanusun net yutak emilimini hesap dışı bırakmak en sık yapılan bütçe hatasıdır.",
+          "verifyRef": "verify_biy_08_07"
+        }
+      ]
+    },
+    {
+      "tier": 3,
+      "title": "TEST 03 · BASAMAK 3 · 2028 ÖSYM TAVAN VE ZENGİNLEŞTİRME",
+      "subtitle": "Yaş Piramidi, Hayatta Kalma Eğrileri, Enerji Verimi ve Deneysel Azot Analizi",
+      "questions": [
+        {
+          "id": "BIY-08-08",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.10",
+            "KB2.16",
+            "KB3.2",
+            "FBAB4",
+            "E3.7",
+            "Veri Okuryazarlığı"
+          ],
+          "contextTag": "Yaş Piramitleri ve Mutlak Sayı Tuzağı",
+          "stem": "Üç farklı memeli popülasyonunun (P, Q ve R) üreme öncesi ($0\\text{–}14$), üreme ($15\\text{–}44$) ve üreme sonrası ($45+$) yaş gruplarına ait yüzdelik dağılımları grafikte verilmiştir (her popülasyonun yüzdeler toplamı $\\%100$'dür). Mevcut toplam birey sayıları $N_P = 4000$, $N_Q = 6000$ ve $N_R = 8000$ olduğuna göre bu üç popülasyonun büyüme eğilimi ve mutlak yaş grubu büyüklükleri hakkında hangisi doğrudur?",
+          "svgSpec": {
+            "type": "groupedBarChart",
+            "title": "P, Q ve R Popülasyonlarında Yaş Kohortu Yüzdeleri (%)",
+            "width": 360,
+            "height": 200,
+            "maxY": 60,
+            "stepY": 15,
+            "unit": "%",
+            "categories": [
+              "Üreme Öncesi",
+              "Üreme Dönemi",
+              "Üreme Sonrası"
+            ],
+            "series": [
+              {
+                "name": "P (N=4000)",
+                "values": [
+                  48,
+                  36,
+                  16
+                ],
+                "color": "#15803D"
+              },
+              {
+                "name": "Q (N=6000)",
+                "values": [
+                  32,
+                  36,
+                  32
+                ],
+                "color": "#0284C7"
+              },
+              {
+                "name": "R (N=8000)",
+                "values": [
+                  16,
+                  40,
+                  44
+                ],
+                "color": "#B91C1C"
+              }
+            ]
+          },
+          "options": {
+            "A": "P en yüksek genç yüzdesine ($\\text{\\%48}$) sahip olduğu için mutlak genç birey sayısı Q'dan büyüktür; R ise en kalabalık üreme kohortuna sahip olduğundan hızla büyüyecektir.",
+            "B": "P hızla büyüyen, Q dengeli (durağan) ve R küçülen yaş yapısına sahiptir; şu anda en yüksek toplam birey sayısına sahip olmasına karşın R'nin üreme öncesi birey sayısı ($1280$), hem P hem de Q'nunkinden ($1920$'şer) küçüktür.",
+            "C": "Q'da üreme öncesi ve sonrası oranlar eşit olduğu için toplam birey sayısı hızla sıfıra yaklaşır; P'de ise üreme sonrası birey sayısı ($640$) R'deki genç birey sayısının yarısından fazladır.",
+            "D": "Mutlak üreme öncesi birey sayıları arasındaki doğru sıralama $P > Q > R$ şeklindedir; dolayısıyla R'de yaşlı oranı $\\%44$ olsa bile demografik çöküş beklenmez.",
+            "E": "P'nin üreme dönemindeki birey sayısı ($1440$) ile R'nin üreme sonrası birey sayısı ($3520$) toplamı Q'nun toplam birey sayısından ($6000$) büyüktür."
+          },
+          "answer": "B",
+          "solution": "Önce yaş piramidi şekilleri belirlenir: P'de $\\%48 > \\%36 > \\%16$ (geniş tabanlı, büyüyen), Q'da $\\%32 = \\%32$ taban-tavan simetrisine yakın (dengeli/durağan) ve R'de $\\%16 < \\%40 < \\%44$ (dar tabanlı, küçülen) yapı vardır. Mutlak sayılar toplam nüfusla çarpılarak bulunur: Üreme öncesi: $P = 0{,}48 \\times 4000 = 1920$, $Q = 0{,}32 \\times 6000 = 1920$, $R = 0{,}16 \\times 8000 = 1280$. Dolayısıyla $P = Q = 1920 > R = 1280$'dir! Kontrol amaçlı diğer değerler: P üreme $= 1440$, P üreme sonrası $= 640$ ($1280/2 = 640$, yani yarısından fazla değil tam yarısıdır!); R üreme $= 3200$, R üreme sonrası $= 3520$. Ayrıca $1440 + 3520 = 4960 < 6000$ olduğundan E de yanlıştır. Doğru seçenek B'dir.",
+          "trapNote": "Farklı toplam büyüklüklere sahip popülasyonlarda yüzde oranlarını doğrudan mutlak birey sayısı sanmak ve büyük mevcut nüfusa sahip dar tabanlı popülasyonu 'hızlı büyür' diye yorumlamak yaygın bir ÖSYM tuzağıdır.",
+          "verifyRef": "verify_biy_08_08"
+        },
+        {
+          "id": "BIY-08-09",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.10",
+            "KB2.16",
+            "KB3.2",
+            "FBAB4",
+            "FBAB8",
+            "Veri Okuryazarlığı"
+          ],
+          "contextTag": "Hayatta Kalma Eğrileri ve Kohort Tablosu",
+          "stem": "Aynı anda doğan $N_0 = 1600$ bireylik birer kohortun göreli yaşam süresi boyunca ($\\text{\\%0}$'dan $\\text{\\%100}$'e) hayatta kalan birey sayıları K, L ve M türleri için tabloda verilmiştir. Her aralıktaki ölüm olasılığı $q_x = \\frac{N_x - N_{x+1}}{N_x}$ olarak tanımlandığına göre, türlerin hayatta kalma eğrisi tipleri (Tip I, II, III), ölüm örüntüleri ve üreme stratejileri hakkında aşağıdaki değerlendirmelerden hangisi kesinlikle doğrudur?",
+          "table": {
+            "headers": [
+              "Tür",
+              "%0",
+              "%25",
+              "%50",
+              "%75",
+              "%100"
+            ],
+            "rows": [
+              [
+                "K türü",
+                "1600",
+                "1520",
+                "1360",
+                "960",
+                "80"
+              ],
+              [
+                "L türü",
+                "1600",
+                "800",
+                "400",
+                "200",
+                "100"
+              ],
+              [
+                "M türü",
+                "1600",
+                "160",
+                "80",
+                "56",
+                "42"
+              ]
+            ]
+          },
+          "options": {
+            "A": "L türünde her aralıkta ölen mutlak birey sayısı ($800, 400, 200, 100$) giderek azaldığından L türü Tip III eğrisi gösterir ve ebeveyn bakımı en düşük olan türdür.",
+            "B": "K türü Tip I eğrisi sergiler; ancak en yüksek ölüm olasılığı erken dönemde ($\\%0\\text{–}25$ aralığında $\\%91{,}7$) görüldüğü için çok sayıda küçük yavru üretir.",
+            "C": "M türü Tip II eğrisi gösterir; çünkü $\\%25\\text{–}50$ aralığından sonra ölen birey sayıları sabitlenmeye başlamıştır ve yarı-logaritmik grafikte tam doğrusal iner.",
+            "D": "L türünün hayatta kalan birey sayıları normal (lineer) eksende doğrusal bir çizgi oluşturur; çünkü her zaman diliminde aynı yüzdeyle azalma gerçekleşmiştir.",
+            "E": "K türü Tip I (ölüm olasılığı ileri yaşta artan, yüksek ebeveyn bakımı), L türü Tip II (her aralıkta sabit $\\%50$ ölüm olasılığıyla yarı-logaritmik grafikte doğrusal) ve M türü Tip III (ilk aralıkta $\\%90$ ölüm olasılığıyla erken kaybı yüksek, çok yavrulu) eğrisi gösterir."
+          },
+          "answer": "E",
+          "solution": "Her tür için dört ardışık aralıkta $q_x = \\frac{N_x - N_{x+1}}{N_x}$ hesaplanır. K türü: $80/1600 = 0{,}05$ ($\\%5$), $160/1520 \\approx \\%10{,}5$, $400/1360 \\approx \\%29{,}4$, $880/960 \\approx \\%91{,}7$ (ileri yaşta keskin artış $\\implies$ Tip I, yüksek ebeveyn bakımı). L türü: $800/1600 = 0{,}50$, $400/800 = 0{,}50$, $200/400 = 0{,}50$, $100/200 = 0{,}50$ (tüm aralıklarda sabit $\\%50$ $\\implies$ Tip II!). Dikkat: mutlak ölümlerin $800 \\to 400 \\to 200 \\to 100$ azalması L'yi Tip III yapmaz; sabit oransal azalış yarı-logaritmik grafikte düz çizgi verir, lineer eksende üstel çürüme eğrisidir. M türü: $1440/1600 = 0{,}90$ ($\\%90$), $80/160 = \\%50$, $24/80 = \\%30$, $14/56 = \\%25$ (erken yaşta çok yüksek kayıp, hayatta kalanların sonraki şansı artar $\\implies$ Tip III). Doğru seçenek E'dir.",
+          "trapNote": "Sabit ölüm olasılığının (q_x) mutlak ölüm sayısının sabit kalması anlamına geldiğini sanmak ve Tip II eğrisinin lineer eksende düz çizgi olduğunu düşünmek bu konudaki en güçlü ÖSYM çeldiricisidir.",
+          "verifyRef": "verify_biy_08_09"
+        },
+        {
+          "id": "BIY-08-10",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.16",
+            "KB2.18",
+            "KB3.2",
+            "FBAB8",
+            "E3.7",
+            "Sürdürülebilirlik Okuryazarlığı"
+          ],
+          "contextTag": "Besin Zinciri Uzunluğu ve Enerji Optimizasyonu",
+          "stem": "Bir tarım bölgesinde üreticilerin (tahıl) günlük net kullanılabilir enerjisi $2\\,000\\,000\\text{ kcal}$'dir. Tahıl doğrudan insanlarca tüketildiğinde $1$ trofik geçiş ($\\%10$ aktarım), önce sığırlarca yenip sonra insanlarca tüketildiğinde $2$ trofik geçiş (toplam $\\%10 \\times \\%10 = \\%1$ aktarım) gerçekleşmektedir. Mevcut düzende tahılın $\\%25$'i doğrudan insanlara, $\\%75$'i sığırlara ayrılmaktadır ve bir insanın günlük gereksinimi $2\\,500\\text{ kcal}$'dir. Aynı tarım alanında beslenen insan sayısını tam $62$ kişiye çıkarabilmek için tahılın en az yüzde kaçı doğrudan insan besinine ayrılmalıdır ve bu değişim mevcut duruma göre insanlara ulaşan günlük toplam enerjiyi kaç $\\text{kcal}$ artırır?",
+          "options": {
+            "A": "%50 ve +45 000 kcal",
+            "B": "%60 ve +63 000 kcal",
+            "C": "%75 ve +90 000 kcal",
+            "D": "%77,5 ve +90 000 kcal",
+            "E": "%75 ve +155 000 kcal"
+          },
+          "answer": "C",
+          "solution": "Tahılın doğrudan insanlara ayrılan oranına $x$ dersek ($0 \\le x \\le 1$), insanlara ulaşan günlük toplam enerji: $E_{\\text{insan}}(x) = 2\\,000\\,000 \\cdot [0{,}10x + 0{,}01(1 - x)] = 20\\,000 + 180\\,000x\\text{ kcal}$ olur. Her insan $2\\,500\\text{ kcal}$ tükettiğinden desteklenen kişi sayısı: $N(x) = \\frac{20\\,000 + 180\\,000x}{2\\,500} = 8 + 72x$ bulunur. Mevcut durum ($x = 0{,}25$): $E_{\\text{eski}} = 20\\,000 + 180\\,000(0{,}25) = 65\\,000\\text{ kcal}$ ($26$ kişi). Hedef $N(x') = 62$ için: $8 + 72x' = 62 \\implies 72x' = 54 \\implies x' = \\frac{54}{72} = 0{,}75$ ($\\%75$). Yeni toplam enerji $E_{\\text{yeni}} = 62 \\times 2\\,500 = 155\\,000\\text{ kcal}$ olduğundan artış $155\\,000 - 65\\,000 = +90\\,000\\text{ kcal}$'dir. ($62/80 = \\%77{,}5$ seçeneği kalan $\\%25$'lik hayvansal paydan gelen $\\%1$ enerjiyi unuttuğu için yanlıştır.) Doğru seçenek C'dir.",
+          "trapNote": "Kalan tahılın sığır üzerinden %1 katkı sağladığını ihmal ederek 62/80 = %77,5 bulmak veya enerji artışı (+90 000 kcal) yerine son toplam enerjiyi (155 000 kcal) işaretlemek klasik çok adımlı sayısal tuzaklardır.",
+          "verifyRef": "verify_biy_08_10"
+        },
+        {
+          "id": "BIY-08-11",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.16",
+            "KB3.2",
+            "KB3.3",
+            "FBAB8",
+            "E3.7",
+            "Sürdürülebilirlik Okuryazarlığı"
+          ],
+          "contextTag": "Ekolojik Ayak İzi ve Aşım Günü",
+          "stem": "Kapalı bir kıtasal bölgedeki dört ülkenin (K, L, M ve N) kişi başı ekolojik ayak izi (EF), kişi başı biyokapasitesi (BC) ve nüfusları tabloda verilmiştir ($1\\text{ yıl} = 360\\text{ gün}$ alınacaktır; aşım günü $= 360 \\cdot \\text{BC}/\\text{EF}$). Buna göre yapılan aşağıdaki yargılardan hangileri doğrudur? (I) Kişi başı ekolojik açığı en büyük olan ülke M olup yıllık biyokapasitesini $120.\\text{ günde}$ tüketir. (II) L ülkesinin toplam ekolojik fazlası ($+40\\text{ milyon kha}$), M ülkesinin toplam ekolojik açığını tam olarak dengeler. (III) Kişi başı ekolojik ayak izi en küçük olan N ülkesi ekolojik açıdan alacaklı (fazla veren) konumdadır. (IV) Dört ülkenin toplam sisteminde net ekolojik açık $42\\text{ milyon kha}$ olup sürdürülebilir denge için toplam ayak izinin yaklaşık $\\%12{,}3$ azaltılması gerekir.",
+          "table": {
+            "headers": [
+              "Ülke",
+              "EF (kha/kişi)",
+              "BC (kha/kişi)",
+              "Nüfus (milyon)"
+            ],
+            "rows": [
+              [
+                "K",
+                "4,5",
+                "3,0",
+                "20"
+              ],
+              [
+                "L",
+                "2,4",
+                "3,2",
+                "50"
+              ],
+              [
+                "M",
+                "6,0",
+                "2,0",
+                "10"
+              ],
+              [
+                "N",
+                "1,8",
+                "1,5",
+                "40"
+              ]
+            ]
+          },
+          "options": {
+            "A": "Yalnız I ve II",
+            "B": "I, II ve IV",
+            "C": "Yalnız II ve IV",
+            "D": "I, III ve IV",
+            "E": "I, II, III ve IV"
+          },
+          "answer": "B",
+          "solution": "Kişi başı bakiye ($\\text{BC} - \\text{EF}$) ve toplam bakiye ($\\text{Nüfus} \\times (\\text{BC} - \\text{EF})$): K: $-1{,}5 \\times 20 = -30\\text{ milyon kha}$ (aşım: $360 \\times 3{,}0/4{,}5 = 240.\\text{ gün}$); L: $+0{,}8 \\times 50 = +40\\text{ milyon kha}$ (aşım yok, alacaklı); M: $-4{,}0 \\times 10 = -40\\text{ milyon kha}$ (en büyük kişi başı açık; aşım: $360 \\times 2{,}0/6{,}0 = 120.\\text{ gün}$); N: $-0{,}3 \\times 40 = -12\\text{ milyon kha}$ (aşım: $360 \\times 1{,}5/1{,}8 = 300.\\text{ gün}$). Buradan I doğrudur ($120.\\text{ gün}$). II doğrudur ($+40$ ile $-40$ toplamı $0$'dır). III yanlıştır; N'nin kişi başı EF değeri en küçük olsa da $1{,}8 > 1{,}5$ olduğundan net açık verir. Toplam $\\text{EF} = 90 + 120 + 60 + 72 = 342\\text{ milyon kha}$, toplam $\\text{BC} = 60 + 160 + 20 + 60 = 300\\text{ milyon kha}$. Net açık $= 342 - 300 = 42\\text{ milyon kha}$ ve gerekli azaltım oranı $\\frac{42}{342} \\times 100 \\approx \\%12{,}3$'tür (payda $300$ değil $342$'dir!). Dolayısıyla IV doğrudur. Doğru seçenek B'dir.",
+          "trapNote": "Kişi başı ayak izi en düşük ülkeyi otomatik olarak alacaklı sanmak (BC değerini kıyaslamadan) ve azaltım yüzdesinde paydaya toplam EF (342) yerine BC (300) yazarak %14 bulmak yaygın hatalardır.",
+          "verifyRef": "verify_biy_08_11"
+        },
+        {
+          "id": "BIY-08-12",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.14",
+            "KB2.18",
+            "KB3.2",
+            "FBAB6",
+            "FBAB7",
+            "FBAB12",
+            "E3.6"
+          ],
+          "contextTag": "Azot Döngüsü Kontrollü Deneyi",
+          "stem": "Özdeş başlangıç koşullarına sahip beş kapalı toprak-baklagil düzeneğinde (T1–T5) $30$ gün sonunda ölçülen azot bileşiği düzeyleri, atmosfere $\\text{N}_2$ çıkışı ve bitki kuru kütle artışları tabloda verilmiştir. T1 doğal kontrol grubudur; T2, T3, T4 ve T5 düzeneklerine ise birbirinden farklı uygulamalar (X, Y, Z, W) yapılmıştır. Deney verilerinin bütününü en doğru açıklayan bilimsel yorum aşağıdakilerden hangisidir?",
+          "table": {
+            "headers": [
+              "Düzenek",
+              "NH4+ Düzeyi",
+              "NO2- Düzeyi",
+              "NO3- Düzeyi",
+              "N2 Çıkışı",
+              "Bitki Artışı"
+            ],
+            "rows": [
+              [
+                "T1 (Kontrol, O2'li)",
+                "Düşük",
+                "Çok düşük",
+                "Yüksek",
+                "Yok",
+                "+18,0 g"
+              ],
+              [
+                "T2 (X uygulaması)",
+                "Çok yüksek",
+                "Çok düşük",
+                "Düşük",
+                "Yok",
+                "+9,2 g"
+              ],
+              [
+                "T3 (Y uygulaması)",
+                "Düşük",
+                "Çok yüksek",
+                "Çok düşük",
+                "Yok",
+                "+2,5 g"
+              ],
+              [
+                "T4 (Z uygulaması)",
+                "Orta",
+                "Düşük",
+                "Hızla düştü",
+                "Yüksek",
+                "+4,0 g"
+              ],
+              [
+                "T5 (W: steril + NO3-)",
+                "Çok düşük",
+                "Çok düşük",
+                "Yüksek->Düştü",
+                "Yok",
+                "+15,4 g"
+              ]
+            ]
+          },
+          "options": {
+            "A": "X uygulaması nitrat bakterisini, Y uygulaması nitrit bakterisini inhibe etmiştir; bu nedenle T3'te $\\text{NO}_2^-$ birikmemiş, bitki büyümesi $\\text{NO}_3^-$ fazlalığından baskılanmıştır.",
+            "B": "T5 düzeneğindeki $+15{,}4\\text{ g}$ kütle artışı, steril topraktaki baklagillerin atmosferik $\\text{N}_2$ gazını bakteri yardımı olmadan doğrudan kökleriyle sabitlediğini kanıtlar.",
+            "C": "T4 düzeneğinde (Z uygulaması) ortamın oksijeni artırıldığı için nitrifikasyon hızlanmış ve $\\text{NO}_3^-$ gaz hâlinde $\\text{N}_2$'ye dönüşerek toprağın azot verimini yükseltmiştir.",
+            "D": "X uygulaması nitrit bakterisini ($\\text{NH}_4^+ \\to \\text{NO}_2^-$), Y uygulaması nitrat bakterisini ($\\text{NO}_2^- \\to \\text{NO}_3^-$) inhibe etmiştir; T4 verisi oksijensiz koşulda denitrifikasyonun $\\text{NO}_3^-$ kaybını artırdığını, T5 verisi ise hazır $\\text{NO}_3^-$ verildiğinde bitkinin mikroorganizmalardan bağımsız özümleme yapabildiğini gösterir.",
+            "E": "T2'de bitkinin $+9{,}2\\text{ g}$ büyüyebilmesi nitrifikasyonun bitki gelişimine hiçbir katkısı olmadığını ve köklerin $\\text{NH}_4^+$ iyonunu kesinlikle soğuramadığını kanıtlar."
+          },
+          "answer": "D",
+          "solution": "Her uygulama kontrollü deney mantığıyla T1 ile karşılaştırıldığında: T2'de (X) substrat olan $\\text{NH}_4^+$ çok yükselirken $\\text{NO}_2^-$ ve $\\text{NO}_3^-$ düşmüştür; demek ki X, ilk oksidasyon adımını ($\\text{NH}_4^+ \\to \\text{NO}_2^-$) yapan nitrit bakterisini inhibe etmiştir (bitki $\\text{NH}_4^+$'ü kısmen kullanabildiği için $+9{,}2\\text{ g}$ büyümüştür). T3'te (Y) ara ürün $\\text{NO}_2^-$ çok yüksek birikip $\\text{NO}_3^-$ çok düşük kalmıştır; demek ki Y, ikinci adımı ($\\text{NO}_2^- \\to \\text{NO}_3^-$) yapan nitrat bakterisini durdurmuş ve toksik $\\text{NO}_2^-$ birikimi büyümeyi $+2{,}5\\text{ g}$'a bastırmıştır. T4'te (Z) $\\text{NO}_3^-$ hızla azalıp $\\text{N}_2$ çıkışı yükselmiştir; bu olay su basması gibi $\\text{O}_2$'siz koşullarda hızlanan ve toprağı azotça fakirleştiren denitrifikasyondur. T5'te (W) toprak steril edildiği hâlde dışarıdan hazır $\\text{NO}_3^-$ eklenmesi $+15{,}4\\text{ g}$ büyüme sağlamıştır; yani bitki nitrat özümlemesi için bakteriye ihtiyaç duymaz, ancak doğal döngüde nitratın üretilmesi bakterilere bağlıdır. Doğru seçenek D'dir.",
+          "trapNote": "Enzim/basamak blokajı deneylerinde hangi maddenin biriktiğine bakarak ters bakteriyi seçmek ve hazır NO3- verilen steril deneyde bitki büyümesini 'doğrudan N2 fiksasyonu' sanmak temel tuzaklardır.",
+          "verifyRef": "verify_biy_08_12"
+        }
+      ]
+    }
+  ],
+  "openEnded": [
+    {
+      "id": "BIY-08-OE1",
+      "title": "Kuzey Adası Av-Avcı Döngüsü, Enerji Limiti ve Yangın Sonrası Süksesyon",
+      "tymmCodes": [
+        "KB2.10",
+        "KB2.16",
+        "KB3.2",
+        "FBAB4",
+        "FBAB8",
+        "E3.7",
+        "Sorumluluk",
+        "Sürdürülebilirlik Okuryazarlığı"
+      ],
+      "totalPoints": 12,
+      "context": "İnsan etkisinden yalıtılmış bir ada ekosisteminde Kar Tavşanı (av) ve Vaşak (avcı) popülasyonları $12$ yıl boyunca izlenmiş ve elde edilen periyodik veriler aşağıdaki grafikte verilmiştir (düşey eksende tavşan sayısı $\\times 100$ birey, vaşak sayısı $\\times 1$ birey ölçeğindedir). Ekosistemde bir tavşanın yıllık enerji içeriği $2 \\times 10^4\\text{ kJ}$, bir vaşağın yıllık enerji gereksinimi ise $4 \\times 10^5\\text{ kJ}$ olarak belirlenmiştir.",
+      "svgSpec": {
+        "type": "coordinatePlot",
+        "title": "Kar Tavşanı (Av) ve Vaşak (Avcı) Popülasyon Döngüsü",
+        "width": 360,
+        "height": 210,
+        "xMin": 0,
+        "xMax": 12.5,
+        "yMin": 0,
+        "yMax": 120,
+        "xStep": 2,
+        "yStep": 20,
+        "padL": 38,
+        "padR": 24,
+        "padT": 24,
+        "padB": 30,
+        "xLabel": "t (yıl)",
+        "yLabel": "Ölçekli N",
+        "polylines": [
+          {
+            "points": [
+              [
+                0,
+                60
+              ],
+              [
+                1,
+                88
+              ],
+              [
+                2,
+                100
+              ],
+              [
+                3,
+                88
+              ],
+              [
+                4,
+                60
+              ],
+              [
+                5,
+                32
+              ],
+              [
+                6,
+                20
+              ],
+              [
+                7,
+                32
+              ],
+              [
+                8,
+                60
+              ],
+              [
+                9,
+                88
+              ],
+              [
+                10,
+                100
+              ],
+              [
+                11,
+                88
+              ],
+              [
+                12,
+                60
+              ]
+            ],
+            "color": "#15803D",
+            "width": 2.2,
+            "label": "Tavşan (×100)",
+            "labelPos": [
+              2.0,
+              100
+            ],
+            "labelDx": 0,
+            "labelDy": -12
+          },
+          {
+            "points": [
+              [
+                0,
+                15
+              ],
+              [
+                1,
+                22
+              ],
+              [
+                2,
+                40
+              ],
+              [
+                3,
+                58
+              ],
+              [
+                4,
+                65
+              ],
+              [
+                5,
+                58
+              ],
+              [
+                6,
+                40
+              ],
+              [
+                7,
+                22
+              ],
+              [
+                8,
+                15
+              ],
+              [
+                9,
+                22
+              ],
+              [
+                10,
+                40
+              ],
+              [
+                11,
+                58
+              ],
+              [
+                12,
+                65
+              ]
+            ],
+            "color": "#B91C1C",
+            "width": 2.0,
+            "dashed": true,
+            "label": "Vaşak (×1)",
+            "labelPos": [
+              4.0,
+              65
+            ],
+            "labelDx": 2,
+            "labelDy": -12
+          }
+        ],
+        "points": [
+          {
+            "x": 2,
+            "y": 100,
+            "color": "#15803D",
+            "dx": 0,
+            "dy": 0
+          },
+          {
+            "x": 6,
+            "y": 20,
+            "color": "#15803D",
+            "dx": 0,
+            "dy": 0
+          },
+          {
+            "x": 10,
+            "y": 100,
+            "color": "#15803D",
+            "dx": 0,
+            "dy": 0
+          },
+          {
+            "x": 4,
+            "y": 65,
+            "color": "#B91C1C",
+            "dx": 0,
+            "dy": 0
+          },
+          {
+            "x": 8,
+            "y": 15,
+            "color": "#B91C1C",
+            "dx": 0,
+            "dy": 0
+          },
+          {
+            "x": 12,
+            "y": 65,
+            "color": "#B91C1C",
+            "dx": 0,
+            "dy": 0
+          }
+        ]
+      },
+      "parts": [
+        {
+          "label": "a)",
+          "prompt": "Grafikten yararlanarak döngü periyodunu, av ve avcı tepe noktaları arasındaki faz gecikmesini (yıl) ve $t = 2\\text{–}4$ ile $t = 4\\text{–}6$ yıl aralıklarında gözlenen nüfus değişimlerinin biyolojik nedenlerini açıklayınız.",
+          "points": 3
+        },
+        {
+          "label": "b)",
+          "prompt": "$\\%10$ yasası geçerli olmak üzere $t = 2$ anındaki $10\\,000$ tavşanın oluşturduğu yıllık enerjinin sürdürülebilir biçimde destekleyebileceği maksimum vaşak sayısını ve bu tavşan biyokütlesini üreten bitkisel katmanın yıllık minimum net enerjisini ($\\text{kJ}$) hesaplayınız. Ardından $t = 4$ anında $6\\,000$ tavşan varken $65$ vaşağın görülmesinin yol açtığı enerji açığını yorumlayınız.",
+          "points": 3
+        },
+        {
+          "label": "c)",
+          "prompt": "Vaşakların $t = 8$ anında kaçak avlanma nedeniyle adadan tamamen çıkarıldığını varsayınız. Tavşan popülasyonunun izleyen yıllarda sonsuz üstel ($J$ tipi) büyüme gösterip gösteremeyeceğini; çevre direnci, taşıma kapasitesi ($K$) ve $K/2$ noktasındaki büyüme hızı kavramlarıyla açıklayınız.",
+          "points": 3
+        },
+        {
+          "label": "d)",
+          "prompt": "$t = 12$ sonrasında adada çıkan büyük bir yangın bitki örtüsünü tamamen yakmış, ancak toprak tabakası ve tohum bankası korunmuştur. Bu alanda başlayacak süksesyon türünü, birincil süksesyondan temel farkını ve klimaksa doğru tür çeşitliliği ile toprak organik maddesindeki değişimi gerekçelendiriniz; adanın ekolojik ayak izini azaltmak için iki somut koruma önlemi öneriniz.",
+          "points": 3
+        }
+      ],
+      "rubric": [
+        {
+          "criterion": "a) Döngü periyodu, faz gecikmesi ve nedensellik",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "Periyot 8 yıl ve faz gecikmesi 2 yıl olarak doğru verilir; 2–4 ve 4–6 aralıkları av baskısı ve besin kıtlığıyla eksiksiz açıklanır."
+            },
+            {
+              "label": "Kısmi",
+              "points": 2,
+              "descriptor": "Periyot ve gecikme doğru belirtilir ancak yalnızca bir zaman aralığının biyolojik nedeni açıklanır."
+            },
+            {
+              "label": "Başlangıç",
+              "points": 1,
+              "descriptor": "Yalnızca av-avcı eğrilerinin birbirini takip ettiği yüzeysel olarak ifade edilir."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Yanıt yok veya periyot/nedensellik tamamen hatalıdır."
+            }
+          ]
+        },
+        {
+          "criterion": "b) %10 enerji hesabı ve enerji açığı yorumu",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "2×10^8 kJ (tavşan), 2×10^9 kJ (üretici), 2×10^7 kJ (vaşak payı), t=2 için 50 vaşak ve t=4 için 30 vaşak sınırı ile 65 > 30 açığı doğru yorumlanır."
+            },
+            {
+              "label": "Kısmi",
+              "points": 2,
+              "descriptor": "t=2 için 50 vaşak ve üretici enerjisi doğru bulunur ancak t=4 karşılaştırması eksiktir veya küçük işlem hatası vardır."
+            },
+            {
+              "label": "Başlangıç",
+              "points": 1,
+              "descriptor": "%10 yasası yalnızca sözel olarak yazılır veya tek basamaklı enerji doğru hesaplanır."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Yanıt yok veya enerji dönüşümü tamamen hatalıdır."
+            }
+          ]
+        },
+        {
+          "criterion": "c) Avcı çıkarımı ve lojistik taşıma kapasitesi",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "Sonsuz J büyümenin olanaksız olduğu belirtilir; çevre direnci, K sınırı ve S eğrisinin K/2'de maksimum büyüme hızına ulaşıp K'da yavaşlaması doğru açıklanır."
+            },
+            {
+              "label": "Kısmi",
+              "points": 2,
+              "descriptor": "Taşıma kapasitesi ve çevre direnci doğru açıklanır ancak K/2 bükülme noktası belirtilmez."
+            },
+            {
+              "label": "Başlangıç",
+              "points": 1,
+              "descriptor": "Yalnızca besin biteceği için tavşanların artamayacağı kısaca yazılır."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Yanıt yok veya sonsuz J tipi büyümenin süreceği savunulur."
+            }
+          ]
+        },
+        {
+          "criterion": "d) İkincil süksesyon, klimaks ve ayak izi önlemleri",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "İkincil süksesyon ve birincilden farkı (toprak/tohum bankası), tür çeşitliliği/organik madde artışı ve iki somut ayak izi azaltma önlemi eksiksiz verilir."
+            },
+            {
+              "label": "Kısmi",
+              "points": 2,
+              "descriptor": "İkincil süksesyon doğru adlandırılıp açıklanır ancak yalnızca bir koruma önlemi yazılır veya klimaks değişimi eksiktir."
+            },
+            {
+              "label": "Başlangıç",
+              "points": 1,
+              "descriptor": "Yalnızca sürecin ikincil süksesyon olduğu belirtilir."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Yanıt yok veya birincil süksesyonla hatalı karıştırılır."
+            }
+          ]
+        }
+      ],
+      "sampleSolution": "a) Tavşan popülasyonu $t = 2$ ve $t = 10$ yıllarında tepe ($10\\,000$ birey) yaptığından döngü periyodu $10 - 2 = 8$ yıldır; vaşak tepeleri $t = 4$ ve $t = 12$'de ($65$ birey) görüldüğünden faz gecikmesi $4 - 2 = 2$ yıldır. $t = 2\\text{–}4$ aralığında bol av nedeniyle vaşak sayısı $40 \\to 65$'e çıkarken artan av baskısı tavşanları $10\\,000 \\to 6\\,000$'e düşürür. $t = 4\\text{–}6$ aralığında av kıtlığı ve vaşaklar arası rekabet nedeniyle vaşak sayısı $65 \\to 40$'a geriler; tavşan ise dip noktaya ($2\\,000$) iner. b) $t = 2$ anında $10\\,000 \\times 2 \\times 10^4 = 2 \\times 10^8\\text{ kJ}$ tavşan enerjisi bulunur. $\\%10$ yasasına göre üreticilerin yıllık minimum net enerjisi $2 \\times 10^8 / 0{,}1 = 2 \\times 10^9\\text{ kJ}$, vaşaklara aktarılan enerji $2 \\times 10^8 \\times 0{,}1 = 2 \\times 10^7\\text{ kJ}$ olur. Desteklenen maksimum vaşak sayısı $\\frac{2 \\times 10^7}{4 \\times 10^5} = 50$ bireydir. $t = 4$ anında $6\\,000$ tavşan ($1{,}2 \\times 10^8\\text{ kJ}$) yalnızca $\\frac{1{,}2 \\times 10^7}{4 \\times 10^5} = 30$ vaşağı sürdürülebilir biçimde besler; ancak üreme gecikmesi ve yağ rezervleri nedeniyle mevcut $65$ vaşak bu kapasitenin üzerinde kalarak sert açlık çöküşüne yol açar. c) Hayır; vaşaklar çıksa bile adada bitkisel besin, barınak, hastalık ve tür içi rekabet gibi çevre direnci etkenleri sonsuz $J$ tipi büyümeyi engeller. Popülasyon önce hızlanıp $N = K/2$ civarında maksimum büyüme hızına ulaşır, ardından artan çevre direnciyle yavaşlayarak taşıma kapasitesi ($K$) çevresinde lojistik ($S$ tipi) dengeye oturur. d) Toprak ve tohum bankası korunduğundan süreç birincil süksesyondan farklı olarak sıfırdan toprak oluşumu gerektirmez ve daha hızlı ilerleyen ikincil süksesyondur. Klimaksa yaklaştıkça tür çeşitliliği ve toprak organik maddesi artar, taban ışığı azalır. Ekolojik ayak izini küçültmek için (1) yangın sonrası yerli tohumlarla doğal restorasyon ve kaçak av yasağı uygulanmalı, (2) yenilenebilir enerji kullanımı ile organik atık geri dönüşümü/kompost sistemi devreye alınmalıdır.",
+      "verifyRef": "verify_biy_08_oe1"
+    }
+  ]
+}

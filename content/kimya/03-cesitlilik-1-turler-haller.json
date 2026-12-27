@@ -1,0 +1,1078 @@
+{
+  "meta": {
+    "bookTitle": "MAARİF 2028 · Hibrit TYT Sayısal + Türkçe Soru Bankası",
+    "subject": "Kimya",
+    "subjectKey": "kimya",
+    "gradeLevels": [
+      9
+    ],
+    "themeNumber": 3,
+    "themeId": "KIM-03",
+    "title": "Çeşitlilik I: Kimyasal Türler Arası Etkileşimler ve Maddenin Hâlleri",
+    "accentColor": "#0F766E",
+    "accentDark": "#115E59",
+    "pastelBg": "#F0FDFA",
+    "borderColor": "#99F6E4",
+    "estimatedPages": 8
+  },
+  "pusula": {
+    "learningOutcomes": [
+      {
+        "code": "KİM.9.2.1",
+        "text": "İyonik, kovalent ve metalik bağların oluşumunu ve özelliklerini elektrostatik etkileşimler temelinde çözümleyebilme",
+        "processComponents": [
+          "Lewis elektron nokta yapılarını kurarak bağlayıcı ve ortaklanmamış elektron çiftlerini belirler.",
+          "İyon yükü ve iyonlar arası mesafeye göre iyonik örgü enerjisi ile erime noktası eğilimini karşılaştırır.",
+          "Metalik bağ kuvvetini değerlik elektron sayısı ve atom yarıçapı üzerinden yorumlar."
+        ]
+      },
+      {
+        "code": "KİM.9.2.2",
+        "text": "Molekül polarlığı ile zayıf etkileşim türlerini (hidrojen bağı, dipol-dipol, London) ve fiziksel-kimyasal değişimleri sınıflandırabilme",
+        "processComponents": [
+          "Bağ polarlığı ile molekül polarlığını yük dağılımı simetrisi üzerinden ayırt eder.",
+          "Hidrojen bağı verici/alıcı koşullarını saf madde ve sulu çözelti durumlarında uygular.",
+          "Değişimin fiziksel mi kimyasal mı olduğuna enerji büyüklüğünden önce kopan/oluşan bağ türüne göre karar verir."
+        ]
+      },
+      {
+        "code": "KİM.9.2.3",
+        "text": "Katı türlerini ve sıvıların temel özelliklerini (viskozite, buhar basıncı, kaynama noktası, bağıl nem) deneysel verilerle açıklayabilme",
+        "processComponents": [
+          "Erime noktası, iletkenlik ve çözünürlük matrisinden katı türlerini ayırt eder.",
+          "Sıcaklık-buhar basıncı ve dış basınç ilişkisini kaynama koşulu ve eğri eğriliği üzerinden yorumlar.",
+          "Bağıl nem, doygunluk buhar basıncı ve yoğuşma (çiy noktası) hesaplamalarını yapar."
+        ]
+      },
+      {
+        "code": "KİM.9.2.4",
+        "text": "Su döngüsünü hâl değişimleri ve moleküller arası etkileşimler bağlamında modelleyebilme",
+        "processComponents": [
+          "Su döngüsündeki ısı alan ve ısı veren faz dönüşümlerini tanecik düzeyinde ilişkilendirir.",
+          "Buzun sudan düşük yoğunluklu oluşunu hidrojen bağı ağı ve ekosistem sürekliliğiyle açıklar."
+        ]
+      }
+    ],
+    "tymmBadges": {
+      "kb": [
+        "KB2.4",
+        "KB2.5",
+        "KB2.7",
+        "KB2.10",
+        "KB2.14",
+        "KB2.16",
+        "KB2.20",
+        "KB3.2",
+        "KB3.3"
+      ],
+      "alan": [
+        "FBAB2",
+        "FBAB4",
+        "FBAB8",
+        "FBAB9",
+        "FBAB10",
+        "FBAB12"
+      ],
+      "egilim": [
+        "E3.6",
+        "E3.7",
+        "E3.8"
+      ],
+      "sdb": [
+        "SDB1.2",
+        "SDB3.3"
+      ],
+      "ede": [
+        "Sorumluluk",
+        "Duyarlılık",
+        "Tasarruf"
+      ],
+      "okuryazarlik": [
+        "Veri Okuryazarlığı",
+        "Görsel Okuryazarlık",
+        "Sürdürülebilirlik Okuryazarlığı"
+      ]
+    },
+    "keyFormulas": [
+      "İyonik çekim indisi: $I = \\frac{|q_{+} \\cdot q_{-}|}{d}$ (iyon yükleri çarpımı büyüdükçe ve iyonlar arası mesafe $d$ küçüldükçe örgü enerjisi ve erime noktası artar).",
+      "Lewis çift hesabı: $B = \\frac{T - V}{2}$ bağlayıcı çift, $L = \\frac{V}{2} - B$ toplam ortaklanmamış çift ($V$: toplam değerlik elektronu, $T$: hedef oktet/düet toplamı).",
+      "Kaynama koşulu: $P_{\\text{buhar}}(T_{\\text{kaynama}}) = P_{\\text{dış}}$ (aynı ortamda kaynayan tüm sıvıların kaynama anındaki buhar basınçları birbirine eşittir).",
+      "Bağıl nem: $\\text{BN (\\%)} = \\frac{P_{\\text{mevcut}}}{P_{\\text{doygun}}(T)} \\times 100$ (yoğuşma, $P_{\\text{mevcut}} > P_{\\text{doygun}}(T_{\\text{son}})$ olduğunda başlar)."
+    ],
+    "trapNotes": [
+      "Bağların polar olması molekülün polar olduğunu göstermez; $\\text{BF}_3$, $\\text{CCl}_4$ ve $\\text{CS}_2$ simetri nedeniyle apolardır, fakat $\\text{CH}_2\\text{Cl}_2$ polardır.",
+      "Hidrojen bağı için molekülde H ile F, O veya N atomlarının bulunması yetmez; H atomu doğrudan F, O veya N atomuna kovalent bağlı olmalıdır ($\\text{CH}_3\\text{F}$ kendi arasında hidrojen bağı yapamaz).",
+      "$\\sim 40\\text{ kJ/mol}$ enerji sınırı genel bir rehberdir; suyun buharlaşması ($40{,}7\\text{ kJ/mol}$) bu sınırın hafif üzerinde olmasına rağmen molekül içi bağlar korunur ve olay fizikseldir.",
+      "Denge buhar basıncı yalnızca sıcaklık, sıvının cinsi ve safsızlığa bağlıdır; dış basınç, kap hacmi, yüzey alanı ve sıvı miktarından bağımsızdır."
+    ]
+  },
+  "tests": [
+    {
+      "tier": 1,
+      "title": "Basamak 1 · Hızlı Süreç Girişi",
+      "subtitle": "Lewis Elektron Çifti Sayımı ve Fiziksel-Kimyasal Değişim Ayrımı",
+      "questions": [
+        {
+          "id": "KIM-03-01",
+          "tier": 1,
+          "tymmCodes": [
+            "KB2.4",
+            "FBAB9",
+            "E3.7"
+          ],
+          "contextTag": "Lewis Yapısı & Elektron Çifti",
+          "stem": "Temel hâldeki $\\text{H}_2\\text{O}$, $\\text{NH}_3$, $\\text{CO}_2$, $\\text{N}_2$ ve $\\text{CH}_4$ moleküllerinin Lewis elektron nokta yapıları çizildiğinde, **bağlayıcı (ortaklanmış) elektron çifti sayısı** ile **molekülün toplamındaki ortaklanmamış elektron çifti sayısı** birbirine eşit olan moleküllerin tümü aşağıdakilerin hangisinde doğru verilmiştir? (${}_1\\text{H},\\; {}_6\\text{C},\\; {}_7\\text{N},\\; {}_8\\text{O}$)",
+          "options": {
+            "A": "Yalnız $\\text{H}_2\\text{O}$",
+            "B": "$\\text{H}_2\\text{O}$ ve $\\text{CO}_2$",
+            "C": "$\\text{H}_2\\text{O}$ ve $\\text{NH}_3$",
+            "D": "$\\text{CO}_2$ ve $\\text{N}_2$",
+            "E": "$\\text{H}_2\\text{O}$, $\\text{CO}_2$ ve $\\text{N}_2$"
+          },
+          "answer": "B",
+          "solution": "Değerlik elektron toplamı $V$, oktet/düet hedef toplamı $T = 2n_{\\text{H}} + 8n_{\\text{ağır}}$ olmak üzere bağlayıcı çift $B = (T - V)/2$ ve toplam ortaklanmamış çift $L = V/2 - B$ bağıntılarıyla bulunur:\n- $\\text{H}_2\\text{O}$: $V = 2(1) + 6 = 8$, $T = 4 + 8 = 12 \\Rightarrow B = 2$, $L = 4 - 2 = 2$ ($B = L$).\n- $\\text{NH}_3$: $V = 5 + 3(1) = 8$, $T = 8 + 6 = 14 \\Rightarrow B = 3$, $L = 4 - 3 = 1$ ($B \\neq L$).\n- $\\text{CO}_2$: $V = 4 + 2(6) = 16$, $T = 24 \\Rightarrow B = 4$, $L = 8 - 4 = 4$ ($B = L$).\n- $\\text{N}_2$: $V = 2(5) = 10$, $T = 16 \\Rightarrow B = 3$, $L = 5 - 3 = 2$ ($B \\neq L$).\n- $\\text{CH}_4$: $V = 4 + 4(1) = 8$, $T = 16 \\Rightarrow B = 4$, $L = 4 - 4 = 0$ ($B \\neq L$).\nBu nedenle yalnızca $\\text{H}_2\\text{O}$ ve $\\text{CO}_2$ moleküllerinde $B = L$ eşitliği sağlanır.",
+          "trapNote": "$\\text{CO}_2$ molekülünde ortaklanmamış çiftleri yalnızca merkez C atomunda arayıp 0 saymak yaygındır; oysa iki O atomu üzerinde toplam 4 ortaklanmamış elektron çifti bulunur.",
+          "verifyRef": "verify_kim_03_01"
+        },
+        {
+          "id": "KIM-03-02",
+          "tier": 1,
+          "tymmCodes": [
+            "KB2.5",
+            "FBAB2",
+            "E3.6"
+          ],
+          "contextTag": "Fiziksel-Kimyasal Değişim",
+          "stem": "Bir laboratuvar föyünde beş farklı olay ve bu olaylara eşlik eden enerji/etkileşim bilgileri aşağıdaki tabloda özetlenmiştir. Tablodaki verilere göre numaralandırılmış olaylardan hangileri **kimyasal değişim** sınıfında yer alır?",
+          "table": {
+            "headers": [
+              "No",
+              "Olay",
+              "Gözlenen Süreç / Yaklaşık Enerji"
+            ],
+            "rows": [
+              [
+                "I",
+                "$\\text{I}_2\\text{(k)}$ katısının apolar $\\text{CCl}_4$ sıvısında çözünmesi",
+                "Molekül yapısı korunur; zayıf London etkileşimleri kurulur (~20 kJ/mol)."
+              ],
+              [
+                "II",
+                "$\\text{CaCO}_3\\text{(k)} \\rightarrow \\text{CaO(k)} + \\text{CO}_2\\text{(g)}$",
+                "Yüksek ısıda yeni kimyasal türler ve farklı bağ düzenleri oluşur."
+              ],
+              [
+                "III",
+                "$\\text{H}_2\\text{O(s)} \\rightarrow \\text{H}_2\\text{O(g)}$",
+                "Sıvıdan gaza geçişte yaklaşık 40,7 kJ/mol enerji soğurulur."
+              ],
+              [
+                "IV",
+                "$\\text{O}_2\\text{(g)} \\rightarrow 2\\text{O(g)}$",
+                "İkili kovalent bağ kopar; yaklaşık 498 kJ/mol enerji gerekir."
+              ],
+              [
+                "V",
+                "Çay şekerinin ($\\text{C}_{12}\\text{H}_{22}\\text{O}_{11}$) suda çözünmesi",
+                "Şeker molekülleri bütünlüğünü koruyarak suyla hidrojen bağı kurar."
+              ]
+            ]
+          },
+          "options": {
+            "A": "Yalnız IV",
+            "B": "II ve III",
+            "C": "III ve IV",
+            "D": "II ve IV",
+            "E": "II, III ve IV"
+          },
+          "answer": "D",
+          "solution": "Bir olayın kimyasal olup olmadığını belirleyen temel ölçüt kimlik değişimi ve güçlü etkileşimlerin kopması/oluşmasıdır. I'de $\\text{I}_2$ molekülleri $\\text{CCl}_4$ içinde yapısını koruyarak zayıf London etkileşimleriyle çözünür (fiziksel). II'de $\\text{CaCO}_3$ bozunarak farklı kimyasal türler olan $\\text{CaO}$ ve $\\text{CO}_2$'ye dönüşür (kimyasal). III'te enerji 40,7 kJ/mol ile 40 kJ/mol eşiğini hafif aşsa da yalnızca moleküller arası hidrojen bağları kopar, molekül içi O-H bağları korunur (fiziksel). IV'te güçlü $\\text{O}=\\text{O}$ kovalent bağı 498 kJ/mol enerjiyle koparak serbest O atomları oluşur (kimyasal). V'te şeker molekülleri suda ayrışmadan dağılır (fiziksel). Dolayısıyla kimyasal değişimler II ve IV'tür.",
+          "trapNote": "40 kJ/mol kuralını istisnasız bir sınır sanıp 40,7 kJ/mol değerindeki suyun buharlaşmasını (III) kimyasal değişim saymak en sık yapılan yanılgıdır.",
+          "verifyRef": "verify_kim_03_02"
+        }
+      ]
+    },
+    {
+      "tier": 2,
+      "title": "Basamak 2 · Bağlam, Deney ve Veri",
+      "subtitle": "Örgü Enerjisi, Grafik Yorumu, Metalik Bağ, Katı Matrisi ve Bağıl Nem",
+      "questions": [
+        {
+          "id": "KIM-03-03",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.7",
+            "FBAB8",
+            "E3.7",
+            "Veri Okuryazarlığı"
+          ],
+          "contextTag": "İyonik Bağ & Örgü Enerjisi",
+          "stem": "Bir iyonik kristalin örgü sağlamlığını karşılaştırmak amacıyla $I = \\frac{|q_{+} \\cdot q_{-}|}{d}$ elektrostatik çekim indisi (birimi $\\text{pm}^{-1}$) tanımlanıyor. Burada $q_{+}$ ve $q_{-}$ iyonların yüklerini, $d$ ise zıt yüklü komşu iyonların merkezleri arasındaki yaklaşık mesafeyi göstermektedir. Tablodaki verilere göre bu dört iyonik katının **erime noktalarının büyükten küçüğe doğru sıralaması** ve $\\frac{I_{\\text{MgO}}}{I_{\\text{KCl}}}$ **oranı** aşağıdakilerin hangisinde doğru verilmiştir?",
+          "table": {
+            "headers": [
+              "İyonik Katı",
+              "Katyon / Anyon Yükü ($q_{+},\\; q_{-}$)",
+              "İyonlar Arası Mesafe $d$ (pm)"
+            ],
+            "rows": [
+              [
+                "$\\text{NaF}$",
+                "$+1,\\; -1$",
+                "235"
+              ],
+              [
+                "$\\text{KCl}$",
+                "$+1,\\; -1$",
+                "315"
+              ],
+              [
+                "$\\text{MgO}$",
+                "$+2,\\; -2$",
+                "210"
+              ],
+              [
+                "$\\text{CaO}$",
+                "$+2,\\; -2$",
+                "240"
+              ]
+            ]
+          },
+          "options": {
+            "A": "$\\text{MgO} > \\text{CaO} > \\text{NaF} > \\text{KCl}$ ve $6$",
+            "B": "$\\text{MgO} > \\text{CaO} > \\text{NaF} > \\text{KCl}$ ve $3$",
+            "C": "$\\text{MgO} > \\text{NaF} > \\text{CaO} > \\text{KCl}$ ve $6$",
+            "D": "$\\text{CaO} > \\text{MgO} > \\text{KCl} > \\text{NaF}$ ve $9$",
+            "E": "$\\text{MgO} > \\text{CaO} > \\text{KCl} > \\text{NaF}$ ve $4$"
+          },
+          "answer": "A",
+          "solution": "Her katı için $1000 \\cdot I = \\frac{1000 |q_{+} \\cdot q_{-}|}{d}$ değeri hesaplanır:\n- $\\text{NaF}$: $\\frac{1000 \\times 1}{235} = \\frac{200}{47} \\approx 4{,}26\\text{ nm}^{-1}$.\n- $\\text{KCl}$: $\\frac{1000 \\times 1}{315} = \\frac{200}{63} \\approx 3{,}17\\text{ nm}^{-1}$.\n- $\\text{MgO}$: $\\frac{1000 \\times 4}{210} = \\frac{400}{21} \\approx 19{,}05\\text{ nm}^{-1}$.\n- $\\text{CaO}$: $\\frac{1000 \\times 4}{240} = \\frac{50}{3} \\approx 16{,}67\\text{ nm}^{-1}$.\nÖrgü çekimi ve erime noktası sıralaması $\\text{MgO} > \\text{CaO} > \\text{NaF} > \\text{KCl}$ olur (gerçek erime noktaları da yaklaşık $2852 > 2613 > 993 > 770\\,^\\circ\\text{C}$ ile uyumludur). Oran ise $\\frac{I_{\\text{MgO}}}{I_{\\text{KCl}}} = \\frac{4/210}{1/315} = 4 \\times \\frac{315}{210} = 4 \\times \\frac{3}{2} = 6$ bulunur.",
+          "trapNote": "Yüklerin çarpımı $|q_{+} \\cdot q_{-}|$ yerine toplamı $|q_{+}| + |q_{-}|$ alınırsa oran yanlışlıkla 3; mesafe yerine yalnızca iyon çapına bakılırsa $\\text{NaF}$ ($235\\text{ pm}$), $\\text{CaO}$ ($240\\text{ pm}$) önüne konulur.",
+          "verifyRef": "verify_kim_03_03"
+        },
+        {
+          "id": "KIM-03-04",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.14",
+            "FBAB4",
+            "E3.8",
+            "Görsel Okuryazarlık"
+          ],
+          "contextTag": "Bağ Enerjisi & Halojen Anomalisi",
+          "stem": "Aşağıdaki sütun grafiğinde 7A grubu halojenlerinin ($\\text{F, Cl, Br, I}$) kendi aralarında oluşturduğu apolar $\\text{X-X}$ kovalent bağları ile hidrojenle oluşturduğu polar $\\text{H-X}$ kovalent bağlarının ortalama bağ enerjileri ($\\text{kJ/mol}$) verilmiştir. Grafikteki verilere ve kimyasal bağ ilkelerine göre aşağıdaki yargılardan hangileri **doğrudur**?\n\nI. $\\text{X-X}$ bağ enerjisi, halojen atomunun yarıçapı küçüldükçe istisnasız olarak artar.\nII. $\\text{H-X}$ serisinde elektronegatiflik farkı ve küçük yarıçap nedeniyle en sağlam (ve en kısa) kovalent bağ $\\text{H-F}$ bağıdır.\nIII. $1\\text{ mol}$ $\\text{H-F}$ bağını kırmak için gereken enerji, $1\\text{ mol}$ $\\text{F-F}$ bağını kırmak için gereken enerjinin $3{,}5$ katından fazladır.\nIV. Grafikteki $\\text{Cl-Cl}$ ve $\\text{H-Cl}$ bağlarının her ikisi de zayıf etkileşimlerin tipik kopma enerjisi eşiğinin ($\\sim 40\\text{ kJ/mol}$) altındadır.",
+          "svgSpec": {
+            "type": "groupedBarChart",
+            "title": "Halojen ve Hidrojen Halojenür Bağ Enerjileri",
+            "width": 340,
+            "height": 200,
+            "maxY": 600,
+            "stepY": 100,
+            "unit": "kJ/mol",
+            "categories": [
+              "F",
+              "Cl",
+              "Br",
+              "I"
+            ],
+            "series": [
+              {
+                "name": "X-X bağı",
+                "values": [
+                  158,
+                  243,
+                  193,
+                  151
+                ],
+                "color": "#475569"
+              },
+              {
+                "name": "H-X bağı",
+                "values": [
+                  568,
+                  431,
+                  366,
+                  298
+                ],
+                "color": "#0F766E"
+              }
+            ]
+          },
+          "options": {
+            "A": "Yalnız II",
+            "B": "I ve II",
+            "C": "II ve III",
+            "D": "II, III ve IV",
+            "E": "I, II ve III"
+          },
+          "answer": "C",
+          "solution": "Grafikteki değerler tek tek denetlendiğinde:\n- I yanlıştır: $\\text{F-F}$ bağ enerjisi $158\\text{ kJ/mol}$ iken $\\text{Cl-Cl}$ $243\\text{ kJ/mol}$ ve $\\text{Br-Br}$ $193\\text{ kJ/mol}$ değerindedir. Küçük flor atomları üzerindeki ortaklanmamış elektron çiftlerinin birbirini itmesi $\\text{F-F}$ bağını beklenenden zayıf kılar.\n- II doğrudur: $\\text{H-X}$ bağ enerjileri $568 > 431 > 366 > 298\\text{ kJ/mol}$ sırasındadır; en yüksek bağ enerjisi en kısa ve en kararlı bağ olan $\\text{H-F}$'ye aittir.\n- III doğrudur: $\\frac{568}{158} = \\frac{284}{79} \\approx 3{,}595 > 3{,}5$.\n- IV yanlıştır: $\\text{Cl-Cl}$ ($243\\text{ kJ/mol}$) ve $\\text{H-Cl}$ ($431\\text{ kJ/mol}$) güçlü kovalent bağlardır ve $40\\text{ kJ/mol}$ sınırının çok üzerindedir.\nDolayısıyla doğru yargılar II ve III'tür.",
+          "trapNote": "Periyodik eğilimlere ezbere güvenip en küçük atom yarıçaplı $\\text{F-F}$ bağını en güçlü apolar halojen bağı varsaymak, ortaklanmamış elektron çifti itmesini gözden kaçırtır.",
+          "verifyRef": "verify_kim_03_04"
+        },
+        {
+          "id": "KIM-03-05",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.14",
+            "FBAB4",
+            "FBAB12",
+            "Veri Okuryazarlığı"
+          ],
+          "contextTag": "Buhar Basıncı & Kaynama Noktası",
+          "stem": "Saf Etanol, Su ve Metanol sıvılarının $40\\,^\\circ\\text{C}$, $50\\,^\\circ\\text{C}$ ve $60\\,^\\circ\\text{C}$ sıcaklıklarındaki denge buhar basınçları ($\\text{mmHg}$) aşağıdaki çizgi grafiğinde verilmiştir. Buna göre aşağıdaki ifadelerden hangileri **kesinlikle doğrudur**?\n\nI. $50\\,^\\circ\\text{C}$'de moleküller arası çekim kuvvetleri arasındaki sıralama $\\text{Su} > \\text{Etanol} > \\text{Metanol}$ şeklindedir.\nII. Her üç sıvıda da $50\\text{–}60\\,^\\circ\\text{C}$ aralığındaki buhar basıncı artışı ($\\Delta P_2$), $40\\text{–}50\\,^\\circ\\text{C}$ aralığındaki artıştan ($\\Delta P_1$) büyüktür.\nIII. Dış basıncın $220\\text{ mmHg}$ olduğu bir ortamda Etanol $50\\,^\\circ\\text{C}$'de kaynarken, Metanolün kaynama noktası $40\\,^\\circ\\text{C}$'nin altında, Suyun kaynama noktası ise $60\\,^\\circ\\text{C}$'nin üstündedir.\nIV. Dış basıncın $220\\text{ mmHg}$ olduğu aynı ortamda her üç sıvı da kaynamakta iken, Suyun kaynama sıcaklığı daha yüksek olduğundan buhar basıncı $220\\text{ mmHg}$'den büyüktür.\nV. $50\\,^\\circ\\text{C}$'de Metanolün buhar basıncı, aynı sıcaklıktaki Suyun buhar basıncının $4$ katından azdır.",
+          "svgSpec": {
+            "type": "lineChart",
+            "title": "Sıcaklığa Bağlı Denge Buhar Basıncı",
+            "width": 350,
+            "height": 240,
+            "minY": 0,
+            "maxY": 750,
+            "stepY": 150,
+            "unit": "mmHg",
+            "categories": [
+              "40 °C",
+              "50 °C",
+              "60 °C"
+            ],
+            "series": [
+              {
+                "name": "Etanol",
+                "values": [
+                  134,
+                  220,
+                  351
+                ],
+                "color": "#0284C7",
+                "dashed": true
+              },
+              {
+                "name": "Su",
+                "values": [
+                  55,
+                  92,
+                  149
+                ],
+                "color": "#0F766E"
+              },
+              {
+                "name": "Metanol",
+                "values": [
+                  266,
+                  417,
+                  634
+                ],
+                "color": "#BE123C"
+              }
+            ]
+          },
+          "options": {
+            "A": "I ve II",
+            "B": "I ve III",
+            "C": "II, III ve IV",
+            "D": "I, III ve V",
+            "E": "I, II ve III"
+          },
+          "answer": "E",
+          "solution": "Grafik verileriyle her ifade kontrol edilir:\n- I doğru: $50\\,^\\circ\\text{C}$'de buhar basınçları $92 < 220 < 417\\text{ mmHg}$ olduğundan moleküller arası çekim ters sıradadır: $\\text{Su} > \\text{Etanol} > \\text{Metanol}$.\n- II doğru: $\\Delta P_1$ ve $\\Delta P_2$ farkları sırasıyla Metanol için $151$ ve $217$, Etanol için $86$ ve $131$, Su için $37$ ve $57\\text{ mmHg}$'dir; tümünde $\\Delta P_2 > \\Delta P_1$ olur.\n- III doğru: $P_{\\text{dış}} = 220\\text{ mmHg}$ alındığında Etanol $50\\,^\\circ\\text{C}$'de $220\\text{ mmHg}$'ye ulaşır. Metanolün $40\\,^\\circ\\text{C}$'deki basıncı $266 > 220$ olduğu için $40\\,^\\circ\\text{C}$'nin altında kaynar; Suyun $60\\,^\\circ\\text{C}$'deki basıncı $149 < 220$ olduğu için $60\\,^\\circ\\text{C}$'nin üstünde kaynar.\n- IV yanlış: Aynı ortamda kaynayan tüm sıvıların buhar basınçları dış basınca eşittir ($220\\text{ mmHg}$).\n- V yanlış: $50\\,^\\circ\\text{C}$'de $\\frac{417}{92} \\approx 4{,}53 > 4$ bulunur.\nDoğru yargılar I, II ve III'tür.",
+          "trapNote": "Kaynama noktası yüksek olan sıvının kaynama anındaki buhar basıncının da daha büyük olduğunu düşünmek (IV), $P_{\\text{buhar}} = P_{\\text{dış}}$ kaynama koşulunu tersine çevirmektir.",
+          "verifyRef": "verify_kim_03_05"
+        },
+        {
+          "id": "KIM-03-06",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.7",
+            "FBAB8",
+            "E3.6"
+          ],
+          "contextTag": "Metalik Bağ & Periyodik Özellik",
+          "stem": "Baş grup metallerinden ${}_3\\text{Li}$, ${}_{11}\\text{Na}$, ${}_{12}\\text{Mg}$ ve ${}_{13}\\text{Al}$ için değerlik elektron sayısı ($n_v$), metalik yarıçap ($r$) ve yaklaşık erime noktası ($T_e$) değerleri tabloda verilmiştir. Metalik bağ sağlamlığı yaklaşık olarak elektron denizi yük yoğunluğu göstergesi $D = \\frac{n_v}{r}$ ile doğru orantılı kabul edildiğinde aşağıdaki çıkarımlardan hangileri **doğrudur**?\n\nI. $D$ göstergesinin artış sırası $\\text{Na} < \\text{Li} < \\text{Mg} < \\text{Al}$ olup deneysel erime noktası sırasıyla birebir örtüşür.\nII. Aynı periyotta soldan sağa gidildikçe ($n_v$ artar, $r$ küçülür) metalik bağ kuvveti $\\text{Na}$'dan $\\text{Al}$'ye belirgin biçimde güçlenir.\nIII. Katı metallerin tel ve levha hâline getirilebilmesi, dış kuvvet altında katyon katmanlarının kayması sırasında serbest elektron denizinin aynı yüklü katyonlar arası itmeyi perdelemesiyle açıklanır.\nIV. $\\text{NaCl}$ iyonik kristali de katyon-anyon çekimi içerdiği için tıpkı metaller gibi çekiçle şekillendirilebilir ve katı hâlde elektriği iletir.",
+          "table": {
+            "headers": [
+              "Metal",
+              "Değerlik e$^{-}$ ($n_v$)",
+              "Metalik Yarıçap $r$ (pm)",
+              "Erime Noktası $T_e$ ($^\\circ\\text{C}$)"
+            ],
+            "rows": [
+              [
+                "${}_{3}\\text{Li}$",
+                "1",
+                "152",
+                "180"
+              ],
+              [
+                "${}_{11}\\text{Na}$",
+                "1",
+                "186",
+                "98"
+              ],
+              [
+                "${}_{12}\\text{Mg}$",
+                "2",
+                "160",
+                "650"
+              ],
+              [
+                "${}_{13}\\text{Al}$",
+                "3",
+                "143",
+                "660"
+              ]
+            ]
+          },
+          "options": {
+            "A": "I ve II",
+            "B": "I, II ve III",
+            "C": "II ve III",
+            "D": "I, III ve IV",
+            "E": "I, II, III ve IV"
+          },
+          "answer": "B",
+          "solution": "Her element için $1000 \\cdot D = \\frac{1000\\,n_v}{r}$ değerleri hesaplanır:\n- $\\text{Na}$: $\\frac{1000}{186} \\approx 5{,}38$\n- $\\text{Li}$: $\\frac{1000}{152} \\approx 6{,}58$\n- $\\text{Mg}$: $\\frac{2000}{160} = 12{,}50$\n- $\\text{Al}$: $\\frac{3000}{143} \\approx 20{,}98$\nSıralama $\\text{Na} < \\text{Li} < \\text{Mg} < \\text{Al}$ olup erime noktası sırası olan $98 < 180 < 650 < 660\\,^\\circ\\text{C}$ ile tamamen örtüşür (I doğru). 3. periyotta $\\text{Na} \\rightarrow \\text{Mg} \\rightarrow \\text{Al}$ yönünde $n_v$ ($1 \\rightarrow 2 \\rightarrow 3$) artıp $r$ ($186 \\rightarrow 160 \\rightarrow 143\\text{ pm}$) küçüldüğünden metalik bağ güçlenir (II doğru). Serbest elektron denizi katmanlar kayarken aynı yükleri perdeleyerek dövülebilirliği sağlar (III doğru). Buna karşın $\\text{NaCl}$ iyonik kristalinde katman kayınca aynı yüklü iyonlar karşı karşıya gelip kristali kırar; ayrıca katı hâlde serbest iyon bulunmadığından elektriği iletmez (IV yanlış).",
+          "trapNote": "Hem metallerin hem iyonik katıların güçlü elektrostatik bağ içerdiğini düşünüp mekanik şekillenebilirlik ve katı hâl iletkenliğini aynı kefeye koymak (IV) klasik bir kavram yanılgısıdır.",
+          "verifyRef": "verify_kim_03_06"
+        },
+        {
+          "id": "KIM-03-07",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.5",
+            "FBAB2",
+            "FBAB12",
+            "E3.7"
+          ],
+          "contextTag": "Katı Türleri & Matris Sınıflandırma",
+          "stem": "Kimya laboratuvarında incelenen beş saf katı maddeye ($\\text{K, L, M, N, P}$) ait deneysel özellikler aşağıdaki tabloda verilmiştir. Buna göre **K, L, M, N ve P** katılarının sınıf ve örnek eşleştirmelerinden hangisi **tümüyle doğrudur**?",
+          "table": {
+            "headers": [
+              "Katı",
+              "Erime Özelliği ($^\\circ\\text{C}$)",
+              "Katı İletkenlik",
+              "Sıvı/Sulu İletkenlik",
+              "Çözünürlük ve Mekanik Özellik"
+            ],
+            "rows": [
+              [
+                "K",
+                "1710 (sabit)",
+                "İletmez",
+                "İletmez",
+                "Suda ve $\\text{CCl}_4$'te çözünmez, çok sert"
+              ],
+              [
+                "L",
+                "801 (sabit)",
+                "İletmez",
+                "İletir",
+                "Suda çözünür, kırılgan"
+              ],
+              [
+                "M",
+                "114 (sabit)",
+                "İletmez",
+                "İletmez",
+                "$\\text{CCl}_4$'te çözünür, yumuşak"
+              ],
+              [
+                "N",
+                "1085 (sabit)",
+                "İletir",
+                "İletir",
+                "Suda çözünmez, tel/levha olabilir"
+              ],
+              [
+                "P",
+                "550-700 aralığında yumuşar",
+                "İletmez",
+                "İletmez",
+                "Suda çözünmez, kırılgan"
+              ]
+            ]
+          },
+          "options": {
+            "A": "K: Kovalent ağ ($\\text{SiO}_2$), L: İyonik ($\\text{NaCl}$), M: Moleküler ($\\text{I}_2$), N: Metalik ($\\text{Cu}$), P: Amorf (Cam)",
+            "B": "K: Kovalent ağ (Grafit), L: İyonik ($\\text{NaCl}$), M: Moleküler ($\\text{I}_2$), N: Metalik ($\\text{Cu}$), P: Amorf (Cam)",
+            "C": "K: Kovalent ağ ($\\text{SiO}_2$), L: Metalik ($\\text{Cu}$), M: Moleküler ($\\text{I}_2$), N: İyonik ($\\text{NaCl}$), P: Amorf (Cam)",
+            "D": "K: Moleküler ($\\text{I}_2$), L: İyonik ($\\text{NaCl}$), M: Kovalent ağ ($\\text{SiO}_2$), N: Metalik ($\\text{Cu}$), P: Amorf (Cam)",
+            "E": "K: Kovalent ağ ($\\text{SiO}_2$), L: İyonik ($\\text{NaCl}$), M: Moleküler ($\\text{I}_2$), N: Metalik ($\\text{Cu}$), P: Kristal (Kuvars)"
+          },
+          "answer": "A",
+          "solution": "Tablodaki her satır sınıflandırma kurallarıyla eşleştirilir:\n- K: Sabit ve çok yüksek erime noktası ($1710\\,^\\circ\\text{C}$), çözücülerde çözünmeme ve katı/sıvı hâlde iletken olmaması kovalent ağ örgülü yalıtkan bir katıyı gösterir ($\\text{SiO}_2$, kuvars). Grafit de kovalent ağ katıdır ancak katı hâlde elektriği ilettiği için B seçeneği elenir.\n- L: Katı hâlde iletmeyip sıvı ve sulu çözeltide iletmesi, $801\\,^\\circ\\text{C}$'de erimesi ve kırılgan olması iyonik katıyı ($\\text{NaCl}$) tanımlar.\n- M: Düşük erime noktası ($114\\,^\\circ\\text{C}$), yalıtkanlık ve apolar $\\text{CCl}_4$'te çözünmesi apolar moleküler katıyı ($\\text{I}_2$) gösterir.\n- N: Hem katı hem sıvı hâlde iletkenlik, $1085\\,^\\circ\\text{C}$'de erime ve işlenebilirlik metalik katıyı ($\\text{Cu}$) belirtir.\n- P: Sabit erime noktasının olmaması ve bir sıcaklık aralığında yumuşaması amorf katı (cam) özelliğidir; kuvars ise kristal yapılıdır.",
+          "trapNote": "Kovalent ağ katısı denince akla gelen ilk örneklerden biri olan grafitin tabakalı yapısındaki hareketli elektronlar nedeniyle katı hâlde elektriği ilettiğini unutmak B seçeneğine düşürür.",
+          "verifyRef": "verify_kim_03_07"
+        },
+        {
+          "id": "KIM-03-08",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.14",
+            "FBAB4",
+            "E3.7",
+            "Veri Okuryazarlığı"
+          ],
+          "contextTag": "Bağıl Nem & Doygunluk Kapasitesi",
+          "stem": "Dört farklı meteoroloji istasyonunda (K, L, M, N) aynı anda ölçülen **mevcut su buharı kısmi basıncı** ile o sıcaklıktaki **doygunluk buhar basıncı** ($\\text{mmHg}$) aşağıdaki sütun grafiğinde verilmiştir. Buna göre **(I) en düşük ile en yüksek bağıl nem arasındaki fark (yüzde puanı)** ve **(II) yoğuşma olmadan ek su buharı taşıma kapasitesi ($P_{\\text{doygun}} - P_{\\text{mevcut}}$) en yüksek olan istasyon ile kalan kapasitesi** aşağıdakilerin hangisinde doğru verilmiştir?",
+          "svgSpec": {
+            "type": "groupedBarChart",
+            "title": "İstasyonlarda Su Buharı ve Doygunluk Basıncı",
+            "width": 360,
+            "height": 205,
+            "maxY": 40,
+            "stepY": 10,
+            "unit": "mmHg",
+            "categories": [
+              "K",
+              "L",
+              "M",
+              "N"
+            ],
+            "series": [
+              {
+                "name": "Mevcut Buhar Bas.",
+                "values": [
+                  12,
+                  18,
+                  14,
+                  16
+                ],
+                "color": "#0F766E"
+              },
+              {
+                "name": "Doygunluk Bas.",
+                "values": [
+                  24,
+                  20,
+                  35,
+                  25
+                ],
+                "color": "#64748B"
+              }
+            ]
+          },
+          "options": {
+            "A": "$40$ puan; L ve $2\\text{ mmHg}$",
+            "B": "$50$ puan; K ve $12\\text{ mmHg}$",
+            "C": "$26$ puan; M ve $21\\text{ mmHg}$",
+            "D": "$50$ puan; M ve $21\\text{ mmHg}$",
+            "E": "$45$ puan; N ve $9\\text{ mmHg}$"
+          },
+          "answer": "D",
+          "solution": "Her istasyon için bağıl nem $\\text{BN} = \\frac{P_{\\text{mevcut}}}{P_{\\text{doygun}}} \\times 100$ ve kalan kapasite $\\Delta P_{\\text{kap}} = P_{\\text{doygun}} - P_{\\text{mevcut}}$ hesaplanır:\n- K: $\\text{BN} = \\frac{12}{24} \\times 100 = \\%50$, $\\Delta P_{\\text{kap}} = 24 - 12 = 12\\text{ mmHg}$.\n- L: $\\text{BN} = \\frac{18}{20} \\times 100 = \\%90$, $\\Delta P_{\\text{kap}} = 20 - 18 = 2\\text{ mmHg}$.\n- M: $\\text{BN} = \\frac{14}{35} \\times 100 = \\%40$, $\\Delta P_{\\text{kap}} = 35 - 14 = 21\\text{ mmHg}$.\n- N: $\\text{BN} = \\frac{16}{25} \\times 100 = \\%64$, $\\Delta P_{\\text{kap}} = 25 - 16 = 9\\text{ mmHg}$.\nEn yüksek bağıl nem L'de ($\\%90$), en düşük bağıl nem M'de ($\\%40$) olduğundan fark $90 - 40 = 50$ yüzde puanıdır. Ek su buharı taşıma kapasitesi en yüksek istasyon ise $21\\text{ mmHg}$ ile M'dir.",
+          "trapNote": "Mevcut buhar basıncı en düşük olan K istasyonunu ($12\\text{ mmHg}$) otomatik olarak en kuru (en düşük bağıl nemli) sanmak hatadır; M'de buhar daha fazladır ($14 > 12$) ama sıcaklık daha yüksek olduğu için bağıl nem $\\%40$'tadır.",
+          "verifyRef": "verify_kim_03_08"
+        }
+      ]
+    },
+    {
+      "tier": 3,
+      "title": "Basamak 3 · 2028 ÖSYM Tavan ve Zenginleştirme",
+      "subtitle": "Çok Adımlı Simetri, Hidrojen Bağı Ağı, Anomali Analizi ve Nem-Faz Sentezi",
+      "questions": [
+        {
+          "id": "KIM-03-09",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.16",
+            "FBAB9",
+            "E3.6"
+          ],
+          "contextTag": "Bağ Polarlığı, Simetri & Lewis",
+          "stem": "Temel hâldeki $\\text{BF}_3$, $\\text{NF}_3$, $\\text{CH}_2\\text{Cl}_2$, $\\text{CCl}_4$, $\\text{CS}_2$ ve $\\text{HCN}$ molekülleri veriliyor (${}_1\\text{H},\\; {}_5\\text{B},\\; {}_6\\text{C},\\; {}_7\\text{N},\\; {}_9\\text{F},\\; {}_{16}\\text{S},\\; {}_{17}\\text{Cl}$; $\\text{B}$ atomu 3 bağ yapar ve oktet boşluğuna sahiptir, diğer ağır atomlar oktetini tamamlar). Bu moleküller için:\n- $x$: Tüm bağları polar kovalent olduğu hâlde **molekülün kendisi apolar** olan molekül sayısı\n- $y$: **Polar** olan moleküllerin tümündeki **toplam ortaklanmamış elektron çifti** sayısı\nolarak tanımlandığına göre $(x,\\; y)$ sıralı ikilisi aşağıdakilerden hangisidir?",
+          "options": {
+            "A": "(4, 7)",
+            "B": "(3, 2)",
+            "C": "(3, 17)",
+            "D": "(2, 23)",
+            "E": "(4, 11)"
+          },
+          "answer": "C",
+          "solution": "Her molekülde farklı atomlar arası kovalent bağlar polardır; molekül polarlığı ise simetri ve ortaklanmamış elektron çifti dağılımına göre belirlenir:\n- $\\text{BF}_3$: Merkez B üzerinde ortaklanmamış çift yoktur ve üç özdeş F simetrik dağılır (apolar molekül).\n- $\\text{CCl}_4$: Merkez C üzerinde ortaklanmamış çift yoktur ve dört özdeş Cl simetriktir (apolar molekül).\n- $\\text{CS}_2$: Doğrusal $\\text{S}=\\text{C}=\\text{S}$ yapısında iki özdeş S yükleri dengeler (apolar molekül).\nBuradan $x = 3$ bulunur. Geriye kalan polar moleküllerde toplam ortaklanmamış çift sayısı $L = V/2 - B$:\n- $\\text{NF}_3$: $V = 5 + 3(7) = 26$, $B = 3 \\Rightarrow L = 13 - 3 = 10$ (1 çift N'de, 9 çift F'lerde).\n- $\\text{CH}_2\\text{Cl}_2$: $V = 4 + 2(1) + 2(7) = 20$, $B = 4 \\Rightarrow L = 10 - 4 = 6$ (iki Cl'de 3'er çift); H ve Cl özdeş olmadığından simetri bozulur ve molekül polardır.\n- $\\text{HCN}$: $V = 1 + 4 + 5 = 10$, $B = 4$ (bir $\\text{H-C}$, üçlü $\\text{C}\\equiv\\text{N}$) $\\Rightarrow L = 5 - 4 = 1$ (N üzerinde).\nToplam $y = 10 + 6 + 1 = 17$ olup $(x,\\; y) = (3,\\; 17)$ olur.",
+          "trapNote": "$\\text{CH}_2\\text{Cl}_2$ molekülünde merkez C'de ortaklanmamış çift yok diye onu apolar saymak ($x=4$) ve ortaklanmamış elektron çiftlerini yalnızca merkez atomda sayıp uç atomlardaki çiftleri atlamak ($y=2$) tipik ikili tuzaktır.",
+          "verifyRef": "verify_kim_03_09"
+        },
+        {
+          "id": "KIM-03-10",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.16",
+            "FBAB2",
+            "FBAB8",
+            "E3.6"
+          ],
+          "contextTag": "Hidrojen Bağı Verici-Alıcı Ağı",
+          "stem": "Aşağıdaki tabloda bağ yapısı açıkça verilen altı molekül ($\\text{X, Y, Z, T, W, V}$) için:\n- $a$: Saf hâlde **kendi molekülleri arasında** hidrojen bağı oluşturabilen molekül sayısı\n- $b$: Saf hâlde kendi molekülleri arasında hidrojen bağı oluşturamadığı hâlde, **sulu çözeltisinde $\\text{H}_2\\text{O}$ ile hidrojen bağı** oluşturabilen molekül sayısı\n- $c$: Ne kendi arasında ne de $\\text{H}_2\\text{O}$ ile hidrojen bağı **oluşturamayan** molekül sayısı\nhesaplanıyor. Buna göre $(a,\\; b,\\; c)$ üçlüsü aşağıdakilerden hangisidir?",
+          "table": {
+            "headers": [
+              "Sembol",
+              "Açık Yapı / Bağ Özeti"
+            ],
+            "rows": [
+              [
+                "X",
+                "$\\text{CH}_3\\text{-O-CH}_3$ (tüm H atomları C'ye bağlı; O üzerinde 2 ortaklanmamış çift)"
+              ],
+              [
+                "Y",
+                "$\\text{CH}_3\\text{-OH}$ (3 H atomu C'ye, 1 H atomu O'ya bağlı)"
+              ],
+              [
+                "Z",
+                "$\\text{CH}_3\\text{-F}$ (tüm H atomları C'ye bağlı; F üzerinde 3 ortaklanmamış çift)"
+              ],
+              [
+                "T",
+                "$\\text{N(CH}_3)_3$ (tüm H atomları C'ye bağlı; N üzerinde 1 ortaklanmamış çift)"
+              ],
+              [
+                "W",
+                "$\\text{CH}_3\\text{-CH}_2\\text{-CH}_3$ (yalnız C-C ve C-H bağları içerir)"
+              ],
+              [
+                "V",
+                "$\\text{H}_2\\text{S}$ (H atomları S atomuna bağlı; F, O veya N atomu yok)"
+              ]
+            ]
+          },
+          "options": {
+            "A": "(1, 3, 2)",
+            "B": "(2, 2, 2)",
+            "C": "(1, 2, 3)",
+            "D": "(3, 1, 2)",
+            "E": "(1, 4, 1)"
+          },
+          "answer": "A",
+          "solution": "Hidrojen bağı oluşması için bir molekülde F, O veya N atomuna doğrudan bağlı H (verici) ve diğer molekülde ortaklanmamış elektron çifti taşıyan F, O veya N (alıcı) bulunmalıdır. $\\text{H}_2\\text{O}$ hem verici hem alıcıdır:\n- Y ($\\text{CH}_3\\text{-OH}$): O-H bağı içerdiğinden hem kendi arasında hem suyla hidrojen bağı yapar ($a$'ya gider).\n- X ($\\text{CH}_3\\text{-O-CH}_3$), Z ($\\text{CH}_3\\text{-F}$) ve T ($\\text{N(CH}_3)_3$): Hiçbirinde F/O/N'ye doğrudan bağlı H olmadığından kendi aralarında yalnızca dipol-dipol etkileşimi kurarlar; fakat O, F ve N atomlarındaki ortaklanmamış çiftler $\\text{H}_2\\text{O}$'daki O-H hidrojenlerini kabul ederek suyla hidrojen bağı oluşturur ($b$'ye giderler).\n- W ($\\text{C}_3\\text{H}_8$) ve V ($\\text{H}_2\\text{S}$): F, O veya N içermediklerinden ne kendi aralarında ne de suyla hidrojen bağı kurabilirler ($c$'ye giderler).\nSonuçta $(a,\\; b,\\; c) = (1,\\; 3,\\; 2)$ bulunur.",
+          "trapNote": "$\\text{CH}_3\\text{F}$ (Z) ve $\\text{CH}_3\\text{-O-CH}_3$ (X) moleküllerinde hem H hem de F/O atomu var diye kendi aralarında hidrojen bağı kurduklarını sanmak en yaygın hatadır; H atomunun hangi atoma bağlı olduğuna bakılmalıdır.",
+          "verifyRef": "verify_kim_03_10"
+        },
+        {
+          "id": "KIM-03-11",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.14",
+            "FBAB4",
+            "FBAB10",
+            "E3.8",
+            "Görsel Okuryazarlık"
+          ],
+          "contextTag": "Hidrür Kaynama Noktası Anomalisi",
+          "stem": "Aşağıdaki çizgi grafiğinde $1\\text{ atm}$ dış basınçta 4A grubu hidrürleri ($\\text{CH}_4, \\text{SiH}_4, \\text{GeH}_4, \\text{SnH}_4$) ile 6A grubu hidrürlerinin ($\\text{H}_2\\text{O}, \\text{H}_2\\text{S}, \\text{H}_2\\text{Se}, \\text{H}_2\\text{Te}$) periyot numarasına göre kaynama noktaları ($^\\circ\\text{C}$) verilmiştir. 6A grubunun **3. ve 4. periyot değerleri arasındaki doğrusal artış miktarı** 2. periyoda doğru geriye uygulanarak $\\text{H}_2\\text{O}$ için **hidrojen bağsız tahmin sıcaklığı** hesaplanıyor. Buna göre **(I) gerçek $\\text{H}_2\\text{O}$ kaynama noktası ile bu tahmin arasındaki sapma** ve **(II) 3. periyottan 5. periyoda inildikçe $\\text{H}_2\\text{S} < \\text{H}_2\\text{Se} < \\text{H}_2\\text{Te}$ artışının temel nedeni** aşağıdakilerin hangisinde doğru verilmiştir?",
+          "svgSpec": {
+            "type": "lineChart",
+            "title": "4A ve 6A Grubu Hidrürlerin Kaynama Noktaları",
+            "width": 350,
+            "height": 260,
+            "minY": -200,
+            "maxY": 120,
+            "stepY": 80,
+            "unit": "°C",
+            "categories": [
+              "2. Per.",
+              "3. Per.",
+              "4. Per.",
+              "5. Per."
+            ],
+            "series": [
+              {
+                "name": "6A (H2X)",
+                "values": [
+                  100,
+                  -60,
+                  -41,
+                  -2
+                ],
+                "color": "#0F766E"
+              },
+              {
+                "name": "4A (XH4)",
+                "values": [
+                  -162,
+                  -112,
+                  -89,
+                  -52
+                ],
+                "color": "#475569",
+                "dashed": true
+              }
+            ]
+          },
+          "options": {
+            "A": "$179\\,^\\circ\\text{C}$; dipol-dipol etkileşiminin artması",
+            "B": "$21\\,^\\circ\\text{C}$; hidrojen bağının güçlenmesi",
+            "C": "$212\\,^\\circ\\text{C}$; London kuvvetlerinin artması",
+            "D": "$139\\,^\\circ\\text{C}$; molekül polarlığının artması",
+            "E": "$179\\,^\\circ\\text{C}$; London kuvvetlerinin artması"
+          },
+          "answer": "E",
+          "solution": "6A grubunun 3. periyot ($\\text{H}_2\\text{S}$) kaynama noktası $-60\\,^\\circ\\text{C}$, 4. periyot ($\\text{H}_2\\text{Se}$) kaynama noktası $-41\\,^\\circ\\text{C}$'dir. Doğrusal artış miktarı $\\Delta T = (-41) - (-60) = 19\\,^\\circ\\text{C}$ olur. Bu artış geriye uygulandığında hidrojen bağsız $\\text{H}_2\\text{O}$ tahmini $T_{\\text{tahmin}} = -60 - 19 = -79\\,^\\circ\\text{C}$ bulunur. Gerçek değerle arasındaki sapma $100 - (-79) = 179\\,^\\circ\\text{C}$'dir. (Ayrıca 3-5. periyotlarda $\\text{H}_2\\text{X} - \\text{XH}_4$ farkları $52, 48, 50\\,^\\circ\\text{C}$ ile neredeyse sabit kalıp ortalaması $50\\,^\\circ\\text{C}$'dir.) 3. periyottan 5. periyoda inildikçe elektronegatiflik farkı azalmasına rağmen toplam elektron sayısı hızla büyüdüğünden **London (dağılım) kuvvetlerinin** artışı belirleyicidir.",
+          "trapNote": "$\\text{H}_2\\text{S} < \\text{H}_2\\text{Se} < \\text{H}_2\\text{Te}$ artışını bağ polarlığına veya dipol-dipol artışına bağlamak yanlıştır; aşağı indikçe elektronegatiflik farkı azalır, belirleyici olan artan elektron sayısıyla büyüyen London kuvvetleridir.",
+          "verifyRef": "verify_kim_03_11"
+        },
+        {
+          "id": "KIM-03-12",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.10",
+            "KB3.2",
+            "FBAB4",
+            "Veri Okuryazarlığı"
+          ],
+          "contextTag": "Bağıl Nem & Yoğuşma Hesabı",
+          "stem": "Saf suyun farklı sıcaklıklardaki doygunluk buhar basıncı değerleri tabloda verilmiştir. Başlangıçta $30\\,^\\circ\\text{C}$ sıcaklıkta ve bağıl nemi $\\%75$ olan bir laboratuvar havası, dışarıdan su buharı eklenmeksizin (yalnızca fazla buharın yoğuşmasına izin verilerek) $20\\,^\\circ\\text{C}$'ye kadar soğutuluyor. Verilen dar sıcaklık aralığında havadaki su buharı miktarının kısmi buhar basıncıyla doğru orantılı olduğu kabul edilirse, **başlangıçtaki toplam su buharının yüzde kaçı sıvı hâlde yoğuşur** ve **çiy noktası** (yoğuşmanın başladığı sıcaklık) kaç $^\\circ\\text{C}$'dir?",
+          "table": {
+            "headers": [
+              "Sıcaklık ($^\\circ\\text{C}$)",
+              "Doygunluk Buhar Basıncı $P_{\\text{doygun}}$ (mmHg)"
+            ],
+            "rows": [
+              [
+                "15",
+                "12"
+              ],
+              [
+                "20",
+                "18"
+              ],
+              [
+                "25",
+                "24"
+              ],
+              [
+                "30",
+                "32"
+              ]
+            ]
+          },
+          "options": {
+            "A": "$\\%75$ ve $25\\,^\\circ\\text{C}$",
+            "B": "$\\%25$ ve $25\\,^\\circ\\text{C}$",
+            "C": "$\\%18{,}75$ ve $25\\,^\\circ\\text{C}$",
+            "D": "$\\%25$ ve $20\\,^\\circ\\text{C}$",
+            "E": "$\\%33{,}3$ ve $20\\,^\\circ\\text{C}$"
+          },
+          "answer": "B",
+          "solution": "$30\\,^\\circ\\text{C}$'de doygunluk buhar basıncı $32\\text{ mmHg}$ olduğundan başlangıçtaki mevcut su buharı kısmi basıncı:\n$P_{\\text{mevcut}} = 32 \\times \\frac{75}{100} = 24\\text{ mmHg}$ bulunur.\nTabloya göre doygunluk buhar basıncının tam $24\\text{ mmHg}$ olduğu sıcaklık $25\\,^\\circ\\text{C}$ olduğundan hava soğutulurken yoğuşma **$25\\,^\\circ\\text{C}$'de (çiy noktası)** başlar.\nSıcaklık $20\\,^\\circ\\text{C}$'ye düşürüldüğünde hava en fazla $18\\text{ mmHg}$ su buharı taşıyabilir; dolayısıyla $24 - 18 = 6\\text{ mmHg}$ karşılığı su buharı sıvı hâle geçer. Başlangıçtaki su buharının yoğuşan yüzdesi:\n$\\frac{6}{24} \\times 100 = \\frac{1}{4} \\times 100 = \\%25$ olarak hesaplanır.",
+          "trapNote": "Yoğuşan $6\\text{ mmHg}$ değerini başlangıçtaki mevcut buhar basıncına ($24$) bölmek yerine doygunluk basıncına ($32$) bölmek $\\%18{,}75$ sonucuna; son buhar basıncına ($18$) bölmek ise $\\%33{,}3$ sonucuna götürür.",
+          "verifyRef": "verify_kim_03_12"
+        },
+        {
+          "id": "KIM-03-13",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.16",
+            "KB3.3",
+            "FBAB8",
+            "E3.6"
+          ],
+          "contextTag": "Buhar Basıncı vs Dış Basınç",
+          "stem": "Deniz seviyesinde ($P_{\\text{dış}} = 760\\text{ mmHg}$) normal kaynama noktaları sırasıyla $65\\,^\\circ\\text{C}$ ve $90\\,^\\circ\\text{C}$ olan saf **X** ve **Y** sıvıları ile dört kontrollü deney yapılıyor:\n- **Deney 1:** $40\\,^\\circ\\text{C}$'de $100\\text{ mL}$ X (yüzey alanı $S$) ve $300\\text{ mL}$ X (yüzey alanı $3S$) kapalı özdeş termostatlı düzeneklerde dengeye bırakılıyor.\n- **Deney 2:** X ve Y sıvıları deniz seviyesinde ($760\\text{ mmHg}$) aynı anda kaynatılıyor.\n- **Deney 3:** X sıvısı dış basıncın $600\\text{ mmHg}$ olduğu yüksek bir yaylaya götürülerek $40\\,^\\circ\\text{C}$'de tutuluyor.\n- **Deney 4:** Saf Y sıvısında uçucu olmayan bir katı çözülerek deniz seviyesinde ($760\\text{ mmHg}$) kaynatılıyor.\n\nBuna göre aşağıdaki yargılardan hangileri **doğrudur**?\nI. Deney 1'de geniş kapta buharlaşma hızı daha yüksek olduğundan X'in denge buhar basıncı dar kaptakinden büyüktür.\nII. Deney 2'de iki sıvı aynı ortamda kaynadığından kaynama anındaki buhar basınçları birbirine eşittir.\nIII. Deney 3'te dış basıncın $600\\text{ mmHg}$'ye düşmesi, X'in $40\\,^\\circ\\text{C}$'deki denge buhar basıncını değiştirmez; ancak kaynama noktasını düşürür.\nIV. Deney 4'te çözelti saf Y'ye göre daha yüksek sıcaklıkta kaynar; bu nedenle kaynama anındaki buhar basıncı $760\\text{ mmHg}$'den büyük olur.\nV. $25\\,^\\circ\\text{C}$'de saf X'in denge buhar basıncı Y'den büyük, moleküller arası çekim kuvveti ise Y'den küçüktür.",
+          "options": {
+            "A": "II ve III",
+            "B": "I, II ve III",
+            "C": "II, III ve IV",
+            "D": "II, III ve V",
+            "E": "III, IV ve V"
+          },
+          "answer": "D",
+          "solution": "Her yargı denge buhar basıncı ve kaynama koşulları açısından incelenir:\n- I yanlış: Yüzey alanı ve sıvı hacmi buharlaşma hızını ve dengeye ulaşma süresini etkiler; ancak aynı sıcaklıktaki denge buhar basıncı bu değişkenlerden bağımsızdır.\n- II doğru: Aynı dış basınç altında kaynayan X ve Y'nin buhar basınçları dış basınca ($760\\text{ mmHg}$) eşittir.\n- III doğru: $40\\,^\\circ\\text{C}$'deki denge buhar basıncı dış basınçtan bağımsız olduğundan değişmez; ancak $600\\text{ mmHg}$'ye daha düşük sıcaklıkta ulaşılacağı için kaynama noktası düşer.\n- IV yanlış: Safsızlık kaynama noktasını yükseltse de kaynama anında çözeltinin buhar basıncı yine ortamdaki dış basınca ($760\\text{ mmHg}$) eşittir.\n- V doğru: Normal kaynama noktası daha düşük olan X ($65 < 90\\,^\\circ\\text{C}$) daha uçucudur; dolayısıyla $25\\,^\\circ\\text{C}$'de buhar basıncı daha büyük, tanecikler arası çekimi daha küçüktür.\nDoğru yargılar II, III ve V'tir.",
+          "trapNote": "Çözeltinin daha yüksek sıcaklıkta kaynamasına bakıp kaynama anındaki buhar basıncının $760\\text{ mmHg}$'yi aşacağını düşünmek (IV), çözünen taneciklerin sabit sıcaklıkta buhar basıncını düşürdüğü gerçeğini unutmaktır.",
+          "verifyRef": "verify_kim_03_13"
+        },
+        {
+          "id": "KIM-03-14",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.20",
+            "FBAB8",
+            "FBAB12",
+            "E3.8"
+          ],
+          "contextTag": "Viskozite, İzomer Temas Yüzeyi & Sentez",
+          "stem": "Aşağıdaki tabloda beş moleküler sıvının açık yapı formülleri, molekül kütleleri ($M_A$) ve $\\text{-OH}$ grubu sayıları verilmiştir. Özdeş çelik bilyeler $25\\,^\\circ\\text{C}$'deki eşit yükseklikli **K, L, M** sütunlarına aynı anda bırakılarak dibe ulaşma süreleri ölçülüyor. Ayrıca beş sıvının tamamı için aynı dış basınçtaki kaynama noktaları ve eşit sıcaklıkta (hepsinin sıvı olduğu $-15\\,^\\circ\\text{C}$ koşulunda) denge buhar basınçları karşılaştırılıyor. Buna göre **(I) bilyenin düşme süresi (uzundan kısaya)**, **(II) kaynama noktası (yüksekten düşüğe)** ve **(III) eşit sıcaklıkta buhar basıncı (büyükten küçüğe)** sıralamalarının tamamı aşağıdakilerin hangisinde doğru verilmiştir?",
+          "table": {
+            "headers": [
+              "Sıvı",
+              "Açık Yapı Özeti",
+              "$M_A$ (g/mol)",
+              "$\\text{-OH}$ Sayısı"
+            ],
+            "rows": [
+              [
+                "K",
+                "$\\text{HO-CH}_2\\text{-CH}_2\\text{-OH}$",
+                "62",
+                "2"
+              ],
+              [
+                "L",
+                "$\\text{HO-CH}_2\\text{-CH(OH)-CH}_2\\text{-OH}$",
+                "92",
+                "3"
+              ],
+              [
+                "M",
+                "$\\text{CH}_3\\text{-CH}_2\\text{-OH}$",
+                "46",
+                "1"
+              ],
+              [
+                "N",
+                "$\\text{CH}_3\\text{-CH}_2\\text{-CH}_2\\text{-CH}_3$ (düz zincir)",
+                "58",
+                "0"
+              ],
+              [
+                "P",
+                "$\\text{CH}_3\\text{-CH(CH}_3)_2$ (dallanmış)",
+                "58",
+                "0"
+              ]
+            ]
+          },
+          "options": {
+            "A": "I: L > K > M | II: L > K > N > M > P | III: P > N > M > K > L",
+            "B": "I: M > K > L | II: L > K > M > N > P | III: L > K > M > N > P",
+            "C": "I: L > K > M | II: L > K > M > N > P | III: P > N > M > K > L",
+            "D": "I: L > K > M | II: L > K > M > P > N | III: N > P > M > K > L",
+            "E": "I: L > K > M | II: K > L > M > N > P | III: P > N > M > K > L"
+          },
+          "answer": "C",
+          "solution": "Moleküller arası çekim kuvveti sıralaması önce belirlenir:\n- L ($M_A = 92$), K ($M_A = 62$) ve M ($M_A = 46$) molekülleri sırasıyla 3, 2 ve 1 adet $\\text{-OH}$ grubu taşıdığından hidrojen bağı ağı ve molekül kütlesi $\\text{L} > \\text{K} > \\text{M}$ sırasıyla artar.\n- M ($M_A = 46$) ile N ($M_A = 58$) karşılaştırıldığında N'nin kütlesi büyük olsa da apolardır (yalnız London); M'de güçlü hidrojen bağı bulunduğundan çekim $\\text{M} > \\text{N}$ olur.\n- N ve P aynı kapalı formüle ($\\text{C}_4\\text{H}_{10}$, $34$ elektron) sahip yapı izomerleridir; düz zincirli N'nin moleküller arası temas yüzeyi dallanmış P'den geniş olduğundan London kuvveti $\\text{N} > \\text{P}$ sırasındadır.\nGenel etkileşim sırası $\\text{L} > \\text{K} > \\text{M} > \\text{N} > \\text{P}$ olur. Bu nedenle: (I) viskoziteyle doğru orantılı düşme süresi $\\text{L} > \\text{K} > \\text{M}$, (II) kaynama noktası $\\text{L} > \\text{K} > \\text{M} > \\text{N} > \\text{P}$ ve (III) etkileşimle ters orantılı buhar basıncı $\\text{P} > \\text{N} > \\text{M} > \\text{K} > \\text{L}$ bulunur.",
+          "trapNote": "M'nin molekül kütlesi ($46$) N'den ($58$) küçük diye kaynama noktasını daha düşük sanmak veya aynı elektron sayılı ($34$) N ve P izomerlerinde dallanmanın temas yüzeyini azaltma etkisini atlamak yanlış sıralamaya götürür.",
+          "verifyRef": "verify_kim_03_14"
+        }
+      ]
+    }
+  ],
+  "openEnded": [
+    {
+      "id": "KIM-03-OE1",
+      "title": "Su Döngüsü, Faz Geçişleri ve İklim İstasyonunda Bağıl Nem Analizi",
+      "tymmCodes": [
+        "KB2.14",
+        "KB2.16",
+        "FBAB8",
+        "FBAB12",
+        "SDB1.2",
+        "Duyarlılık",
+        "Sürdürülebilirlik Okuryazarlığı"
+      ],
+      "totalPoints": 12,
+      "context": "Aşağıdaki yönlü ağ diyagramında doğal su döngüsündeki 6 temel geçiş numaralandırılarak gösterilmiştir: **(1)** Okyanustan su buharına geçiş (buharlaşma), **(2)** Buzul/kar yüzeyinden doğrudan su buharına geçiş (süblimleşme), **(3)** Su buharının yükselip soğuyarak bulut damlacıkları/buz kristalleri oluşturması (yoğuşma/kırağılaşma), **(4)** Buluttan buzul/kar bölgesine katı yağış, **(5)** Buluttan okyanusa sıvı yağış ve **(6)** Buzul/kar erimesi ve suyun yeraltına sızması. Diyagramdaki verileri ve fiziksel etkileşim ilkelerini kullanarak aşağıdaki soruları yanıtlayınız.",
+      "svgSpec": {
+        "type": "dagGraph",
+        "title": "Su Döngüsü Geçiş Ağı",
+        "width": 392,
+        "height": 212,
+        "nodeRadius": 16,
+        "nodes": [
+          {
+            "id": "OKY",
+            "label": "Okyanus",
+            "x": 68,
+            "y": 174,
+            "pill": true,
+            "rx": 30
+          },
+          {
+            "id": "BUH",
+            "label": "Su Buharı",
+            "x": 195,
+            "y": 114,
+            "pill": true,
+            "rx": 36
+          },
+          {
+            "id": "BUL",
+            "label": "Bulut",
+            "x": 195,
+            "y": 34,
+            "pill": true,
+            "rx": 24
+          },
+          {
+            "id": "BUZ",
+            "label": "Buzul/Kar",
+            "x": 326,
+            "y": 98,
+            "pill": true,
+            "rx": 36
+          },
+          {
+            "id": "YER",
+            "label": "Yeraltı Suyu",
+            "x": 326,
+            "y": 178,
+            "pill": true,
+            "rx": 46
+          }
+        ],
+        "edges": [
+          {
+            "from": "OKY",
+            "to": "BUH",
+            "weight": "1"
+          },
+          {
+            "from": "BUZ",
+            "to": "BUH",
+            "weight": "2"
+          },
+          {
+            "from": "BUH",
+            "to": "BUL",
+            "weight": "3"
+          },
+          {
+            "from": "BUL",
+            "to": "BUZ",
+            "weight": "4"
+          },
+          {
+            "from": "BUL",
+            "to": "OKY",
+            "weight": "5",
+            "curve": -36,
+            "labelT": 0.45
+          },
+          {
+            "from": "BUZ",
+            "to": "YER",
+            "weight": "6"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "label": "a",
+          "prompt": "Diyagramdaki 6 geçişten **ortamdan ısı soğurarak (enerji alarak)** gerçekleşen hâl değişimlerini numaralarıyla yazınız. Bu geçişlerde zayıflayan/kopan etkileşim türlerini ve molekül içi güçlü O-H kovalent bağlarının durumunu açıklayınız.",
+          "points": 3
+        },
+        {
+          "label": "b",
+          "prompt": "**1 numaralı geçişte** $1\\text{ mol}$ $\\text{H}_2\\text{O}$ buharlaşırken yaklaşık $40{,}7\\text{ kJ/mol}$ enerji gerekir. Bu değer $40\\text{ kJ/mol}$ eşiğinin hafif üzerinde olmasına rağmen olay neden kimyasal değil **fiziksel** değişim olarak sınıflandırılır? Molekül içi ortalama O-H bağ enerjisinin $463\\text{ kJ/mol}$ oluşuyla (oranını hesaplayarak) ilişkilendiriniz.",
+          "points": 3
+        },
+        {
+          "label": "c",
+          "prompt": "Bir kıyı istasyonunda $30\\,^\\circ\\text{C}$'de (doygunluk buhar basıncı $32\\text{ mmHg}$) **1 numaralı geçiş** sonucunda havanın bağıl nemi $\\%50$'den $\\%75$'e yükseliyor. Havadaki su buharı kısmi basıncındaki artış $\\Delta P$ kaç $\\text{mmHg}$'dir? Bu hava kütlesi yükselip soğuduğunda **3 numaralı yoğuşma geçişi** doygunluk buhar basıncı kaç $\\text{mmHg}$ değerine düştüğünde başlar? Doygunluk basıncı $18\\text{ mmHg}$'ye kadar soğursa başlangıçtaki $24\\text{ mmHg}$ buharın yüzde kaçı yoğuşur?",
+          "points": 3
+        },
+        {
+          "label": "d",
+          "prompt": "Deniz seviyesinden ($760\\text{ mmHg}$) $2000\\text{ m}$ rakıma ($P_{\\text{dış}} = 600\\text{ mmHg}$) taşınan saf suyun **kaynama noktası** ve **$25\\,^\\circ\\text{C}$'deki denge buhar basıncı** nasıl değişir? Ayrıca suyun katı hâlinin (buz) sıvı hâlinde yüzmesinin su döngüsü ve ekosistem sürdürülebilirliği açısından önemini hidrojen bağı ağına dayandırarak açıklayınız.",
+          "points": 3
+        }
+      ],
+      "rubric": [
+        {
+          "criterion": "a) Isı alan faz geçişleri ve etkileşim türü analizi",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "1, 2 ve 6 numaralı geçişleri doğru belirler; moleküller arası hidrojen bağı ve London kuvvetlerinin koptuğunu/zayıfladığını ve molekül içi O-H kovalent bağlarının korunduğunu eksiksiz açıklar."
+            },
+            {
+              "label": "Kısmi",
+              "points": 2,
+              "descriptor": "1, 2 ve 6'dan en az ikisini doğru yazar veya etkileşim türlerinden birini eksik belirtir."
+            },
+            {
+              "label": "Sınırlı",
+              "points": 1,
+              "descriptor": "Yalnızca buharlaşmanın ısı aldığını belirtir; molekül içi/arası bağ ayrımını yapamaz."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Yanıt yok veya ısı alan/veren geçişler ve bağ türleri yanlış verilmiştir."
+            }
+          ]
+        },
+        {
+          "criterion": "b) 40 kJ/mol istisnası ve fiziksel değişim kanıtı",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "Kimyasal kimliğin korunduğunu ve molekül içi polar kovalent O-H bağlarının kopmadığını açıklar; 463 / 40,7 oranını yaklaşık 11,4 (11 katından fazla) olarak doğru hesaplar."
+            },
+            {
+              "label": "Kısmi",
+              "points": 2,
+              "descriptor": "Fiziksel değişim gerekçesini doğru verir ancak 463/40,7 oranını hesaplamaz veya yuvarlama hatası yapar."
+            },
+            {
+              "label": "Sınırlı",
+              "points": 1,
+              "descriptor": "Yalnızca 'su yine su olarak kalır' düzeyinde yüzeysel açıklama yapar."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Olayı kimyasal olarak sınıflandırır veya gerekçe sunmaz."
+            }
+          ]
+        },
+        {
+          "criterion": "c) Bağıl nem, çiy eşiği ve yoğuşma hesabı",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "P1 = 16 mmHg, P2 = 24 mmHg, ΔP = 8 mmHg, yoğuşma başlangıcını 24 mmHg ve soğuma sonrası yoğuşma oranını %25 (6/24) olarak adım adım doğru bulur."
+            },
+            {
+              "label": "Kısmi",
+              "points": 2,
+              "descriptor": "ΔP = 8 mmHg ve 24 mmHg eşiğini doğru bulur; ancak son %25 yoğuşma oranında hata yapar."
+            },
+            {
+              "label": "Sınırlı",
+              "points": 1,
+              "descriptor": "Bağıl nem bağıntısını doğru kurar fakat yalnızca P1 veya P2 ara değerini doğru hesaplar."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Bağıl nem ve doygunluk hesabı yanlış veya boştur."
+            }
+          ]
+        },
+        {
+          "criterion": "d) Rakım etkisi ve buzun yoğunluk anomalisi",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "Kaynama noktasının düştüğünü, 25 °C'deki denge buhar basıncının değişmediğini doğru açıklar; buzun düzenli altıgen/boşluklu hidrojen bağı ağı nedeniyle sıvı sudan düşük yoğunluklu oluşunu ve yüzeyde yalıtkan tabaka oluşturarak su altı yaşamını koruduğunu belirtir."
+            },
+            {
+              "label": "Kısmi",
+              "points": 2,
+              "descriptor": "Rakım etkisinin iki bileşenini veya buzun ekolojik önemini eksiksiz açıklayıp diğer bölümde eksik kalır."
+            },
+            {
+              "label": "Sınırlı",
+              "points": 1,
+              "descriptor": "Yalnızca kaynama noktasının düştüğünü veya buzun yüzdüğünü gerekçesiz belirtir."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Denge buhar basıncının düştüğünü iddia eden yanılgılı veya boş yanıt verir."
+            }
+          ]
+        }
+      ],
+      "sampleSolution": "**a)** Diyagramda enerji soğurarak (ısı alarak) gerçekleşen hâl değişimleri **1 (buharlaşma)**, **2 (süblimleşme)** ve **6 (erime; sızma ise mekanik akıştır)** numaralı geçişlerdir. (3 yoğuşma/kırağılaşma, 4 ve 5 yağış oluşumuna giden faz geçişleri ise ısı verir.) 1, 2 ve 6 geçişlerinde yalnızca su molekülleri arasındaki **hidrojen bağları** ve **London kuvvetleri** zayıflar veya kopar; molekül içindeki güçlü polar kovalent **O-H** bağları sağlam kalır.\n\n**b)** $40\\text{ kJ/mol}$ değeri kesin bir ayrım değil genel bir rehberdir. Sıvı $\\text{H}_2\\text{O}$ gaz hâline geçerken güçlü molekül içi bağlar kopmaz, yeni bir madde oluşmaz; kırılan şey yalnızca yoğun hidrojen bağı ağıdır. Tek bir O-H kovalent bağ enerjisi ($463\\text{ kJ/mol}$) buharlaşma enerjisinin ($40{,}7\\text{ kJ/mol}$) yaklaşık $\\frac{463}{40{,}7} \\approx 11{,}4$ katıdır. Bu oran, buharlaşmanın kimyasal değil fiziksel bir değişim olduğunu nicel olarak da kanıtlar.\n\n**c)** $30\\,^\\circ\\text{C}$'de doygunluk buhar basıncı $32\\text{ mmHg}$ iken:\n- Başlangıçtaki kısmi basınç: $P_1 = 32 \\times \\frac{50}{100} = 16\\text{ mmHg}$.\n- Son kısmi basınç: $P_2 = 32 \\times \\frac{75}{100} = 24\\text{ mmHg}$.\n- Eklenen su buharı basıncı: $\\Delta P = 24 - 16 = 8\\text{ mmHg}$.\nHava soğurken **3 numaralı yoğuşma geçişi**, doygunluk buhar basıncının $24\\text{ mmHg}$ değerine indiği anda (bağıl nem $\\%100$ olunca) başlar. Doygunluk basıncı $18\\text{ mmHg}$'ye düşerse $24 - 18 = 6\\text{ mmHg}$ karşılığı buhar yoğuşur; bu da $\\frac{6}{24} \\times 100 = \\%25$ oranına eşittir.\n\n**d)** $2000\\text{ m}$ rakımda dış basınç $760$'tan $600\\text{ mmHg}$'ye düştüğünden su buhar basıncı dış basınca daha düşük sıcaklıkta eşitlenir; yani **kaynama noktası düşer**. Ancak sabit **$25\\,^\\circ\\text{C}$'deki denge buhar basıncı** dış basınca bağlı olmadığından **değişmez**. Su donduğunda moleküller arası hidrojen bağları düzenli ve boşluklu bir kristal ağ oluşturur; bu nedenle buzun hacmi artar, yoğunluğu sıvı sudan küçük olur ve buz yüzeyde yüzer. Üstteki buz tabakası ısı yalıtımı sağlayarak göl ve denizlerin dipten donmasını önler ve sucul ekosistemin devamlılığını korur.",
+      "verifyRef": "verify_kim_03_oe1"
+    }
+  ]
+}

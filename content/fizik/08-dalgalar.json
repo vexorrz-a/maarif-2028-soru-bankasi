@@ -1,0 +1,766 @@
+{
+  "meta": {
+    "bookTitle": "MAARİF 2028 · Hibrit TYT Sayısal + Türkçe Soru Bankası",
+    "subject": "Fizik",
+    "subjectKey": "fizik",
+    "gradeLevels": [
+      10
+    ],
+    "themeNumber": 8,
+    "themeId": "FIZ-08",
+    "title": "Dalgalar: Periyodik Hareket, Yay, Su, Ses ve Deprem Dalgaları",
+    "accentColor": "#0369A1",
+    "accentDark": "#0C4A6E",
+    "pastelBg": "#F0F9FF",
+    "borderColor": "#BAE6FD",
+    "estimatedPages": 7
+  },
+  "pusula": {
+    "learningOutcomes": [
+      {
+        "code": "FIZ.10.4.1",
+        "text": "Titreşim, dalga hareketi ve temel dalga değişkenlerini ($T$, $f$, $\\lambda$, $v$, genlik) periyodik hareket bağlamında ilişkilendirerek çözümleyebilme",
+        "processComponents": [
+          "Ardışık tepe ve çukur sayılarını doğru aralık sayısına dönüştürerek periyot ve dalga boyunu hesaplar.",
+          "Enine ve boyuna dalgaları titreşim ile ilerleme doğrultusu ilişkisine göre mekanik ortamlarda sınıflandırır.",
+          "Zaman farkı ile profil kayması verilen grafiklerde çoklu periyot (faz) olasılıklarını ve yayılma yönünü belirler."
+        ]
+      },
+      {
+        "code": "FIZ.10.4.2",
+        "text": "Yay dalgalarında yayılma hızı etmenlerini ($v = \\sqrt{F/\\mu}$), sabit ve serbest uçtan yansımayı, ince-kalın yay iletimini ve girişimi analiz edebilme",
+        "processComponents": [
+          "Ortamın gerilme kuvveti ve birim uzunluk kütlesindeki değişimlerin hız ve dalga boyuna etkisini hesaplar.",
+          "Farklı yayların eklem noktasında oluşan yansıyan ve iletilen atmaların yönelim, genişlik ve hız özelliklerini izler.",
+          "Aynı yayda karşılaşan atmaların vektörel süperpozisyonuyla yapıcı ve yıkıcı girişim durumlarını belirler."
+        ]
+      },
+      {
+        "code": "FIZ.10.4.3",
+        "text": "Su dalgalarında derinlik-hız ilişkisini, stroboskop ölçümlerini ve doğrusal engelde yansıma ile ortam geçişinde kırılmayı nicel olarak açıklayabilme",
+        "processComponents": [
+          "Yarıklı stroboskop frekansı ile dalga frekansı arasındaki $f_d = k \\cdot n \\cdot f_s$ bağıntısını deneysel veriye uygular.",
+          "Derin ve sığ ortam sınırında frekansın sabit kaldığını kullanarak hız, dalga boyu ve kırılma açısı ilişkisini kurar."
+        ]
+      },
+      {
+        "code": "FIZ.10.4.4",
+        "text": "Ses dalgalarının yayılma, yankı, enerji soğurulması ve rezonans özelliklerini ile deprem (P, S) dalgalarının merkez üssü ve risk analizini yapabilme",
+        "processComponents": [
+          "Hareketli gözlemci/araç içeren yankı problemlerinde 1B hareket ile ses hızını birlikte modeller.",
+          "Çok katmanlı akustik yalıtımda enerji korunumu ve soğurulma verimliliği ile rezonans koşullarını yorumlar.",
+          "P ve S deprem dalgalarının varış zaman farkından merkez üssü uzaklığını, büyüklük-şiddet farkını ve yapı rezonansını çözümler."
+        ]
+      }
+    ],
+    "tymmBadges": {
+      "kb": [
+        "KB2.4",
+        "KB2.7",
+        "KB2.10",
+        "KB2.14",
+        "KB2.16",
+        "KB2.17",
+        "KB3.2"
+      ],
+      "alan": [
+        "FBAB4",
+        "FBAB7",
+        "FBAB8",
+        "FBAB9",
+        "FBAB10",
+        "FBAB11",
+        "FBAB12"
+      ],
+      "egilim": [
+        "E1.1",
+        "E3.6",
+        "E3.7",
+        "E3.10"
+      ],
+      "sdb": [
+        "SDB1.2",
+        "SDB3.3"
+      ],
+      "ede": [
+        "Çalışkanlık",
+        "Sorumluluk",
+        "Tasarruf",
+        "Duyarlılık"
+      ],
+      "okuryazarlik": [
+        "Veri Okuryazarlığı",
+        "Görsel Okuryazarlık",
+        "Bilgi Okuryazarlığı",
+        "Sürdürülebilirlik Okuryazarlığı"
+      ]
+    },
+    "keyFormulas": [
+      "Periyot, frekans ve temel dalga denklemi: $T \\cdot f = 1$, $v = \\lambda \\cdot f = \\frac{\\lambda}{T}$ (SI: $\\text{m/s}$). Hız yalnızca ortama, frekans yalnızca kaynağa bağlıdır.",
+      "Gergin yayda dalga hızı: $v = \\sqrt{\\frac{F}{\\mu}}$ ($\\mu = m/L$, birim uzunluk kütlesi). Gerilme sabitken hafif (ince) yayda $v$ ve $\\lambda$ büyüktür.",
+      "Su dalgalarında stroboskop ve kırılma: $f_d = k \\cdot n \\cdot f_s$ ($k \\in \\mathbb{Z}^+$); derin-sığ sınırında $\\frac{\\sin \\theta_1}{\\sin \\theta_2} = \\frac{v_1}{v_2} = \\frac{\\lambda_1}{\\lambda_2}$ ve $f_1 = f_2$.",
+      "Deprem (P ve S) varış zaman farkı: $\\Delta t = t_S - t_P = d\\left(\\frac{1}{v_S} - \\frac{1}{v_P}\\right)$; deprem büyüklüğündeki her $+1{,}0$ birim artış genliği $10$ katına, enerjiyi yaklaşık $31{,}6$ katına çıkarır."
+    ],
+    "trapNotes": [
+      "Ardışık $N$ dalga tepesi arasında $N$ değil $N-1$ adet dalga boyu (veya periyot) bulunur; bir tepeden kendisinden sonra gelen $k$. çukura uzaklık $(k - 0{,}5)\\lambda$'dır.",
+      "Bir dalga farklı derinliğe, farklı kalınlıktaki yaya veya farklı sıcaklıktaki havaya geçtiğinde hızı ve dalga boyu değişir; ancak kaynağına ait frekans ($f$) kesinlikle değişmez.",
+      "Stroboskop ile su dalgası duruyor göründüğünde $f_d = n \\cdot f_s$ eşitliği yalnızca en büyük durgunluk frekansında ($k=1$) doğrudan geçerlidir; ardışık iki durgunlukta $f_d/n$ fark oranından bulunmalıdır.",
+      "Yayılma grafiğinde $t_1 \\to t_2$ kayması tek başına yön ve hız vermez; gerilme kuvveti veya frekans aralığı gibi ek koşullar verilmedikçe tam dalga boyu kaymaları ($\\Delta x + k\\lambda$) gözden kaçırılmamalıdır.",
+      "Deprem büyüklüğü ($M$) açığa çıkan enerjiye bağlı tek bir değerdir; deprem şiddeti ise zemine, uzaklığa ve yapıların baskın dalgayla rezonansa girip girmemesine göre konumdan konuma değişir."
+    ]
+  },
+  "tests": [
+    {
+      "tier": 1,
+      "title": "BASAMAK 1 · HIZLI SÜREÇ GİRİŞİ",
+      "subtitle": "Periyodik Hareket Değişkenleri ve Dalga Türlerinin Sınıflandırılması",
+      "questions": [
+        {
+          "id": "FIZ-08-01",
+          "tier": 1,
+          "tymmCodes": [
+            "KB2.4",
+            "FBAB11",
+            "E3.7"
+          ],
+          "contextTag": "Periyodik Hareket · SI",
+          "stem": "Bir dalga leğeninde sabit frekanslı noktasal kaynak çalıştırıldıktan sonra, sabit bir şamandıranın önünden $5\\text{ s}$ içinde ardışık $11$ dalga tepesi geçmektedir. Aynı anda su yüzeyinde ölçülen bir dalga tepesi ile kendisinden sonra gelen $4.$ dalga çukuru arasındaki yatay uzaklık $210\\text{ cm}$ olduğuna göre, dalgaların yayılma hızı kaç $\\text{m/s}$'dir?",
+          "options": {
+            "A": "0,30",
+            "B": "1,05",
+            "C": "1,20",
+            "D": "1,32",
+            "E": "1,40"
+          },
+          "answer": "C",
+          "solution": "Ardışık $11$ dalga tepesi arasında $11 - 1 = 10$ tam periyotluk süre geçer: $10T = 5\\text{ s} \\Rightarrow T = 0{,}5\\text{ s}$ ve $f = \\frac{1}{T} = 2\\text{ Hz}$ bulunur. Bir dalga tepesinden kendisinden sonra gelen $1.$ çukura uzaklık $0{,}5\\lambda$ olduğundan, $4.$ çukura kadar olan uzaklık $3{,}5\\lambda = 210\\text{ cm} = 2{,}10\\text{ m}$'dir. Buradan $\\lambda = \\frac{2{,}10}{3{,}5} = 0{,}60\\text{ m}$ elde edilir. Temel dalga denkleminden yayılma hızı $v = \\lambda \\cdot f = 0{,}60 \\cdot 2 = 1{,}20\\text{ m/s}$ olur.",
+          "trapNote": "11 tepe için 11 periyot ($f=2{,}2\\text{ Hz}$, $v=1{,}32\\text{ m/s}$) veya tepe-4. çukur arası için $3\\lambda$ ($1{,}40\\text{ m/s}$) ya da $4\\lambda$ ($1{,}05\\text{ m/s}$) almak sık yapılan aralık sayma hatasıdır.",
+          "verifyRef": "verify_fiz_08_01"
+        },
+        {
+          "id": "FIZ-08-02",
+          "tier": 1,
+          "tymmCodes": [
+            "KB2.7",
+            "FBAB4",
+            "E1.1"
+          ],
+          "contextTag": "Enine ve Boyuna Dalgalar",
+          "stem": "Mekanik dalgaların titreşim ve ilerleme doğrultuları ile yayıldıkları ortamlar hakkındaki aşağıdaki ifadeler incelenmektedir:\nI. Deprem sırasında oluşan P dalgaları ile havada yayılan ses dalgaları, titreşim doğrultusu ile yayılma doğrultusu arasındaki ilişki bakımından aynı sınıfta (boyuna) yer alır.\nII. Durgun bir su yüzeyinde oluşturulan periyodik su dalgalarında yüzeydeki su tanecikleri yalnızca düşey doğrultuda (sadece enine) titreşir.\nIII. Bir sarmal yayda oluşturulan mekanik dalgalar her zaman enine dalga karakterindedir; boyuna dalgalar yalnızca gaz ortamlarında oluşabilir.\nIV. Deprem S dalgaları enine dalga niteliğinde olup sıvı dış çekirdekte yayılamazken, P dalgaları hem katı hem sıvı katmanlarda yayılabilir.\nBuna göre yukarıdaki ifadelerden hangileri doğrudur?",
+          "options": {
+            "A": "I ve IV",
+            "B": "Yalnız I",
+            "C": "I ve II",
+            "D": "II ve III",
+            "E": "I, III ve IV"
+          },
+          "answer": "A",
+          "solution": "I. yargı doğrudur: Hem deprem P (birincil) dalgaları hem de havadaki ses dalgaları, taneciklerin yayılma doğrultusuna paralel titreştiği boyuna mekanik dalgalardır. II. yargı yanlıştır: Su dalgaları hem enine hem boyuna bileşene sahiptir; yüzeydeki su tanecikleri yalnızca düşey değil, dairesel/eliptik yörüngelerde hareket eder. III. yargı yanlıştır: Sarmal yayda sıkışma-gevşeme ile boyuna dalga üretilebilir ve katılarda da P ile ses gibi boyuna dalgalar yayılır. IV. yargı doğrudur: Kayma (enine) dalgası olan S dalgaları sıvılarda yayılamaz; basınç (boyuna) dalgası olan P dalgaları ise katı ve sıvı ortamlardan geçebilir. Doğru yanıt I ve IV'tür.",
+          "trapNote": "Su dalgalarının şematik olarak sinüs eğrisi şeklinde çizilmesi, onların yalnızca enine olduğu yanılgısına yol açar; oysa su dalgaları karma (enine + boyuna) mekanik dalgalardır.",
+          "verifyRef": "verify_fiz_08_02"
+        }
+      ]
+    },
+    {
+      "tier": 2,
+      "title": "BASAMAK 2 · BAĞLAM, DENEY VE VERİ",
+      "subtitle": "Grafik Okuma, Yay-Su Deneyleri, Deprem Hız Verileri ve Yankı",
+      "questions": [
+        {
+          "id": "FIZ-08-03",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.10",
+            "FBAB8",
+            "Görsel Okuryazarlık"
+          ],
+          "contextTag": "Dalga Profili · Faz Kayması",
+          "stem": "Türdeş ve gergin bir yay boyunca $+x$ yönünde ilerleyen periyodik bir enine dalganın $t_1 = 0$ (düz çizgi) ve $t_2 = 0{,}5\\text{ s}$ (kesikli çizgi) anlarındaki konum profilleri şekildeki grafikte verilmiştir. Kaynağın frekansı $f \\in (1;\\, 3)\\text{ Hz}$ aralığında olduğuna göre, dalganın yayılma hızı kaç $\\text{m/s}$'dir?",
+          "svgSpec": {
+            "type": "waveDiagram",
+            "title": "t=0 ve t=0,5 s Anlarında Dalga Profili",
+            "width": 330,
+            "height": 170,
+            "maxAmp": 3,
+            "xMax": 16,
+            "xStep": 2,
+            "xLabel": "x (cm)",
+            "waves": [
+              {
+                "amp": 3,
+                "wavelength": 8,
+                "phase": 0,
+                "color": "#0369A1",
+                "label": "t = 0"
+              },
+              {
+                "amp": 3,
+                "wavelength": 8,
+                "phase": -1.5707963268,
+                "color": "#D97706",
+                "dashed": true,
+                "label": "t = 0,5 s"
+              }
+            ]
+          },
+          "options": {
+            "A": "0,04",
+            "B": "0,12",
+            "C": "0,16",
+            "D": "0,20",
+            "E": "0,36"
+          },
+          "answer": "D",
+          "solution": "Grafikten dalganın dalga boyu ardışık iki tepe arası olarak $\\lambda = 10 - 2 = 8\\text{ cm} = 0{,}08\\text{ m}$ okunur. $t_1 = 0$ anında $x = 2\\text{ cm}$ konumundaki tepe, $t_2 = 0{,}5\\text{ s}$ anında $+x$ yönünde en az $x = 4\\text{ cm}$ konumuna ($\\Delta x_0 = 2\\text{ cm} = \\lambda/4$) kaymıştır. Periyodiklik nedeniyle genel kayma $\\Delta x = (k + \\frac{1}{4})\\lambda$ ($k = 0, 1, 2, \\dots$) olur; buradan $f = \\frac{k + 1/4}{\\Delta t} = 2k + 0{,}5\\text{ Hz}$ elde edilir. $k = 0 \\Rightarrow f = 0{,}5\\text{ Hz}$ (aralık dışı), $k = 1 \\Rightarrow f = 2{,}5\\text{ Hz}$ (aralık içinde) ve $k = 2 \\Rightarrow f = 4{,}5\\text{ Hz}$ (aralık dışı) bulunur. Dolayısıyla $v = \\lambda \\cdot f = 0{,}08 \\cdot 2{,}5 = 0{,}20\\text{ m/s}$ ($20\\text{ cm/s}$) olur.",
+          "trapNote": "Yalnızca en küçük kaymayı ($k = 0$, $v = 0{,}04\\text{ m/s}$) alıp verilen frekans aralığını kontrol etmemek ya da dalga yönünü $-x$ sanarak $0{,}12\\text{ m/s}$ bulmak temel tuzaklardır.",
+          "verifyRef": "verify_fiz_08_03"
+        },
+        {
+          "id": "FIZ-08-04",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.14",
+            "FBAB9",
+            "Görsel Okuryazarlık"
+          ],
+          "contextTag": "Yay Hızı · Birim Uzunluk Kütlesi",
+          "stem": "Özdeş frekansla ($f_K = f_L$) titreştirilen iki ayrı türdeş yaydan K yayına $F_K = 16\\text{ N}$, L yayına ise $F_L = 27\\text{ N}$ gerilme kuvveti uygulanmaktadır. Aynı anda alınan anlık uzanım profilleri şekildeki grafikte verildiğine göre, yayların birim uzunluk kütlelerinin oranı $\\frac{\\mu_K}{\\mu_L}$ kaçtır?",
+          "svgSpec": {
+            "type": "waveDiagram",
+            "title": "K ve L Yaylarında Anlık Dalga Profilleri",
+            "width": 330,
+            "height": 170,
+            "maxAmp": 3,
+            "xMax": 18,
+            "xStep": 3,
+            "xLabel": "x (cm)",
+            "waves": [
+              {
+                "amp": 3,
+                "wavelength": 6,
+                "phase": 0,
+                "color": "#0369A1",
+                "label": "K Yayı"
+              },
+              {
+                "amp": 2,
+                "wavelength": 9,
+                "phase": 0,
+                "color": "#BE123C",
+                "dashed": true,
+                "label": "L Yayı"
+              }
+            ]
+          },
+          "options": {
+            "A": "$\\frac{2}{3}$",
+            "B": "$\\frac{4}{3}$",
+            "C": "$\\frac{3}{4}$",
+            "D": "$\\frac{8}{9}$",
+            "E": "$\\frac{9}{4}$"
+          },
+          "answer": "B",
+          "solution": "Grafikte $0$ ile $18\\text{ cm}$ aralığında K yayından $3$ tam dalga, L yayından ise $2$ tam dalga sığmaktadır; bu nedenle $\\lambda_K = \\frac{18}{3} = 6\\text{ cm}$ ve $\\lambda_L = \\frac{18}{2} = 9\\text{ cm}$'dir. Kaynak frekansları eşit ($f_K = f_L$) olduğundan hızların oranı dalga boyları oranına eşittir: $\\frac{v_L}{v_K} = \\frac{\\lambda_L}{\\lambda_K} = \\frac{9}{6} = \\frac{3}{2}$. Gergin yay hızı bağıntısından $v = \\sqrt{\\frac{F}{\\mu}} \\Rightarrow \\mu = \\frac{F}{v^2}$ yazılır. Buna göre $\\frac{\\mu_K}{\\mu_L} = \\frac{F_K}{F_L} \\cdot \\left(\\frac{v_L}{v_K}\\right)^2 = \\frac{16}{27} \\cdot \\left(\\frac{3}{2}\\right)^2 = \\frac{16}{27} \\cdot \\frac{9}{4} = \\frac{4}{3}$ bulunur.",
+          "trapNote": "$v = \\sqrt{F/\\mu}$ bağıntısında karekökü kaldırırken hız oranının karesini almayı unutmak ($\\frac{8}{9}$) veya gerilme farkını yok sayıp yalnızca $\\lambda^2$ oranı almak ($\\frac{9}{4}$) sık yapılan hatadır.",
+          "verifyRef": "verify_fiz_08_04"
+        },
+        {
+          "id": "FIZ-08-05",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.10",
+            "FBAB10",
+            "Veri Okuryazarlığı"
+          ],
+          "contextTag": "Su Dalgası · Stroboskop ve Kırılma",
+          "stem": "Bir dalga leğeni deneyinde, derinlikleri farklı I, II ve III bölgelerinden oluşan düzenekte doğrusal dalga kaynağının ürettiği periyodik dalgalar incelenmektedir. I. bölgedeki dalgalar $4$ yarıklı bir stroboskobun durgunluk sağlayan en büyük dönme frekansı $f_s = 1{,}25\\text{ Hz}$ iken duruyor görünmektedir. Dalga cephesinin ilerleme doğrultusunun bölge ayırma yüzeyi normaliyle yaptığı açılar ve ölçümler tabloda verilmiştir. Buna göre, bir dalga cephesinin sınırlar arası dik kalınlığı $0{,}72\\text{ m}$ olan II. bölgeden geçme süresi kaç saniyedir? ($\\sin 30^\\circ = 0{,}5$; $\\sin 37^\\circ = \\cos 53^\\circ = 0{,}6$; $\\sin 53^\\circ = \\cos 37^\\circ = 0{,}8$)",
+          "table": {
+            "headers": [
+              "Bölge",
+              "Tepe Aralığı / Ölçüm",
+              "Normalle Açı",
+              "Bölge Dik Kalınlığı"
+            ],
+            "rows": [
+              [
+                "I (Derin)",
+                "Ardışık 5 tepe arası: 32 cm",
+                "53°",
+                "Belirtilmemiş"
+              ],
+              [
+                "II (Orta)",
+                "I'den geçişte kırılır",
+                "37°",
+                "0,72 m"
+              ],
+              [
+                "III (Sığ)",
+                "II'den geçişte kırılır",
+                "30°",
+                "Belirtilmemiş"
+              ]
+            ]
+          },
+          "options": {
+            "A": "1,69",
+            "B": "2,40",
+            "C": "3,75",
+            "D": "12,0",
+            "E": "3,00"
+          },
+          "answer": "E",
+          "solution": "En büyük durgunluk frekansında ($k = 1$) dalga frekansı $f_d = n \\cdot f_s = 4 \\cdot 1{,}25 = 5\\text{ Hz}$ olur ve tüm bölgelerde sabit kalır. I. bölgede ardışık $5$ tepe arasında $4$ dalga boyu vardır: $4\\lambda_1 = 32\\text{ cm} \\Rightarrow \\lambda_1 = 8\\text{ cm} = 0{,}08\\text{ m}$ ve $v_1 = \\lambda_1 \\cdot f_d = 0{,}08 \\cdot 5 = 0{,}40\\text{ m/s}$ bulunur. I-II kırılma bağıntısından $\\frac{v_1}{v_2} = \\frac{\\sin 53^\\circ}{\\sin 37^\\circ} = \\frac{0{,}8}{0{,}6} = \\frac{4}{3} \\Rightarrow v_2 = 0{,}30\\text{ m/s}$ elde edilir. II. bölgenin sınırlar arası dik kalınlığı $w_2 = 0{,}72\\text{ m}$ olup dalga ilerleme doğrultusu normalle $37^\\circ$ açı yaptığından kat edilen gerçek yol $L_2 = \\frac{w_2}{\\cos 37^\\circ} = \\frac{0{,}72}{0{,}8} = 0{,}90\\text{ m}$'dir. Dolayısıyla dalga cephesinin II. bölgeden geçme süresi $t_2 = \\frac{L_2}{v_2} = \\frac{0{,}90}{0{,}30} = 3{,}00\\text{ s}$ olur.",
+          "trapNote": "Dik kalınlık $0{,}72\\text{ m}$ yerine eğik yol $L_2 = w_2 / \\cos 37^\\circ$ alınmaması ($2{,}40\\text{ s}$), 5 tepe için $5\\lambda_1$ alınması ($3{,}75\\text{ s}$) ya da yarık sayısının unutulması ($12{,}0\\text{ s}$) yaygın hatalardır.",
+          "verifyRef": "verify_fiz_08_05"
+        },
+        {
+          "id": "FIZ-08-06",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.14",
+            "FBAB8",
+            "Veri Okuryazarlığı"
+          ],
+          "contextTag": "Deprem P ve S Dalgaları · Katmanlı Yol",
+          "stem": "Bir sismoloji araştırmasında P (boyuna) ve S (enine) deprem dalgalarının üç farklı kayaç tabakasındaki yayılma hızları aşağıdaki sütun grafiğinde gösterilmiştir. Deprem odağından çıkan dalgalar sismograf istasyonuna ulaşana kadar sırasıyla Kireçtaşı, Granit ve Bazalt katmanlarından $1 : 2 : 2$ oranındaki uzunluklarda yol almaktadır. İstasyonda S dalgasının P dalgasından $\\Delta t = 52\\text{ s}$ sonra kaydedildiği bilindiğine göre, dalgaların kat ettiği toplam mesafe kaç $\\text{km}$'dir?",
+          "svgSpec": {
+            "type": "groupedBarChart",
+            "title": "Kayaç Tabakalarına Göre Deprem P ve S Dalga Hızları",
+            "width": 340,
+            "height": 185,
+            "maxY": 9,
+            "stepY": 3,
+            "unit": "km/s",
+            "categories": [
+              "Kireçtaşı",
+              "Granit",
+              "Bazalt"
+            ],
+            "series": [
+              {
+                "name": "P Dalgası",
+                "color": "#0369A1",
+                "values": [
+                  4.5,
+                  6,
+                  7.5
+                ]
+              },
+              {
+                "name": "S Dalgası",
+                "color": "#D97706",
+                "values": [
+                  2.5,
+                  3.6,
+                  4.5
+                ]
+              }
+            ]
+          },
+          "options": {
+            "A": "360",
+            "B": "468",
+            "C": "450",
+            "D": "540",
+            "E": "585"
+          },
+          "answer": "C",
+          "solution": "Tabaka uzunlukları $x$, $2x$ ve $2x$ olarak alınırsa toplam mesafe $D = 5x$ olur. Grafikteki hızlarla P ve S dalgalarının toplam varış süreleri farkı her katman için toplanır: Kireçtaşı için $x\\left(\\frac{1}{2{,}5} - \\frac{1}{4{,}5}\\right) = x\\left(\\frac{2}{5} - \\frac{2}{9}\\right) = \\frac{8}{45}x$; Granit için $2x\\left(\\frac{1}{3{,}6} - \\frac{1}{6}\\right) = 2x\\left(\\frac{5}{18} - \\frac{3}{18}\\right) = \\frac{2}{9}x = \\frac{10}{45}x$; Bazalt için $2x\\left(\\frac{1}{4{,}5} - \\frac{1}{7{,}5}\\right) = 2x\\left(\\frac{2}{9} - \\frac{2}{15}\\right) = \\frac{8}{45}x$. Toplam zaman farkı $\\Delta t = \\frac{8 + 10 + 8}{45}x = \\frac{26}{45}x = 52\\text{ s}$ denkleminden $x = 90\\text{ km}$ bulunur. Toplam mesafe ise $D = 5x = 5 \\cdot 90 = 450\\text{ km}$'dir.",
+          "trapNote": "Tüm yolu yalnızca Granit ($468\\text{ km}$) veya Bazalt ($585\\text{ km}$) hızlarıyla hesaplamak ya da toplam oran yerine $4x$ ($360\\text{ km}$) veya $6x$ ($540\\text{ km}$) almak yanlış sonuç verir.",
+          "verifyRef": "verify_fiz_08_06"
+        },
+        {
+          "id": "FIZ-08-07",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.16",
+            "FBAB11",
+            "E3.6"
+          ],
+          "contextTag": "Ses Dalgası · Yankı ve 1B Hareket",
+          "stem": "Bir baraj gölü üzerinde düşey beton duvara doğru yatay $u = 20\\text{ m/s}$ sabit hızla yaklaşan bir ölçüm dronu, $t = 0$ anında $f = 680\\text{ Hz}$ frekanslı kısa bir akustik uyarı sinyali üretmektedir. Sinyal duvardan yansıyıp $t = 4\\text{ s}$ sonra drona geri ulaşırken, sesin bir kısmı da duvar önündeki göl suyuna geçmektedir. Sesin havadaki hızı $v_{\\text{hava}} = 340\\text{ m/s}$, göl suyundaki hızı ise $v_{\\text{su}} = 1530\\text{ m/s}$ olduğuna göre; dronun yankıyı duyduğu anda duvara olan uzaklığı $d_1$ ve göl suyuna geçen ses dalgasının dalga boyu $\\lambda_{\\text{su}}$ sırasıyla aşağıdakilerden hangisidir?",
+          "options": {
+            "A": "(640 m; 2,25 m)",
+            "B": "(680 m; 2,25 m)",
+            "C": "(720 m; 2,25 m)",
+            "D": "(640 m; 0,50 m)",
+            "E": "(680 m; 0,50 m)"
+          },
+          "answer": "A",
+          "solution": "Dron $t = 0$ anında duvardan $d_0$ uzakta olsun. $t = 4\\text{ s}$ içinde dron $u \\cdot t = 20 \\cdot 4 = 80\\text{ m}$ yaklaşır, ses ise duvara gidip dönerek $v_{\\text{hava}} \\cdot t = 340 \\cdot 4 = 1360\\text{ m}$ yol alır. Yol eşitliğinden $d_0 + (d_0 - 80) = 1360 \\Rightarrow 2d_0 = 1440 \\Rightarrow d_0 = 720\\text{ m}$ bulunur. Yankının duyulduğu $t = 4\\text{ s}$ anında dronun duvara uzaklığı $d_1 = d_0 - 80 = 720 - 80 = 640\\text{ m}$ olur. Ses havadan suya geçtiğinde frekans kaynağına bağlı kaldığından $f = 680\\text{ Hz}$ değişmez; sudaki dalga boyu $\\lambda_{\\text{su}} = \\frac{v_{\\text{su}}}{f} = \\frac{1530}{680} = 2{,}25\\text{ m}$ elde edilir.",
+          "trapNote": "Aracın hareketini yok sayıp $d = 340 \\cdot 4 / 2 = 680\\text{ m}$ bulmak, $t=0$ anındaki $720\\text{ m}$ uzaklığı işaretlemek veya sudaki dalga boyu yerine havadaki $0{,}50\\text{ m}$'yi almak klasik çeldiricilerdir.",
+          "verifyRef": "verify_fiz_08_07"
+        }
+      ]
+    },
+    {
+      "tier": 3,
+      "title": "BASAMAK 3 · 2028 ÖSYM TAVAN VE ZENGİNLEŞTİRME",
+      "subtitle": "Çoklu Yansıma-Girişim, Gerilim-Faz Analizi, Akustik Verimlilik ve Triangülasyon",
+      "questions": [
+        {
+          "id": "FIZ-08-08",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.17",
+            "FBAB9",
+            "KB3.2"
+          ],
+          "contextTag": "Yay Dalgası · Yansıma, İletim ve Girişim",
+          "stem": "Aynı gerilme kuvveti altında uç uca eklenmiş türdeş X ve Y yaylarından X yayının uzunluğu $L_X = 180\\text{ cm}$ ve sol ucu (A) serbesttir; Y yayının uzunluğu $L_Y = 80\\text{ cm}$ ve sağ ucu (B) sabittir. Atma hızları X yayında $v_X = 30\\text{ cm/s}$, Y yayında ise $v_Y = 20\\text{ cm/s}$'dir. $t = 0$ anında A noktasından O eklemine doğru $18\\text{ cm}$ genişliğinde baş yukarı bir atma gönderiliyor. Buna göre, O noktasında ilk ayrılan yansıyan atma ($R_1$) ile B ucundan yansıyıp X yayına geri dönen atmanın ($T_1'$) merkezleri $t = 0$'dan sonra ilk kez hangi anda, O noktasına kaç $\\text{cm}$ uzaklıkta ve nasıl bir girişim oluşturacak biçimde çakışır?",
+          "options": {
+            "A": "14 s; O'dan 0 cm; baş aşağı yapıcı",
+            "B": "16 s; O'dan 60 cm; baş aşağı yapıcı",
+            "C": "16 s; O'dan 60 cm; sönümleyici (yıkıcı)",
+            "D": "16 s; O'dan 60 cm; baş yukarı yapıcı",
+            "E": "14 s; O'dan 120 cm; baş aşağı yapıcı"
+          },
+          "answer": "B",
+          "solution": "Aynı gerilme altında $v_X = 30 > v_Y = 20\\text{ cm/s}$ olduğundan X ince (hafif), Y kalın (ağır) yaydır. Atma O'ya $t = 180 / 30 = 6\\text{ s}$'de ulaşır. Hafiften ağıra geçişte eklem O sabit uç gibi davranır: yansıyan $R_1$ baş aşağı dönüp A'ya ($v_X = 30\\text{ cm/s}$), iletilen $T_1$ ise baş yukarı (genişliği $18 \\cdot \\frac{20}{30} = 12\\text{ cm}$) olarak B'ye ($v_Y = 20\\text{ cm/s}$) ilerler. $T_1$, $t = 6 + 80/20 = 10\\text{ s}$'de sabit B ucundan baş aşağı döner ve $t = 14\\text{ s}$'de O'ya vararak kalından inceye geçişte yön değiştirmeden baş aşağı ($T_1'$, genişliği tekrar $18\\text{ cm}$) X'e girer. $R_1$ ise $t = 6 + 180/30 = 12\\text{ s}$'de serbest A ucundan baş aşağı kalarak sağa döner; $t = 14\\text{ s}$ anında A'dan $30 \\cdot 2 = 60\\text{ cm}$ (O'dan $120\\text{ cm}$) uzaktadır. $t = 14\\text{ s}$ sonrası aradaki $120\\text{ cm}$'yi $30 + 30 = 60\\text{ cm/s}$ bağıl hızla $2\\text{ s}$'de kapatarak $t = 16\\text{ s}$'de A'dan $120\\text{ cm}$ (O'dan $60\\text{ cm}$) uzakta, ikisi de baş aşağı olduğundan yapıcı (güçlendirici) girişim oluştururlar.",
+          "trapNote": "Serbest uç A'da atmanın ters döndüğünü varsaymak veya sabit uç B'deki dönüşü unutmak yıkıcı girişim yanılgısına götürür; hız farkından ince-kalın yay belirlenmeden yapılan çözümler yanlış süre üretir.",
+          "verifyRef": "verify_fiz_08_08"
+        },
+        {
+          "id": "FIZ-08-09",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.14",
+            "FBAB8",
+            "Görsel Okuryazarlık"
+          ],
+          "contextTag": "Yay Gerilimi · Yön ve Titreşim Analizi",
+          "stem": "Birim uzunluk kütlesi $\\mu = 0{,}25\\text{ kg/m}$ olan türdeş ve gergin bir yay $F_1 = 36\\text{ N}$ kuvvetiyle gerilmektedir. Yayda ilerleme yönü belirtilmeyen periyodik enine dalganın $t_1 = 0$ (düz çizgi) ve $t_2 = 0{,}05\\text{ s}$ (kesikli çizgi) anlarındaki konum profilleri grafikte verilmiştir. Buna göre $t_1 = 0$ anında $x = 40\\text{ cm}$ noktasındaki yay parçasının anlık titreşim yönü ile, kaynak frekansı sabit tutulup gerilme kuvveti $F_2 = 81\\text{ N}$ yapıldığında oluşacak yeni dalga boyu $\\lambda_2$ sırasıyla nedir?",
+          "svgSpec": {
+            "type": "waveDiagram",
+            "title": "F=36 N Gerilim Altında İki Farklı Anın Profili",
+            "width": 335,
+            "height": 170,
+            "maxAmp": 4,
+            "xMax": 160,
+            "xStep": 20,
+            "xLabel": "x (cm)",
+            "waves": [
+              {
+                "amp": 4,
+                "wavelength": 80,
+                "phase": 0,
+                "color": "#0369A1",
+                "label": "t = 0"
+              },
+              {
+                "amp": 4,
+                "wavelength": 80,
+                "phase": 1.5707963268,
+                "color": "#D97706",
+                "dashed": true,
+                "label": "t = 0,05 s"
+              }
+            ]
+          },
+          "options": {
+            "A": "(-y yönü; 120 cm)",
+            "B": "(+y yönü; 80 cm)",
+            "C": "(-y yönü; 80 cm)",
+            "D": "(+y yönü; 180 cm)",
+            "E": "(+y yönü; 120 cm)"
+          },
+          "answer": "E",
+          "solution": "Dalganın yaydaki hızı $v_1 = \\sqrt{\\frac{F_1}{\\mu}} = \\sqrt{\\frac{36}{0{,}25}} = \\sqrt{144} = 12\\text{ m/s}$'dir. Dolayısıyla $\\Delta t = 0{,}05\\text{ s}$ süresince dalga profili kesinlikle $\\Delta x = 12 \\cdot 0{,}05 = 0{,}60\\text{ m} = 60\\text{ cm}$ yer değiştirmiştir. Grafikte $\\lambda_1 = 80\\text{ cm}$ olup $t=0$'daki $x=20\\text{ cm}$ tepesi, kesikli eğride $-x$ yönünde $20\\text{ cm}$ (ya da $100\\text{ cm}$), $+x$ yönünde ise $60\\text{ cm}$ ($x=80\\text{ cm}$ tepesine) kaymış görünür; hız koşulu yalnızca $+x$ yönündeki $60\\text{ cm}$ kaymayla sağlandığından dalga $+x$ yönünde ilerlemektedir. Bu nedenle $t_1 = 0$ anında $x = 40\\text{ cm}$ noktasının hemen solunda ($x < 40$) uzanım pozitif olduğundan, bir an sonra o bölge sağa taşınır ve $x = 40\\text{ cm}$ parçası $+y$ (yukarı) yönünde titreşir. Yeni gerilmede hız $v_2 = \\sqrt{\\frac{81}{0{,}25}} = 18\\text{ m/s}$ olur; frekans sabit ($f = \\frac{12}{0{,}80} = 15\\text{ Hz}$) kaldığından $\\lambda_2 = \\frac{18}{15} = 1{,}20\\text{ m} = 120\\text{ cm}$ bulunur.",
+          "trapNote": "En küçük kaymaya aldanıp dalganın $-x$ yönüne gittiğini varsaymak titreşim yönünü $-y$ çıkarır; karekökü ihmal edip $\\lambda_2 = 80 \\cdot \\frac{81}{36} = 180\\text{ cm}$ bulmak da yaygın hatadır.",
+          "verifyRef": "verify_fiz_08_09"
+        },
+        {
+          "id": "FIZ-08-10",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.10",
+            "FBAB10",
+            "KB3.2"
+          ],
+          "contextTag": "Su Dalgası · Ardışık Stroboskop Kilidi",
+          "stem": "Sabit frekanslı bir dalga kaynağı derin K ortamında $\\lambda_K = 12\\text{ cm}$ dalga boylu doğrusal su dalgaları üretmektedir. $4$ yarıklı bir stroboskobun dönme frekansı artırılırken dalgalar $f_{s1} = 0{,}50\\text{ Hz}$ ve $f_{s2} = 0{,}75\\text{ Hz}$ değerlerinde durgun görünmekte, bu iki değer arasında başka hiçbir frekansta durgunluk gözlenmemektedir. Bu dalgalar K ortamından L ortamına geçerken, K'deki dalga cephelerinin ayırma yüzeyiyle yaptığı açı $53^\\circ$, L'deki dalga cephelerinin aynı ayırma yüzeyiyle yaptığı açı ise $37^\\circ$ olarak ölçülmüştür. ($\\sin 37^\\circ = \\cos 53^\\circ = 0{,}6$; $\\sin 53^\\circ = \\cos 37^\\circ = 0{,}8$) Buna göre dalganın L ortamındaki hızı $v_L$ ve dalga boyu $\\lambda_L$ sırasıyla nedir?",
+          "options": {
+            "A": "(18 cm/s; 9 cm)",
+            "B": "(27 cm/s; 9 cm)",
+            "C": "(54 cm/s; 9 cm)",
+            "D": "(48 cm/s; 16 cm)",
+            "E": "(96 cm/s; 16 cm)"
+          },
+          "answer": "C",
+          "solution": "Ardışık iki stroboskop durgunluk frekansı $f_d = k \\cdot n \\cdot f_{s2} = (k+1) \\cdot n \\cdot f_{s1}$ koşulunu sağlar ($k \\in \\mathbb{Z}^+$). Buradan $\\frac{k+1}{k} = \\frac{f_{s2}}{f_{s1}} = \\frac{0{,}75}{0{,}50} = \\frac{3}{2} \\Rightarrow k = 2$ bulunur. Gerçek dalga frekansı $f_d = 2 \\cdot 4 \\cdot 0{,}75 = 6\\text{ Hz}$ olur (sağlama: $k=1 \\to 1{,}50\\text{ Hz}$, $k=2 \\to 0{,}75\\text{ Hz}$, $k=3 \\to 0{,}50\\text{ Hz}$ olup $0{,}50$ ile $0{,}75$ arasında tam sayı katı yoktur). K ortamındaki hız $v_K = \\lambda_K \\cdot f_d = 12 \\cdot 6 = 72\\text{ cm/s}$'dir. Dalga cephesinin ayırma yüzeyiyle yaptığı açı, ilerleme doğrultusunun normalle yaptığı açıya eşittir. Bu nedenle $\\frac{v_L}{v_K} = \\frac{\\lambda_L}{\\lambda_K} = \\frac{\\sin 37^\\circ}{\\sin 53^\\circ} = \\frac{3}{4}$ yazılır; buradan $v_L = 72 \\cdot \\frac{3}{4} = 54\\text{ cm/s}$ ve $\\lambda_L = 12 \\cdot \\frac{3}{4} = 9\\text{ cm}$ bulunur.",
+          "trapNote": "Verilen en büyük frekansı doğrudan $k=1$ sanmak ($f_d = 3\\text{ Hz} \\Rightarrow 27\\text{ cm/s}$) veya $\\sin 37^\\circ / \\sin 53^\\circ$ oranını ters kurmak ($96\\text{ cm/s}$; $16\\text{ cm}$) en sık düşülen tuzaklardır.",
+          "verifyRef": "verify_fiz_08_10"
+        },
+        {
+          "id": "FIZ-08-11",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.16",
+            "FBAB12",
+            "Sürdürülebilirlik Okuryazarlığı"
+          ],
+          "contextTag": "Ses Yalıtımı · Enerji Verimliliği ve Rezonans",
+          "stem": "Bir akustik tasarım laboratuvarında, $f = 425\\text{ Hz}$ frekansında ve $P_0 = 400\\text{ mW}$ gücündeki ses dalgasının farklı yalıtım panellerinden geçiş oranları tabloda ölçülmüştür. Çok katmanlı uygulamada ara boşluktaki ikincil yansımalar ihmal edilerek önce K ardından L paneli (K+L) yerleştiriliyor ve L panelinin arkasına $425\\text{ Hz}$ doğal frekanslı bir diyapazon konuyor.\nI. K+L diziliminde ses dalgasının soğurularak ısıya dönüştürülen toplam gücü $248\\text{ mW}$ olup oranı $\\%62$'dir.\nII. K+L diziliminde arka odaya iletilen ses gücü $20\\text{ mW}$ olup tek M paneline göre yarıya düşmüştür.\nIII. Panellerin sırası L+K olarak değiştirilirse arka odaya iletilen güç değişmez, ancak toplam soğurulma oranı $\\%72{,}5$'e yükselir.\nIV. Yalnızca ortam sıcaklığı artırıldığında sesin dalga boyu küçülür ve $425\\text{ Hz}$'lik diyapazon artık rezonansa girmez.\nBuna göre yukarıdaki yargılardan hangileri doğrudur?",
+          "table": {
+            "headers": [
+              "Panel",
+              "Yansıma (%)",
+              "Soğurma / Isıya Dönüşüm (%)",
+              "İletim (%)"
+            ],
+            "rows": [
+              [
+                "K",
+                "30",
+                "50",
+                "20"
+              ],
+              [
+                "L",
+                "15",
+                "60",
+                "25"
+              ],
+              [
+                "M (Tek)",
+                "40",
+                "50",
+                "10"
+              ]
+            ]
+          },
+          "options": {
+            "A": "Yalnız I",
+            "B": "I ve II",
+            "C": "II ve III",
+            "D": "I, II ve III",
+            "E": "I, II, III ve IV"
+          },
+          "answer": "D",
+          "solution": "K+L diziliminde K paneline gelen $400\\text{ mW}$'lık sesin $120\\text{ mW}$'ı yansır, $200\\text{ mW}$'ı soğurulur, $80\\text{ mW}$'ı L'ye iletilir. L paneline ulaşan $80\\text{ mW}$'ın $12\\text{ mW}$'ı yansır, $48\\text{ mW}$'ı soğurulur, $20\\text{ mW}$'ı arka odaya iletilir. Toplam soğurulan güç $200 + 48 = 248\\text{ mW}$ olup oranı $\\frac{248}{400} = \\%62$'dir (I doğru). Tek M paneli $\\%10$ iletimle $40\\text{ mW}$ geçirirken K+L sistemi $20\\text{ mW}$ geçirdiğinden kaçak güç yarıya düşmüştür (II doğru). Sıra L+K yapılırsa iletilen güç $400 \\cdot 0{,}25 \\cdot 0{,}20 = 20\\text{ mW}$ olarak değişmez; ancak soğurulan güç $400 \\cdot 0{,}60 + 100 \\cdot 0{,}50 = 290\\text{ mW}$ ($\\%72{,}5$) olur (III doğru). Sıcaklık arttığında havadaki ses hızı ve dalga boyu büyür, fakat $f = 425\\text{ Hz}$ sabit kaldığından diyapazonla rezonans bozulmaz (IV yanlış). Doğru yanıt I, II ve III'tür.",
+          "trapNote": "İkinci panele gelen gücü başlangıç gücü $400\\text{ mW}$ sanarak yüzdeleri doğrudan toplamak ($\\%50 + \\%60 > \\%100$!) ya da sıcaklıkla frekansın değişip rezonansın bozulacağını sanmak temel hatalardır.",
+          "verifyRef": "verify_fiz_08_11"
+        },
+        {
+          "id": "FIZ-08-12",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.17",
+            "FBAB12",
+            "Duyarlılık"
+          ],
+          "contextTag": "Deprem Merkez Üssü · Büyüklük, Şiddet ve Rezonans",
+          "stem": "Homojen yer kabuğunda P dalgası hızı $v_P = 6{,}0\\text{ km/s}$, S dalgası hızı $v_S = 3{,}6\\text{ km/s}$ olarak bilinmektedir. Kartezyen düzlemde (birimler $\\text{km}$) $X(0;\\, 0)$, $Y(81;\\, 0)$ ve $Z(0;\\, 108)$ koordinatlarındaki üç istasyonda, aynı depreme ait S ve P dalgalarının varış zaman farkları tabloda verilmiştir. Richter ölçeğinde büyüklükteki her $+1{,}0$ birimlik artış sismogram genliğini $10$ katına, açığa çıkan sismik enerjiyi ise yaklaşık $31{,}6$ katına ($+2{,}0$ artışta $1000$ katına) çıkarır. Depremin büyüklüğü $M = 7{,}0$ olarak ölçüldüğüne göre:\nI. Deprem merkez üssü $E(81;\\, 108)\\text{ km}$ noktasındadır ve P dalgası Z istasyonuna X'ten $9\\text{ s}$ önce ulaşır.\nII. Bu depremde açığa çıkan sismik enerji, $M = 5{,}0$ büyüklüğündeki bir depremin yaklaşık $100$ katıdır.\nIII. Z istasyonu merkez üssüne daha yakın olduğu için Z'de ölçülen deprem büyüklüğü X istasyonundakinden büyüktür.\nIV. X istasyonunda yumuşak zemin üzerindeki bir binanın doğal titreşim periyodu baskın dalga periyoduyla eşitlenirse rezonans oluşur ve X'te gözlenen şiddet Z'dekini aşabilir.\nYukarıdaki ifadelerden hangileri doğrudur?",
+          "table": {
+            "headers": [
+              "İstasyon",
+              "Koordinat (km)",
+              "P-S Varış Farkı Δt (s)"
+            ],
+            "rows": [
+              [
+                "X",
+                "(0; 0)",
+                "15"
+              ],
+              [
+                "Y",
+                "(81; 0)",
+                "12"
+              ],
+              [
+                "Z",
+                "(0; 108)",
+                "9"
+              ]
+            ]
+          },
+          "options": {
+            "A": "I ve II",
+            "B": "I ve IV",
+            "C": "II ve III",
+            "D": "I, III ve IV",
+            "E": "Yalnız IV"
+          },
+          "answer": "B",
+          "solution": "P-S hız farkından $\\frac{1}{v_S} - \\frac{1}{v_P} = \\frac{1}{3{,}6} - \\frac{1}{6{,}0} = \\frac{5 - 3}{18} = \\frac{1}{9}\\text{ s/km}$ bulunur; dolayısıyla $d = 9 \\cdot \\Delta t$ olur. İstasyon uzaklıkları $d_X = 9 \\cdot 15 = 135\\text{ km}$, $d_Y = 9 \\cdot 12 = 108\\text{ km}$ ve $d_Z = 9 \\cdot 9 = 81\\text{ km}$'dir. Üç çemberin tek ortak kesişim noktası $(x^2 + y^2 = 135^2$, $(x-81)^2 + y^2 = 108^2$, $x^2 + (y-108)^2 = 81^2)$ çözüldüğünde merkez üssü $E(81;\\, 108)\\text{ km}$ bulunur. P dalgasının Z'ye varışı $81 / 6 = 13{,}5\\text{ s}$, X'e varışı $135 / 6 = 22{,}5\\text{ s}$ olup fark $9\\text{ s}$'dir (I doğru). $M = 7{,}0$ ile $M = 5{,}0$ arasında $\\Delta M = 2{,}0$ olduğundan genlik $100$ kat, enerji ise $100$ değil yaklaşık $1000$ kat fazladır (II yanlış). Deprem büyüklüğü ($M$) tüm istasyonlar için tek bir değerdir; konuma göre değişen nicelik şiddettir (III yanlış). X'teki yumuşak zemin üzerindeki binanın doğal titreşim periyodu baskın dalga periyoduyla çakışırsa rezonans oluşur ve X'teki hasar (şiddet) Z'yi aşabilir (IV doğru). Doğru yanıt I ve IV'tür.",
+          "trapNote": "Genlik artışını ($10^2 = 100$) enerji artışıyla karıştırmak veya deprem büyüklüğü ile şiddetini aynı kavram sanmak en yaygın kavramsal yanılgılardır.",
+          "verifyRef": "verify_fiz_08_12"
+        }
+      ]
+    }
+  ],
+  "openEnded": [
+    {
+      "id": "FIZ-08-OE1",
+      "title": "Gergin Yayda Faz Kaymalı Dalga Profili, Gerilim Ayarı ve Ortam Geçişi",
+      "tymmCodes": [
+        "KB2.10",
+        "KB2.14",
+        "FBAB8",
+        "FBAB9",
+        "Görsel Okuryazarlık"
+      ],
+      "totalPoints": 12,
+      "context": "Bir fizik laboratuvarında birim uzunluk kütlesi $\\mu_K = 0{,}25\\text{ kg/m}$ olan türdeş K yayı $F_K = 9\\text{ N}$ sabit gerilme kuvveti altında yatay eksende gerilmiştir. Bir titreşim kaynağının K yayında oluşturduğu periyodik enine dalganın $t_1 = 0$ (düz çizgi) ve $t_2 = 0{,}025\\text{ s}$ (kesikli çizgi) anlarındaki uzanım-konum grafiği aşağıda verilmiştir. Deneyin ilerleyen aşamasında K yayının sağ ucuna (O) aynı $9\\text{ N}$ gerilme kuvveti altında birim uzunluk kütlesi $\\mu_L = 1{,}00\\text{ kg/m}$ olan türdeş bir L yayı eklenmektedir.",
+      "svgSpec": {
+        "type": "waveDiagram",
+        "title": "K Yayında t1=0 ve t2=0,025 s Anlarındaki Dalga Profilleri",
+        "width": 340,
+        "height": 170,
+        "maxAmp": 3,
+        "xMax": 120,
+        "xStep": 15,
+        "xLabel": "x (cm)",
+        "waves": [
+          {
+            "amp": 3,
+            "wavelength": 60,
+            "phase": 0,
+            "color": "#0369A1",
+            "label": "t1 = 0"
+          },
+          {
+            "amp": 3,
+            "wavelength": 60,
+            "phase": -1.5707963268,
+            "color": "#D97706",
+            "dashed": true,
+            "label": "t2 = 0,025 s"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "label": "a",
+          "prompt": "Grafikten K yayındaki dalganın genliğini ($A$) ve dalga boyunu ($\\lambda_K$) SI biriminde okuyunuz. Teorik dalga hızını $v_K = \\sqrt{F_K / \\mu_K}$ bağıntısından hesaplayarak dalganın hangi yönde ($+x$ veya $-x$) ilerlediğini gerekçelendiriniz.",
+          "points": 3
+        },
+        {
+          "label": "b",
+          "prompt": "Dalga kaynağının frekansını ($f$) ve periyodunu ($T$) hesaplayınız. $t_1 = 0$ anında $x = 30\\text{ cm}$ konumundaki yay taneciğinin anlık titreşim yönünü ($+y$ veya $-y$) iki farklı yöntemle (profil kayması ve $t_2$ konumuna bakarak) doğrulayınız.",
+          "points": 3
+        },
+        {
+          "label": "c",
+          "prompt": "O bağlantı noktasından L yayına iletilen dalganın yayılma hızını ($v_L$) ve dalga boyunu ($\\lambda_L$) hesaplayınız. O'ya gelen baş yukarı bir atmanın L yayına iletilen ve K yayına yansıyan bileşenlerinin baş yukarı/baş aşağı durumunu, hızlarını ve genliklerinin gelen atmaya göre büyüklük sırasını karşılaştırınız.",
+          "points": 3
+        },
+        {
+          "label": "d",
+          "prompt": "Ayrı bir ölçümde, aynı kaynak frekansı ($f$) korunarak K yayındaki yayılma hızının $v_K' = 12{,}0\\text{ m/s}$ değerine çıkarılması hedeflenmektedir. Bunun için K yayına uygulanması gereken yeni gerilme kuvvetini ($F_K'$) ve yeni dalga boyunu ($\\lambda_K'$) $\\text{cm}$ cinsinden hesaplayınız.",
+          "points": 3
+        }
+      ],
+      "rubric": [
+        {
+          "criterion": "a) Grafik okuma, v_K hesabı ve ilerleme yönü kanıtı",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "$A = 0{,}03\\text{ m}$, $\\lambda_K = 0{,}60\\text{ m}$, $v_K = 6{,}0\\text{ m/s}$ ve $\\Delta x = 0{,}15\\text{ m} = 15\\text{ cm}$ bularak $+x$ yönünü doğru gerekçelendirir."
+            },
+            {
+              "label": "Kısmen",
+              "points": 2,
+              "descriptor": "Genlik, dalga boyu ve hızı doğru hesaplar ancak $+x$ yönü için $\\Delta x = v_K \\Delta t$ gerekçesini eksik bırakır."
+            },
+            {
+              "label": "Başlangıç",
+              "points": 1,
+              "descriptor": "Yalnızca grafikten $A$ ve $\\lambda_K$ değerlerini doğru okur veya SI dönüşüm hatası yapar."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Boş bırakılmış veya geçerli fiziksel hesaplama yoktur."
+            }
+          ]
+        },
+        {
+          "criterion": "b) Frekans-periyot hesabı ve titreşim yönü doğrulaması",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "$f = 10\\text{ Hz}$, $T = 0{,}10\\text{ s}$ ve $x = 30\\text{ cm}$ noktasının $+y$ yönünde titreştiğini profil kayması ve $t_2 = T/4$ anındaki $+3\\text{ cm}$ değeriyle doğrular."
+            },
+            {
+              "label": "Kısmen",
+              "points": 2,
+              "descriptor": "$f$ ve $T$ değerleri ile $+y$ yönünü doğru bulur, ancak ikinci doğrulama yöntemini yazmaz."
+            },
+            {
+              "label": "Başlangıç",
+              "points": 1,
+              "descriptor": "Yalnızca $f = 10\\text{ Hz}$ ve $T = 0{,}10\\text{ s}$ değerlerini doğru hesaplar."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Boş veya tümüyle hatalıdır."
+            }
+          ]
+        },
+        {
+          "criterion": "c) L yayında v_L, lambda_L ve yansıma-iletim analizi",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "$v_L = 3{,}0\\text{ m/s}$, $\\lambda_L = 0{,}30\\text{ m}$ ($30\\text{ cm}$) hesaplar; yansıyanın baş aşağı ve $6{,}0\\text{ m/s}$, iletilenin baş yukarı ve $3{,}0\\text{ m/s}$ olduğunu ve her ikisinin genliğinin gelen atmadan küçük olduğunu belirtir."
+            },
+            {
+              "label": "Kısmen",
+              "points": 2,
+              "descriptor": "$v_L$ ve $\\lambda_L$'yi doğru hesaplar ancak yansıma-iletimde yönelim veya genlik özelliklerinden birini eksik bırakır."
+            },
+            {
+              "label": "Başlangıç",
+              "points": 1,
+              "descriptor": "Yalnızca $v_L = 3{,}0\\text{ m/s}$ hızını veya frekansın sabit kaldığını belirtir."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Boş veya geçerli fiziksel ilişki yoktur."
+            }
+          ]
+        },
+        {
+          "criterion": "d) Hedef hız için yeni gerilme kuvveti ve dalga boyu",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "$F_K' = \\mu_K (v_K')^2 = 36\\text{ N}$ ($4$ katı) ve sabit $f = 10\\text{ Hz}$ için $\\lambda_K' = 1{,}20\\text{ m} = 120\\text{ cm}$ sonucunu doğru bulur."
+            },
+            {
+              "label": "Kısmen",
+              "points": 2,
+              "descriptor": "$F_K' = 36\\text{ N}$ değerini doğru bulur ancak $\\lambda_K'$ hesabını veya $\\text{cm}$ dönüşümünü eksik bırakır."
+            },
+            {
+              "label": "Başlangıç",
+              "points": 1,
+              "descriptor": "Hız iki katına çıktığında kuvvetin artması gerektiğini söyler fakat sayısal hataya düşer."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Boş veya tümüyle hatalıdır."
+            }
+          ]
+        }
+      ],
+      "sampleSolution": "a) Grafikteki düz eğriden genlik $A = 3\\text{ cm} = 0{,}03\\text{ m}$ ve ardışık iki tepe arası dalga boyu $\\lambda_K = 75 - 15 = 60\\text{ cm} = 0{,}60\\text{ m}$ okunur. K yayındaki teorik hız $v_K = \\sqrt{\\frac{F_K}{\\mu_K}} = \\sqrt{\\frac{9}{0{,}25}} = \\sqrt{36} = 6{,}0\\text{ m/s}$'dir. $\\Delta t = 0{,}025\\text{ s}$ süresince dalga $\\Delta x = 6{,}0 \\cdot 0{,}025 = 0{,}15\\text{ m} = 15\\text{ cm}$ kaymıştır. $t_1 = 0$ anında $x = 15\\text{ cm}$ konumundaki tepe kesikli eğride sağa ($+x$) $15\\text{ cm}$ kayarak $x = 30\\text{ cm}$ konumuna geldiğinden (sola $-x$ kayma $45\\text{ cm}$ olurdu), dalga $+x$ yönünde ilerlemektedir. b) Temel dalga denkleminden $f = \\frac{v_K}{\\lambda_K} = \\frac{6{,}0}{0{,}60} = 10\\text{ Hz}$ ve $T = \\frac{1}{f} = 0{,}10\\text{ s}$ elde edilir. $t_1 = 0$ anında $x = 30\\text{ cm}$ konumunun hemen solunda uzanım pozitif olduğundan $+x$ ilerlemesiyle bu nokta yukarı ($+y$) hareket eder; ayrıca $t_2 = 0{,}025\\text{ s} = T/4$ anında kesikli eğri $x = 30\\text{ cm}$ noktasında $+3\\text{ cm}$ tepe değerine ulaştığından $+y$ yönü doğrulanır. c) L yayındaki hız $v_L = \\sqrt{\\frac{9}{1{,}00}} = 3{,}0\\text{ m/s}$ olur. Frekans kaynağına bağlı olarak $f = 10\\text{ Hz}$ sabit kaldığından $\\lambda_L = \\frac{3{,}0}{10} = 0{,}30\\text{ m} = 30\\text{ cm}$ bulunur. K yayı hafif ($\\mu_K < \\mu_L$), L yayı ağır olduğundan eklem noktası O sabit uç gibi davranır: K'ye yansıyan atma baş aşağı döner ve $v_K = 6{,}0\\text{ m/s}$ hızla geri gider; L'ye iletilen atma baş yukarı kalır ve $v_L = 3{,}0\\text{ m/s}$ hızla ilerler; enerji korunumu gereği hem yansıyan hem iletilen atmanın genliği gelen atmanın genliğinden küçüktür. d) K yayında hızın $v_K' = 12{,}0\\text{ m/s}$ olması için $F_K' = \\mu_K \\cdot (v_K')^2 = 0{,}25 \\cdot 12^2 = 0{,}25 \\cdot 144 = 36\\text{ N}$ ($4$ kat) gerilme uygulanmalıdır. Frekans $f = 10\\text{ Hz}$ sabit tutulduğunda yeni dalga boyu $\\lambda_K' = \\frac{12{,}0}{10} = 1{,}20\\text{ m} = 120\\text{ cm}$ olur.",
+      "verifyRef": "verify_fiz_08_oe1"
+    }
+  ]
+}

@@ -1,0 +1,998 @@
+{
+  "meta": {
+    "bookTitle": "MAARİF 2028 · Hibrit TYT Sayısal + Türkçe Soru Bankası",
+    "subject": "Matematik",
+    "subjectKey": "matematik",
+    "gradeLevels": [
+      9,
+      10
+    ],
+    "themeNumber": 7,
+    "themeId": "MAT-07",
+    "title": "İstatistiksel Araştırma Süreci ve İki Yönlü Veri Analizi",
+    "accentColor": "#1D4ED8",
+    "accentDark": "#1E3A8A",
+    "pastelBg": "#EFF6FF",
+    "borderColor": "#BFDBFE",
+    "estimatedPages": 10
+  },
+  "pusula": {
+    "learningOutcomes": [
+      {
+        "code": "MAT.9.6.1",
+        "text": "Tek nicel değişken içeren istatistiksel araştırma sorusu oluşturabilme, veri toplama planı hazırlayabilme ve merkezi eğilim ile yayılım ölçülerini (aritmetik ortalama, medyan, mod, açıklık, standart sapma, çeyrekler açıklığı) yorumlayabilme",
+        "processComponents": [
+          "Odak grubu net ve değişkenlik barındıran istatistiksel araştırma sorularını deterministik olgu sorularından ayırt eder.",
+          "Aritmetik ortalama, medyan, mod, açıklık ve standart sapmanın doğrusal dönüşüm, veri ekleme ve grup birleştirme altındaki değişimini cebirsel olarak hesaplar.",
+          "Aykırı değerin dirençli (medyan, çeyrekler açıklığı) ve dirençsiz (ortalama, açıklık, standart sapma) ölçüler üzerindeki etkisini sayısal modellerle çözümler."
+        ]
+      },
+      {
+        "code": "MAT.9.6.2",
+        "text": "Başkaları tarafından oluşturulan tek nicel değişkenli veri görsellerini, zaman serisi trendlerini ve örneklem çıkarımlarını eleştirel biçimde değerlendirebilme",
+        "processComponents": [
+          "Zaman serisi ve kümülatif ortalama grafiklerinden tekil dönem verilerini geri elde ederek çarpıklık ve aykırı değer sapmalarını tespit eder.",
+          "Örneklem seçim yanlılığı, kesilmiş eksen görsel yanılgısı ve eksik özet raporlama hatalarını metodolojik ölçütlerle denetler."
+        ]
+      },
+      {
+        "code": "MAT.10.6.1",
+        "text": "İki kategorik değişkenli veriyle çalışabilme; iki yönlü sıklık tablosu, marjinal/ortak göreli sıklık, koşullu göreli sıklık ve kümeli sütun grafiği yardımıyla değişkenler arası ilişkiyi analiz edebilme",
+        "processComponents": [
+          "İki yönlü sıklık tablolarında ve kümeli sütun grafiklerinde ortak göreli sıklık ile satır/sütun koşullu göreli sıklıklarını doğru payda seçimiyle hesaplar.",
+          "İki kategorik değişkenin istatistiksel bağımsızlık (ilişkisizlik) koşulunu koşullu ve marjinal göreli sıklık eşitliği üzerinden değerlendirir."
+        ]
+      },
+      {
+        "code": "MAT.10.6.2",
+        "text": "İki kategorik değişkenli veri özetlerini ve çıkarımlarını yorumlayabilme; temel oran yanılgısı, karıştırıcı değişken ve Simpson paradoksunu çözümleyebilme",
+        "processComponents": [
+          "Ters koşullu göreli sıklıklar ($P(A\\mid B)$ ile $P(B\\mid A)$) arasındaki farkı ve düşük yaygınlık durumundaki yanlış alarm etkisini iki yönlü tabloyla kanıtlar.",
+          "Alt gruplarda geçerli bir başarı üstünlüğünün birleştirilmiş tabloda tersine dönmesini (Simpson paradoksu) karıştırıcı değişken ve ağırlık dengesizliğiyle açıklar."
+        ]
+      }
+    ],
+    "tymmBadges": {
+      "kb": [
+        "KB2.4",
+        "KB2.10",
+        "KB2.14",
+        "KB2.16",
+        "KB2.18",
+        "KB3.2"
+      ],
+      "alan": [
+        "MAB1",
+        "MAB2",
+        "MAB3",
+        "MAB4"
+      ],
+      "egilim": [
+        "E1.3",
+        "E2.2",
+        "E3.6",
+        "E3.7"
+      ],
+      "sdb": [
+        "SDB1.2",
+        "SDB2.2",
+        "SDB3.3"
+      ],
+      "ede": [
+        "Adalet",
+        "Dürüstlük",
+        "Sorumluluk"
+      ],
+      "okuryazarlik": [
+        "Veri Okuryazarlığı",
+        "Bilgi Okuryazarlığı",
+        "Görsel Okuryazarlık"
+      ]
+    },
+    "keyFormulas": [
+      "Aritmetik ortalama $\\bar{x} = \\frac{1}{n}\\sum_{i=1}^{n} x_i$, örneklem standart sapması $s = \\sqrt{\\frac{1}{n-1}\\sum_{i=1}^{n}(x_i - \\bar{x})^2}$ ve doğrusal dönüşüm $y_i = ax_i + b \\Rightarrow \\bar{y} = a\\bar{x} + b,\\; s_y = |a|s_x$.",
+      "Çeyrekler açıklığı $\\text{ÇAA} = Q_3 - Q_1$ olmak üzere $x > Q_3 + 1{,}5 \\cdot \\text{ÇAA}$ veya $x < Q_1 - 1{,}5 \\cdot \\text{ÇAA}$ değerleri aykırı değer sayılır; medyan aykırı değere dirençli, ortalama ve standart sapma hassastır.",
+      "İki grubun birleştirilmesinde $\\bar{x}_{A \\cup B} = \\frac{n_A\\bar{x}_A + n_B\\bar{x}_B}{n_A + n_B}$ ve $\\sum_{A \\cup B}(x_i - \\bar{x})^2 = \\sum_A(x_i - \\bar{x}_A)^2 + \\sum_B(x_j - \\bar{x}_B)^2 + n_A(\\bar{x}_A - \\bar{x})^2 + n_B(\\bar{x}_B - \\bar{x})^2$.",
+      "İki yönlü sıklık tablosunda ortak göreli sıklık $\\frac{n(A \\cap B)}{N}$, satır/sütun koşullu göreli sıklıkları $\\frac{n(A \\cap B)}{n(B)}$ ve $\\frac{n(A \\cap B)}{n(A)}$ olup payda seçimi yorumu doğrudan belirler.",
+      "İki kategorik değişkenin bağımsızlık (ilişkisizlik) koşulu her alt grupta koşullu göreli sıklığın marjinal göreli sıklığa eşit olmasıdır; alt gruplarda geçerli bir sıralamanın toplamda tersine dönmesine Simpson paradoksu denir."
+    ],
+    "trapNotes": [
+      "Koşullu göreli sıklıkta 'B grubundakiler arasında A oranı' $\\frac{n(A \\cap B)}{n(B)}$ ile 'A grubundakiler arasında B oranı' $\\frac{n(A \\cap B)}{n(A)}$ birbirinden farklıdır; özellikle grup büyüklükleri eşitsizken ters oran tuzağına düşmeyin.",
+      "İki grup birleştirildiğinde yeni medyan alt grup medyanlarının ortalaması olmak zorunda değildir (ancak iki medyan arasında kalır); yeni standart sapma da alt grup standart sapmalarının ortalaması değildir.",
+      "Bir veri setine aritmetik ortalamaya eşit yeni ölçümler eklendiğinde ortalama sabit kalır, ancak paydadaki $n - 1$ büyüdüğü için örneklem standart sapması küçülür.",
+      "Alt grupların örneklem ağırlıkları dengesizse (karıştırıcı değişken etkisi), her iki alt grupta daha yüksek koşullu başarıya sahip bir yöntem birleştirilmiş toplamda geride kalabilir (Simpson paradoksu)."
+    ]
+  },
+  "tests": [
+    {
+      "tier": 1,
+      "title": "BASAMAK 1 · HIZLI SÜREÇ GİRİŞİ",
+      "subtitle": "İstatistiksel Araştırma Sorusu, Merkezi Eğilim-Açıklık ve Temel İki Yönlü Tablo Okuma",
+      "questions": [
+        {
+          "id": "MAT-07-01",
+          "tier": 1,
+          "tymmCodes": [
+            "KB2.10",
+            "MAB4",
+            "E1.3"
+          ],
+          "contextTag": "İstatistiksel Araştırma Sorusu",
+          "stem": "10. sınıf matematik proje dersi kapsamında öğrencilerden, belirli bir hedef kitlede değişkenlik gösteren ve iki kategorik değişken arasındaki ilişkiyi incelemeye uygun bir istatistiksel araştırma sorusu yazmaları istenmiştir. Öğrencilerin önerdiği dört soru aşağıdadır:\nI. Okulumuzdaki 10. sınıf öğrencilerinin günlük ortalama uyku süresi kaç saattir?\nII. Okulumuzdaki 10. sınıf öğrencilerinin okula ulaşım türü (yürüyerek, servis, toplu taşıma) ile ilk derse geç kalma durumu (evet, hayır) arasında bir ilişki var mıdır?\nIII. Türkiye'nin yüzölçümü bakımından en büyük ili hangisidir?\nIV. İlçemizdeki lise öğrencilerinin seçtikleri kulüp alanı (bilim, sanat, spor) ile hafta sonu dijital ekran kullanım düzeyi (düşük, orta, yüksek) arasındaki dağılım nasıldır?\nBuna göre yukarıdaki sorulardan hangileri, iki kategorik değişkenli bir istatistiksel araştırma süreci için geçerli bir araştırma sorusudur?",
+          "options": {
+            "A": "Yalnız II",
+            "B": "I ve II",
+            "C": "I ve IV",
+            "D": "II ve IV",
+            "E": "II, III ve IV"
+          },
+          "answer": "D",
+          "solution": "İki kategorik değişkenli bir istatistiksel araştırma sorusu üç koşulu birlikte sağlamalıdır: (1) açıkça tanımlı bir hedef kitle, (2) yanıtların bireyler arasında değişkenlik göstermesi ve (3) her bireyden iki ayrı kategorik (nitel) değişken verisi toplanabilmesi. I. soruda hedef kitle (10. sınıf öğrencileri) ve değişkenlik vardır, ancak ölçülen 'uyku süresi (saat)' tek bir nicel (sayısal) değişkendir; iki kategorik değişken içermez. II. soruda hedef kitle nettir, yanıtlar değişkenlik gösterir ve 'ulaşım türü' ile 'geç kalma durumu' iki kategorik değişkendir; dolayısıyla geçerlidir. III. soru tek bir sabit olgu yanıtına (Konya) sahiptir, veri değişkenliği barındırmadığı için istatistiksel araştırma sorusu değildir. IV. soruda hedef kitle (ilçedeki lise öğrencileri) bellidir, değişkenlik vardır ve 'kulüp alanı' ile 'ekran kullanım düzeyi' iki kategorik değişkendir; dolayısıyla geçerlidir. Sonuç olarak geçerli sorular II ve IV'tür.",
+          "trapNote": "I. soru geçerli bir tek nicel değişkenli istatistiksel araştırma sorusudur; ancak soru kökünde özellikle iki kategorik değişkenli araştırma koşulu arandığı için I elenmelidir.",
+          "verifyRef": "verify_mat_07_01"
+        },
+        {
+          "id": "MAT-07-02",
+          "tier": 1,
+          "tymmCodes": [
+            "KB2.4",
+            "MAB1",
+            "MAB4"
+          ],
+          "contextTag": "Mod, Ortalama ve Açıklık Sentezi",
+          "stem": "Küçükten büyüğe sıralanmış 7 pozitif tam sayıdan oluşan $$4,\\; 6,\\; x,\\; 11,\\; y,\\; 16,\\; z$$ veri grubu ile ilgili olarak şu bilgiler veriliyor: veri grubunun tek bir modu (tepe değeri) vardır ve bu mod $11$'dir; veri grubunun açıklığı $15$'tir; veri grubunun aritmetik ortalaması $11$'dir. Buna göre $x$ sayısı kaçtır?",
+          "options": {
+            "A": "8",
+            "B": "10",
+            "C": "11",
+            "D": "12",
+            "E": "13"
+          },
+          "answer": "B",
+          "solution": "Veri grubu küçükten büyüğe sıralı olduğundan $6 \\le x \\le 11 \\le y \\le 16 \\le z$ eşitsizliği sağlanır. Açıklık en büyük değer ile en küçük değerin farkı olduğundan $z - 4 = 15 \\Rightarrow z = 19$ bulunur. 7 verinin aritmetik ortalaması $11$ olduğundan tüm elemanların toplamı $7 \\cdot 11 = 77$'dir. Bilinen beş elemanın toplamı $4 + 6 + 11 + 16 + 19 = 56$ olduğundan $x + y = 77 - 56 = 21$ elde edilir. Veri grubunun tek modunun $11$ olabilmesi için $11$ değerinin en az iki kez tekrar etmesi gerekir; yani $x = 11$ veya $y = 11$ olmalıdır. Eğer $x = 11$ alınırsa $y = 21 - 11 = 10 < 11$ olur ve sıralama koşulu bozulur. Dolayısıyla zorunlu olarak $y = 11$ ve $x = 21 - 11 = 10$ bulunur. Oluşan $[4, 6, 10, 11, 11, 16, 19]$ veri grubunda $11$ iki kez, diğer tüm elemanlar birer kez geçtiğinden tek mod gerçekten $11$'dir ve tüm koşullar benzersiz biçimde sağlanır. Doğru yanıt $x = 10$'dur.",
+          "trapNote": "Modun $11$ olmasından hemen $x = 11$ varsaymak, $x + y = 21$ toplamı gereği $y = 10$ çıkmasına ve $11 \\le y$ sıralama koşulunun bozulmasına yol açar.",
+          "verifyRef": "verify_mat_07_02"
+        },
+        {
+          "id": "MAT-07-03",
+          "tier": 1,
+          "tymmCodes": [
+            "KB2.14",
+            "MAB3",
+            "MAB4"
+          ],
+          "contextTag": "İki Yönlü Sıklık & Koşullu Oran",
+          "stem": "Bir ilçedeki 120 lise öğrencisinin okul türü ve kodlama kulübüne katılım durumuna göre dağılımı aşağıdaki iki yönlü sıklık tablosunda verilmiştir. Kodlama kulübüne katıldığı bilinen bir öğrencinin Fen Lisesi öğrencisi olma koşullu göreli sıklığı $p_1$, Fen Lisesi öğrencisi olduğu bilinen bir öğrencinin kodlama kulübüne katılma koşullu göreli sıklığı $p_2$ olsun. Buna göre $p_2 - p_1$ farkı kaçtır?",
+          "table": {
+            "headers": [
+              "Okul Türü",
+              "Katılıyor",
+              "Katılmıyor",
+              "Toplam"
+            ],
+            "rows": [
+              [
+                "Fen Lisesi",
+                "36",
+                "14",
+                "50"
+              ],
+              [
+                "Anadolu Lisesi",
+                "24",
+                "46",
+                "70"
+              ],
+              [
+                "Toplam",
+                "60",
+                "60",
+                "120"
+              ]
+            ]
+          },
+          "options": {
+            "A": "$\\frac{1}{10}$",
+            "B": "$\\frac{3}{20}$",
+            "C": "$\\frac{3}{10}$",
+            "D": "$\\frac{21}{50}$",
+            "E": "$\\frac{3}{25}$"
+          },
+          "answer": "E",
+          "solution": "İki yönlü tabloda koşullu göreli sıklık hesaplanırken koşul olarak verilen kategorinin toplamı paydaya yazılır. İlk olarak kodlama kulübüne katılan toplam $60$ öğrenci arasında Fen Lisesi öğrencisi sayısı $36$'dır; buradan $p_1 = \\frac{36}{60} = \\frac{3}{5} = \\frac{15}{25}$ ($\\%60$) bulunur. İkinci olarak Fen Lisesindeki toplam $50$ öğrenci arasında kodlama kulübüne katılanların sayısı $36$'dır; buradan $p_2 = \\frac{36}{50} = \\frac{18}{25}$ ($\\%72$) elde edilir. İstenen fark $p_2 - p_1 = \\frac{18}{25} - \\frac{15}{25} = \\frac{3}{25}$ (yani $12$ yüzde puan) olarak bulunur.",
+          "trapNote": "Ortak göreli sıklık olan $\\frac{36}{120} = \\frac{3}{10}$ değerini $p_1$ veya $p_2$ yerine kullanmak $\\frac{18}{25} - \\frac{3}{10} = \\frac{21}{50}$ gibi hatalı seçeneklere sürükler.",
+          "verifyRef": "verify_mat_07_03"
+        }
+      ]
+    },
+    {
+      "tier": 2,
+      "title": "BASAMAK 2 · BAĞLAM, DENEY VE VERİ",
+      "subtitle": "Kümeli Sütun Grafiği, Zaman Serisi Aykırı Değer Analizi, Standart Sapma ve Koşullu İlişkiler",
+      "questions": [
+        {
+          "id": "MAT-07-04",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.14",
+            "MAB2",
+            "MAB4",
+            "E3.7"
+          ],
+          "contextTag": "Kümeli Sütun Grafiği & Marjinal Denge",
+          "stem": "Bir yazılım doğrulama laboratuvarında üç farklı yapay zeka modelinin (Model A, Model B, Model C) güvenlik testlerinden 'Geçti' ve 'Kaldı' alma sayıları aşağıdaki kümeli sütun grafiğinde verilmiştir. Mühendisler, yalnızca Model C'ye ait 'Kaldı' sonucunu alan testlerden $k$ tanesini kod iyileştirmesiyle 'Geçti' sonucuna dönüştürerek toplam test sayısını değiştirmeden yeniden değerlendirme yapıyor. Bu iyileştirme sonrasında Model C'nin yeni koşullu 'Geçti' göreli sıklığı, tüm veri setinin yeni marjinal 'Geçti' göreli sıklığına tam olarak eşit olduğuna göre $k$ kaçtır?",
+          "svgSpec": {
+            "type": "groupedBarChart",
+            "title": "Yazılım Modellerine Göre Kalite Kontrol Test Sonuçları",
+            "width": 350,
+            "height": 195,
+            "maxY": 50,
+            "stepY": 10,
+            "unit": "Test Sayısı",
+            "categories": [
+              "Model A",
+              "Model B",
+              "Model C"
+            ],
+            "series": [
+              {
+                "name": "Geçti",
+                "color": "#1D4ED8",
+                "values": [
+                  45,
+                  30,
+                  45
+                ]
+              },
+              {
+                "name": "Kaldı",
+                "color": "#94A3B8",
+                "values": [
+                  15,
+                  30,
+                  35
+                ]
+              }
+            ]
+          },
+          "options": {
+            "A": "5",
+            "B": "3",
+            "C": "6",
+            "D": "8",
+            "E": "10"
+          },
+          "answer": "A",
+          "solution": "Grafikten her modelin toplam test sayısını ve başlangıç değerlerini okuyalım: Model A: $45 + 15 = 60$, Model B: $30 + 30 = 60$, Model C: $45 + 35 = 80$. Tüm veri setindeki toplam test sayısı $60 + 60 + 80 = 200$ ve başlangıçtaki toplam 'Geçti' sayısı $45 + 30 + 45 = 120$'dir (başlangıç marjinal oranı $\\frac{120}{200} = \\%60$). Model C'de $k$ adet 'Kaldı' sonucu 'Geçti'ye dönüştürüldüğünde, Model C'nin toplam test sayısı $80$ ve genel toplam $200$ olarak sabit kalır; ancak hem Model C'nin 'Geçti' sayısı $45 + k$ hem de genel 'Geçti' sayısı $120 + k$ olur. İstenen eşitlik: $$\\frac{45 + k}{80} = \\frac{120 + k}{200}$$ Her iki payda $40$ ile sadeleştirilip içler-dışlar çarpımı yapılırsa $5(45 + k) = 2(120 + k) \\Rightarrow 225 + 5k = 240 + 2k \\Rightarrow 3k = 15 \\Rightarrow k = 5$ bulunur. Sağlama: Model C için $\\frac{50}{80} = \\frac{5}{8}$ ve genel toplam için $\\frac{125}{200} = \\frac{5}{8}$ eşitliği sağlanır.",
+          "trapNote": "Model C'deki iyileştirmenin genel toplamın 'Geçti' sayısını da $k$ kadar artırdığını unutup $\\frac{45+k}{80} = \\frac{120}{200}$ denklemini kurmak hatalı biçimde $k = 3$ sonucuna götürür.",
+          "verifyRef": "verify_mat_07_04"
+        },
+        {
+          "id": "MAT-07-05",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.14",
+            "MAB3",
+            "MAB4",
+            "Veri Okuryazarlığı"
+          ],
+          "contextTag": "Zaman Serisi Ortalama-Medyan & Aykırı Değer",
+          "stem": "Bir rüzgar türbini izleme istasyonunda beş ay boyunca her ay eşit sayıda, $n = 10$ güç ölçümü kaydedilmiş ve her aya ait aritmetik ortalama ile medyan değerleri aşağıdaki çizgi grafiğinde gösterilmiştir. Mart ayında sensör arızası nedeniyle tek bir ölçüm gerçek değerinin çok üzerinde kaydedilerek üst aykırı değer oluşturmuş ve ortalamayı yukarı çekmiştir. Bu hatalı tek ölçüm Mart ayı veri setinden çıkarıldığında, kalan $9$ ölçümün aritmetik ortalaması diğer dört ayın (Ocak, Şubat, Nisan, Mayıs) aritmetik ortalamalarının ortalamasına eşit olmaktadır. Buna göre Mart ayı veri setinden çıkarılan hatalı ölçüm değeri kaç kW'tır?",
+          "svgSpec": {
+            "type": "lineChart",
+            "title": "Aylık Rüzgar Türbini Ölçümlerinde Ortalama ve Medyan",
+            "width": 350,
+            "height": 195,
+            "minY": 36,
+            "maxY": 60,
+            "stepY": 6,
+            "unit": "kW",
+            "categories": [
+              "Oca",
+              "Şub",
+              "Mar",
+              "Nis",
+              "May"
+            ],
+            "series": [
+              {
+                "name": "Ortalama",
+                "color": "#1D4ED8",
+                "values": [
+                  44,
+                  48,
+                  57,
+                  50,
+                  46
+                ]
+              },
+              {
+                "name": "Medyan",
+                "color": "#DC2626",
+                "dashed": true,
+                "values": [
+                  41,
+                  44,
+                  43,
+                  46,
+                  42
+                ]
+              }
+            ]
+          },
+          "options": {
+            "A": "100",
+            "B": "137",
+            "C": "147",
+            "D": "157",
+            "E": "183"
+          },
+          "answer": "C",
+          "solution": "Grafikten mavi çizgiyle verilen aylık aritmetik ortalamaları okuyalım: Ocak $44$, Şubat $48$, Mart $57$, Nisan $50$ ve Mayıs $46$ kW'tır. (Mart ayında medyan $43$ iken ortalamanın $57$'ye sıçraması sağa çarpık tek bir yüksek aykırı değerin etkisini gösterir.) Mart dışındaki dört ayın ortalamalarının ortalaması: $$\\frac{44 + 48 + 50 + 46}{4} = \\frac{188}{4} = 47\\;\\text{kW}$$ Mart ayında başlangıçtaki $10$ ölçümün toplamı $10 \\cdot 57 = 570$ kW'tır. Hatalı ölçüm ($x_{\\text{aykırı}}$) çıkarıldığında kalan $9$ ölçümün ortalaması $47$ olduğundan, kalan $9$ ölçümün toplamı $9 \\cdot 47 = 423$ kW olur. Dolayısıyla çıkarılan hatalı ölçüm $x_{\\text{aykırı}} = 570 - 423 = 147$ kW olarak bulunur.",
+          "trapNote": "Hatalı ölçüm çıkarıldıktan sonra kalan veri sayısının $10$ değil $9$ olduğunu unutup $570 - 10 \\cdot 47 = 100$ hesaplamak veya dört ay ortalaması yerine Mart medyanı $43$'ü alıp $570 - 9 \\cdot 43 = 183$ yazmak yaygın hatalardır.",
+          "verifyRef": "verify_mat_07_05"
+        },
+        {
+          "id": "MAT-07-06",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.4",
+            "MAB1",
+            "MAB2",
+            "MAB4"
+          ],
+          "contextTag": "Standart Sapma, Doğrusal Dönüşüm & Veri Ekleme",
+          "stem": "$n$ elemandan oluşan bir veri grubunun örneklem standart sapması $s = \\sqrt{\\frac{1}{n-1}\\sum_{i=1}^{n}(x_i - \\bar{x})^2}$ formülüyle tanımlanmaktadır. $10$ sensör ölçümünden oluşan $X = \\{x_1, x_2, \\dots, x_{10}\\}$ veri setinin aritmetik ortalaması $\\bar{x} = 20$ ve örneklem standart sapması $s_X = 4$'tür. Önce her ölçüm $y_i = \\frac{3}{2}x_i - 5$ doğrusal kalibrasyon formülüyle dönüştürülerek $10$ elemanlı $Y$ veri seti oluşturuluyor; ardından $Y$ veri setine her biri $Y$'nin aritmetik ortalamasına eşit olan $7$ yeni ölçüm eklenerek $17$ elemanlı $Z$ veri seti elde ediliyor. Buna göre $Z$ veri setinin örneklem standart sapması ($s_Z$) kaçtır?",
+          "options": {
+            "A": "4",
+            "B": "$\\frac{9}{2}$",
+            "C": "5",
+            "D": "$\\frac{11}{2}$",
+            "E": "6"
+          },
+          "answer": "B",
+          "solution": "Doğrusal dönüşüm $y_i = \\frac{3}{2}x_i - 5$ uygulandığında aritmetik ortalama $\\bar{y} = \\frac{3}{2}\\bar{x} - 5 = \\frac{3}{2}(20) - 5 = 25$ olur. Sabit $-5$ eklenmesi sapmaları değiştirmez, $\\frac{3}{2}$ çarpanı ise standart sapmayı aynı oranda ölçekler: $s_Y = \\left|\\frac{3}{2}\\right| s_X = \\frac{3}{2} \\cdot 4 = 6$. $Y$ setinde $n = 10$ eleman olduğundan $s_Y^2 = \\frac{1}{10 - 1}\\sum_{i=1}^{10}(y_i - \\bar{y})^2 = 36 \\Rightarrow \\sum_{i=1}^{10}(y_i - 25)^2 = 9 \\cdot 36 = 324$ bulunur. $Y$ veri setine her biri $\\bar{y} = 25$ olan $7$ yeni ölçüm eklendiğinde yeni ortalama $\\bar{z} = 25$ olarak sabit kalır ve eklenen her ölçümün $(25 - 25)^2 = 0$ katkısı nedeniyle karesel sapmalar toplamı $324$ olarak değişmez. Ancak eleman sayısı $17$'ye çıktığından: $$s_Z = \\sqrt{\\frac{324}{17 - 1}} = \\sqrt{\\frac{324}{16}} = \\frac{18}{4} = \\frac{9}{2}$$ olarak bulunur.",
+          "trapNote": "Veri setine aritmetik ortalamaya eşit değerler eklendiğinde ortalamanın değişmemesinden hareketle standart sapmanın da $6$ olarak kalacağını sanmak, paydadaki $n - 1$ büyümesini gözden kaçırmaktır.",
+          "verifyRef": "verify_mat_07_06"
+        },
+        {
+          "id": "MAT-07-07",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.14",
+            "MAB2",
+            "MAB4"
+          ],
+          "contextTag": "Eksik Hücreli İki Yönlü Tablo Sistemi",
+          "stem": "Bir teknoloji kampına katılan $300$ lise öğrencisinin yaş grubu ile çalışma biçimi tercihine (Bireysel veya Takım) göre dağılımı aşağıdaki iki yönlü sıklık tablosunda $a, b, c, d$ ile gösterilmiştir. Kamp kayıtlarına göre: (1) Tüm $300$ katılımcı arasında Takım çalışmasını tercih edenlerin marjinal göreli sıklığı $\\%55$'tir. (2) 15-16 yaş grubundakiler arasında Bireysel çalışmayı tercih edenlerin koşullu göreli sıklığı, 17-18 yaş grubundakiler arasında Bireysel çalışmayı tercih edenlerin koşullu göreli sıklığından $25$ yüzde puan fazladır. Buna göre 17-18 yaş grubunda olup Takım çalışmasını tercih eden öğrenci sayısı ($d$) kaçtır?",
+          "table": {
+            "headers": [
+              "Yaş Grubu",
+              "Bireysel",
+              "Takım",
+              "Toplam"
+            ],
+            "rows": [
+              [
+                "15-16 Yaş",
+                "$a$",
+                "$b$",
+                "120"
+              ],
+              [
+                "17-18 Yaş",
+                "$c$",
+                "$d$",
+                "180"
+              ],
+              [
+                "Toplam",
+                "$a + c$",
+                "$b + d$",
+                "300"
+              ]
+            ]
+          },
+          "options": {
+            "A": "96",
+            "B": "105",
+            "C": "112",
+            "D": "117",
+            "E": "126"
+          },
+          "answer": "D",
+          "solution": "Birinci koşula göre toplam Takım tercihi $b + d = 300 \\cdot \\frac{55}{100} = 165$ olduğundan toplam Bireysel tercihi $a + c = 300 - 165 = 135$ bulunur. İkinci koşul, satır koşullu göreli sıklıkları cinsinden şöyle yazılır: $$\\frac{a}{120} - \\frac{c}{180} = \\frac{25}{100} = \\frac{1}{4}$$ Eşitliğin her iki tarafı $360$ ile çarpılırsa $3a - 2c = 90$ elde edilir. $a + c = 135$ denkleminin iki katı olan $2a + 2c = 270$ ile taraf tarafa toplandığında $5a = 360 \\Rightarrow a = 72$ bulunur. Buradan $c = 135 - 72 = 63$, $b = 120 - 72 = 48$ ve istenen $d = 180 - 63 = 117$ olarak hesaplanır. Sağlama: $\\frac{72}{120} = \\%60$, $\\frac{63}{180} = \\%35$ olup fark $25$ yüzde puan ve $48 + 117 = 165$'tir.",
+          "trapNote": "İkinci koşuldaki '$25$ yüzde puan fark' ifadesini doğrudan $a - c = 25$ veya $a - c = 75$ şeklinde ham frekans farkı olarak kurmak, iki satırın toplamlarının ($120$ ve $180$) farklı olduğunu ihmal etmektir.",
+          "verifyRef": "verify_mat_07_07"
+        },
+        {
+          "id": "MAT-07-08",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.16",
+            "MAB1",
+            "MAB4",
+            "E3.6"
+          ],
+          "contextTag": "Grup Birleştirme: Ortalama & Medyan Kesinliği",
+          "stem": "Bir okulun 10-A sınıfında $12$, 10-B sınıfında $18$ öğrenci bulunmaktadır. Tüm öğrencilerin $0$ ile $100$ arasında tam sayı puanlar aldığı bir matematik sınavında; 10-A sınıfının aritmetik ortalaması $78$, medyanı $80$; 10-B sınıfının aritmetik ortalaması $68$, medyanı $70$'tir. İki sınıfın sınav puanları birleştirilerek $30$ kişilik tek bir veri grubu oluşturulduğunda:\nI. Birleştirilmiş grubun aritmetik ortalaması $72$'dir.\nII. Birleştirilmiş grubun medyanı $75$'tir.\nIII. Birleştirilmiş grubun medyanı $[70,\\; 80]$ kapalı aralığındadır.\nifadelerinden hangileri her zaman (kesinlikle) doğrudur?",
+          "options": {
+            "A": "Yalnız I",
+            "B": "Yalnız III",
+            "C": "I ve II",
+            "D": "II ve III",
+            "E": "I ve III"
+          },
+          "answer": "E",
+          "solution": "Her öncülü kesinlik açısından inceleyelim. I. Öncül: Birleştirilmiş aritmetik ortalama ağırlıklı ortalamayla hesaplanır: $\\bar{x} = \\frac{12 \\cdot 78 + 18 \\cdot 68}{12 + 18} = \\frac{936 + 1224}{30} = \\frac{2160}{30} = 72$. Dolayısıyla I her zaman doğrudur. II. Öncül: Medyan, alt grup medyanlarının ortalaması olmak zorunda değildir. Karşıt örnek: 10-A puanları $[74,74,74,74,74,80,80,80,80,80,80,86]$ (ortalama $78$, medyan $80$) ve 10-B puanları yedi adet $64$, bir $66$, dokuz adet $70$ ve bir $80$ (toplam $1224$, ortalama $68$, medyan $70$) seçilirse $30$ kişilik birleşimde 15. ve 16. puanların ikisi de $70$ olur ve birleşik medyan $70 \\ne 75$ çıkar. Dolayısıyla II kesin değildir. III. Öncül: 10-A sıralı puanları $a_1 \\le \\dots \\le a_{12}$ için $\\frac{a_6 + a_7}{2} = 80$, 10-B sıralı puanları $b_1 \\le \\dots \\le b_{18}$ için $\\frac{b_9 + b_{10}}{2} = 70$'tir. Üst sınır için: $b_9 \\le a_6$ ise en az $15$ veri $a_6$'dan ve en az $16$ veri $a_7$'den küçük veya eşit olduğundan $\\frac{u_{15} + u_{16}}{2} \\le \\frac{a_6 + a_7}{2} = 80$; $a_6 < b_9$ ise benzer biçimde $\\le \\frac{b_9 + b_{10}}{2} = 70 < 80$ olur. Simetrik olarak alt sınır da daima $\\ge 70$ sağlanır. Dolayısıyla birleşik medyan kesinlikle $[70, 80]$ aralığındadır. Sonuç olarak I ve III her zaman doğrudur.",
+          "trapNote": "Ortalama için geçerli olan ağırlıklı birleştirme kuralını medyana da uygulayarak birleşik medyanın $(80+70)/2 = 75$ veya ağırlıklı $74$ olacağını varsaymak temel istatistiksel yanılgıdır.",
+          "verifyRef": "verify_mat_07_08"
+        },
+        {
+          "id": "MAT-07-09",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.14",
+            "MAB3",
+            "MAB4",
+            "Görsel Okuryazarlık"
+          ],
+          "contextTag": "Kümeli Sütun Grafiği & İstatistiksel Bağımsızlık",
+          "stem": "Bir şehir kütüphanesi ağının 300 okur ile gerçekleştirdiği ankette, okurların yaş gruplarına göre tercih ettikleri kitap okuma biçimi (Basılı veya Dijital) aşağıdaki kümeli sütun grafiğinde verilmiştir. İki kategorik değişkenin (yaş grubu ve okuma biçimi) istatistiksel olarak ilişkisiz (bağımsız) olması durumunda, her yaş grubundaki koşullu Dijital okuma göreli sıklığı tüm veri setinin marjinal Dijital göreli sıklığına eşit olmalıdır. Her yaş grubundaki toplam kişi sayısı ve tüm veri setindeki toplam Dijital okuyucu sayısı sabit tutularak bu bağımsızlık koşulu sağlansaydı, '25-34 Yaş' grubundaki Dijital okuyucu sayısı mevcut değerine göre kaç kişi artardı?",
+          "svgSpec": {
+            "type": "groupedBarChart",
+            "title": "Yaş Gruplarına Göre Kitap Okuma Biçimi Dağılımı",
+            "width": 350,
+            "height": 195,
+            "maxY": 100,
+            "stepY": 20,
+            "unit": "Kişi",
+            "categories": [
+              "15-17 Yaş",
+              "18-24 Yaş",
+              "25-34 Yaş"
+            ],
+            "series": [
+              {
+                "name": "Basılı",
+                "color": "#64748B",
+                "values": [
+                  24,
+                  42,
+                  54
+                ]
+              },
+              {
+                "name": "Dijital",
+                "color": "#1D4ED8",
+                "values": [
+                  56,
+                  78,
+                  46
+                ]
+              }
+            ]
+          },
+          "options": {
+            "A": "14",
+            "B": "6",
+            "C": "8",
+            "D": "18",
+            "E": "24"
+          },
+          "answer": "A",
+          "solution": "Grafikten her yaş grubunun toplamını ve Dijital okuyucu sayılarını çıkaralım: 15-17 Yaş: $24 + 56 = 80$ kişi ($\\%70$ Dijital); 18-24 Yaş: $42 + 78 = 120$ kişi ($\\%65$ Dijital); 25-34 Yaş: $54 + 46 = 100$ kişi ($\\%46$ Dijital). Tüm veri setinde toplam kişi sayısı $80 + 120 + 100 = 300$, toplam Dijital okuyucu sayısı ise $56 + 78 + 46 = 180$'dir. Dolayısıyla tüm veri setinin marjinal Dijital göreli sıklığı $\\frac{180}{300} = \\frac{3}{5} = \\%60$ olur. Bağımsızlık (ilişkisizlik) koşulu altında $100$ kişilik '25-34 Yaş' grubunda beklenen Dijital okuyucu sayısı $100 \\cdot \\frac{3}{5} = 60$ kişidir. Mevcut değer $46$ olduğundan artış miktarı $60 - 46 = 14$ kişi olarak bulunur.",
+          "trapNote": "Diğer grupların sapmaları olan $56 - 48 = 8$ veya $78 - 72 = 6$ değerlerini işaretlemek ya da '25-34 Yaş' grubunu 15-17 Yaş grubunun $\\%70$'lik oranıyla eşitleyerek $70 - 46 = 24$ bulmak tuzaktır.",
+          "verifyRef": "verify_mat_07_09"
+        },
+        {
+          "id": "MAT-07-10",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.18",
+            "MAB4",
+            "Dürüstlük",
+            "Bilgi Okuryazarlığı"
+          ],
+          "contextTag": "Örneklem Yanlılığı & Grafik Eleştirisi",
+          "stem": "Bir şehirdeki $40\\,000$ lise öğrencisinin günlük ortalama ekran süresini araştıran bir ekip şu adımları uygulamıştır: (1) Anketi yalnızca çevrim içi oyun forumlarına üye olan $600$ lise öğrencisine uygulamıştır. (2) Günlük ekran süresi $18$ saat olan $4$ öğrencinin verisini koruyup raporda yalnızca aritmetik ortalamayı yayımlamıştır. (3) Sonuçları sunduğu çizgi grafiğinde dikey ekseni $0$ yerine $4{,}5$ saatten başlatarak $0{,}2$ saatlik farkı belirgin biçimde büyük göstermiştir. Bu araştırma sürecine yönelik aşağıdaki eleştirilerden hangileri doğrudur?\nI. Örneklemin yalnızca çevrim içi oyun forumlarından seçilmesi, evreni temsil etmeyen yanlı bir örneklem oluşturur ve ekran süresini olduğundan yüksek tahmin etme riski taşır.\nII. Yüksek aykırı değerlerin bulunduğu sağa çarpık bir veri setinde yalnızca aritmetik ortalamayı raporlamak yanıltıcı olabilir; medyan (ortanca) ile birlikte sunulması gerekir.\nIII. Dikey eksenin sıfırdan başlatılmaması (kesilmiş eksen), gruplar arasındaki gerçek sayısal farkı değiştirir ve veri setinin aritmetik ortalamasını yükseltir.",
+          "options": {
+            "A": "Yalnız I",
+            "B": "Yalnız II",
+            "C": "I ve II",
+            "D": "II ve III",
+            "E": "I, II ve III"
+          },
+          "answer": "C",
+          "solution": "Her eleştiriyi istatistiksel araştırma süreci ilkelerine göre değerlendirelim. I. Öncül: Araştırmanın hedef kitlesi şehirdeki tüm lise öğrencileriyken, örneklemin yalnızca çevrim içi oyun forumu üyelerinden seçilmesi açık bir örneklem seçim yanlılığıdır (selection bias); bu alt kitle ortalama üstü ekran süresine sahip olacağından evren tahmini yukarı yanlı çıkar. I doğrudur. II. Öncül: Günlük $18$ saat gibi uç (aykırı) değerler aritmetik ortalamayı yukarı çekerken medyanı neredeyse etkilemez; bu nedenle çarpık dağılımlarda ortalamanın medyanla birlikte verilmesi gerekir. II doğrudur. III. Öncül: Kesilmiş dikey eksen grafiği okuyan kişide görsel algı yanılgısı (abartma) yaratır; ancak ham verileri, gruplar arasındaki gerçek sayısal farkı ($0{,}2$ saat) veya aritmetik ortalamayı kesinlikle değiştirmez. Dolayısıyla III yanlıştır. Doğru eleştiriler I ve II'dir.",
+          "trapNote": "III. öncülde 'kesilmiş eksenin yanıltıcı olduğu' gerçeğini görüp cümlenin devamındaki 'gerçek sayısal farkı değiştirir ve ortalamayı yükseltir' hatalı yargısını atlamak E seçeneğine düşürür.",
+          "verifyRef": "verify_mat_07_10"
+        }
+      ]
+    },
+    {
+      "tier": 3,
+      "title": "BASAMAK 3 · 2028 ÖSYM TAVAN VE ZENGİNLEŞTİRME",
+      "subtitle": "Simpson Paradoksu, Karesel Sapma Optimizasyonu, Kümülatif Seri Geri Çatımı ve İki Yönlü Sentez",
+      "questions": [
+        {
+          "id": "MAT-07-11",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.16",
+            "KB3.2",
+            "MAB1",
+            "MAB4"
+          ],
+          "contextTag": "Parametrik Simpson Paradoksu",
+          "stem": "İki farklı otonom arıza onarım yazılımının (Sistem A ve Sistem B) 'Hafif Arıza' ve 'Ağır Arıza' kategorilerindeki başarılı onarım ve toplam test sayıları aşağıdaki tabloda verilmiştir. Hem 'Hafif Arıza' hem de 'Ağır Arıza' alt gruplarında Sistem B'nin koşullu başarı göreli sıklığı Sistem A'nın koşullu başarı göreli sıklığından kesinlikle yüksek olmasına rağmen, iki kategori birleştirildiğinde Sistem A'nın genel başarı göreli sıklığının Sistem B'nin genel başarı göreli sıklığından kesinlikle yüksek olması (Simpson paradoksu) istenmektedir. Buna göre $x$ tam sayısı kaç farklı değer alabilir?",
+          "table": {
+            "headers": [
+              "Arıza Kategorisi",
+              "Sistem A (Başarılı / Toplam)",
+              "Sistem B (Başarılı / Toplam)"
+            ],
+            "rows": [
+              [
+                "Hafif Arıza",
+                "72 / 80",
+                "19 / 20"
+              ],
+              [
+                "Ağır Arıza",
+                "12 / 20",
+                "$x$ / 100"
+              ],
+              [
+                "Birleştirilmiş Toplam",
+                "84 / 100",
+                "$(19 + x)$ / 120"
+              ]
+            ]
+          },
+          "options": {
+            "A": "20",
+            "B": "21",
+            "C": "22",
+            "D": "23",
+            "E": "24"
+          },
+          "answer": "B",
+          "solution": "Simpson paradoksunun sağlanması için üç eşitsizliğin aynı anda geçerli olması gerekir. 1) Hafif Arıza alt grubunda: Sistem B oranı $\\frac{19}{20} = \\%95$, Sistem A oranı $\\frac{72}{80} = \\%90$ olup $\\%95 > \\%90$ zaten sağlanmaktadır. 2) Ağır Arıza alt grubunda Sistem B'nin Sistem A'yı geçmesi için: $$\\frac{x}{100} > \\frac{12}{20} = \\frac{60}{100} \\implies x > 60 \\implies x \\ge 61$$ 3) Birleştirilmiş toplamda Sistem A'nın genel başarı oranı $\\frac{72 + 12}{80 + 20} = \\frac{84}{100}$, Sistem B'nin genel başarı oranı ise $\\frac{19 + x}{20 + 100} = \\frac{19 + x}{120}$'dir. Sistem A'nın toplamda kesinlikle üstün olması için: $$\\frac{19 + x}{120} < \\frac{84}{100} \\implies 19 + x < \\frac{84 \\cdot 120}{100} = 100{,}8 \\implies x < 81{,}8 \\implies x \\le 81$$ Dolayısıyla $x \\in \\{61, 62, \\dots, 81\\}$ tam sayı aralığındadır ve $81 - 61 + 1 = 21$ farklı tam sayı değeri alır.",
+          "trapNote": "$100{,}8$ üst sınırını $101$ gibi yuvarlayıp $x \\le 82$ almak ($22$ değer) veya $x = 60$ sınırını eşitsizliğe dahil etmek (kesin büyüklük koşulunu ihlal etmek) sık yapılan sınır hatalarıdır.",
+          "verifyRef": "verify_mat_07_11"
+        },
+        {
+          "id": "MAT-07-12",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.16",
+            "KB3.2",
+            "MAB1",
+            "MAB2",
+            "MAB4"
+          ],
+          "contextTag": "Standart Sapma Alt Sınır Optimizasyonu",
+          "stem": "$7$ tam sayıdan oluşan küçükten büyüğe sıralı $x_1 \\le x_2 \\le x_3 \\le x_4 \\le x_5 \\le x_6 \\le x_7$ veri grubunun en küçük elemanı $x_1 = 4$, en büyük elemanı $x_7 = 16$, aritmetik ortalaması $\\bar{x} = 10$ ve medyanı $x_4 = 12$'dir. Örneklem standart sapması $s = \\sqrt{\\frac{1}{n-1}\\sum_{i=1}^{7}(x_i - \\bar{x})^2}$ formülüyle hesaplandığına göre, bu koşulları sağlayan tüm tam sayı veri grupları içinde $s$'nin alabileceği en küçük değer kaçtır?",
+          "options": {
+            "A": "$2\\sqrt{3}$",
+            "B": "$\\sqrt{15}$",
+            "C": "4",
+            "D": "$\\sqrt{17}$",
+            "E": "$2\\sqrt{5}$"
+          },
+          "answer": "D",
+          "solution": "Sapmaları $d_i = x_i - 10$ biçiminde tanımlayalım. Verilen koşullar $d_1 = -6$, $d_4 = +2$, $d_7 = +6$ ve sıralama gereği $-6 \\le d_2 \\le d_3 \\le 2 \\le d_5 \\le d_6 \\le 6$ biçimine dönüşür. Aritmetik ortalama $10$ olduğundan tüm sapmaların toplamı sıfırdır: $d_1 + d_2 + d_3 + d_4 + d_5 + d_6 + d_7 = 0 \\Rightarrow d_2 + d_3 + d_5 + d_6 = -2$. Standart sapmayı en küçük yapmak için $S = \\sum_{i=1}^{7} d_i^2 = 36 + 4 + 36 + d_2^2 + d_3^2 + d_5^2 + d_6^2 = 76 + d_2^2 + d_3^2 + d_5^2 + d_6^2$ toplamını minimize etmeliyiz. $d_5 \\ge 2$ ve $d_6 \\ge 2$ olduğundan $d_5 + d_6 = t \\ge 4$ iken $d_2 + d_3 = -2 - t \\le -6$ olur. $t$ büyüdükçe hem $d_5^2 + d_6^2 \\ge \\frac{t^2}{2}$ hem de $d_2^2 + d_3^2 \\ge \\frac{(t+2)^2}{2}$ artar. Bu nedenle en küçük toplam $t = 4$ seçilerek $d_5 = d_6 = 2$ ($x_5 = x_6 = 12$) ve $d_2 + d_3 = -6 \\Rightarrow d_2 = d_3 = -3$ ($x_2 = x_3 = 7$) iken elde edilir. Benzersiz en iyi veri grubu $[4, 7, 7, 12, 12, 12, 16]$ olup $S_{\\min} = (-6)^2 + (-3)^2 + (-3)^2 + 2^2 + 2^2 + 2^2 + 6^2 = 36 + 9 + 9 + 4 + 4 + 4 + 36 = 102$ bulunur. Sonuç olarak $s_{\\min} = \\sqrt{\\frac{102}{7 - 1}} = \\sqrt{\\frac{102}{6}} = \\sqrt{17}$ elde edilir.",
+          "trapNote": "Medyanın $12$ olması koşulunu unutup ortadaki tüm değerleri ortalamaya eşitlemek ($[4,10,10,10,10,10,16]$) $2\\sqrt{3}$ tuzağına, $d_2 + d_3 = -6$ toplamını eşit dağıtmak yerine $(-6, 0)$ seçmek ise $2\\sqrt{5}$ tuzağına götürür.",
+          "verifyRef": "verify_mat_07_12"
+        },
+        {
+          "id": "MAT-07-13",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.14",
+            "MAB2",
+            "MAB3",
+            "MAB4",
+            "Görsel Okuryazarlık"
+          ],
+          "contextTag": "Kümülatif Ortalama Grafiği & Seri Geri Çatımı",
+          "stem": "Aşağıdaki çizgi grafiği, A ve B güneş enerji istasyonlarının ilk $k$ haftadaki ($k = 1, 2, 3, 4, 5, 6$) kümülatif (birikimli) haftalık ortalama enerji üretimlerini (MWh) göstermektedir. Örneğin $H3$ noktasındaki değer ilk $3$ haftanın üretim ortalamasına eşittir. Bu grafikten her iki istasyonun $6$ haftalık tekil (haftalık) enerji üretim verileri oluşturulduğunda, İstasyon A'nın haftalık üretim medyanı ile İstasyon B'nin haftalık üretim medyanı arasındaki fark kaç MWh'dir?",
+          "svgSpec": {
+            "type": "lineChart",
+            "title": "A ve B İstasyonları İlk k Hafta Kümülatif Ortalamaları",
+            "width": 350,
+            "height": 195,
+            "minY": 40,
+            "maxY": 60,
+            "stepY": 4,
+            "unit": "MWh",
+            "categories": [
+              "H1",
+              "H2",
+              "H3",
+              "H4",
+              "H5",
+              "H6"
+            ],
+            "series": [
+              {
+                "name": "İstasyon A",
+                "color": "#1D4ED8",
+                "values": [
+                  54,
+                  52,
+                  54,
+                  56,
+                  54,
+                  55
+                ]
+              },
+              {
+                "name": "İstasyon B",
+                "color": "#0D9488",
+                "dashed": true,
+                "values": [
+                  44,
+                  42,
+                  46,
+                  44,
+                  46,
+                  45
+                ]
+              }
+            ]
+          },
+          "options": {
+            "A": "14",
+            "B": "9,5",
+            "C": "10",
+            "D": "12",
+            "E": "16"
+          },
+          "answer": "A",
+          "solution": "İlk $k$ haftanın kümülatif ortalaması $\\bar{x}_k$ ise $k$. haftadaki tekil üretim $x_k = k\\bar{x}_k - (k-1)\\bar{x}_{k-1}$ bağıntısıyla geri elde edilir. İstasyon A için kümülatif toplamlar ($k\\bar{a}_k$): $54, 104, 162, 224, 270, 330$. Ardışık farklardan A'nın haftalık üretimleri: $a_1 = 54$, $a_2 = 104 - 54 = 50$, $a_3 = 162 - 104 = 58$, $a_4 = 224 - 162 = 62$, $a_5 = 270 - 224 = 46$, $a_6 = 330 - 270 = 60$. Küçükten büyüğe sıralı A verisi $[46, 50, 54, 58, 60, 62]$ olduğundan medyanı $\\frac{54 + 58}{2} = 56$ MWh'dir. İstasyon B için kümülatif toplamlar ($k\\bar{b}_k$): $44, 84, 138, 176, 230, 270$. Ardışık farklardan B'nin haftalık üretimleri: $b_1 = 44$, $b_2 = 84 - 44 = 40$, $b_3 = 138 - 84 = 54$, $b_4 = 176 - 138 = 38$, $b_5 = 230 - 176 = 54$, $b_6 = 270 - 230 = 40$. Küçükten büyüğe sıralı B verisi $[38, 40, 40, 44, 54, 54]$ olduğundan medyanı $\\frac{40 + 44}{2} = 42$ MWh'dir. İki istasyonun haftalık üretim medyanları arasındaki fark $56 - 42 = 14$ MWh bulunur.",
+          "trapNote": "Grafikteki kümülatif ortalama noktalarının doğrudan medyanını almak ($54 - 44{,}5 = 9{,}5$) veya son haftadaki genel ortalamaların farkını almak ($55 - 45 = 10$) sorunun en kritik tuzağıdır.",
+          "verifyRef": "verify_mat_07_13"
+        },
+        {
+          "id": "MAT-07-14",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.14",
+            "KB3.2",
+            "MAB2",
+            "MAB4",
+            "Veri Okuryazarlığı"
+          ],
+          "contextTag": "Temel Oran Yanılgısı & Yanlış Alarm Kalibrasyonu",
+          "stem": "Bir mikroçip üretim hattında üretilen $10\\,000$ çipin $\\%4$'ü gerçekten kusurludur. Hattaki otomatik optik tarama cihazı, gerçekten kusurlu çiplerin $\\%90$'ını doğru biçimde 'Arızalı' olarak işaretlerken, sağlam çiplerin $\\%10$'una da yanlışlıkla 'Arızalı' alarmı vermektedir. Kalite kontrol mühendisleri; üretimdeki kusurlu çip oranı ($\\%4$) ve cihazın kusurlu çipi yakalama oranı ($\\%90$) sabit kalmak koşuluyla, 'Arızalı' alarmı verilen çipler arasında gerçekten kusurlu olanların koşullu göreli sıklığını tam olarak $\\frac{5}{9}$ düzeyine yükseltmek istiyor. Buna göre mühendisler, sağlam çiplere verilen yanlış alarm oranını başlangıçtaki $\\%10$ değerinden kaç yüzde puan azaltmalıdır?",
+          "options": {
+            "A": "3",
+            "B": "5",
+            "C": "7",
+            "D": "7,5",
+            "E": "8"
+          },
+          "answer": "C",
+          "solution": "$10\\,000$ çip için iki yönlü sıklık tablosu kuralım: gerçekten kusurlu çip sayısı $10\\,000 \\cdot \\frac{4}{100} = 400$, sağlam çip sayısı ise $10\\,000 - 400 = 9\\,600$'dür. Cihaz kusurlu çiplerin $\\%90$'ını yakaladığından doğru pozitif (kusurlu ve 'Arızalı' işaretli) sayısı $400 \\cdot \\frac{90}{100} = 360$'tır. (Başlangıçta $\\%10$ yanlış alarm $960$ sağlam çipi etkilediğinden $P(\\text{Kusurlu}\\mid\\text{Alarm}) = \\frac{360}{360+960} = \\frac{3}{11} \\approx \\%27{,}3$ gibi düşük bir orandır.) Yeni yanlış alarm oranı $\\%p$ olsun; bu durumda yanlış alarm verilen sağlam çip sayısı $9\\,600 \\cdot \\frac{p}{100} = 96p$ olur. Hedef koşullu göreli sıklık eşitliği: $$\\frac{360}{360 + 96p} = \\frac{5}{9}$$ İçler-dışlar çarpımı ile $9 \\cdot 360 = 5(360 + 96p) \\Rightarrow 4 \\cdot 360 = 480p \\Rightarrow 1440 = 480p \\Rightarrow p = 3$ bulunur. Sağlama: $p = \\%3$ iken $288$ yanlış alarm oluşur ve $\\frac{360}{360+288} = \\frac{360}{648} = \\frac{5}{9}$ sağlanır. Yanlış alarm oranı $\\%10$'dan $\\%3$'e indirileceğinden azaltma miktarı $10 - 3 = 7$ yüzde puandır.",
+          "trapNote": "Hedef yanlış alarm oranı olan $p = 3$ değerini doğrudan işaretlemek yerine, soru kökünde sorulan 'başlangıçtaki $\\%10$ değerinden kaç yüzde puan azaltmalıdır?' ($10 - 3 = 7$) ifadesine dikkat edin.",
+          "verifyRef": "verify_mat_07_14"
+        },
+        {
+          "id": "MAT-07-15",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.16",
+            "MAB1",
+            "MAB2",
+            "MAB4"
+          ],
+          "contextTag": "Çeyrekler Açıklığı & Aykırı Değer Eşiği",
+          "stem": "Bir fizik deneyinde kaydedilen ve küçükten büyüğe sıralanmış $11$ tam sayı ölçümünden oluşan $$13,\\; 16,\\; 18,\\; 20,\\; 22,\\; 23,\\; 25,\\; 26,\\; 28,\\; 34,\\; M$$ veri grubunda $M > 34$'tür. Tek sayıda elemandan oluşan sıralı veri grubunda alt çeyrek ($Q_1$) ortanca hariç alt yarının medyanı, üst çeyrek ($Q_3$) ortanca hariç üst yarının medyanı ve çeyrekler açıklığı $\\text{ÇAA} = Q_3 - Q_1$ olmak üzere; $x > Q_3 + 1{,}5 \\cdot \\text{ÇAA}$ koşulunu sağlayan değerler üst aykırı değer kabul edilmektedir. $M$ değerinin üst aykırı değer olması ve $11$ ölçümlük veri grubunun aritmetik ortalamasının bir tam sayı olması koşullarını birlikte sağlayan en küçük $M$ tam sayısı kaçtır?",
+          "options": {
+            "A": "39",
+            "B": "44",
+            "C": "45",
+            "D": "49",
+            "E": "50"
+          },
+          "answer": "E",
+          "solution": "$11$ elemanlı sıralı veri grubunda ortanca ($Q_2$) 6. eleman olan $23$'tür. Ortanca hariç alt yarı $[13, 16, 18, 20, 22]$ olup ortancası $Q_1 = 18$'dir. Ortanca hariç üst yarı $[25, 26, 28, 34, M]$ olup $M > 34$ olduğu için ortancası daima $Q_3 = 28$'dir. Buradan çeyrekler açıklığı $\\text{ÇAA} = Q_3 - Q_1 = 28 - 18 = 10$ ve üst aykırı değer sınırı $Q_3 + 1{,}5 \\cdot \\text{ÇAA} = 28 + 1{,}5 \\cdot 10 = 43$ bulunur. Üst aykırı değer koşulu gereği $M > 43$, yani $M \\ge 44$ olmalıdır. Diğer yandan ilk $10$ ölçümün toplamı $13+16+18+20+22+23+25+26+28+34 = 225$'tir. $11$ verinin aritmetik ortalaması $\\frac{225 + M}{11}$ ifadesinin tam sayı olması için $225 + M \\equiv 0 \\pmod{11}$ gerekir. $225 = 11 \\cdot 20 + 5$ olduğundan $5 + M \\equiv 0 \\pmod{11}$, yani $M \\equiv 6 \\pmod{11}$ elde edilir. $11$ ile bölümünden $6$ kalanını veren $43$'ten büyük en küçük tam sayı $M = 50$'dir (sağlama: $\\frac{225 + 50}{11} = \\frac{275}{11} = 25 \\in \\mathbb{Z}$ ve $50 > 43$).",
+          "trapNote": "Aykırı değer eşiğindeki $1{,}5$ katsayısını unutup $Q_3 + \\text{ÇAA} = 38$ almak $M = 39$ tuzağına, tam sayı ortalama koşulunu göz ardı edip yalnızca $M > 43$ sınırına bakmak ise $M = 44$ tuzağına sürükler.",
+          "verifyRef": "verify_mat_07_15"
+        },
+        {
+          "id": "MAT-07-16",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.14",
+            "KB2.16",
+            "MAB1",
+            "MAB2",
+            "MAB4"
+          ],
+          "contextTag": "Koşullu Göreli Sıklık & EKOK Optimizasyonu",
+          "stem": "Bir bilim merkezindeki Robotik ve Biyoteknoloji atölyelerine katılan öğrencilerin dönem sonu durumlarına (Tamamladı, Devam Ediyor, Ayrıldı) ait satır koşullu göreli sıklıkların bir kısmı aşağıdaki tabloda verilmiştir. Ayrıca her iki atölye birleştirildiğinde tüm katılımcılar arasında 'Tamamladı' durumunun marjinal göreli sıklığı $\\frac{9}{20}$'dir. Her hücredeki öğrenci sayısı bir tam sayı ve her atölyede en az bir öğrenci bulunduğuna göre, iki atölyedeki toplam katılımcı sayısı en az kaçtır?",
+          "table": {
+            "headers": [
+              "Atölye",
+              "Tamamladı",
+              "Devam Ediyor",
+              "Ayrıldı",
+              "Satır Toplamı"
+            ],
+            "rows": [
+              [
+                "Robotik",
+                "$\\frac{5}{12}$",
+                "$\\frac{3}{8}$",
+                "?",
+                "1"
+              ],
+              [
+                "Biyoteknoloji",
+                "$\\frac{7}{15}$",
+                "?",
+                "$\\frac{1}{6}$",
+                "1"
+              ]
+            ]
+          },
+          "options": {
+            "A": "180",
+            "B": "360",
+            "C": "240",
+            "D": "480",
+            "E": "720"
+          },
+          "answer": "B",
+          "solution": "Robotik atölyesindeki toplam öğrenci sayısı $R$, Biyoteknoloji atölyesindeki toplam öğrenci sayısı $B$ olsun. Robotik satırında 'Ayrıldı' oranı $1 - \\frac{5}{12} - \\frac{3}{8} = \\frac{5}{24}$ olup üç hücrenin de tam sayı olması için $R$, $\\text{EKOK}(12, 8, 24) = 24$'ün pozitif katı olmalıdır: $R = 24m$ ($m \\in \\mathbb{Z}^+$). Biyoteknoloji satırında 'Devam Ediyor' oranı $1 - \\frac{7}{15} - \\frac{1}{6} = \\frac{11}{30}$ olup üç hücrenin de tam sayı olması için $B$, $\\text{EKOK}(15, 6, 30) = 30$'un pozitif katı olmalıdır: $B = 30k$ ($k \\in \\mathbb{Z}^+$). Genel 'Tamamladı' marjinal göreli sıklığı $\\frac{9}{20}$ olduğundan: $$\\frac{\\frac{5}{12}(24m) + \\frac{7}{15}(30k)}{24m + 30k} = \\frac{10m + 14k}{24m + 30k} = \\frac{9}{20}$$ İçler-dışlar çarpımı ile $200m + 280k = 216m + 270k \\Rightarrow 10k = 16m \\Rightarrow 5k = 8m$ elde edilir. $\\text{EBOB}(5, 8) = 1$ olduğundan en küçük pozitif tam sayılar $m = 5$ ve $k = 8$'dir. Buradan $R = 24 \\cdot 5 = 120$, $B = 30 \\cdot 8 = 240$ ve en küçük toplam $R + B = 120 + 240 = 360$ bulunur (sağlama: Tamamladı toplamı $50 + 112 = 162$ ve $\\frac{162}{360} = \\frac{9}{20}$).",
+          "trapNote": "$R : B = 1 : 2$ oranını bulduktan sonra yalnızca 'Tamamladı' paydalarını ($12$ ve $15$) dikkate alıp $R = 60, B = 120$ ($180$) seçmek, Robotik 'Devam Ediyor' hücresini $\\frac{3}{8}\\cdot 60 = 22{,}5$ yaparak tam sayı koşulunu bozar.",
+          "verifyRef": "verify_mat_07_16"
+        },
+        {
+          "id": "MAT-07-17",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.16",
+            "KB3.2",
+            "MAB1",
+            "MAB2",
+            "MAB4"
+          ],
+          "contextTag": "Birleşik Grup Standart Sapma Ayrıştırması",
+          "stem": "$n$ elemanlı bir veri grubunun örneklem standart sapması $s = \\sqrt{\\frac{1}{n-1}\\sum_{i=1}^{n}(x_i - \\bar{x})^2}$ formülüyle hesaplanmaktadır. Bir deneyde iki farklı ısıtıcıya ait beşer ölçümlük iki veri grubu inceleniyor: A grubunun ($n_A = 5$) aritmetik ortalaması $\\bar{x}_A = 10$ ve örneklem standart sapması $s_A = 4$'tür; B grubunun ($n_B = 5$) aritmetik ortalaması $\\bar{x}_B = 18$ ve örneklem standart sapması $s_B = 5$'tir. Bu iki veri grubu birleştirilerek $10$ ölçümlük tek bir veri grubu oluşturulduğunda, birleştirilmiş grubun örneklem standart sapması kaç olur?",
+          "options": {
+            "A": "4,5",
+            "B": "5",
+            "C": "5,5",
+            "D": "6",
+            "E": "7"
+          },
+          "answer": "D",
+          "solution": "Her iki grupta da $5$ ölçüm olduğundan birleştirilmiş $10$ elemanlı grubun aritmetik ortalaması $\\bar{x} = \\frac{5 \\cdot 10 + 5 \\cdot 18}{10} = 14$'tür. Grup içi karesel sapma toplamları: A grubu için $S_A = (5-1)s_A^2 = 4 \\cdot 16 = 64$, B grubu için $S_B = (5-1)s_B^2 = 4 \\cdot 25 = 100$'dür. Birleştirilmiş ortalamaya ($\\bar{x} = 14$) göre karesel sapma özdeşliğini $\\sum(a_i - \\bar{x})^2 = \\sum\\big((a_i - \\bar{x}_A) + (\\bar{x}_A - \\bar{x})\\big)^2 = S_A + n_A(\\bar{x}_A - \\bar{x})^2$ (çünkü $\\sum(a_i - \\bar{x}_A) = 0$) biçiminde her iki gruba uygulayalım: A grubunun katkısı $64 + 5(10 - 14)^2 = 64 + 80 = 144$, B grubunun katkısı $100 + 5(18 - 14)^2 = 100 + 80 = 180$ olur. Toplam karesel sapma $144 + 180 = 324$'tür. Dolayısıyla $10$ elemanlı birleştirilmiş grubun örneklem standart sapması $$s = \\sqrt{\\frac{324}{10 - 1}} = \\sqrt{\\frac{324}{9}} = \\sqrt{36} = 6$$ olarak bulunur.",
+          "trapNote": "Grup standart sapmalarının aritmetik ortalamasını almak ($\\frac{4+5}{2} = 4{,}5$) veya yalnızca grup içi sapma toplamlarını toplayıp grup ortalamaları arasındaki $+160$'lık yayılımı ihmal etmek ciddi yanılgıdır.",
+          "verifyRef": "verify_mat_07_17"
+        },
+        {
+          "id": "MAT-07-18",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.16",
+            "KB3.2",
+            "MAB1",
+            "MAB4",
+            "E3.6"
+          ],
+          "contextTag": "Ters Koşullu Eşitsizlik & Nüfus Ağırlığı",
+          "stem": "Bir proje yarışmasına katılan $100$ adet 9. sınıf ve $150$ adet 10. sınıf öğrencisinin ödül alma durumlarına ilişkin iki yönlü sıklık tablosu aşağıda verilmiştir; tüm $250$ katılımcı arasında ödül alanların marjinal göreli sıklığı $\\%44$'tür. Yarışma istatistiklerinde şu iki durum aynı anda gözlenmiştir: (1) 9. sınıf öğrencileri arasında ödül alanların koşullu göreli sıklığı, 10. sınıf öğrencileri arasında ödül alanların koşullu göreli sıklığından en az $5$ yüzde puan fazladır. (2) Buna karşın ödül alan tüm öğrenciler arasında 10. sınıf öğrencilerinin koşullu göreli sıklığı, 9. sınıf öğrencilerinin koşullu göreli sıklığından kesinlikle büyüktür. Buna göre ödül alan 9. sınıf öğrenci sayısı ($a$) kaç farklı tam sayı değeri alabilir?",
+          "table": {
+            "headers": [
+              "Sınıf Düzeyi",
+              "Ödül Aldı",
+              "Ödül Almadı",
+              "Toplam"
+            ],
+            "rows": [
+              [
+                "9. Sınıf",
+                "$a$",
+                "$100 - a$",
+                "100"
+              ],
+              [
+                "10. Sınıf",
+                "$b$",
+                "$150 - b$",
+                "150"
+              ],
+              [
+                "Toplam",
+                "110",
+                "140",
+                "250"
+              ]
+            ]
+          },
+          "options": {
+            "A": "8",
+            "B": "7",
+            "C": "9",
+            "D": "10",
+            "E": "11"
+          },
+          "answer": "A",
+          "solution": "Genel ödül alan öğrenci sayısı $250 \\cdot \\frac{44}{100} = 110$ olduğundan $a + b = 110 \\Rightarrow b = 110 - a$ ve tüm hücrelerin negatif olmaması için $0 \\le a \\le 100$ sağlanır. Birinci koşul (satır koşullu göreli sıklıkları farkı en az $5$ yüzde puan): $$\\frac{a}{100} - \\frac{110 - a}{150} \\ge \\frac{5}{100}$$ Eşitsizliğin her iki tarafı $300$ ile çarpılırsa $3a - 2(110 - a) \\ge 15 \\Rightarrow 5a - 220 \\ge 15 \\Rightarrow 5a \\ge 235 \\Rightarrow a \\ge 47$ bulunur. İkinci koşul (sütun koşullu göreli sıklık karşılaştırması): $$\\frac{b}{110} > \\frac{a}{110} \\implies 110 - a > a \\implies 2a < 110 \\implies a < 55 \\implies a \\le 54$$ İki koşul birleştirildiğinde $47 \\le a \\le 54$ elde edilir; yani $a \\in \\{47, 48, 49, 50, 51, 52, 53, 54\\}$ olmak üzere $54 - 47 + 1 = 8$ farklı tam sayı değeri vardır. (10. sınıfların toplam nüfusu daha büyük olduğundan, 9. sınıflar oransal olarak daha başarılıyken ödül alanların çoğunluğunu 10. sınıflar oluşturabilmektedir.)",
+          "trapNote": "'En az $5$ yüzde puan' ifadesindeki eşitlik durumunu ($a = 47$) dışlamak $7$'ye, 'kesinlikle büyüktür' ifadesine $a = 55$ sınırını katmak $9$'a, $5$ yüzde puan farkını unutmak ise $10$'a götürür.",
+          "verifyRef": "verify_mat_07_18"
+        }
+      ]
+    }
+  ],
+  "openEnded": [
+    {
+      "id": "MAT-07-OE1",
+      "title": "Akıllı Sulama Yöntemlerinde İki Yönlü Veri Analizi ve Simpson Paradoksu",
+      "tymmCodes": [
+        "KB2.14",
+        "KB2.16",
+        "KB2.18",
+        "MAB1",
+        "MAB3",
+        "MAB4",
+        "Veri Okuryazarlığı",
+        "Adalet"
+      ],
+      "totalPoints": 12,
+      "context": "Bir tarım araştırma enstitüsü, iki farklı akıllı sulama yönteminin (Yöntem X ve Yöntem Y) nemli ve kurak tarım parsellerindeki 'Hedef Verime Ulaşma' (Başarılı / Başarısız) performansını toplam $400$ parsel üzerinde test etmiştir. Elde edilen iki yönlü deney sonuçları aşağıdaki kümeli sütun grafiğinde verilmiştir (Nemli-X: $144$ Başarılı, $16$ Başarısız; Nemli-Y: $38$ Başarılı, $2$ Başarısız; Kurak-X: $24$ Başarılı, $16$ Başarısız; Kurak-Y: $104$ Başarılı, $56$ Başarısız).",
+      "svgSpec": {
+        "type": "groupedBarChart",
+        "title": "Parsel Türü ve Sulama Yöntemine Göre Verim Sonuçları",
+        "width": 360,
+        "height": 195,
+        "maxY": 160,
+        "stepY": 40,
+        "unit": "Parsel",
+        "categories": [
+          "Nemli-X",
+          "Nemli-Y",
+          "Kurak-X",
+          "Kurak-Y"
+        ],
+        "series": [
+          {
+            "name": "Başarılı",
+            "color": "#1D4ED8",
+            "values": [
+              144,
+              38,
+              24,
+              104
+            ]
+          },
+          {
+            "name": "Başarısız",
+            "color": "#94A3B8",
+            "values": [
+              16,
+              2,
+              16,
+              56
+            ]
+          }
+        ]
+      },
+      "parts": [
+        {
+          "label": "a",
+          "prompt": "Nemli ve kurak parseller için ayrı ayrı olmak üzere, Yöntem X ve Yöntem Y'nin alt gruplardaki koşullu başarı göreli sıklıklarını yüzde cinsinden hesaplayınız ve her iki parsel türünde hangi yöntemin daha başarılı olduğunu belirtiniz.",
+          "points": 3
+        },
+        {
+          "label": "b",
+          "prompt": "Parsel türü ayrımı yapılmadan tüm $400$ parsel birleştirildiğinde Yöntem X'in genel başarı göreli sıklığını, Yöntem Y'nin genel başarı göreli sıklığını ve tüm veri setinin marjinal başarı göreli sıklığını yüzde cinsinden bulunuz.",
+          "points": 3
+        },
+        {
+          "label": "c",
+          "prompt": "(a) ve (b) şıklarında elde edilen sonuçların neden birbiriyle çelişiyormuş gibi göründüğünü (Simpson paradoksu) karıştırıcı değişken (parsel türü) ve örneklem ağırlık dengesizliği üzerinden açıklayınız; yalnızca genel tabloya bakarak Yöntem X'i seçmenin neden hatalı olacağını gerekçelendiriniz.",
+          "points": 3
+        },
+        {
+          "label": "d",
+          "prompt": "Araştırma ekibi karıştırıcı değişken etkisini dengelemek için her iki yöntemi de eşit sayıda ($100$ nemli ve $100$ kurak) parselde deneseydi ve (a) şıkkında bulunan alt grup koşullu başarı oranları sabit kalsaydı, Yöntem X ve Yöntem Y'nin dengeli deneydeki yeni genel başarı oranları yüzde kaç olurdu? Hesaplayarak sonucu yorumlayınız.",
+          "points": 3
+        }
+      ],
+      "rubric": [
+        {
+          "criterion": "1. Alt Grup Koşullu Göreli Sıklık Hesabı (a şıkkı)",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "Nemli parsellerde X için $\\frac{144}{160} = \\%90$, Y için $\\frac{38}{40} = \\%95$; kurak parsellerde X için $\\frac{24}{40} = \\%60$, Y için $\\frac{104}{160} = \\%65$ değerlerini hatasız hesaplar ve her iki alt grupta Yöntem Y'nin önde olduğunu belirtir."
+            },
+            {
+              "label": "Kısmi",
+              "points": 1,
+              "descriptor": "Dört koşullu orandan en az ikisini doğru hesaplar ancak diğer oranlarda payda/işlem hatası yapar veya karşılaştırma sonucunu eksiktir."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Alt grup koşullu göreli sıklıklarını doğru payda ile kuramaz."
+            }
+          ]
+        },
+        {
+          "criterion": "2. Birleştirilmiş Genel ve Marjinal Oranlar (b şıkkı)",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "Yöntem X için $\\frac{168}{200} = \\%84$, Yöntem Y için $\\frac{142}{200} = \\%71$ ve tüm veri setinin marjinal başarı oranı için $\\frac{310}{400} = \\%77{,}5$ değerlerini tam olarak hesaplar."
+            },
+            {
+              "label": "Kısmi",
+              "points": 2,
+              "descriptor": "Yöntem X ($\\%84$) ve Yöntem Y ($\\%71$) genel oranlarını doğru bulur ancak genel marjinal oranı ($\\%77{,}5$) eksik veya hatalı hesaplar."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Birleştirilmiş frekans toplamlarını ve genel oranları hesaplayamaz."
+            }
+          ]
+        },
+        {
+          "criterion": "3. Simpson Paradoksu ve Karıştırıcı Değişken Gerekçelendirmesi (c şıkkı)",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "Parsel türünün karıştırıcı değişken olduğunu belirtir; Yöntem X'in $\\%80$ oranında yüksek verimli nemli parsellerde ($160/200$), Yöntem Y'nin ise $\\%80$ oranında zorlu kurak parsellerde ($160/200$) denendiğini göstererek genel sıralamanın bu ağırlık dengesizliğiyle tersine döndüğünü açıklar."
+            },
+            {
+              "label": "Kısmi",
+              "points": 1,
+              "descriptor": "Parsel sayılarının farklı olduğunu söyler ancak karıştırıcı değişken mekanizmasını veya $\\%80$ ağırlık dengesizliğini sayısal olarak gerekçelendirmez."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Paradoksu açıklayamaz veya genel tabloya göre Yöntem X'in daha iyi olduğunu savunur."
+            }
+          ]
+        },
+        {
+          "criterion": "4. Dengeli Deney Tasarımı ve Model Karşılaştırması (d şıkkı)",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "Dengeli $100+100$ dağılımda Yöntem X için $\\frac{90 + 60}{200} = \\%75$ ve Yöntem Y için $\\frac{95 + 65}{200} = \\%80$ değerlerini hesaplar; dengeli tasarımda paradoksun ortadan kalkıp Yöntem Y'nin $5$ yüzde puan üstün çıktığını yorumlar."
+            },
+            {
+              "label": "Kısmi",
+              "points": 1,
+              "descriptor": "$\\%75$ ve $\\%80$ değerlerinden yalnızca birini bulur ya da sayısal hesabı yapıp paradoksun kalktığını yorumlamaz."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Dengeli deney hesabını kuramaz."
+            }
+          ]
+        }
+      ],
+      "sampleSolution": "a) Alt grup koşullu başarı göreli sıklıklarını hesaplayalım: Nemli parsellerde Yöntem X toplam $144 + 16 = 160$ parselde $\\frac{144}{160} = \\frac{9}{10} = \\%90$, Yöntem Y ise toplam $38 + 2 = 40$ parselde $\\frac{38}{40} = \\frac{19}{20} = \\%95$ başarı sağlamıştır. Kurak parsellerde Yöntem X toplam $24 + 16 = 40$ parselde $\\frac{24}{40} = \\frac{3}{5} = \\%60$, Yöntem Y ise toplam $104 + 56 = 160$ parselde $\\frac{104}{160} = \\frac{13}{20} = \\%65$ başarı sağlamıştır. Her iki parsel türünde de Yöntem Y, Yöntem X'ten $5$ yüzde puan daha başarılıdır.\nb) Parsel türü göz ardı edilerek tüm parseller birleştirildiğinde: Yöntem X toplam $160 + 40 = 200$ parselde $144 + 24 = 168$ başarılı sonuçla $\\frac{168}{200} = \\%84$ genel başarı; Yöntem Y toplam $40 + 160 = 200$ parselde $38 + 104 = 142$ başarılı sonuçla $\\frac{142}{200} = \\%71$ genel başarı elde eder. Tüm $400$ parseldeki toplam başarılı sayısı $168 + 142 = 310$ olduğundan marjinal başarı göreli sıklığı $\\frac{310}{400} = \\%77{,}5$'tir.\nc) Her iki alt grupta Yöntem Y önde olmasına rağmen genel toplamda Yöntem X'in $\\%84 > \\%71$ ile öne geçmesi Simpson paradoksudur. Bunun nedeni karıştırıcı değişken olan parsel türünün iki yöntem arasında dengesiz dağılmasıdır: Yöntem X'in parsellerinin $\\%80$'i ($160/200$) başarı şansı doğal olarak yüksek olan nemli parsellerden seçilirken, Yöntem Y'nin parsellerinin $\\%80$'i ($160/200$) zorlu kurak parsellerden seçilmiştir. Yalnızca birleştirilmiş genel tabloya bakıp Yöntem X'i seçmek, hem nemli hem kurak arazide daha düşük performans veren bir yöntemi tercih etmek anlamına geleceğinden hatalıdır.\nd) Her iki yöntem de $100$ nemli ve $100$ kurak parselde dengeli biçimde denendiğinde mevcut koşullu oranlarla: Yöntem X için $100 \\cdot 0{,}90 + 100 \\cdot 0{,}60 = 90 + 60 = 150$ başarılı parsel, yani $\\frac{150}{200} = \\%75$; Yöntem Y için $100 \\cdot 0{,}95 + 100 \\cdot 0{,}65 = 95 + 65 = 160$ başarılı parsel, yani $\\frac{160}{200} = \\%80$ genel başarı elde edilir. Ağırlık dengesizliği giderildiğinde paradoks ortadan kalkar ve Yöntem Y gerçekte olduğu gibi $5$ yüzde puan daha üstün görünür.",
+      "verifyRef": "verify_mat_07_oe1"
+    }
+  ]
+}

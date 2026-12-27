@@ -1,0 +1,1268 @@
+{
+  "meta": {
+    "bookTitle": "MAARİF 2028 · Hibrit TYT Sayısal + Türkçe Soru Bankası",
+    "subject": "Fizik",
+    "subjectKey": "fizik",
+    "gradeLevels": [
+      10
+    ],
+    "themeNumber": 6,
+    "themeId": "FIZ-06",
+    "title": "Enerji II: İş, Güç, Mekanik Enerji ve Verimlilik",
+    "accentColor": "#0369A1",
+    "accentDark": "#0C4A6E",
+    "pastelBg": "#F0F9FF",
+    "borderColor": "#BAE6FD",
+    "estimatedPages": 7
+  },
+  "pusula": {
+    "learningOutcomes": [
+      {
+        "code": "FİZ.10.2.1",
+        "text": "İş, enerji ve güç kavramları ile bu kavramlar arasındaki ilişkileri SI birimleriyle ve vektörel bileşenlerle çözümleyebilme",
+        "processComponents": [
+          "Doğrusal yer değiştirme boyunca kuvvetin yola paralel bileşeniyle yapılan işi ($W = F \\cdot \\Delta x \\cdot \\cos\\theta$) ve sürtünmenin negatif işini hesaplar.",
+          "Kuvvet-konum ($F$-$x$) grafiğinin altındaki işaretli alanı iş-kinetik enerji teoremiyle ($W_{\\text{net}} = \\Delta E_k$) ilişkilendirir.",
+          "Ortalama güç ($P_{\\text{ort}} = \\frac{W}{\\Delta t}$) ile anlık gücü ($P = F \\cdot v$) sabit ivmeli ve sabit hızlı 1B hareketlerde ayırt eder."
+        ]
+      },
+      {
+        "code": "FİZ.10.2.2",
+        "text": "Kinetik, yerçekimi potansiyel ve yay esneklik potansiyel enerjilerinin dönüşümünü sürtünmesiz ve sürtünmeli ortamlarda modelleyebilme",
+        "processComponents": [
+          "$E_k = \\frac{1}{2}mv^2$, $E_p = mgh$ ve $E_{\\text{yay}} = \\frac{1}{2}kx^2$ ifadelerini kullanarak enerji korunumu denklemleri kurar.",
+          "Düşey yay sıkışmasında maksimum hızın denge noktasında ($mg = kx_1$), maksimum sıkışmanın ise $v = 0$ noktasında oluştuğunu ayırt eder.",
+          "Mekanik enerji-konum ($E$-$x$) grafiklerinin eğiminden sürtünme kuvvetini ve kinetik enerji farkını belirler."
+        ]
+      },
+      {
+        "code": "FİZ.10.2.3 / FİZ.10.2.4",
+        "text": "Enerji verimliliği kavramını çok kademeli sistemlerde nicel olarak hesaplayabilme ve yenilenebilir ile yenilenemez enerji kaynaklarını çevresel etkileriyle karşılaştırabilme",
+        "processComponents": [
+          "Tek ve çok kademeli dönüşümlerde verimi ($\\eta = \\frac{E_{\\text{yararlı}}}{E_{\\text{giriş}}} = \\eta_1 \\cdot \\eta_2 \\cdots$) hesaplar; kayıp enerjiyi ayrıştırır.",
+          "Kömür, doğal gaz, rüzgâr ve hidroelektrik kaynakların dönüşüm verimi ve yaşam döngüsü $\\text{CO}_2$ azaltım verilerini yorumlar."
+        ]
+      }
+    ],
+    "tymmBadges": {
+      "kb": [
+        "KB2.4",
+        "KB2.10",
+        "KB2.14",
+        "KB2.16",
+        "KB2.17",
+        "KB3.2"
+      ],
+      "alan": [
+        "FBAB2",
+        "FBAB3",
+        "FBAB4",
+        "FBAB7",
+        "FBAB8",
+        "FBAB9",
+        "FBAB10",
+        "FBAB11",
+        "FBAB12"
+      ],
+      "egilim": [
+        "E1.3",
+        "E3.6",
+        "E3.7"
+      ],
+      "sdb": [
+        "SDB1.2",
+        "SDB3.3"
+      ],
+      "ede": [
+        "Tasarruf",
+        "Sorumluluk",
+        "Çalışkanlık",
+        "Duyarlılık"
+      ],
+      "okuryazarlik": [
+        "Veri Okuryazarlığı",
+        "Görsel Okuryazarlık",
+        "Sürdürülebilirlik Okuryazarlığı"
+      ]
+    },
+    "keyFormulas": [
+      "$W = F \\cdot \\Delta x \\cdot \\cos\\theta$ ve $W_{\\text{net}} = \\Delta E_k = \\frac{1}{2}mv_{\\text{son}}^2 - \\frac{1}{2}mv_{\\text{ilk}}^2$ (SI birimi: $\\text{J} = \\text{N}\\cdot\\text{m}$).",
+      "$P_{\\text{ort}} = \\frac{W}{\\Delta t}$ ve sabit kuvvetle anlık güç $P = F \\cdot v$ (SI birimi: $\\text{W} = \\text{J/s}$).",
+      "$E_p = mgh$, $E_{\\text{yay}} = \\frac{1}{2}kx^2$ ve sürtünmeli yolda $E_{\\text{m,ilk}} + W_{\\text{dış}} = E_{\\text{m,son}} + |W_f|$.",
+      "Çok kademeli sistemlerde toplam verim: $\\eta_{\\text{top}} = \\frac{E_{\\text{yararlı}}}{E_{\\text{giriş}}} = \\eta_1 \\cdot \\eta_2 \\cdots \\eta_n$ (yüzdeler toplanmaz, çarpılır)."
+    ],
+    "trapNotes": [
+      "Yukarı açılı çekme kuvvetinde düşey bileşen ($F\\sin\\theta$) normal kuvveti azaltır; sürtünme kuvveti $f_k = \\mu_k(mg - F\\sin\\theta)$ olarak yazılmalıdır.",
+      "Kuvvet-konum grafiğinde $F = 0$ noktası cismin durduğu yer değil, hızın ve kinetik enerjinin yerel uç noktaya ulaştığı yerdir.",
+      "Aynı $F_0$ kuvvetiyle sıkıştırılan iki yayda $E_{\\text{yay}} = \\frac{F_0^2}{2k}$ olduğundan yay sabiti küçük (yumuşak) yay daha fazla enerji depolar.",
+      "Düşey yaya bırakılan cisim yaya değdiği anda değil, $mg = kx_1$ denge koşulunun sağlandığı sıkışma noktasında maksimum hıza ulaşır."
+    ]
+  },
+  "tests": [
+    {
+      "tier": 1,
+      "title": "BASAMAK 1 · HIZLI SÜREÇ GİRİŞİ",
+      "subtitle": "Vektörel İş Hesabı, Güç ve Verim Temel İlkeleri",
+      "questions": [
+        {
+          "id": "FIZ-06-01",
+          "tier": 1,
+          "tymmCodes": [
+            "KB2.4",
+            "FBAB8",
+            "E3.7"
+          ],
+          "contextTag": "İş ve Kuvvet Bileşenleri",
+          "stem": "Sürtünmeli yatay bir zeminde duran $m = 4\\text{ kg}$ kütleli bir sandık, yatayla yukarı yönde $\\alpha = 37^\\circ$ açı yapan $F = 25\\text{ N}$ büyüklüğündeki sabit kuvvetle $+x$ doğrultusunda $\\Delta x = 8\\text{ m}$ çekilmektedir. Sandık ile zemin arasındaki kinetik sürtünme katsayısı $\\mu_k = 0{,}2$ olduğuna göre ($g = 10\\text{ m/s}^2$, $\\cos 37^\\circ = 0{,}8$, $\\sin 37^\\circ = 0{,}6$), sırasıyla çekme kuvvetinin yaptığı iş, sürtünme kuvvetinin yaptığı iş ve sandık üzerinde yapılan net iş $(W_F,\\; W_f,\\; W_{\\text{net}})$ Joule cinsinden aşağıdakilerden hangisidir?",
+          "options": {
+            "A": "(200, -40, 160)",
+            "B": "(160, -40, 120)",
+            "C": "(160, -64, 96)",
+            "D": "(160, 40, 200)",
+            "E": "(120, -40, 80)"
+          },
+          "answer": "B",
+          "solution": "Çekme kuvvetinin yatay ve düşey bileşenleri $F_x = F\\cos 37^\\circ = 25 \\cdot 0{,}8 = 20\\text{ N}$ ve $F_y = F\\sin 37^\\circ = 25 \\cdot 0{,}6 = 15\\text{ N}$ olarak bulunur. Sandığın ağırlığı $G = mg = 4 \\cdot 10 = 40\\text{ N}$ olduğundan zemin tepki (normal) kuvveti $N = G - F_y = 40 - 15 = 25\\text{ N}$ olur ($N > 0$ olduğundan sandık zeminden kesilmez). Kinetik sürtünme kuvveti $f_k = \\mu_k N = 0{,}2 \\cdot 25 = 5\\text{ N}$ olup harekete zıt yöndedir. Yola dik $G$ ve $N$ kuvvetleri iş yapmaz. Böylece $W_F = F_x \\Delta x = 20 \\cdot 8 = 160\\text{ J}$, $W_f = -f_k \\Delta x = -5 \\cdot 8 = -40\\text{ J}$ ve net iş $W_{\\text{net}} = 160 - 40 = 120\\text{ J}$ elde edilir. Doğru üçlü $(160, -40, 120)$ olup cevap B seçeneğidir.",
+          "trapNote": "Yukarı açılı çekme kuvvetinde $F_y$ normal kuvveti azaltır; $N = mg = 40\\text{ N}$ almak $W_f = -64\\text{ J}$ hatasına, $\\cos 37^\\circ$ bileşenini unutmak ise $W_F = 200\\text{ J}$ hatasına yol açar.",
+          "verifyRef": "verify_fiz_06_01"
+        },
+        {
+          "id": "FIZ-06-02",
+          "tier": 1,
+          "tymmCodes": [
+            "KB2.10",
+            "FBAB2",
+            "SDB1.2"
+          ],
+          "contextTag": "İş, Güç ve Verim İlkeleri",
+          "stem": "İş, enerji, güç ve verimlilik kavramlarıyla ilgili aşağıdaki ifadeler veriliyor:\nI. Yatay ve sürtünmeli yolda sabit hızla ilerleyen bir araçta net kuvvet sıfır olduğundan motorun yaptığı iş de sıfırdır.\nII. Bir cismin kütlesi yarıya indirilip hızının büyüklüğü iki katına çıkarılırsa kinetik enerjisi iki katına çıkar.\nIII. Eşit kütleli iki yük aynı yüksekliğe sabit süratle çıkarılırken, işlemi daha kısa sürede tamamlayan vincin yararlı mekanik gücü daha büyüktür.\nIV. İki elektrik motorundan şebekeden çektiği giriş gücü daha büyük olanın enerji verimi her zaman daha yüksektir.\nBuna göre bu ifadelerden hangileri kesinlikle doğrudur?",
+          "options": {
+            "A": "Yalnız II",
+            "B": "I ve II",
+            "C": "I ve III",
+            "D": "II ve III",
+            "E": "II, III ve IV"
+          },
+          "answer": "D",
+          "solution": "I. önerme yanlıştır: Sabit hızla giden araçta net iş sıfırdır, ancak sürtünme kuvveti negatif iş ($W_f = -f_k\\Delta x$) yaptığından motor bu kaybı dengeleyen pozitif iş ($W_{\\text{motor}} = +f_k\\Delta x$) yapar. II. önerme doğrudur: $E_k' = \\frac{1}{2}\\left(\\frac{m}{2}\\right)(2v)^2 = \\frac{1}{2} \\cdot \\frac{m}{2} \\cdot 4v^2 = 2\\left(\\frac{1}{2}mv^2\\right) = 2E_k$. III. önerme doğrudur: Eşit $m$ ve $h$ için yerçekimine karşı yapılan yararlı iş $W = mgh$ aynıdır; $P_{\\text{yararlı}} = \\frac{W}{t}$ olduğundan süre $t$ azaldıkça yararlı güç büyür. IV. önerme yanlıştır: Verim $\\eta = \\frac{P_{\\text{yararlı}}}{P_{\\text{giriş}}}$ oranıdır; yüksek giriş gücü büyük ısı kaybı içeriyorsa verim düşük kalabilir. Dolayısıyla yalnızca II ve III kesinlikle doğrudur (D).",
+          "trapNote": "Net işin sıfır olması tek tek kuvvetlerin (motor ve sürtünme) iş yapmadığı anlamına gelmez; giriş gücünün büyüklüğü de tek başına verim ölçütü değildir.",
+          "verifyRef": "verify_fiz_06_02"
+        }
+      ]
+    },
+    {
+      "tier": 2,
+      "title": "BASAMAK 2 · BAĞLAM, DENEY VE VERİ",
+      "subtitle": "Grafik Yorumlama, Laboratuvar Ölçümleri ve Enerji Dönüşümleri",
+      "questions": [
+        {
+          "id": "FIZ-06-03",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.14",
+            "FBAB4",
+            "Görsel Okuryazarlık"
+          ],
+          "contextTag": "Kuvvet-Konum Grafiği",
+          "stem": "Sürtünmesiz yatay rayda $x = 0$ konumunda durgun hâlden harekete geçen $m = 2\\text{ kg}$ kütleli bir deney arabasına $+x$ doğrultusunda etki eden net kuvvetin ($F_{\\text{net}}$) konuma ($x$) bağlı grafiği şekilde verilmiştir. Buna göre arabanın $0\\text{–}14\\text{ m}$ aralığındaki hareketi boyunca ulaştığı en büyük hız $v_{\\max}$ ($\\text{m/s}$) ile $x = 14\\text{ m}$ konumundaki kinetik enerjisi $E_k(14)$ ($\\text{J}$) için $(v_{\\max},\\; E_k(14))$ ikilisi aşağıdakilerden hangisidir?",
+          "svgSpec": {
+            "type": "coordinatePlot",
+            "title": "Net Kuvvet - Konum Grafiği",
+            "width": 350,
+            "height": 215,
+            "padL": 42,
+            "padR": 40,
+            "padT": 24,
+            "padB": 30,
+            "xMin": 0,
+            "xMax": 15,
+            "yMin": -24,
+            "yMax": 26,
+            "xStep": 2,
+            "yStep": 10,
+            "xTicks": [
+              0,
+              4,
+              7,
+              9,
+              11,
+              14
+            ],
+            "yTicks": [
+              -20,
+              0,
+              12,
+              20
+            ],
+            "xLabel": "x (m)",
+            "yLabel": "F (N)",
+            "shadedPolygons": [
+              {
+                "points": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    12
+                  ],
+                  [
+                    4,
+                    20
+                  ],
+                  [
+                    7,
+                    20
+                  ],
+                  [
+                    9,
+                    0
+                  ]
+                ],
+                "fill": "#BAE6FD",
+                "opacity": 0.48
+              },
+              {
+                "points": [
+                  [
+                    9,
+                    0
+                  ],
+                  [
+                    11,
+                    -20
+                  ],
+                  [
+                    14,
+                    -20
+                  ],
+                  [
+                    14,
+                    0
+                  ]
+                ],
+                "fill": "#FECDD3",
+                "opacity": 0.52
+              }
+            ],
+            "polylines": [
+              {
+                "points": [
+                  [
+                    0,
+                    12
+                  ],
+                  [
+                    4,
+                    20
+                  ],
+                  [
+                    7,
+                    20
+                  ],
+                  [
+                    9,
+                    0
+                  ],
+                  [
+                    11,
+                    -20
+                  ],
+                  [
+                    14,
+                    -20
+                  ]
+                ],
+                "color": "#0369A1",
+                "width": 2.3
+              }
+            ],
+            "points": [
+              {
+                "x": 0,
+                "y": 12,
+                "dx": 10,
+                "dy": -7,
+                "label": "12",
+                "color": "#0369A1"
+              },
+              {
+                "x": 4,
+                "y": 20,
+                "dx": 0,
+                "dy": -9,
+                "label": "(4, 20)",
+                "color": "#0369A1"
+              },
+              {
+                "x": 7,
+                "y": 20,
+                "dx": 6,
+                "dy": -9,
+                "label": "(7, 20)",
+                "color": "#0369A1"
+              },
+              {
+                "x": 9,
+                "y": 0,
+                "dx": 8,
+                "dy": -8,
+                "label": "9",
+                "color": "#0F172A"
+              },
+              {
+                "x": 11,
+                "y": -20,
+                "dx": -8,
+                "dy": 12,
+                "label": "(11, -20)",
+                "color": "#BE123C"
+              },
+              {
+                "x": 14,
+                "y": -20,
+                "dx": -12,
+                "dy": 12,
+                "label": "(14, -20)",
+                "color": "#BE123C"
+              }
+            ],
+            "lines": [
+              {
+                "x1": 4,
+                "y1": 0,
+                "x2": 4,
+                "y2": 20,
+                "color": "#64748B",
+                "width": 1,
+                "dashed": true
+              },
+              {
+                "x1": 7,
+                "y1": 0,
+                "x2": 7,
+                "y2": 20,
+                "color": "#64748B",
+                "width": 1,
+                "dashed": true
+              },
+              {
+                "x1": 11,
+                "y1": 0,
+                "x2": 11,
+                "y2": -20,
+                "color": "#64748B",
+                "width": 1,
+                "dashed": true
+              },
+              {
+                "x1": 14,
+                "y1": 0,
+                "x2": 14,
+                "y2": -20,
+                "color": "#64748B",
+                "width": 1,
+                "dashed": true
+              }
+            ]
+          },
+          "options": {
+            "A": "(12, 64)",
+            "B": "(12, 104)",
+            "C": "(12, 144)",
+            "D": "(12, 224)",
+            "E": "(12, 84)"
+          },
+          "answer": "A",
+          "solution": "İş-kinetik enerji teoremine göre $F_{\\text{net}}$-$x$ grafiğinin altındaki işaretli alan kinetik enerji değişimini verir ($v_0 = 0 \\implies E_{k0} = 0$). Pozitif bölgelerin alanları: $[0, 4]\\text{ m}$ yamuğu $\\frac{12 + 20}{2} \\cdot 4 = 64\\text{ J}$, $[4, 7]\\text{ m}$ dikdörtgeni $3 \\cdot 20 = 60\\text{ J}$ ve $[7, 9]\\text{ m}$ üçgeni $\\frac{2 \\cdot 20}{2} = 20\\text{ J}$ olup toplam pozitif iş $W_+ = 64 + 60 + 20 = 144\\text{ J}$ olur. Net kuvvet $x = 9\\text{ m}$ sonrasında negatifleştiğinden maksimum kinetik enerji $x = 9\\text{ m}$'de $144\\text{ J}$'dür: $\\frac{1}{2}(2)v_{\\max}^2 = 144 \\implies v_{\\max} = 12\\text{ m/s}$. Negatif bölgeler: $[9, 11]\\text{ m}$ üçgeni $\\frac{2 \\cdot (-20)}{2} = -20\\text{ J}$ ve $[11, 14]\\text{ m}$ dikdörtgeni $3 \\cdot (-20) = -60\\text{ J}$ olup toplam negatif iş $-80\\text{ J}$'dür. Dolayısıyla $E_k(14) = 144 - 80 = 64\\text{ J}$ bulunur. Cevap $(12, 64)$ ile A seçeneğidir.",
+          "trapNote": "Kuvvet ekseninin altındaki $[9, 11]\\text{ m}$ üçgen alanını unutmak ($84\\text{ J}$) veya pozitif işaretli toplamak ($104\\text{ J}$, $224\\text{ J}$) sık yapılan grafik okuma hatasıdır.",
+          "verifyRef": "verify_fiz_06_03"
+        },
+        {
+          "id": "FIZ-06-04",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.16",
+            "FBAB7",
+            "Veri Okuryazarlığı"
+          ],
+          "contextTag": "Vinç Verim Deneyi",
+          "stem": "Bir laboratuvar çalışmasında X, Y ve Z elektrikli vinçleri farklı kütledeki blokları sabit süratle düşey yukarı kaldırırken ölçülen veriler tabloda verilmiştir ($g = 10\\text{ m/s}^2$). Buna göre vinçlerin enerji verimliliklerinin ($\\eta_X, \\eta_Y, \\eta_Z$) büyüklük sıralaması ve Y vincinin bu işlem boyunca ısıya/sese dönüşen toplam kayıp enerjisi ($E_{\\text{kayıp},Y}$) aşağıdakilerden hangisinde doğru verilmiştir?",
+          "table": {
+            "headers": [
+              "Vinç",
+              "Kütle (kg)",
+              "Yükselme (m)",
+              "Süre (s)",
+              "Giriş Gücü (W)"
+            ],
+            "rows": [
+              [
+                "X",
+                "120",
+                "15",
+                "20",
+                "1200"
+              ],
+              [
+                "Y",
+                "150",
+                "12",
+                "15",
+                "2000"
+              ],
+              [
+                "Z",
+                "80",
+                "20",
+                "16",
+                "1250"
+              ]
+            ]
+          },
+          "options": {
+            "A": "X > Y > Z; 8 kJ",
+            "B": "Z > Y > X; 12 kJ",
+            "C": "Z > X > Y; 12 kJ",
+            "D": "Y > Z > X; 12 kJ",
+            "E": "Z > X > Y; 6 kJ"
+          },
+          "answer": "C",
+          "solution": "Her vinç için yararlı iş $W = mgh$, yararlı güç $P_{\\text{yararlı}} = \\frac{W}{t}$ ve verim $\\eta = \\frac{P_{\\text{yararlı}}}{P_{\\text{giriş}}}$ bağıntılarıyla hesaplanır. X vinci: $W_X = 120 \\cdot 10 \\cdot 15 = 18\\,000\\text{ J}$, $P_{\\text{yarar},X} = \\frac{18\\,000}{20} = 900\\text{ W}$, $\\eta_X = \\frac{900}{1200} = 0{,}75$ ($\\text{\\%}75$). Y vinci: $W_Y = 150 \\cdot 10 \\cdot 12 = 18\\,000\\text{ J}$, $P_{\\text{yarar},Y} = \\frac{18\\,000}{15} = 1200\\text{ W}$, $\\eta_Y = \\frac{1200}{2000} = 0{,}60$ ($\\text{\\%}60$). Z vinci: $W_Z = 80 \\cdot 10 \\cdot 20 = 16\\,000\\text{ J}$, $P_{\\text{yarar},Z} = \\frac{16\\,000}{16} = 1000\\text{ W}$, $\\eta_Z = \\frac{1000}{1250} = 0{,}80$ ($\\text{\\%}80$). Dolayısıyla verim sıralaması $Z > X > Y$ olur. Y vincinin kayıp gücü $2000 - 1200 = 800\\text{ W}$ olduğundan toplam kayıp enerji $E_{\\text{kayıp},Y} = 800 \\cdot 15 = 12\\,000\\text{ J} = 12\\text{ kJ}$ bulunur (C).",
+          "trapNote": "En büyük yararlı güce sahip olan Y vincini ($1200\\text{ W}$) en verimli sanmak yaygın bir yanılgıdır; verim, yararlı gücün giriş gücüne oranıdır.",
+          "verifyRef": "verify_fiz_06_04"
+        },
+        {
+          "id": "FIZ-06-05",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.14",
+            "FBAB12",
+            "Sürdürülebilirlik Okuryazarlığı",
+            "Tasarruf"
+          ],
+          "contextTag": "Enerji Kaynakları ve Verim",
+          "stem": "Bir enerji dönüşüm raporunda kömür, doğal gaz (kombine çevrim), rüzgâr ve hidroelektrik santrallerin enerji dönüşüm verimleri ile kömür santraline ($1000\\text{ g CO}_2\\text{/kWh}$) göre yaşam döngüsü $\\text{CO}_2$ salımındaki yüzde azaltım oranları grafikte verilmiştir. $180\\text{ MWh}$ net elektrik enerjisi üretmek için rüzgâr yerine hidroelektrik seçildiğinde gerekli birincil enerji miktarındaki azalma ($\\text{MWh}$) ile kömür yerine doğal gaz seçildiğinde engellenen $\\text{CO}_2$ salımı ($\\text{ton}$) sırasıyla kaçtır?",
+          "svgSpec": {
+            "type": "groupedBarChart",
+            "title": "Enerji Kaynakları Verim ve Karbon Azaltım Karşılaştırması",
+            "width": 365,
+            "height": 200,
+            "maxY": 100,
+            "stepY": 20,
+            "unit": "(%)",
+            "categories": [
+              "Kömür",
+              "Doğal Gaz",
+              "Rüzgâr",
+              "Hidroelektrik"
+            ],
+            "series": [
+              {
+                "name": "Dönüşüm Verimi",
+                "color": "#0369A1",
+                "values": [
+                  36,
+                  60,
+                  45,
+                  90
+                ]
+              },
+              {
+                "name": "CO₂ Azaltım",
+                "color": "#0F766E",
+                "values": [
+                  0,
+                  50,
+                  98,
+                  96
+                ]
+              }
+            ]
+          },
+          "options": {
+            "A": "(100, 90)",
+            "B": "(200, 45)",
+            "C": "(200, 180)",
+            "D": "(81, 90)",
+            "E": "(200, 90)"
+          },
+          "answer": "E",
+          "solution": "Net $E_{\\text{çıkış}} = 180\\text{ MWh}$ elektrik üretimi için gereken birincil giriş enerjisi $E_{\\text{giriş}} = \\frac{E_{\\text{çıkış}}}{\\eta}$ bağıntısıyla bulunur. Rüzgârda ($\\eta = \\%45$) $E_{\\text{giriş,r}} = \\frac{180}{0{,}45} = 400\\text{ MWh}$, hidroelektrikte ($\\eta = \\%90$) ise $E_{\\text{giriş,h}} = \\frac{180}{0{,}90} = 200\\text{ MWh}$ gerekir; azalma miktarı $400 - 200 = 200\\text{ MWh}$ olur. Kömür referans salımı $1000\\text{ g CO}_2\\text{/kWh} = 1\\text{ ton CO}_2\\text{/MWh}$ olduğundan $180\\text{ MWh}$ kömür üretimi $180\\text{ ton CO}_2$ salar. Doğal gaz kömüre göre $\\%50$ azaltım sağladığından engellenen salım $180 \\cdot 0{,}50 = 90\\text{ ton}$'dur. İstenen ikili $(200, 90)$ olup doğru cevap E seçeneğidir.",
+          "trapNote": "Birincil enerjiyi bulurken çıktı enerjisini verimle çarpmak ($180 \\cdot (0{,}90 - 0{,}45) = 81$) yerine verime bölmek gerekir; ayrıca rüzgâr veriminin düşük olmasının Betz sınırıyla ilişkili fiziksel bir kısıt olduğu unutulmamalıdır.",
+          "verifyRef": "verify_fiz_06_05"
+        },
+        {
+          "id": "FIZ-06-06",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.16",
+            "FBAB3",
+            "FBAB9",
+            "E3.6"
+          ],
+          "contextTag": "Yay Enerjisi ve Sürtünme",
+          "stem": "Yatay sürtünmesiz bir bölmeden sonra uzunluğu $L = 2{,}5\\text{ m}$ olan sürtünmeli yatay bir bölge ve ardından sürtünmesiz bir rampa gelmektedir. Yay sabiti $k = 400\\text{ N/m}$ olan ağırlıksız yatay yay $x_1 = 0{,}2\\text{ m}$ sıkıştırılıp önüne $m_1 = 1\\text{ kg}$ kütleli K cismi konularak serbest bırakıldığında cisim sürtünmeli bölgede $d_1 = 2\\text{ m}$ ilerleyip duruyor. Aynı yay $x_2 = 0{,}4\\text{ m}$ sıkıştırılıp önüne $m_2 = 2\\text{ kg}$ kütleli L cismi konularak bırakılırsa (aynı $\\mu_k$, $g = 10\\text{ m/s}^2$), L cismi sürtünmeli bölgeden geçip rampada en fazla kaç metre yüksekliğe çıkar?",
+          "options": {
+            "A": "0,4",
+            "B": "0,6",
+            "C": "1,1",
+            "D": "1,2",
+            "E": "1,6"
+          },
+          "answer": "B",
+          "solution": "Birinci deney (kalibrasyon) ile sürtünme katsayısı bulunur: $E_{\\text{yay},1} = \\frac{1}{2}kx_1^2 = \\frac{1}{2}(400)(0{,}2)^2 = 8\\text{ J}$. Bu enerji tamamen sürtünmeye harcandığından $8 = \\mu_k m_1 g d_1 = \\mu_k \\cdot 1 \\cdot 10 \\cdot 2 = 20\\mu_k$ ve buradan $\\mu_k = 0{,}4$ elde edilir. İkinci deneyde yay enerjisi $E_{\\text{yay},2} = \\frac{1}{2}(400)(0{,}4)^2 = 32\\text{ J}$ olur. L cisminin $L = 2{,}5\\text{ m}$ uzunluğundaki sürtünmeli bölgede kaybettiği enerji $W_{f,2} = \\mu_k m_2 g L = 0{,}4 \\cdot 2 \\cdot 10 \\cdot 2{,}5 = 20\\text{ J}$'dür. Rampaya giriş kinetik enerjisi $32 - 20 = 12\\text{ J}$ olduğundan $m_2 g h = 12 \\implies 2 \\cdot 10 \\cdot h = 12 \\implies h = 0{,}6\\text{ m}$ bulunur (B).",
+          "trapNote": "İkinci deneyde sürtünme kuvvetinin de $m_2$ ile iki katına çıktığını unutmak ($1{,}1\\text{ m}$) veya $mgh$ yerine $gh$ yazmak ($1{,}2\\text{ m}$) en sık yapılan hatalardır.",
+          "verifyRef": "verify_fiz_06_06"
+        },
+        {
+          "id": "FIZ-06-07",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.4",
+            "FBAB8",
+            "FBAB10"
+          ],
+          "contextTag": "Sürtünmeli Eğik Düzlem",
+          "stem": "Yatayla $\\alpha = 37^\\circ$ açı yapan yeterince uzun, sürtünmeli bir eğik düzlemin tabanından $m = 2\\text{ kg}$ kütleli bir blok, yüzey boyunca yukarı doğru $v_0 = 12\\text{ m/s}$ hızla fırlatılıyor. Blok en fazla $h_1 = 4\\text{ m}$ düşey yüksekliğe çıkıp duruyor ve statik-kinetik sürtünme katsayıları eşit ($\\mu_s = \\mu_k$) olduğundan yeniden kayarak tabana dönüyor ($g = 10\\text{ m/s}^2$, $\\sin 37^\\circ = 0{,}6$, $\\cos 37^\\circ = 0{,}8$). Buna göre tüm gidiş-dönüş hareketi boyunca ısıya dönüşen toplam enerji ($\\text{J}$) ile bloğun tabana dönüş hızı ($\\text{m/s}$) sırasıyla aşağıdakilerden hangisidir?",
+          "options": {
+            "A": "(64, 4)",
+            "B": "(64, 8)",
+            "C": "(128, 8)",
+            "D": "(128, 4)",
+            "E": "(144, 0)"
+          },
+          "answer": "D",
+          "solution": "Bloğun ilk kinetik enerjisi $E_{k0} = \\frac{1}{2}(2)(12^2) = 144\\text{ J}$, tepe noktasındaki potansiyel enerjisi $E_p = mgh_1 = 2 \\cdot 10 \\cdot 4 = 80\\text{ J}$'dür. Çıkışta sürtünmeye harcanan enerji $W_{f,\\text{çıkış}} = 144 - 80 = 64\\text{ J}$ olur. Eğik düzlemde alınan yol $d = \\frac{h_1}{\\sin 37^\\circ} = \\frac{4}{0{,}6} = \\frac{20}{3}\\text{ m}$ olduğundan $f_k = \\frac{64}{20/3} = 9{,}6\\text{ N}$ bulunur ($\\mu = \\frac{9{,}6}{2 \\cdot 10 \\cdot 0{,}8} = 0{,}6 < \\tan 37^\\circ = 0{,}75$ olduğundan blok gerçekten aşağı kayar). İnişte aynı yol ve sürtünme kuvveti geçerli olduğundan $W_{f,\\text{iniş}} = 64\\text{ J}$, toplam ısı kaybı $W_{\\text{top}} = 64 + 64 = 128\\text{ J}$ olur. Tabana dönüş kinetik enerjisi $E_{k,\\text{dönüş}} = 144 - 128 = 16\\text{ J} \\implies \\frac{1}{2}(2)v_{\\text{son}}^2 = 16 \\implies v_{\\text{son}} = 4\\text{ m/s}$ olarak bulunur (D).",
+          "trapNote": "Sürtünmenin yalnızca çıkışta iş yaptığını varsaymak ($64\\text{ J}$) veya iniş kaybını tepe potansiyeli $80\\text{ J}$ yerine ilk enerji $144\\text{ J}$'den bir kez çıkarmak hatalı sonuca götürür.",
+          "verifyRef": "verify_fiz_06_07"
+        }
+      ]
+    },
+    {
+      "tier": 3,
+      "title": "BASAMAK 3 · 2028 ÖSYM TAVAN VE ZENGİNLEŞTİRME",
+      "subtitle": "Çok Adımlı Enerji Sentezi, Grafik Eğimi, Anlık Güç ve Depolama Verimi",
+      "questions": [
+        {
+          "id": "FIZ-06-08",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.14",
+            "KB2.17",
+            "FBAB4",
+            "Görsel Okuryazarlık"
+          ],
+          "contextTag": "Mekanik Enerji Grafiği",
+          "stem": "Kütlesi $m = 2\\text{ kg}$ olan bir kızağın $x = 0\\text{–}10\\text{ m}$ aralığındaki bir pistte hareketi boyunca mekanik enerjisi ($E_{\\text{m}}$) ve yerçekimi potansiyel enerjisinin ($E_{\\text{p}}$) konuma ($x$) bağlı değişim grafiği şekilde verilmiştir ($g = 10\\text{ m/s}^2$). Buna göre:\nI. $0\\text{–}4\\text{ m}$ aralığı sürtünmesizdir ve kızak $x = 4\\text{ m}$'de $10\\text{ m/s}$ sürate ulaşır.\nII. $4\\text{–}8\\text{ m}$ yatay bölmesinde kinetik sürtünme katsayısı $\\mu_k = 0{,}5$'tir.\nIII. Kızağın $x = 0$ ve $x = 10\\text{ m}$ konumlarındaki süratleri eşittir ve $6\\text{ m/s}$'dir.\nIV. $8\\text{–}10\\text{ m}$ aralığında kızak sabit süratle yükselmektedir.\nifadelerinden hangileri doğrudur?",
+          "svgSpec": {
+            "type": "coordinatePlot",
+            "title": "Mekanik ve Potansiyel Enerji - Konum Grafiği",
+            "width": 355,
+            "height": 215,
+            "padL": 42,
+            "padR": 40,
+            "padT": 24,
+            "padB": 30,
+            "xMin": 0,
+            "xMax": 11,
+            "yMin": 0,
+            "yMax": 116,
+            "xStep": 2,
+            "yStep": 20,
+            "xTicks": [
+              0,
+              4,
+              8,
+              10
+            ],
+            "yTicks": [
+              0,
+              24,
+              60,
+              100
+            ],
+            "xLabel": "x (m)",
+            "yLabel": "E (J)",
+            "polylines": [
+              {
+                "points": [
+                  [
+                    0,
+                    100
+                  ],
+                  [
+                    4,
+                    100
+                  ],
+                  [
+                    8,
+                    60
+                  ],
+                  [
+                    10,
+                    60
+                  ]
+                ],
+                "color": "#0369A1",
+                "width": 2.4,
+                "label": "E_m",
+                "labelPos": [
+                  2.2,
+                  100
+                ],
+                "labelDx": 0,
+                "labelDy": -10
+              },
+              {
+                "points": [
+                  [
+                    0,
+                    64
+                  ],
+                  [
+                    4,
+                    0
+                  ],
+                  [
+                    8,
+                    0
+                  ],
+                  [
+                    10,
+                    24
+                  ]
+                ],
+                "color": "#BE123C",
+                "width": 2.1,
+                "dashed": true,
+                "label": "E_p",
+                "labelPos": [
+                  1.5,
+                  42
+                ],
+                "labelDx": 16,
+                "labelDy": -4
+              }
+            ],
+            "points": [
+              {
+                "x": 0,
+                "y": 100,
+                "color": "#0369A1"
+              },
+              {
+                "x": 4,
+                "y": 100,
+                "color": "#0369A1"
+              },
+              {
+                "x": 8,
+                "y": 60,
+                "color": "#0369A1"
+              },
+              {
+                "x": 10,
+                "y": 60,
+                "color": "#0369A1"
+              },
+              {
+                "x": 0,
+                "y": 64,
+                "dx": 12,
+                "dy": -7,
+                "label": "64",
+                "color": "#BE123C"
+              },
+              {
+                "x": 4,
+                "y": 0,
+                "color": "#BE123C"
+              },
+              {
+                "x": 8,
+                "y": 0,
+                "color": "#BE123C"
+              },
+              {
+                "x": 10,
+                "y": 24,
+                "dx": -14,
+                "dy": -8,
+                "label": "24",
+                "color": "#BE123C"
+              }
+            ],
+            "lines": [
+              {
+                "x1": 4,
+                "y1": 0,
+                "x2": 4,
+                "y2": 100,
+                "color": "#94A3B8",
+                "width": 0.9,
+                "dashed": true
+              },
+              {
+                "x1": 8,
+                "y1": 0,
+                "x2": 8,
+                "y2": 60,
+                "color": "#94A3B8",
+                "width": 0.9,
+                "dashed": true
+              },
+              {
+                "x1": 10,
+                "y1": 0,
+                "x2": 10,
+                "y2": 60,
+                "color": "#94A3B8",
+                "width": 0.9,
+                "dashed": true
+              },
+              {
+                "x1": 0,
+                "y1": 60,
+                "x2": 8,
+                "y2": 60,
+                "color": "#94A3B8",
+                "width": 0.9,
+                "dashed": true
+              }
+            ]
+          },
+          "options": {
+            "A": "I, II ve III",
+            "B": "I ve II",
+            "C": "II ve III",
+            "D": "I ve III",
+            "E": "I, II, III ve IV"
+          },
+          "answer": "A",
+          "solution": "Her noktada kinetik enerji $E_k = E_{\\text{m}} - E_p$ bağıntısından elde edilir. I. $[0, 4]\\text{ m}$ aralığında $E_{\\text{m}} = 100\\text{ J}$ sabit olduğundan sürtünme yoktur; $x = 4\\text{ m}$'de $E_k(4) = 100 - 0 = 100\\text{ J} \\implies \\frac{1}{2}(2)v_4^2 = 100 \\implies v_4 = 10\\text{ m/s}$ (Doğru). II. $[4, 8]\\text{ m}$ aralığında $E_p = 0$ (yatay) ve $\\Delta E_{\\text{m}} = 60 - 100 = -40\\text{ J}$'dür. Sürtünme kuvveti $f_k = \\frac{|\\Delta E_{\\text{m}}|}{\\Delta x} = \\frac{40}{4} = 10\\text{ N}$ olup $\\mu_k = \\frac{f_k}{mg} = \\frac{10}{2 \\cdot 10} = 0{,}5$ bulunur (Doğru). III. $E_k(0) = 100 - 64 = 36\\text{ J}$ ve $E_k(10) = 60 - 24 = 36\\text{ J}$ olduğundan her iki konumda da $v = \\sqrt{36} = 6\\text{ m/s}$'dir (Doğru). IV. $[8, 10]\\text{ m}$ aralığında $E_k$, $60\\text{ J}$'den $36\\text{ J}$'e azaldığından kızak yavaşlamaktadır (Yanlış). Bu nedenle doğru cevap I, II ve III (A) olur.",
+          "trapNote": "Mekanik enerjinin $100\\text{ J}$'den $60\\text{ J}$'e düşmesine bakarak $x = 0$ ve $x = 10\\text{ m}$'deki süratlerin eşit olamayacağını düşünmek yanıltıcıdır; potansiyel enerji farkı süratleri eşitlemiştir.",
+          "verifyRef": "verify_fiz_06_08"
+        },
+        {
+          "id": "FIZ-06-09",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.16",
+            "KB3.2",
+            "FBAB8",
+            "FBAB10",
+            "E3.7"
+          ],
+          "contextTag": "Sabit İvmeli Hareket ve Güç",
+          "stem": "Yatay düz bir test pistinde durgun hâlden harekete geçen $m = 1000\\text{ kg}$ kütleli elektrikli araç, $t = 0\\text{–}5\\text{ s}$ aralığında sabit $a = 4\\text{ m/s}^2$ ivmeyle hızlanıyor ve $t = 5\\text{–}15\\text{ s}$ aralığında kazandığı son hızı sabit tutarak ilerliyor. Tüm hareket boyunca araca hareketine zıt yönde sabit $F_{\\text{direnç}} = 1000\\text{ N}$ direnç kuvveti etki etmektedir. Motor-aktarma verimi $\\eta = \\%90$ olduğuna göre, aracın $t = 5\\text{ s}$ anındaki anlık mekanik itme gücü ($\\text{kW}$) ile $0\\text{–}15\\text{ s}$ boyunca bataryadan çekilen toplam elektrik enerjisi ($\\text{kJ}$) sırasıyla aşağıdakilerden hangisidir?",
+          "options": {
+            "A": "(50, 500)",
+            "B": "(80, 500)",
+            "C": "(100, 500)",
+            "D": "(100, 450)",
+            "E": "(100, 405)"
+          },
+          "answer": "C",
+          "solution": "İlk aşamada ($0\\text{–}5\\text{ s}$): $F_{\\text{motor},1} - F_{\\text{direnç}} = ma \\implies F_{\\text{motor},1} = 1000 + 1000 \\cdot 4 = 5000\\text{ N}$. $t = 5\\text{ s}$ anındaki hız $v = at = 4 \\cdot 5 = 20\\text{ m/s}$ ve alınan yol $\\Delta x_1 = \\frac{1}{2}at^2 = \\frac{1}{2}(4)(25) = 50\\text{ m}$'dir. Anlık mekanik itme gücü $P_{\\text{anlık}}(5) = F_{\\text{motor},1} \\cdot v = 5000 \\cdot 20 = 100\\,000\\text{ W} = 100\\text{ kW}$ olur. İlk aşamada motorun yaptığı iş $W_1 = 5000 \\cdot 50 = 250\\text{ kJ}$'dür (iş-enerji kontrolü: $\\frac{1}{2}\\cdot 1000 \\cdot 20^2 + 1000 \\cdot 50 = 250\\text{ kJ}$). İkinci aşamada ($5\\text{–}15\\text{ s}$, sabit $20\\text{ m/s}$): $F_{\\text{motor},2} = F_{\\text{direnç}} = 1000\\text{ N}$, $\\Delta x_2 = 20 \\cdot 10 = 200\\text{ m}$ ve $W_2 = 1000 \\cdot 200 = 200\\text{ kJ}$'dür. Toplam mekanik iş $W_{\\text{top}} = 250 + 200 = 450\\text{ kJ}$ olduğundan bataryadan çekilen enerji $E_{\\text{batarya}} = \\frac{450}{0{,}90} = 500\\text{ kJ}$ bulunur (C).",
+          "trapNote": "Anlık güç yerine ortalama gücü ($50\\text{ kW}$) almak, direnç kuvvetini unutarak $F = ma = 4000\\text{ N}$ kullanmak ($80\\text{ kW}$) veya verimi bölmek yerine çarpmak ($405\\text{ kJ}$) klasik sınav tuzaklarıdır.",
+          "verifyRef": "verify_fiz_06_09"
+        },
+        {
+          "id": "FIZ-06-10",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.16",
+            "KB3.3",
+            "FBAB8",
+            "FBAB9",
+            "E1.3"
+          ],
+          "contextTag": "Düşey Yay ve Maksimum Hız",
+          "stem": "Düşey konumda tabana sabitlenmiş, yay sabiti $k = 50\\text{ N/m}$ olan ağırlıksız bir yayın üst ucundan $h = 0{,}6\\text{ m}$ yükseklikteki $m = 2\\text{ kg}$ kütleli bir blok serbest bırakılıyor. Hava direnci önemsiz olduğuna göre ($g = 10\\text{ m/s}^2$), hareket boyunca bloğun ulaştığı en büyük kinetik enerji $E_{k,\\max}$ ($\\text{J}$) ile yayın en fazla sıkışma miktarı $x_{\\max}$ ($\\text{m}$) sırasıyla aşağıdakilerden hangisidir?",
+          "options": {
+            "A": "(12, 1,2)",
+            "B": "(20, 1,2)",
+            "C": "(16, 0,4)",
+            "D": "(16, 0,8)",
+            "E": "(16, 1,2)"
+          },
+          "answer": "E",
+          "solution": "Blok yaya değdikten sonra aşağı doğru hızlanmaya devam eder; çünkü başlangıçta ağırlık ($mg = 20\\text{ N}$) yay kuvvetinden ($kx$) büyüktür. Hızın en büyük olduğu an net kuvvetin sıfırlandığı denge noktasıdır: $kx_1 = mg \\implies 50x_1 = 20 \\implies x_1 = 0{,}4\\text{ m}$. Enerji korunumuyla $E_{k,\\max} = mg(h + x_1) - \\frac{1}{2}kx_1^2 = 20(0{,}6 + 0{,}4) - 25(0{,}16) = 20 - 4 = 16\\text{ J}$ bulunur. Yayın en fazla sıkıştığı $x_{\\max}$ noktasında anlık hız sıfırdır: $mg(h + x_{\\max}) = \\frac{1}{2}kx_{\\max}^2 \\implies 20(0{,}6 + x_{\\max}) = 25x_{\\max}^2$. Sadeleştirilirse $5x_{\\max}^2 - 4x_{\\max} - 2{,}4 = 0$ denkleminin pozitif kökü $x_{\\max} = \\frac{4 + \\sqrt{16 + 48}}{10} = \\frac{4 + 8}{10} = 1{,}2\\text{ m}$ elde edilir. Doğru ikili $(16,\\; 1{,}2)$ ile E seçeneğidir.",
+          "trapNote": "Maksimum kinetik enerjinin yaya ilk değme anında ($12\\text{ J}$) oluştuğunu sanmak veya maksimum sıkışmayı denge noktasının iki katı ($2x_1 = 0{,}8\\text{ m}$) almak, $h > 0$ serbest düşme koşulunda yanlıştır.",
+          "verifyRef": "verify_fiz_06_10"
+        },
+        {
+          "id": "FIZ-06-11",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.14",
+            "FBAB4",
+            "FBAB11",
+            "Görsel Okuryazarlık"
+          ],
+          "contextTag": "Yay Kuvvet-Uzama Grafiği",
+          "stem": "Kütlesiz K ve L yaylarına uygulanan kuvvetin sıkışma miktarına ($x$) bağlı grafiği verilmiştir. Yatay sürtünmesiz düzlemdeki K yayı $F_0 = 60\\text{ N}$ kuvvetle sıkıştırılıp önüne $m_K = 1{,}5\\text{ kg}$ kütleli bir blok, L yayı ise aynı $F_0 = 60\\text{ N}$ kuvvetle sıkıştırılıp önüne $m_L = 1\\text{ kg}$ kütleli bir blok konularak serbest bırakılıyor. Yaylardan ayrılan bloklar sürtünmesiz kavisli raylarla düşey yukarı yönlendirilerek sırasıyla $h_K$ ve $h_L$ maksimum yüksekliklerine çıkıyor. Buna göre $\\left(\\frac{E_L}{E_K},\\; \\frac{h_L}{h_K}\\right)$ oranı aşağıdakilerden hangisidir?",
+          "svgSpec": {
+            "type": "coordinatePlot",
+            "title": "K ve L Yayları Kuvvet-Sıkışma Grafiği",
+            "width": 340,
+            "height": 205,
+            "padL": 42,
+            "padR": 40,
+            "padT": 22,
+            "padB": 30,
+            "xMin": 0,
+            "xMax": 0.45,
+            "yMin": 0,
+            "yMax": 135,
+            "xStep": 0.1,
+            "yStep": 30,
+            "xTicks": [
+              0,
+              0.2,
+              0.4
+            ],
+            "yTicks": [
+              0,
+              30,
+              60,
+              90,
+              120
+            ],
+            "xLabel": "x (m)",
+            "yLabel": "F (N)",
+            "lines": [
+              {
+                "x1": 0,
+                "y1": 0,
+                "x2": 0.4,
+                "y2": 120,
+                "color": "#0369A1",
+                "width": 2.3,
+                "label": "K yayı",
+                "labelT": 0.72,
+                "labelDx": -20,
+                "labelDy": -10
+              },
+              {
+                "x1": 0,
+                "y1": 0,
+                "x2": 0.4,
+                "y2": 60,
+                "color": "#BE123C",
+                "width": 2.2,
+                "dashed": true,
+                "label": "L yayı",
+                "labelT": 0.78,
+                "labelDx": 14,
+                "labelDy": 12
+              },
+              {
+                "x1": 0.2,
+                "y1": 0,
+                "x2": 0.2,
+                "y2": 60,
+                "color": "#94A3B8",
+                "width": 0.9,
+                "dashed": true
+              },
+              {
+                "x1": 0.4,
+                "y1": 0,
+                "x2": 0.4,
+                "y2": 120,
+                "color": "#94A3B8",
+                "width": 0.9,
+                "dashed": true
+              },
+              {
+                "x1": 0,
+                "y1": 60,
+                "x2": 0.4,
+                "y2": 60,
+                "color": "#94A3B8",
+                "width": 0.9,
+                "dashed": true
+              }
+            ],
+            "points": [
+              {
+                "x": 0.2,
+                "y": 60,
+                "color": "#0369A1"
+              },
+              {
+                "x": 0.4,
+                "y": 120,
+                "dx": -14,
+                "dy": -8,
+                "label": "(0,4; 120)",
+                "color": "#0369A1"
+              },
+              {
+                "x": 0.2,
+                "y": 30,
+                "color": "#BE123C"
+              },
+              {
+                "x": 0.4,
+                "y": 60,
+                "dx": -2,
+                "dy": -10,
+                "label": "(0,4; 60)",
+                "color": "#BE123C"
+              }
+            ]
+          },
+          "options": {
+            "A": "(1/2, 3/4)",
+            "B": "(1, 3/2)",
+            "C": "(2, 2)",
+            "D": "(2, 3)",
+            "E": "(4, 6)"
+          },
+          "answer": "D",
+          "solution": "$F$-$x$ doğrularının eğimlerinden yay sabitleri $k_K = \\frac{120}{0{,}4} = 300\\text{ N/m}$ ve $k_L = \\frac{60}{0{,}4} = 150\\text{ N/m}$ olarak okunur. Her iki yay aynı $F_0 = 60\\text{ N}$ kuvvetle sıkıştırıldığında $x_K = \\frac{60}{300} = 0{,}2\\text{ m}$ ve $x_L = \\frac{60}{150} = 0{,}4\\text{ m}$ olur. Depolanan esneklik enerjileri grafik üçgen alanlarından $E_K = \\frac{1}{2}(0{,}2)(60) = 6\\text{ J}$ ve $E_L = \\frac{1}{2}(0{,}4)(60) = 12\\text{ J}$ (kontrol: $E = \\frac{F_0^2}{2k}$) olduğundan $\\frac{E_L}{E_K} = \\frac{12}{6} = 2$ bulunur. Sürtünmesiz kavisli rayda $h = \\frac{E}{mg}$ olduğundan $h_K = \\frac{6}{1{,}5 \\cdot 10} = 0{,}4\\text{ m}$ ve $h_L = \\frac{12}{1 \\cdot 10} = 1{,}2\\text{ m}$ olup $\\frac{h_L}{h_K} = \\frac{1{,}2}{0{,}4} = 3$ elde edilir (D).",
+          "trapNote": "Eşit kuvvet altında sert (büyük $k$'lı) yayın daha çok enerji depolayacağını düşünmek terstir; $E = \\frac{F^2}{2k}$ nedeniyle yumuşak yay daha fazla sıkışıp daha fazla enerji depolar.",
+          "verifyRef": "verify_fiz_06_11"
+        },
+        {
+          "id": "FIZ-06-12",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.16",
+            "KB3.2",
+            "FBAB12",
+            "Sürdürülebilirlik Okuryazarlığı",
+            "Tasarruf"
+          ],
+          "contextTag": "Pompaj Depolamalı Verim Zinciri",
+          "stem": "Bir ada mikro şebekesinde gündüz rüzgâr türbinlerinden üretilen $E_0 = 1000\\text{ MJ}$ fazla elektrik enerjisi, gece kullanılmak üzere pompaj depolamalı hidroelektrik santralde (PHES) $h = 50\\text{ m}$ yükseklikteki üst rezervuara su pompalanarak depolanmaktadır ($g = 10\\text{ m/s}^2$). Pompa-motor grubunun verimi $\\eta_{\\text{pompa}} = \\%80$, gece suyu elektriğe çeviren türbin-jeneratör grubunun verimi $\\eta_{\\text{türbin}} = \\%90$ ve elektriği adadaki evlere ulaştıran gece iletim hattının verimi $\\eta_{\\text{hat}} = \\%90$'dır. Buna göre üst rezervuara pompalanan su kütlesi ($\\text{ton}$) ile evlere ulaşan gece elektriğine eşdeğer enerjiyi $\\%36$ verimli bir kömür santralinden üretmek için gereken yakıt enerjisi ($\\text{MJ}$) sırasıyla aşağıdakilerden hangisidir?",
+          "options": {
+            "A": "(1440, 1800)",
+            "B": "(1600, 1800)",
+            "C": "(2000, 1800)",
+            "D": "(1600, 2000)",
+            "E": "(1296, 1800)"
+          },
+          "answer": "B",
+          "solution": "Pompalama aşamasında depolanan yerçekimi potansiyel enerjisi $E_p = E_0 \\cdot \\eta_{\\text{pompa}} = 1000 \\cdot 0{,}80 = 800\\text{ MJ} = 800 \\cdot 10^6\\text{ J}$ olur. $E_p = mgh$ bağıntısından su kütlesi $m = \\frac{800 \\cdot 10^6}{10 \\cdot 50} = 1{,}6 \\cdot 10^6\\text{ kg} = 1600\\text{ ton}$ olarak bulunur. Gece türbin çıkışında $E_{\\text{türbin}} = 800 \\cdot 0{,}90 = 720\\text{ MJ}$ ve iletim hattı sonunda evlere ulaşan enerji $E_{\\text{ev}} = 720 \\cdot 0{,}90 = 648\\text{ MJ}$'dür (toplam çevrim verimi $\\eta_{\\text{top}} = 0{,}80 \\cdot 0{,}90 \\cdot 0{,}90 = \\%64{,}8$). Aynı $648\\text{ MJ}$ enerjiyi $\\%36$ verimli kömür santralinden üretmek için gereken birincil yakıt enerjisi $E_{\\text{kömür}} = \\frac{648}{0{,}36} = 1800\\text{ MJ}$ olur. Doğru ikili $(1600, 1800)$ ile B seçeneğidir.",
+          "trapNote": "Gece kayıplarını (türbin ve hat) pompalanan su kütlesi hesabına katmak ($1440$ veya $1296\\text{ ton}$), iletim hattı verimini atlamak ($2000\\text{ MJ}$) veya kademeli verimleri toplamak yaygın hatalardır.",
+          "verifyRef": "verify_fiz_06_12"
+        }
+      ]
+    }
+  ],
+  "openEnded": [
+    {
+      "id": "FIZ-06-OE1",
+      "title": "Elektrikli Raylı Deney Aracı: Kuvvet-Konum, Enerji ve Verimlilik Analizi",
+      "tymmCodes": [
+        "KB2.14",
+        "KB2.16",
+        "KB3.2",
+        "FBAB4",
+        "FBAB8",
+        "FBAB12",
+        "Veri Okuryazarlığı",
+        "Tasarruf"
+      ],
+      "totalPoints": 12,
+      "context": "Bir üniversitenin fizik laboratuvarında geliştirilen $m = 4\\text{ kg}$ kütleli elektrikli raylı test aracı, sürtünmeli yatay bir ray üzerinde $x = 0$ konumunda durgun hâlden harekete geçiriliyor. Araca hareket yönünde ($+x$) etki eden motor itme kuvvetinin ($F_{\\text{itme}}$) konuma ($x$) bağlı grafiği aşağıda verilmiştir. Ray ile araç arasındaki kinetik sürtünme kuvveti tüm yatay yol boyunca sabit ve büyüklüğü $f_k = 12\\text{ N}$'dur. Araç $x = 12\\text{ m}$ noktasına ulaştığında motor kapatılmakta ve araç buradan itibaren sürtünmesiz kavisli bir rampaya tırmanmaktadır ($g = 10\\text{ m/s}^2$).",
+      "svgSpec": {
+        "type": "coordinatePlot",
+        "title": "Motor İtme Kuvveti - Konum Grafiği",
+        "width": 355,
+        "height": 205,
+        "padL": 42,
+        "padR": 40,
+        "padT": 22,
+        "padB": 30,
+        "xMin": 0,
+        "xMax": 13,
+        "yMin": 0,
+        "yMax": 42,
+        "xStep": 2,
+        "yStep": 12,
+        "xTicks": [
+          0,
+          4,
+          8,
+          12
+        ],
+        "yTicks": [
+          0,
+          12,
+          16,
+          24,
+          36
+        ],
+        "xLabel": "x (m)",
+        "yLabel": "F (N)",
+        "shadedPolygons": [
+          {
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                16
+              ],
+              [
+                4,
+                36
+              ],
+              [
+                8,
+                36
+              ],
+              [
+                12,
+                12
+              ],
+              [
+                12,
+                0
+              ]
+            ],
+            "fill": "#BAE6FD",
+            "opacity": 0.45
+          }
+        ],
+        "polylines": [
+          {
+            "points": [
+              [
+                0,
+                16
+              ],
+              [
+                4,
+                36
+              ],
+              [
+                8,
+                36
+              ],
+              [
+                12,
+                12
+              ]
+            ],
+            "color": "#0369A1",
+            "width": 2.4
+          }
+        ],
+        "lines": [
+          {
+            "x1": 4,
+            "y1": 0,
+            "x2": 4,
+            "y2": 36,
+            "color": "#64748B",
+            "width": 0.9,
+            "dashed": true
+          },
+          {
+            "x1": 8,
+            "y1": 0,
+            "x2": 8,
+            "y2": 36,
+            "color": "#64748B",
+            "width": 0.9,
+            "dashed": true
+          },
+          {
+            "x1": 12,
+            "y1": 0,
+            "x2": 12,
+            "y2": 12,
+            "color": "#64748B",
+            "width": 0.9,
+            "dashed": true
+          },
+          {
+            "x1": 0,
+            "y1": 12,
+            "x2": 12,
+            "y2": 12,
+            "color": "#BE123C",
+            "width": 1.3,
+            "dashed": true,
+            "label": "f_k = 12 N",
+            "labelT": 0.35,
+            "labelDy": -8
+          }
+        ],
+        "points": [
+          {
+            "x": 0,
+            "y": 16,
+            "dx": 10,
+            "dy": -7,
+            "label": "16",
+            "color": "#0369A1"
+          },
+          {
+            "x": 4,
+            "y": 36,
+            "dx": 0,
+            "dy": -9,
+            "label": "(4, 36)",
+            "color": "#0369A1"
+          },
+          {
+            "x": 8,
+            "y": 36,
+            "dx": 0,
+            "dy": -9,
+            "label": "(8, 36)",
+            "color": "#0369A1"
+          },
+          {
+            "x": 12,
+            "y": 12,
+            "dx": -14,
+            "dy": -9,
+            "label": "(12, 12)",
+            "color": "#0369A1"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "label": "a",
+          "prompt": "Grafikten yararlanarak $0\\text{–}12\\text{ m}$ aralığında itme kuvvetinin yaptığı işi ($W_{\\text{itme}}$), sürtünme kuvvetinin yaptığı işi ($W_f$) ve araç üzerindeki net işi ($W_{\\text{net}}$) hesaplayınız.",
+          "points": 3
+        },
+        {
+          "label": "b",
+          "prompt": "Aracın $x = 12\\text{ m}$ konumundaki süratini ($v_{12}$) ve sürtünmesiz kavisli rampada ulaşabileceği en büyük düşey yüksekliği ($h_{\\max}$) bulunuz.",
+          "points": 3
+        },
+        {
+          "label": "c",
+          "prompt": "Araç $0\\text{–}12\\text{ m}$ aralığını $t = 8\\text{ s}$'de tamamladığına göre motorun ortalama mekanik itme gücünü ($P_{\\text{itme}}$) hesaplayınız. Bu sürede bataryadan $430\\text{ J}$ elektrik enerjisi çekildiğine göre motor verimini ($\\eta_{\\text{motor}}$) ve bataryadan rampadaki potansiyel enerjiye toplam sistem verimini ($\\eta_{\\text{top}}$) bulunuz.",
+          "points": 3
+        },
+        {
+          "label": "d",
+          "prompt": "Araç rampada en üst noktadan geri kayarak $x = 12\\text{ m}$'ye motor kapalı şekilde döndükten sonra aynı sürtünmeli yatay rayda ($f_k = 12\\text{ N}$) en fazla kaç metre ilerleyip durur? Bu mesafenin $12\\text{ m}$'den uzun olmasının fiziksel nedenini açıklayınız.",
+          "points": 3
+        }
+      ],
+      "rubric": [
+        {
+          "criterion": "a) Grafik alanı ile işlerin ve net işin hesabı",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "$W_{\\text{itme}} = 344\\text{ J}$, $W_f = -144\\text{ J}$ ve $W_{\\text{net}} = 200\\text{ J}$ değerlerinin üçünü de doğru işlem adımlarıyla bulur."
+            },
+            {
+              "label": "Kısmi",
+              "points": 2,
+              "descriptor": "Bölge alanlarını doğru kurar ancak tek bir aritmetik veya sürtünme işareti hatası yapar."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 1,
+              "descriptor": "Yalnızca $W_{\\text{itme}}$ veya yalnızca $W_f$ değerini doğru hesaplar."
+            },
+            {
+              "label": "Boş/Yanlış",
+              "points": 0,
+              "descriptor": "Doğru fiziksel bağıntı veya alan hesabı sunmaz."
+            }
+          ]
+        },
+        {
+          "criterion": "b) İş-enerji teoremiyle sürat ve rampa yüksekliği",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "$v_{12} = 10\\text{ m/s}$ ve $h_{\\max} = 5\\text{ m}$ sonuçlarını enerji korunumuyla eksiksiz bulur."
+            },
+            {
+              "label": "Kısmi",
+              "points": 2,
+              "descriptor": "İki nicelikten birini doğru, diğerinde basit işlem hatası yaparak bulur."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 1,
+              "descriptor": "Enerji denklemini doğru yazar ancak sayısal çözüme ulaşamaz."
+            },
+            {
+              "label": "Boş/Yanlış",
+              "points": 0,
+              "descriptor": "Kinetik veya potansiyel enerji dönüşümünü kuramaz."
+            }
+          ]
+        },
+        {
+          "criterion": "c) Ortalama güç ve iki farklı verim tanımının ayrımı",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "$P_{\\text{itme}} = 43\\text{ W}$, $\\eta_{\\text{motor}} = \\%80$ ve $\\eta_{\\text{top}} \\approx \\%46{,}5$ ($200/430$) değerlerini doğru ayırır."
+            },
+            {
+              "label": "Kısmi",
+              "points": 2,
+              "descriptor": "Üç nicelikten ikisini doğru hesaplar."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 1,
+              "descriptor": "Yalnızca ortalama gücü veya tek bir verimi doğru hesaplar."
+            },
+            {
+              "label": "Boş/Yanlış",
+              "points": 0,
+              "descriptor": "Güç ve verim bağıntılarını doğru kullanamaz."
+            }
+          ]
+        },
+        {
+          "criterion": "d) Dönüşteki duruş mesafesi ve fiziksel gerekçe",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "$d_{\\text{dur}} = \\frac{50}{3}\\text{ m}$ ($\\approx 16{,}7\\text{ m}$) sonucunu bulur ve ileri harekette biriken $200\\text{ J}$ net enerjinin $12\\text{ m}$'deki $144\\text{ J}$ kayıptan büyük olduğunu açıklar."
+            },
+            {
+              "label": "Kısmi",
+              "points": 2,
+              "descriptor": "Mesafeyi doğru bulur ancak fiziksel gerekçeyi eksik bırakır (veya tersi)."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 1,
+              "descriptor": "$E_p = f_k d_{\\text{dur}}$ eşitliğini yazar fakat sayısal/kavramsal sonuca gitmez."
+            },
+            {
+              "label": "Boş/Yanlış",
+              "points": 0,
+              "descriptor": "Dönüş hareketinde enerji kaybını modelleyemez."
+            }
+          ]
+        }
+      ],
+      "sampleSolution": "a) İtme kuvveti-konum grafiğinin altındaki üç bölgenin alanı toplanır: $[0, 4]\\text{ m}$ yamuğu $\\frac{16+36}{2}\\cdot 4 = 104\\text{ J}$, $[4, 8]\\text{ m}$ dikdörtgeni $4 \\cdot 36 = 144\\text{ J}$, $[8, 12]\\text{ m}$ yamuğu $\\frac{36+12}{2}\\cdot 4 = 96\\text{ J}$. Toplam itme işi $W_{\\text{itme}} = 104 + 144 + 96 = 344\\text{ J}$ olur. Sürtünme işi $W_f = -f_k \\cdot 12 = -12 \\cdot 12 = -144\\text{ J}$ ve net iş $W_{\\text{net}} = 344 - 144 = 200\\text{ J}$ bulunur. b) Durgun hâlden başlandığından $E_k(12) = W_{\\text{net}} = 200\\text{ J}$'dür: $\\frac{1}{2}(4)v_{12}^2 = 200 \\implies v_{12} = 10\\text{ m/s}$. Sürtünmesiz rampada mekanik enerji korunur: $mgh_{\\max} = 200 \\implies 4 \\cdot 10 \\cdot h_{\\max} = 200 \\implies h_{\\max} = 5\\text{ m}$. c) Motorun ortalama mekanik itme gücü $P_{\\text{itme}} = \\frac{W_{\\text{itme}}}{t} = \\frac{344}{8} = 43\\text{ W}$'tır. Motor verimi $\\eta_{\\text{motor}} = \\frac{344}{430} = 0{,}80$ ($\\text{\\%}80$), bataryadan rampadaki yararlı potansiyel enerjiye toplam sistem verimi ise $\\eta_{\\text{top}} = \\frac{200}{430} = \\frac{20}{43} \\approx \\%46{,}5$ olur (sürtünme kaybı ek olarak sistem verimini düşürür). d) Araç rampadan geri indiğinde $x = 12\\text{ m}$'de yine $200\\text{ J}$ kinetik enerjiye sahiptir. Motor kapalıyken tüm enerji sürtünmeye harcanır: $200 = f_k \\cdot d_{\\text{dur}} = 12 \\cdot d_{\\text{dur}} \\implies d_{\\text{dur}} = \\frac{50}{3}\\text{ m} \\approx 16{,}7\\text{ m}$. İleri harekette itme kuvveti $12\\text{ m}$ boyunca $344\\text{ J}$ iş yaparak sürtünme kaybından ($144\\text{ J}$) daha fazla enerji ($200\\text{ J}$) biriktirdiği için araç durana dek $12\\text{ m}$'den daha uzun yol kat eder.",
+      "verifyRef": "verify_fiz_06_oe1"
+    }
+  ]
+}

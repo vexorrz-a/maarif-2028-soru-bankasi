@@ -1,0 +1,1600 @@
+{
+  "meta": {
+    "bookTitle": "MAARİF 2028 : HİBRİT TYT SAYISAL + TÜRKÇE SORU BANKASI",
+    "subject": "Matematik",
+    "subjectKey": "matematik",
+    "gradeLevels": [
+      9,
+      10
+    ],
+    "themeNumber": 5,
+    "themeId": "MAT-05",
+    "title": "Algoritma, Bilişim ve Mantıksal Çıkarım",
+    "accentColor": "#1D4ED8",
+    "accentDark": "#1E3A8A",
+    "pastelBg": "#EFF6FF",
+    "borderColor": "#BFDBFE",
+    "estimatedPages": 14
+  },
+  "pusula": {
+    "learningOutcomes": [
+      {
+        "code": "MAT.9.5.1 / MAT.10.3.2",
+        "text": "Algoritmik yapıları (koşul, döngü, akış şeması, sözde kod) çözümleyebilme ve günlük yaşam problemlerini algoritmik dile dönüştürebilme",
+        "processComponents": [
+          "Verilen akış şemasını veya sözde kodu izleme tablosuyla (trace) adım adım takip eder.",
+          "Döngü değişmezini (invariant) ve modüler periyodu belirleyerek büyük iterasyonların çıktısını hesaplar.",
+          "Algoritmadaki mantıksal hatayı veya ters girdi kümesini sınır koşullarıyla bulur."
+        ]
+      },
+      {
+        "code": "MAT.9.5.2",
+        "text": "Önermeler, bileşik mantık kapıları ve niceleyiciler ($\\forall, \\exists$) yardımıyla matematiksel akıl yürütme yapabilme",
+        "processComponents": [
+          "Koşullu önerme ($p \\Rightarrow q$), karşıt ters ve De Morgan kurallarıyla mantıksal denklikleri kurar.",
+          "Sonlu evrensel ve varlıksal ifadelerde karşıt örnek (counterexample) veya sağlama sayısını tespit eder."
+        ]
+      }
+    ],
+    "tymmBadges": {
+      "kb": [
+        "KB2.4",
+        "KB2.10",
+        "KB2.16",
+        "KB2.19",
+        "KB3.2"
+      ],
+      "alan": [
+        "MAB1",
+        "MAB2",
+        "MAB4"
+      ],
+      "egilim": [
+        "E1.3",
+        "E3.6",
+        "E3.7"
+      ],
+      "sdb": [
+        "SDB1.2",
+        "SDB3.3"
+      ],
+      "ede": [
+        "Sorumluluk",
+        "Dürüstlük"
+      ],
+      "okuryazarlik": [
+        "Dijital Okuryazarlık",
+        "Veri Okuryazarlığı"
+      ]
+    },
+    "keyFormulas": [
+      "$p \\Rightarrow q \\equiv p' \\lor q \\equiv q' \\Rightarrow p'$ (Karşıt ters her zaman asıl önermeye denktir.)",
+      "$(p \\Rightarrow q)' \\equiv p \\land q'$ ve $(\\forall x,\\, P(x))' \\equiv \\exists x,\\, P'(x)$",
+      "Sıralı $N$ elemanlı dizide ikili arama (binary search) en kötü durumda $\\lceil \\log_2(N+1) \\rceil$ karşılaştırma yapar.",
+      "Döngülü algoritmalarda durum uzayı sonluysa (ör. mod $m$), dizi mutlaka periyodik hâle gelir."
+    ],
+    "trapNotes": [
+      "Koşullu önerme $p \\Rightarrow q$ yalnızca $p=1, q=0$ iken yanlıştır; $p=0$ iken önerme her durumda doğrudur.",
+      "Akış şemasında $< $ ile $\\le$ sınır değerleri ve döngü güncelleme sırası (artırmadan önce/sonra kontrol) sonucu değiştirir.",
+      "Açgözlü (greedy) algoritma her adımda yerel en küçüğü seçer, ancak toplam maliyette küresel en iyiyi garanti etmez."
+    ]
+  },
+  "tests": [
+    {
+      "tier": 1,
+      "title": "TEST 01 · KAVRAMA VE SÜREÇ GİRİŞİ",
+      "subtitle": "Algoritma İzleme, Temel Mantık Denklikleri ve Niceleyiciler",
+      "questions": [
+        {
+          "id": "MAT-05-01",
+          "tier": 1,
+          "tymmCodes": [
+            "KB2.4",
+            "MAB1",
+            "E3.7"
+          ],
+          "contextTag": "Algoritma İzleme",
+          "stem": "Aşağıdaki sözde kod çalıştırıldığında döngü sonlandığı anda $s$ değişkeninin değeri kaç olur?",
+          "codeBlock": "GİRİŞ: n = 29, s = 0\nDÖNGÜ (n >= 4 iken):\n  EĞER n mod 3 == 0 İSE:\n    n <- n / 3\n  DEĞİLSE:\n    n <- n - 2\n  s <- s + n\nYAZDIR s",
+          "options": {
+            "A": "35",
+            "B": "36",
+            "C": "39",
+            "D": "41",
+            "E": "42"
+          },
+          "answer": "C",
+          "solution": "Başlangıçta $n=29, s=0$.\n1. adım: $29 \\ge 4$ ve $29 \\not\\equiv 0 \\pmod 3 \\Rightarrow n = 29 - 2 = 27$, $s = 0 + 27 = 27$.\n2. adım: $27 \\ge 4$ ve $27 \\equiv 0 \\pmod 3 \\Rightarrow n = 27 / 3 = 9$, $s = 27 + 9 = 36$.\n3. adım: $9 \\ge 4$ ve $9 \\equiv 0 \\pmod 3 \\Rightarrow n = 9 / 3 = 3$, $s = 36 + 3 = 39$.\n$n=3 < 4$ olduğu için döngü sonlanır ve $s=39$ yazdırılır.",
+          "trapNote": "İlk adımda $n$'in 27 olduktan sonra hem $s$'ye eklenmesine hem de bir sonraki adımda $3$'e bölünmesine dikkat edin; $29$'u $s$'ye eklemeyin.",
+          "verifyRef": "verify_mat_05_01"
+        },
+        {
+          "id": "MAT-05-02",
+          "tier": 1,
+          "tymmCodes": [
+            "KB2.16",
+            "MAB1",
+            "E3.6"
+          ],
+          "contextTag": "Koşullu Önerme & De Morgan",
+          "stem": "Bir veri doğrulama kuralında:\n$p$: \"Girdi tam sayıdır.\"\n$q$: \"Girdi pozitiftir.\"\n$r$: \"Sistem onay verir.\"\nönermeleri tanımlanıyor. Kuralın olumsuzunu ifade eden $((p \\land q') \\Rightarrow r)'$ bileşik önermesi aşağıdakilerden hangisine denktir?",
+          "options": {
+            "A": "$p' \\lor q \\lor r$",
+            "B": "$p \\land q' \\land r'$",
+            "C": "$p \\land q \\land r'$",
+            "D": "$(p' \\lor q) \\land r'$",
+            "E": "$p \\land (q' \\lor r')$"
+          },
+          "answer": "B",
+          "solution": "Koşullu önermenin değili $(A \\Rightarrow B)' \\equiv A \\land B'$ kuralıyla bulunur.\nBurada $A = (p \\land q')$ ve $B = r$ olduğundan:\n$((p \\land q') \\Rightarrow r)' \\equiv (p \\land q') \\land r' \\equiv p \\land q' \\land r'$ elde edilir.",
+          "trapNote": "De Morgan uygularken dışarıdaki $A \\Rightarrow B$ yapısını doğrudan parçalarsanız $(p' \\lor q)$ hatasına düşersiniz; önce $(A \\Rightarrow B)' \\equiv A \\land B'$ uygulanır.",
+          "verifyRef": "verify_mat_05_02"
+        },
+        {
+          "id": "MAT-05-03",
+          "tier": 1,
+          "tymmCodes": [
+            "KB2.19",
+            "MAB1",
+            "E3.1"
+          ],
+          "contextTag": "Niceleyiciler",
+          "stem": "$D = \\{-3, -2, -1, 0, 1, 2, 3, 4\\}$ kümesi üzerinde tanımlı:\nI. $\\exists x \\in D,\\; x^2 + 1 = 0$\nII. $\\forall x \\in D,\\; (x > 1 \\Rightarrow x^2 > x)$\nIII. $\\exists x \\in D,\\; (x \\le 0 \\land x^3 > x)$\nIV. $\\forall x \\in D,\\; (x^2 - x \\ge 0)$\nifadelerinden hangilerinin doğruluk değeri $1$ (Doğru) dir?",
+          "options": {
+            "A": "Yalnız II",
+            "B": "II ve III",
+            "C": "I ve IV",
+            "D": "II ve IV",
+            "E": "II, III ve IV"
+          },
+          "answer": "D",
+          "solution": "I. Gerçel/tam sayıların karesi negatif olamayacağından $x^2+1=0$ denklemini sağlayan eleman yoktur (0).\nII. $x>1$ şartını sağlayan $x \\in \\{2,3,4\\}$ için sırasıyla $4>2, 9>3, 16>4$ sağlanır; $x \\le 1$ için ise ön bileşen yanlış olduğundan koşullu önerme yine doğrudur (1).\nIII. $x \\le 0$ elemanları $\\{-3,-2,-1,0\\}$ için $x^3$ değerleri sırasıyla $-27, -8, -1, 0$ olup hiçbiri $x$'ten büyük değildir (0).\nIV. $x(x-1) \\ge 0$ eşitsizliği tüm tam sayılar için geçerlidir (1). Doğru olanlar II ve IV'tür.",
+          "trapNote": "Negatif tam sayılarda $x^3 > x$ sanılabilir; oysa $-2$'nin küpü $-8 < -2$'dir. Küpün sayıdan büyük olması $-1 < x < 0$ aralığında gerçekleşir.",
+          "verifyRef": "verify_mat_05_03"
+        },
+        {
+          "id": "MAT-05-04",
+          "tier": 1,
+          "tymmCodes": [
+            "KB2.4",
+            "MAB2",
+            "E3.7"
+          ],
+          "contextTag": "Koşullu Döngü",
+          "stem": "Başlangıçta $s = 1$ olarak atanan bir algoritma, $k$ değişkenini $1$'den $6$'ya kadar (1 ve 6 dâhil) birer artırarak aşağıdaki adımları uyguluyor:\n- $k$ tek sayı ise $s$ değeri $2s - 1$ ile güncellenir.\n- $k$ çift sayı ise $s$ değeri $s + k$ ile güncellenir.\nDöngü bittiğinde $s$ kaç olur?",
+          "options": {
+            "A": "15",
+            "B": "17",
+            "C": "19",
+            "D": "21",
+            "E": "23"
+          },
+          "answer": "E",
+          "solution": "Adım adım izleme:\n$k=1$ (tek): $s = 2(1)-1 = 1$\n$k=2$ (çift): $s = 1+2 = 3$\n$k=3$ (tek): $s = 2(3)-1 = 5$\n$k=4$ (çift): $s = 5+4 = 9$\n$k=5$ (tek): $s = 2(9)-1 = 17$\n$k=6$ (çift): $s = 17+6 = 23$.",
+          "trapNote": "Tek adımlarda bir önceki $s$ yerine başlangıçtaki $s=1$ değerini kullanmak yaygın bir dikkatsizlik hatasıdır.",
+          "verifyRef": "verify_mat_05_04"
+        }
+      ]
+    },
+    {
+      "tier": 2,
+      "title": "TEST 02 · BAĞLAM, VERİ VE ÇOKLU ADIM UYGULAMALARI",
+      "subtitle": "Akış Şemaları, Mantık Kapıları, İkili Arama, Özyineleme ve Veri Tabloları",
+      "questions": [
+        {
+          "id": "MAT-05-05",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.10",
+            "KB3.2",
+            "MAB2",
+            "Dijital Okuryazarlık"
+          ],
+          "contextTag": "Enerji Tarifesi Akış Şeması",
+          "stem": "Bir akıllı sayaç fatura algoritmasının akış şeması aşağıda verilmiştir. Gece tarifesi seçili ($g = 1$) iken faturası $840$ TL çıkan bir abonenin aylık tüketimi ($t$ kWh) kaçtır?",
+          "svgSpec": {
+            "type": "flowchart",
+            "width": 340,
+            "height": 335,
+            "nodes": [
+              {
+                "id": "S",
+                "kind": "start",
+                "label": "BAŞLA (t, g)",
+                "x": 110,
+                "y": 22
+              },
+              {
+                "id": "D1",
+                "kind": "decision",
+                "label": "t <= 150 ?",
+                "x": 110,
+                "y": 82,
+                "w": 116,
+                "h": 46
+              },
+              {
+                "id": "P1",
+                "kind": "process",
+                "label": "u = 2t",
+                "x": 265,
+                "y": 82,
+                "w": 96,
+                "h": 34
+              },
+              {
+                "id": "D2",
+                "kind": "decision",
+                "label": "t <= 300 ?",
+                "x": 110,
+                "y": 154,
+                "w": 116,
+                "h": 46
+              },
+              {
+                "id": "P2",
+                "kind": "process",
+                "label": "u = 300 + 3(t-150)",
+                "x": 265,
+                "y": 154,
+                "w": 124,
+                "h": 36
+              },
+              {
+                "id": "P3",
+                "kind": "process",
+                "label": "u = 750 + 5(t-300)",
+                "x": 110,
+                "y": 222,
+                "w": 128,
+                "h": 36
+              },
+              {
+                "id": "D3",
+                "kind": "decision",
+                "label": "g == 1 ?",
+                "x": 110,
+                "y": 284,
+                "w": 106,
+                "h": 42
+              },
+              {
+                "id": "P4",
+                "kind": "process",
+                "label": "u = u * 4 / 5",
+                "x": 265,
+                "y": 284,
+                "w": 106,
+                "h": 34
+              },
+              {
+                "id": "E",
+                "kind": "end",
+                "label": "BİTİR (u)",
+                "x": 265,
+                "y": 325,
+                "w": 96,
+                "h": 24
+              }
+            ],
+            "edges": [
+              {
+                "from": "S",
+                "to": "D1",
+                "fromSide": "bottom",
+                "toSide": "top"
+              },
+              {
+                "from": "D1",
+                "to": "P1",
+                "fromSide": "right",
+                "toSide": "left",
+                "label": "Evet"
+              },
+              {
+                "from": "D1",
+                "to": "D2",
+                "fromSide": "bottom",
+                "toSide": "top",
+                "label": "Hayır"
+              },
+              {
+                "from": "D2",
+                "to": "P2",
+                "fromSide": "right",
+                "toSide": "left",
+                "label": "Evet"
+              },
+              {
+                "from": "D2",
+                "to": "P3",
+                "fromSide": "bottom",
+                "toSide": "top",
+                "label": "Hayır"
+              },
+              {
+                "from": "P3",
+                "to": "D3",
+                "fromSide": "bottom",
+                "toSide": "top"
+              },
+              {
+                "from": "P1",
+                "to": "D3",
+                "fromSide": "right",
+                "toSide": "right",
+                "route": "right-loop",
+                "offset": 26,
+                "laneX": 334
+              },
+              {
+                "from": "P2",
+                "to": "D3",
+                "fromSide": "right",
+                "toSide": "right",
+                "route": "right-loop",
+                "labelDy": -4,
+                "laneX": 334
+              },
+              {
+                "from": "D3",
+                "to": "P4",
+                "fromSide": "right",
+                "toSide": "left",
+                "label": "Evet"
+              },
+              {
+                "from": "D3",
+                "to": "E",
+                "fromSide": "bottom",
+                "toSide": "left",
+                "route": "ortho",
+                "label": "Hayır"
+              },
+              {
+                "from": "P4",
+                "to": "E",
+                "fromSide": "bottom",
+                "toSide": "top"
+              }
+            ]
+          },
+          "options": {
+            "A": "318",
+            "B": "345",
+            "C": "360",
+            "D": "375",
+            "E": "390"
+          },
+          "answer": "C",
+          "solution": "Gece tarifesi ($g=1$) seçili olduğu için son adımda indirim uygulanmış ve $u_{\\text{son}} = \\frac{4}{5} u_{\\text{önce}} = 840$ olmuştur. Buradan indirim öncesi tutar $u_{\\text{önce}} = 840 \\cdot \\frac{5}{4} = 1050$ TL bulunur.\nİlk kademe maksimum $2\\cdot 150 = 300$ TL, ikinci kademe maksimum $300 + 3\\cdot 150 = 750$ TL olduğundan $1050$ TL üçüncü kademeye aittir:\n$750 + 5(t - 300) = 1050 \\Rightarrow 5(t - 300) = 300 \\Rightarrow t - 300 = 60 \\Rightarrow t = 360$ kWh.",
+          "trapNote": "$840$ sayısını doğrudan $750 + 5(t-300)$ denklemine eşitlerseniz $318$ bulursunuz; bu değer $g=0$ içindir, oysa soruda $g=1$ verilmiştir.",
+          "verifyRef": "verify_mat_05_05"
+        },
+        {
+          "id": "MAT-05-06",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.16",
+            "MAB1",
+            "E3.7"
+          ],
+          "contextTag": "Modüler Durum Döngüsü",
+          "stem": "Başlangıç değerleri $x = 2$ ve $y = 1$ olan bir şifreleme döngüsünde her adımda eş zamanlı olarak:\n$$x_{\\text{yeni}} = (x + 2y) \\bmod 7, \\qquad y_{\\text{yeni}} = (2x + y) \\bmod 7$$\ngüncellemesi yapılıyor. 10. adımın sonunda $x \\cdot y$ çarpımı kaç olur?",
+          "options": {
+            "A": "0",
+            "B": "6",
+            "C": "12",
+            "D": "15",
+            "E": "20"
+          },
+          "answer": "B",
+          "solution": "Adımları eş zamanlı hesaplayalım:\n0. adım: $(2, 1)$\n1. adım: $(2+2, 4+1) \\bmod 7 = (4, 5)$\n2. adım: $(4+10, 8+5) \\bmod 7 = (0, 6)$\n3. adım: $(0+12, 0+6) \\bmod 7 = (5, 6)$\n4. adım: $(5+12, 10+6) \\bmod 7 = (3, 2)$\n5. adım: $(3+4, 6+2) \\bmod 7 = (0, 1)$\n6. adım: $(0+2, 0+1) \\bmod 7 = (2, 1)$.\nPeriyot $6$ olduğundan 10. adım, $10 \\equiv 4 \\pmod 6$ gereği 4. adımla aynıdır: $(x, y) = (3, 2)$ ve $x \\cdot y = 6$.",
+          "trapNote": "$y_{\\text{yeni}}$ hesaplanırken güncellenmiş $x_{\\text{yeni}}$ değil, o adımın başındaki eski $x$ kullanılmalıdır (eş zamanlı güncelleme).",
+          "verifyRef": "verify_mat_05_06"
+        },
+        {
+          "id": "MAT-05-07",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.5",
+            "KB2.16",
+            "MAB3",
+            "Dijital Okuryazarlık"
+          ],
+          "contextTag": "İkili Bit Maskesi",
+          "stem": "Bir sunucu erişim sisteminde 5 yetki biti $0$'dan $31$'e kadar tam sayılarla kodlanmıştır:\n- Okuma ($O$): $1$, Yazma ($Y$): $2$, Çalıştırma ($\\text{Ç}$): $4$, Yönetici ($M$): $8$, Denetim ($D$): $16$.\nErişim kuralı: \"$(M \\text{ veya } (O \\land Y))$ doğru olmalı ve ayrıca $(\\text{Ç} \\text{ olup } D \\text{ olmama})$ durumu gerçekleşmemelidir.\" Buna göre $0$ ile $31$ arasındaki kaç farklı tam sayı kodu sisteme erişebilir?",
+          "options": {
+            "A": "12",
+            "B": "14",
+            "C": "15",
+            "D": "16",
+            "E": "18"
+          },
+          "answer": "C",
+          "solution": "Koşul iki bağımsız parçaya ayrılır:\n1) $M \\lor (O \\land Y)$ koşulu $(M, O, Y)$ üçlüsünün $2^3=8$ durumundan hangilerinde sağlanır? $M=1$ ise 4 durumun tamamı sağlanır; $M=0$ iken $O=Y=1$ olmalıdır (1 durum). Toplam $5$ geçerli $(M, O, Y)$ üçlüsü vardır.\n2) $(\\text{Ç} \\land D')'$ yani $\\text{Ç} \\Rightarrow D$ koşulu $(\\text{Ç}, D)$ ikilisinin $4$ durumundan $(\\text{Ç}=1, D=0)$ hariç $3$ durumda sağlanır.\nÇarpma ilkesiyle $5 \\times 3 = 15$ farklı kod erişim izni alır.",
+          "trapNote": "Koşulları ayrı ayrı sayıp toplamak yerine bağımsız bit gruplarının durum sayılarını çarpmalısınız.",
+          "verifyRef": "verify_mat_05_07"
+        },
+        {
+          "id": "MAT-05-08",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.4",
+            "MAB2",
+            "E3.7"
+          ],
+          "contextTag": "İkili Arama (Binary Search)",
+          "stem": "Küçükten büyüğe sıralı $A = [4, 9, 13, 18, 25, 31, 37, 42, 49, 55, 61, 68, 74, 83, 91]$ dizisinde `hedef = 61` aranmaktadır. Algoritma her adımda `orta = floor((alt + ust) / 2)` indisini kontrol etmekte ve başlangıçta `alt = 0`, `ust = 14` almaktadır. `61` bulunana kadar kontrol edilen tüm orta elemanların toplamı kaçtır?",
+          "options": {
+            "A": "214",
+            "B": "226",
+            "C": "234",
+            "D": "241",
+            "E": "249"
+          },
+          "answer": "B",
+          "solution": "0 tabanlı indislerle adım adım izleyelim:\n1. `alt=0, ust=14` $\\Rightarrow$ `orta=7`, $A[7]=42 < 61$ (`alt=8`).\n2. `alt=8, ust=14` $\\Rightarrow$ `orta=11`, $A[11]=68 > 61$ (`ust=10`).\n3. `alt=8, ust=10` $\\Rightarrow$ `orta=9`, $A[9]=55 < 61$ (`alt=10`).\n4. `alt=10, ust=10` $\\Rightarrow$ `orta=10`, $A[10]=61$ bulundu!\nKontrol edilen orta elemanların toplamı: $42 + 68 + 55 + 61 = 226$.",
+          "trapNote": "Aranan $61$ değerinin kendisi de 4. karşılaştırmada orta eleman olarak kontrol edildiği için toplama dâhil edilmelidir.",
+          "verifyRef": "verify_mat_05_08"
+        },
+        {
+          "id": "MAT-05-09",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.16",
+            "MAB3",
+            "Görsel Okuryazarlık"
+          ],
+          "contextTag": "Mantık Kapısı Devresi",
+          "stem": "Şekildeki $p, q, r \\in \\{0, 1\\}$ girişli mantık devresinde kapılar standart bileşik önerme kurallarıyla çalışmaktadır. Buna göre devrenin çıkışının $0$ (Yanlış) olduğu kaç farklı $(p, q, r)$ giriş üçlüsü vardır?",
+          "svgSpec": {
+            "type": "logicCircuit",
+            "width": 310,
+            "height": 135,
+            "inputs": [
+              {
+                "id": "p",
+                "label": "p",
+                "x": 22,
+                "y": 26
+              },
+              {
+                "id": "q",
+                "label": "q",
+                "x": 22,
+                "y": 64
+              },
+              {
+                "id": "r",
+                "label": "r",
+                "x": 22,
+                "y": 106
+              }
+            ],
+            "gates": [
+              {
+                "id": "G1",
+                "kind": "VEYA",
+                "x": 115,
+                "y": 45
+              },
+              {
+                "id": "G2",
+                "kind": "DEĞİL",
+                "x": 115,
+                "y": 106
+              },
+              {
+                "id": "G3",
+                "kind": "İSE",
+                "x": 215,
+                "y": 74
+              }
+            ],
+            "connections": [
+              {
+                "from": "p",
+                "to": "G1",
+                "portOffset": -6
+              },
+              {
+                "from": "q",
+                "to": "G1",
+                "portOffset": 6
+              },
+              {
+                "from": "r",
+                "to": "G2",
+                "portOffset": 0
+              },
+              {
+                "from": "G1",
+                "to": "G3",
+                "portOffset": -6
+              },
+              {
+                "from": "G2",
+                "to": "G3",
+                "portOffset": 6
+              },
+              {
+                "from": "G3",
+                "to": "OUT",
+                "portOffset": 0
+              }
+            ],
+            "output": {
+              "label": "S",
+              "x": 286,
+              "y": 74
+            }
+          },
+          "options": {
+            "A": "1",
+            "B": "2",
+            "C": "3",
+            "D": "4",
+            "E": "5"
+          },
+          "answer": "C",
+          "solution": "Devrenin çıkış önermesi $S \\equiv (p \\lor q) \\Rightarrow r'$ biçimindedir.\nKoşullu önerme $A \\Rightarrow B$ yalnızca $A=1$ ve $B=0$ olduğunda $0$ olur.\nBuradan $p \\lor q = 1$ ve $r' = 0 \\Rightarrow r = 1$ olmalıdır.\n$p \\lor q = 1$ koşulunu sağlayan $(p, q)$ ikilileri $(1,0), (0,1), (1,1)$ olmak üzere $3$ tanedir; $r=1$ sabit olduğundan çıkışın $0$ olduğu $3$ farklı üçlü vardır.",
+          "trapNote": "`İSE` kapısının sırası önemlidir: üst giriş $G_1$ ön bileşen, alt giriş $G_2$ art bileşendir; tersine çevirirseniz yanlış sonuca ulaşırsınız.",
+          "verifyRef": "verify_mat_05_09"
+        },
+        {
+          "id": "MAT-05-10",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.4",
+            "KB2.7",
+            "MAB2"
+          ],
+          "contextTag": "Sıralama Karmaşıklığı",
+          "stem": "Bir kabarcık sıralama (Bubble Sort) algoritması, $L = [5, 2, 6, 1, 4, 3]$ listesini küçükten büyüğe sıralamak için yalnızca soldaki eleman sağdakinden büyük olduğunda komşu iki elemanı yer değiştirmektedir. Sıralama tamamlanana kadar toplam kaç yer değiştirme (swap) işlemi yapılır?",
+          "options": {
+            "A": "5",
+            "B": "6",
+            "C": "7",
+            "D": "8",
+            "E": "9"
+          },
+          "answer": "E",
+          "solution": "Komşu yer değiştirme sayısı, listedeki terslik (inversion) sayısına tam olarak eşittir.\nHer elemanın kendisinden sağda kalan daha küçük eleman sayısı:\n$5$'in sağında $\\{2,1,4,3\\} \\to 4$\n$2$'nin sağında $\\{1\\} \\to 1$\n$6$'nın sağında $\\{1,4,3\\} \\to 3$\n$1$'in sağında $\\emptyset \\to 0$\n$4$'ün sağında $\\{3\\} \\to 1$\n$3$'ün sağında $\\emptyset \\to 0$.\nToplam yer değiştirme sayısı: $4 + 1 + 3 + 0 + 1 + 0 = 9$.",
+          "trapNote": "Sıralama turlarını tek tek simüle ederken bir önceki turda yer değiştirmiş elemanların yeni konumunu kaçırmamak için terslik sayımı en güvenli yöntemdir.",
+          "verifyRef": "verify_mat_05_10"
+        },
+        {
+          "id": "MAT-05-11",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.10",
+            "MAB1",
+            "E3.7"
+          ],
+          "contextTag": "Özyinelemeli Fonksiyon",
+          "stem": "Pozitif tam sayılar üzerinde çalışan özyinelemeli bir `F(n)` algoritması:\n`F(1) = 2`, `F(2) = 5` ve $n \\ge 3$ için `F(n) = F(n - 1) + 2 * F(n - 2) - 1`\nbiçiminde tanımlanmıştır. Buna göre `F(7)` değeri kaçtır?",
+          "options": {
+            "A": "128",
+            "B": "135",
+            "C": "142",
+            "D": "151",
+            "E": "164"
+          },
+          "answer": "A",
+          "solution": "Alt problemlere göre sırayla hesaplayalım:\n$F(1) = 2$\n$F(2) = 5$\n$F(3) = 5 + 2(2) - 1 = 8$\n$F(4) = 8 + 2(5) - 1 = 17$\n$F(5) = 17 + 2(8) - 1 = 32$\n$F(6) = 32 + 2(17) - 1 = 65$\n$F(7) = 65 + 2(32) - 1 = 128$.",
+          "trapNote": "Her adımdaki $-1$ düzeltme terimini unutmak veya katsayıyı $F(n-1)$'e uygulamak sonucu değiştirir.",
+          "verifyRef": "verify_mat_05_11"
+        },
+        {
+          "id": "MAT-05-12",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.7",
+            "KB2.17",
+            "MAB4",
+            "Veri Okuryazarlığı"
+          ],
+          "contextTag": "Algoritma Verimlilik Analizi",
+          "stem": "Dört farklı sıralama algoritmasının iki farklı girdi boyutu ($N = 100$ ve $N = 400$) için gerçekleştirdiği toplam karşılaştırma sayıları grafikte gösterilmiştir. Girdi $4$ katına çıktığında karşılaştırma sayısı en düşük oranda artan algoritma hangisidir ve bu artış oranı kaçtır?",
+          "svgSpec": {
+            "type": "groupedBarChart",
+            "width": 325,
+            "height": 175,
+            "title": "Algoritma Karşılaştırma Sayıları",
+            "maxY": 600,
+            "stepY": 150,
+            "categories": [
+              "Alg-1",
+              "Alg-2",
+              "Alg-3",
+              "Alg-4"
+            ],
+            "series": [
+              {
+                "name": "N = 100",
+                "color": "#93C5FD",
+                "values": [
+                  40,
+                  60,
+                  50,
+                  80
+                ]
+              },
+              {
+                "name": "N = 400",
+                "color": "#1D4ED8",
+                "values": [
+                  480,
+                  300,
+                  450,
+                  360
+                ]
+              }
+            ]
+          },
+          "options": {
+            "A": "Alg-2, 5 kat",
+            "B": "Alg-4, 4,5 kat",
+            "C": "Alg-3, 9 kat",
+            "D": "Alg-2, 4,5 kat",
+            "E": "Alg-4, 4 kat"
+          },
+          "answer": "B",
+          "solution": "Her algoritma için $N=400$ değerini $N=100$ değerine oranlayalım:\n- Alg-1: $480 / 40 = 12$ kat\n- Alg-2: $300 / 60 = 5$ kat\n- Alg-3: $450 / 50 = 9$ kat\n- Alg-4: $360 / 80 = 4,5$ kat.\n$N=400$'de mutlak değeri en düşük olan Alg-2 ($300$) olsa da artış oranı en düşük olan **Alg-4 ($4,5$ kat)** olur.",
+          "trapNote": "Mutlak yüksekliği en az olan sütuna (Alg-2 = 300) aldanmayın; soru artış oranını sormaktadır.",
+          "verifyRef": "verify_mat_05_12"
+        },
+        {
+          "id": "MAT-05-13",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.19",
+            "MAB1",
+            "E3.9"
+          ],
+          "contextTag": "Karşıt Örnek Doğrulaması",
+          "stem": "$S = \\{-4, -3, -2, -1, 1, 2, 3, 4\\}$ evrensel kümesi üzerinde tanımlı $P(x): (x^2 > 5 \\Rightarrow x > 2)$ açık önermesini YANLIŞ yapan karşıt örneklerin toplamı kaçtır?",
+          "options": {
+            "A": "-9",
+            "B": "-7",
+            "C": "-5",
+            "D": "0",
+            "E": "3"
+          },
+          "answer": "B",
+          "solution": "$P(x)$'in yanlış olması için $x^2 > 5$ doğru ve $x > 2$ yanlış olmalıdır, yani $x^2 > 5$ ve $x \\le 2$.\n$S$ içindeki elemanları test edelim:\n- $x=-4$: $16 > 5$ ve $-4 \\le 2$ (sağlar)\n- $x=-3$: $9 > 5$ ve $-3 \\le 2$ (sağlar)\n- $x \\in \\{-2, -1, 1, 2\\}$: $x^2 \\le 4 \\not> 5$ (sağlamaz)\n- $x \\in \\{3, 4\\}$: $x > 2$ doğru olduğundan $P(x)$ doğrudur.\nKarşıt örnekler $\\{-4, -3\\}$ olup toplamları $-7$'dir.",
+          "trapNote": "$x=-2$ ve $x=2$ için $x^2=4 < 5$ olduğundan $P(x)$ koşulu yanlış değildir.",
+          "verifyRef": "verify_mat_05_13"
+        }
+      ]
+    },
+    {
+      "tier": 3,
+      "title": "TEST 03 · 2028 ÖSYM TAVAN MUHAKEME VE ZENGİNLEŞTİRME",
+      "subtitle": "İç İçe Döngü Sayımı, Ters Mühendislik, Döngü Değişmezi, Çizge Eniyileme ve AYT Sınırında Sentez",
+      "questions": [
+        {
+          "id": "MAT-05-14",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.4",
+            "KB3.2",
+            "MAB1",
+            "E1.3"
+          ],
+          "contextTag": "İç İçe Döngü Toplamı",
+          "stem": "Aşağıdaki iç içe döngü algoritması çalıştırıldığında `T` toplam değişkeninin son değeri kaç olur?",
+          "codeBlock": "T <- 0\ni = 1'den 12'ye kadar:\n  j = i'den 12'ye kadar:\n    EĞER (i + j) mod 3 == 0 İSE:\n      T <- T + (j - i)\nYAZDIR T",
+          "options": {
+            "A": "88",
+            "B": "92",
+            "C": "94",
+            "D": "96",
+            "E": "102"
+          },
+          "answer": "C",
+          "solution": "$1 \\le i \\le j \\le 12$ ikililerini $i$ değerlerinin $3$'e bölümünden kalanlara göre gruplayalım: her kalan sınıfında $\\{0,1,2\\} \\pmod 3$ tam $4$'er eleman vardır.\n- $i \\equiv 0 \\pmod 3$ ($i \\in \\{3,6,9,12\\}$): $j \\equiv 0$ olmalı. Farklar $(6-3)+(9-3)+(12-3)+(9-6)+(12-6)+(12-9) = 3(1+2+3+1+2+1) = 30$.\n- $i \\equiv 1 \\pmod 3$ ($i \\in \\{1,4,7,10\\}$) ile $j \\equiv 2 \\pmod 3$ ($j \\in \\{2,5,8,11\\}$): $j > i$ olan çiftler $(1,2),(1,5),(1,8),(1,11); (4,5),(4,8),(4,11); (7,8),(7,11); (10,11)$. Farklar $(1+4+7+10)+(1+4+7)+(1+4)+1 = 22+12+5+1 = 40$.\n- $i \\equiv 2 \\pmod 3$ ($i \\in \\{2,5,8,11\\}$) ile $j \\equiv 1 \\pmod 3$ ($j \\in \\{4,7,10\\}$): $j > i$ olan çiftler $(2,4),(2,7),(2,10); (5,7),(5,10); (8,10)$. Farklar $(2+5+8)+(2+5)+2 = 15+7+2 = 24$.\nToplam $T = 30 + 40 + 24 = 94$.",
+          "trapNote": "$(i, j)$ seçerken $j \\ge i$ koşulunu unutup $i \\equiv 2, j \\equiv 1$ durumunda $j=1$'i de sayarsanız negatif fark eklemiş olursunuz.",
+          "verifyRef": "verify_mat_05_14"
+        },
+        {
+          "id": "MAT-05-15",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.10",
+            "KB3.2",
+            "MAB1",
+            "E3.6"
+          ],
+          "contextTag": "Akış Şeması Ters Mühendislik",
+          "stem": "Şekildeki akış şemasına $1$ ile $100$ arasındaki (1 ve 100 dâhil) tam sayılar tek tek girdi olarak veriliyor. Kaç farklı başlangıç $n$ değeri için çıktı $5$'e tam bölünür?",
+          "svgSpec": {
+            "type": "flowchart",
+            "width": 335,
+            "height": 278,
+            "nodes": [
+              {
+                "id": "S",
+                "kind": "start",
+                "label": "GİRİŞ: n ∈ [1,100]",
+                "x": 110,
+                "y": 22,
+                "w": 124,
+                "h": 28
+              },
+              {
+                "id": "D1",
+                "kind": "decision",
+                "label": "n çift mi?",
+                "x": 110,
+                "y": 80,
+                "w": 114,
+                "h": 44
+              },
+              {
+                "id": "P1",
+                "kind": "process",
+                "label": "n <- n / 2",
+                "x": 255,
+                "y": 80,
+                "w": 100,
+                "h": 34
+              },
+              {
+                "id": "P2",
+                "kind": "process",
+                "label": "n <- n + 7",
+                "x": 110,
+                "y": 144,
+                "w": 100,
+                "h": 34
+              },
+              {
+                "id": "D2",
+                "kind": "decision",
+                "label": "3 | n ?",
+                "x": 110,
+                "y": 212,
+                "w": 110,
+                "h": 44
+              },
+              {
+                "id": "P3",
+                "kind": "process",
+                "label": "n <- n / 3",
+                "x": 255,
+                "y": 212,
+                "w": 100,
+                "h": 34
+              },
+              {
+                "id": "P4",
+                "kind": "process",
+                "label": "n <- 2n - 1",
+                "x": 110,
+                "y": 262,
+                "w": 100,
+                "h": 26
+              },
+              {
+                "id": "E",
+                "kind": "end",
+                "label": "ÇIKTI n",
+                "x": 255,
+                "y": 262,
+                "w": 92,
+                "h": 24
+              }
+            ],
+            "edges": [
+              {
+                "from": "S",
+                "to": "D1",
+                "fromSide": "bottom",
+                "toSide": "top"
+              },
+              {
+                "from": "D1",
+                "to": "P1",
+                "fromSide": "right",
+                "toSide": "left",
+                "label": "Evet"
+              },
+              {
+                "from": "D1",
+                "to": "P2",
+                "fromSide": "bottom",
+                "toSide": "top",
+                "label": "Hayır"
+              },
+              {
+                "from": "P1",
+                "to": "D2",
+                "fromSide": "bottom",
+                "toSide": "top",
+                "route": "step-mid",
+                "midY": 175
+              },
+              {
+                "from": "P2",
+                "to": "D2",
+                "fromSide": "bottom",
+                "toSide": "top"
+              },
+              {
+                "from": "D2",
+                "to": "P3",
+                "fromSide": "right",
+                "toSide": "left",
+                "label": "Evet"
+              },
+              {
+                "from": "D2",
+                "to": "P4",
+                "fromSide": "bottom",
+                "toSide": "top",
+                "label": "Hayır"
+              },
+              {
+                "from": "P3",
+                "to": "E",
+                "fromSide": "bottom",
+                "toSide": "top"
+              },
+              {
+                "from": "P4",
+                "to": "E",
+                "fromSide": "right",
+                "toSide": "left"
+              }
+            ]
+          },
+          "options": {
+            "A": "19",
+            "B": "20",
+            "C": "21",
+            "D": "22",
+            "E": "24"
+          },
+          "answer": "A",
+          "solution": "İlk blok sonrası elde edilen ara değer $m$: $n$ çiftse $m = n/2 \\in \\{1,\\dots,50\\}$; $n$ tekse $m = n+7 \\in \\{8,10,\\dots,106\\}$ (tümü çift!).\nİkinci blokta çıktı $5$'e bölünüyorsa:\n- Durum 1 ($3 \\mid m$): $m/3 \\equiv 0 \\pmod 5 \\iff m \\equiv 0 \\pmod{15}$.\n  * $n$ çiftse $n/2 \\in \\{15, 30, 45\\} \\Rightarrow n \\in \\{30, 60, 90\\}$ ($3$ adet).\n  * $n$ tekse $n+7$ çift ve $15$'in katı $\\Rightarrow n+7 \\in \\{30, 60, 90\\} \\Rightarrow n \\in \\{23, 53, 83\\}$ ($3$ adet).\n- Durum 2 ($3 \\nmid m$): $2m - 1 \\equiv 0 \\pmod 5 \\iff m \\equiv 3 \\pmod 5$.\n  * $n$ çiftse $n/2 \\equiv 3 \\pmod 5$ ve $3 \\nmid (n/2)$: $m \\in \\{3,8,13,18,23,28,33,38,43,48\\}$ içinden $3$'ün katları $\\{3,18,33,48\\}$ çıkarılır, $6$ değer kalır ($n \\in \\{16,26,46,56,76,86\\}$).\n  * $n$ tekse $m = n+7$ çift olduğundan $m \\in \\{8,18,28,38,48,58,68,78,88,98\\}$ olur. $3$'ün katı $\\{18,48,78\\}$ çıkarılır, $7$ değer kalır ($n \\in \\{1,21,31,51,61,81,91\\}$).\nToplam: $3 + 3 + 6 + 7 = 19$ farklı başlangıç değeri vardır.",
+          "trapNote": "$m \\equiv 3 \\pmod 5$ durumunda $3 \\mid m$ olanları (15'in değil, 3'ün katlarını) elemeyi unutmayın.",
+          "verifyRef": "verify_mat_05_15"
+        },
+        {
+          "id": "MAT-05-16",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.10",
+            "KB2.16",
+            "MAB1",
+            "E1.3"
+          ],
+          "contextTag": "Büyük İterasyon Periyodu",
+          "stem": "Başlangıç değerleri $(x_0, y_0) = (1, 2)$ olan bir sözde rastgele sayı üreteci $k = 0, 1, \\dots, 2027$ için sırayla:\n$$x_{k+1} = y_k, \\qquad y_{k+1} = (x_k + 2y_k) \\bmod 8$$\nkuralını uygulamaktadır. 2028. adım sonunda elde edilen $2x_{2028} + y_{2028}$ değeri kaçtır?",
+          "options": {
+            "A": "11",
+            "B": "13",
+            "C": "15",
+            "D": "16",
+            "E": "19"
+          },
+          "answer": "D",
+          "solution": "İlk terimleri sıralayalım:\n$k=0: (1, 2)$\n$k=1: (2, 5)$\n$k=2: (5, 4)$ [çünkü $(1+10)\\bmod 8 = 3$ değil, $2+2(5)=12 \\equiv 4$]\n$k=3: (4, 5)$ [$(5+8)\\bmod 8 = 5$]\n$k=4: (5, 6)$ [$(4+10)\\bmod 8 = 6$]\n$k=5: (6, 1)$ [$(5+12)\\bmod 8 = 1$]\n$k=6: (1, 0)$ [$(6+2)\\bmod 8 = 0$]\n$k=7: (0, 1)$ [$(1+0)\\bmod 8 = 1$]\n$k=8: (1, 2)$ [$(0+2)\\bmod 8 = 2$].\nPeriyot $8$ dir. $2028 = 8 \\cdot 253 + 4$ olduğundan $(x_{2028}, y_{2028}) = (x_4, y_4) = (5, 6)$ bulunur.\nİstenen değer: $2(5) + 6 = 16$.",
+          "trapNote": "$2028$ sayısının $4$'e tam bölünmesi sizi $8$'e bölümünden kalanın $0$ olduğuna inandırmasın; $2028 \\equiv 4 \\pmod 8$ dir.",
+          "verifyRef": "verify_mat_05_16"
+        },
+        {
+          "id": "MAT-05-17",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.16",
+            "KB3.1",
+            "MAB1",
+            "SDB3.3"
+          ],
+          "contextTag": "4 Değişkenli Kısıt Sağlama",
+          "stem": "Bir uzay aracının dört sensörü ($A, B, C, D$) hakkında şu beş mantıksal kısıtın tamamı aynı anda doğrudur:\n1) $A \\Rightarrow B$\n2) $B$ ya da $C$ aktiftir (ikisi birden aktif veya ikisi birden pasif olamaz).\n3) $C \\Rightarrow D$\n4) $A' \\Rightarrow D'$\n5) $A$ ile $D$'nin doğruluk değerleri farklıdır.\nBuna göre $(A, B, C, D)$ durum dörtlüsü aşağıdakilerden hangisidir?",
+          "options": {
+            "A": "$(1, 1, 0, 0)$",
+            "B": "$(1, 0, 1, 0)$",
+            "C": "$(0, 1, 0, 1)$",
+            "D": "$(1, 1, 0, 1)$",
+            "E": "$(0, 0, 1, 0)$"
+          },
+          "answer": "A",
+          "solution": "4. kısıt $A' \\Rightarrow D'$ karşıt tersi olan $D \\Rightarrow A$'ya denktir.\n5. kısıt $A \\ne D$ dediğinden $(A, D)$ ikilisi ya $(1,0)$ ya da $(0,1)$ olmalıdır. Ancak $D \\Rightarrow A$ gereği $(0,1)$ olamaz; dolayısıyla **$A=1$ ve $D=0$** zorunludur.\n1. kısıtta $A=1$ ve $A \\Rightarrow B$ olduğundan **$B=1$** olur.\n2. kısıtta $B$ ile $C$ farklı olduğundan **$C=0$** bulunur.\n3. kısıt $0 \\Rightarrow 0$ olarak sağlanır. Tek geçerli dörtlü $(1, 1, 0, 0)$'dır.",
+          "trapNote": "\"ya da\" ($\\veebar$) bağlacının \"veya\" ($\\lor$) olmadığını, ikisinin aynı anda $1$ olmasını yasakladığını unutmayın.",
+          "verifyRef": "verify_mat_05_17"
+        },
+        {
+          "id": "MAT-05-18",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.9",
+            "KB2.16",
+            "MAB1",
+            "E3.1"
+          ],
+          "contextTag": "AYT Sınırında Döngü Değişmezi",
+          "stem": "Başlangıçta $x_0 = 5$, $y_0 = 2$ olan bir algoritma her $k \\ge 0$ adımında:\n$$x_{k+1} = 2x_k + y_k, \\qquad y_{k+1} = x_k + 2y_k$$\ngüncellemesini yapmaktadır. Buna göre $x_{2028} + y_{2028}$ sayısının $13$ ile bölümünden kalan kaçtır?",
+          "options": {
+            "A": "1",
+            "B": "3",
+            "C": "6",
+            "D": "7",
+            "E": "11"
+          },
+          "answer": "D",
+          "solution": "İki güncelleme denklemini taraf tarafa toplayalım:\n$x_{k+1} + y_{k+1} = (2x_k + y_k) + (x_k + 2y_k) = 3(x_k + y_k)$.\nDemek ki $S_k = x_k + y_k$ toplamı her adımda $3$ katına çıkmaktadır.\nBaşlangıçta $S_0 = 5 + 2 = 7$ olduğundan $S_{2028} = 7 \\cdot 3^{2028}$ elde edilir.\n$3^3 = 27 \\equiv 1 \\pmod{13}$ ve $2028 = 3 \\cdot 676$ olduğu için:\n$7 \\cdot 3^{2028} = 7 \\cdot (3^3)^{676} \\equiv 7 \\cdot 1^{676} = 7 \\pmod{13}$.",
+          "trapNote": "Tek tek $x_k$ ve $y_k$ değerlerini $13$'e göre takip etmek yerine toplam $x_k + y_k$ değişmezini görmek soruyu 2 satıra indirir.",
+          "verifyRef": "verify_mat_05_18"
+        },
+        {
+          "id": "MAT-05-19",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.7",
+            "KB3.1",
+            "KB3.2",
+            "MAB2"
+          ],
+          "contextTag": "Çizge Eniyileme (Greedy vs Optimal)",
+          "stem": "Şekildeki yönlü ağda $A$'dan $F$'ye ulaşmak için iki algoritma çalıştırılıyor:\n- **Açgözlü (Greedy) Algoritma:** Bulunduğu düğümden çıkan kenarlardan ağırlığı en küçük olanı seçerek ilerler.\n- **En Kısa Yol Algoritması:** Toplam kenar ağırlığı en küçük olan rotayı bulur.\nİki algoritmanın bulduğu toplam maliyetler arasındaki pozitif fark kaçtır?",
+          "svgSpec": {
+            "type": "dagGraph",
+            "width": 320,
+            "height": 175,
+            "nodes": [
+              {
+                "id": "A",
+                "label": "A",
+                "x": 34,
+                "y": 88
+              },
+              {
+                "id": "B",
+                "label": "B",
+                "x": 122,
+                "y": 40
+              },
+              {
+                "id": "C",
+                "label": "C",
+                "x": 122,
+                "y": 136
+              },
+              {
+                "id": "D",
+                "label": "D",
+                "x": 212,
+                "y": 40
+              },
+              {
+                "id": "E",
+                "label": "E",
+                "x": 212,
+                "y": 136
+              },
+              {
+                "id": "F",
+                "label": "F",
+                "x": 286,
+                "y": 88
+              }
+            ],
+            "edges": [
+              {
+                "from": "A",
+                "to": "B",
+                "weight": 2
+              },
+              {
+                "from": "A",
+                "to": "C",
+                "weight": 5
+              },
+              {
+                "from": "B",
+                "to": "D",
+                "weight": 8
+              },
+              {
+                "from": "B",
+                "to": "E",
+                "weight": 7,
+                "labelT": 0.28
+              },
+              {
+                "from": "C",
+                "to": "D",
+                "weight": 1,
+                "labelT": 0.28
+              },
+              {
+                "from": "C",
+                "to": "E",
+                "weight": 3
+              },
+              {
+                "from": "D",
+                "to": "F",
+                "weight": 2
+              },
+              {
+                "from": "E",
+                "to": "F",
+                "weight": 4
+              }
+            ]
+          },
+          "options": {
+            "A": "1",
+            "B": "2",
+            "C": "3",
+            "D": "4",
+            "E": "5"
+          },
+          "answer": "E",
+          "solution": "**Açgözlü Yol:** $A$ noktasında $\\min(2,5)=2 \\to B$; $B$'de $\\min(8,7)=7 \\to E$; $E$'de tek yol $4 \\to F$. Maliyet: $2 + 7 + 4 = 13$.\n**Tüm $A \\to F$ Rotaları:**\n- $A \\to B \\to D \\to F$: $2+8+2 = 12$\n- $A \\to B \\to E \\to F$: $2+7+4 = 13$\n- $A \\to C \\to D \\to F$: $5+1+2 = 8$ (En kısa yol!)\n- $A \\to C \\to E \\to F$: $5+3+4 = 12$.\nMaliyet farkı: $13 - 8 = 5$.",
+          "trapNote": "Açgözlü algoritmanın baştaki küçük adım ($2$) yüzünden $B$ üzerinden pahalı dallara hapsolduğuna dikkat edin.",
+          "verifyRef": "verify_mat_05_19"
+        },
+        {
+          "id": "MAT-05-20",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.16",
+            "KB3.2",
+            "MAB2",
+            "E3.6"
+          ],
+          "contextTag": "Dinamik Eniyileme",
+          "stem": "Bir sayaç $1$ değerinden başlayarak her adımda mevcut sayıyı:\n1) $1$ artırma ($n \\to n + 1$)\n2) $2$ ile çarpma ($n \\to 2n$)\n3) $3$ ile çarpma ($n \\to 3n$)\nişlemlerinden yalnızca birini uyguluyor. Sayaç $1$'den $85$'e **en az** kaç adımda ulaşabilir?",
+          "options": {
+            "A": "6",
+            "B": "7",
+            "C": "8",
+            "D": "9",
+            "E": "10"
+          },
+          "answer": "A",
+          "solution": "Hedef $85$'ten geriye doğru bölmeyi önceleyerek en kısa yolu analiz edelim ($1$'e inme):\n- Açgözlü yaklaşımla $85 \\to 84$ ($-1$): $84 / 3 = 28 \\to 28/2 = 14 \\to 14/2 = 7 \\to 6 \\to 2 \\to 1$ ($7$ adım).\n- Ancak $84 \\to 28 \\to 27$ yaparsak: $27/3 = 9 \\to 9/3 = 3 \\to 3/3 = 1$ ($6$ adım!).\nİleri doğru $6$ adımlık en kısa yol:\n$1 \\xrightarrow{\\times 3} 3 \\xrightarrow{\\times 3} 9 \\xrightarrow{\\times 3} 27 \\xrightarrow{+1} 28 \\xrightarrow{\\times 3} 84 \\xrightarrow{+1} 85$.\n$5$ adımda $3$'le çarpılarak en fazla $3^5=243$ olsa da $85$ elde edilemez ($4$ adımda $81$ kalır, $81$'den $85$'e $4$ tane $+1$ gerekir ki toplam $8$ adım eder). En az adım sayısı $6$'dır.",
+          "trapNote": "Geriye doğru giderken her çift sayıda mutlaka $2$'ye bölmek yerine $1$ çıkarıp $3$'ün katına düşürmek $(28 \\to 27)$ toplam adımı kısaltır.",
+          "verifyRef": "verify_mat_05_20"
+        },
+        {
+          "id": "MAT-05-21",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.4",
+            "KB2.9",
+            "MAB1",
+            "E3.6"
+          ],
+          "contextTag": "İki Algoritmanın Eşdeğerliği",
+          "stem": "Pozitif tam sayılar kümesinde çalışan iki alt program:\n`A(n) = floor(n / 3) + floor(n / 5)`\n`B(n) = floor(8 * n / 15)`\nbiçiminde tanımlanmıştır. $1 \\le n \\le 200$ aralığındaki kaç farklı $n$ tam sayısı için `A(n) == B(n)` eşitliği sağlanır?",
+          "options": {
+            "A": "126",
+            "B": "133",
+            "C": "140",
+            "D": "146",
+            "E": "153"
+          },
+          "answer": "D",
+          "solution": "Her iki ifade de $n$'in $15$'e bölümünden kalana bağlı periyodik fark üretir: $n = 15q + r$ ($0 \\le r \\le 14$) için\n$A(n) = 5q + \\lfloor r/3 \\rfloor + 3q + \\lfloor r/5 \\rfloor = 8q + \\lfloor r/3 \\rfloor + \\lfloor r/5 \\rfloor$,\n$B(n) = 8q + \\lfloor 8r / 15 \\rfloor$.\n$r \\in \\{0, \\dots, 14\\}$ için eşitliğin sağlandığı kalanlar:\n$r=0: 0=0$ (EVET), $r=1: 0=0$ (EVET), $r=2: 0=1$ (hayır), $r=3: 1=1$ (EVET), $r=4: 1=2$ (hayır), $r=5: 2=2$ (EVET), $r=6: 3=3$ (EVET), $r=7: 3=3$ (EVET), $r=8: 3=4$ (hayır), $r=9: 4=4$ (EVET), $r=10: 5=5$ (EVET), $r=11: 5=5$ (EVET), $r=12: 6=6$ (EVET), $r=13: 6=6$ (EVET), $r=14: 6=7$ (hayır).\nHer $15$'lik tam blokta $11$ adet ($r \n\\notin \\{2, 4, 8, 14\\}$) sağlanır.\n$1 \\dots 200$ arasında $13$ tam $15$'lik blok ($1..195$ arasında $13 \\times 11 = 143$ adet) vardır. Kalan $196, 197, 198, 199, 200$ ($r = 1, 2, 3, 4, 5$) içinde $r \\in \\{1, 3, 5\\}$ olmak üzere $3$ değer daha sağlar.\nToplam: $143 + 3 = 146$.",
+          "trapNote": "Tam bölünen $15$'lik blokları saydıktan sonra $196..200$ artık bölgesini tek tek kontrol etmeyi unutmayın.",
+          "verifyRef": "verify_mat_05_21"
+        },
+        {
+          "id": "MAT-05-22",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.1",
+            "KB3.2",
+            "MAB2",
+            "E3.9"
+          ],
+          "contextTag": "Akış Şeması Hata Ayıklama",
+          "stem": "Bir öğrenci, şemadaki akış diyagramında $x = 8$ girildiğinde çıktının $55$ olmasını hedeflemiştir. Döngü koşul kutusundaki $s \\le K$ eşitsizliğinde yer alan $K$ pozitif tam sayısı kaç olmalıdır?",
+          "svgSpec": {
+            "type": "flowchart",
+            "width": 365,
+            "height": 270,
+            "nodes": [
+              {
+                "id": "S",
+                "kind": "start",
+                "label": "GİRİŞ: x = 8, s = 1, t = 0",
+                "x": 135,
+                "y": 22,
+                "w": 164,
+                "h": 28
+              },
+              {
+                "id": "D1",
+                "kind": "decision",
+                "label": "s <= K ?",
+                "x": 135,
+                "y": 82,
+                "w": 110,
+                "h": 46
+              },
+              {
+                "id": "P1",
+                "kind": "process",
+                "label": "t <- t + x + s",
+                "x": 135,
+                "y": 152,
+                "w": 124,
+                "h": 34
+              },
+              {
+                "id": "P2",
+                "kind": "process",
+                "label": "s <- s + 1",
+                "x": 135,
+                "y": 210,
+                "w": 112,
+                "h": 34
+              },
+              {
+                "id": "E",
+                "kind": "end",
+                "label": "YAZDIR t",
+                "x": 304,
+                "y": 82,
+                "w": 90,
+                "h": 28
+              }
+            ],
+            "edges": [
+              {
+                "from": "S",
+                "to": "D1",
+                "fromSide": "bottom",
+                "toSide": "top"
+              },
+              {
+                "from": "D1",
+                "to": "P1",
+                "fromSide": "bottom",
+                "toSide": "top",
+                "label": "Evet"
+              },
+              {
+                "from": "D1",
+                "to": "E",
+                "fromSide": "right",
+                "toSide": "left",
+                "label": "Hayır"
+              },
+              {
+                "from": "P1",
+                "to": "P2",
+                "fromSide": "bottom",
+                "toSide": "top"
+              },
+              {
+                "from": "P2",
+                "to": "D1",
+                "fromSide": "left",
+                "toSide": "left",
+                "route": "left-loop",
+                "offset": 44
+              }
+            ]
+          },
+          "options": {
+            "A": "2",
+            "B": "3",
+            "C": "4",
+            "D": "5",
+            "E": "6"
+          },
+          "answer": "D",
+          "solution": "Başlangıçta $x=8, s=1, t=0$. Her adımda $t$'ye $8 + s$ eklenir ve $s$ değeri $1$ artırılır:\n- $s=1$: $t = 0 + 9 = 9$, yeni $s=2$\n- $s=2$: $t = 9 + 10 = 19$, yeni $s=3$\n- $s=3$: $t = 19 + 11 = 30$, yeni $s=4$\n- $s=4$: $t = 30 + 12 = 42$, yeni $s=5$\n- $s=5$: $t = 42 + 13 = 55$, yeni $s=6$.\n$t$ değeri her adımda kesin arttığından çıktı yalnızca $s=5$ adımından sonra durulursa $55$ olur; dolayısıyla tek geçerli tam sayı $K = 5$'tir.",
+          "trapNote": "Eğer döngü $s = 6$ için bir kez daha çalışırsa $t = 55 + 8 = 63$ olur; koşulun $s \\le K$ biçiminde kapsayıcı olduğuna dikkat edin.",
+          "verifyRef": "verify_mat_05_22"
+        },
+        {
+          "id": "MAT-05-23",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.16",
+            "KB3.2",
+            "MAB1",
+            "Dijital Okuryazarlık"
+          ],
+          "contextTag": "Modüler Doğrusal Şifreleme",
+          "stem": "29 harfli Türk alfabesinin harfleri $0$'dan $28$'e kadar numaralandırılmıştır. Bir şifreleme algoritması her $x \\in \\{0, 1, \\dots, 28\\}$ harf kodunu:\n$$E(x) = (7x + 5) \\bmod 29$$\nkuralıyla dönüştürmektedir. Şifrelenmiş kodu $19$ olan harfin orijinal numarası ($x$) kaçtır?",
+          "options": {
+            "A": "2",
+            "B": "6",
+            "C": "11",
+            "D": "15",
+            "E": "23"
+          },
+          "answer": "A",
+          "solution": "$7x + 5 \\equiv 19 \\pmod{29} \\Rightarrow 7x \\equiv 14 \\pmod{29}$.\n$\\gcd(7, 29) = 1$ olduğundan her iki taraf $7$ ile sadeleştirilebilir (veya $7$'nin mod $29$'daki tersi $25$ ile çarpılır: $25 \\cdot 14 = 350 = 12\\cdot 29 + 2$):\n$x \\equiv 2 \\pmod{29}$. Tek çözüm $x = 2$'dir.",
+          "trapNote": "$19 - 5 = 14$'ü gördükten sonra mod $29$'da sadeleştirme geçerlidir çünkü $29$ asaldır.",
+          "verifyRef": "verify_mat_05_23"
+        },
+        {
+          "id": "MAT-05-24",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.5",
+            "KB2.16",
+            "KB2.19",
+            "MAB1"
+          ],
+          "contextTag": "Sayı Teorisi + Mantık Sentezi",
+          "stem": "$S = \\{1, 2, 3, \\dots, 12\\}$ kümesinden seçilen sıralı $(a, b) \\in S \\times S$ ikilileri için aşağıdaki mantıksal şartların ikisi de aynı anda doğrudur:\n- $(a < b) \\Rightarrow (a + b \\text{ asal sayıdır})$\n- $(a \\ge b) \\Rightarrow (a \\cdot b \\text{ sayısı } 6 \\text{ ile tam bölünür})$\nBuna göre bu iki şartı birden sağlayan kaç farklı $(a, b)$ ikilisi vardır?",
+          "options": {
+            "A": "44",
+            "B": "48",
+            "C": "52",
+            "D": "54",
+            "E": "56"
+          },
+          "answer": "E",
+          "solution": "İki ayrık bölgeye ayıralım:\n1) **$a < b$ bölgesi:** İkinci şartın ön bileşeni ($a \\ge b$) yanlış olduğundan ikinci şart otomatik doğrudur; sadece $a + b$'nin asal olmasını saymalıyız.\n$3 \\le a + b \\le 23$ arası asallar $\\{3, 5, 7, 11, 13, 17, 19, 23\\}$ için $1 \\le a < b \\le 12$ ikili sayıları:\n- $3$: $(1,2) \\to 1$\n- $5$: $(1,4),(2,3) \\to 2$\n- $7$: $(1,6),(2,5),(3,4) \\to 3$\n- $11$: $(1,10),\\dots,(5,6) \\to 5$\n- $13$: $(1,12),\\dots,(6,7) \\to 6$\n- $17$: $(5,12),(6,11),(7,10),(8,9) \\to 4$\n- $19$: $(7,12),(8,11),(9,10) \\to 3$\n- $23$: $(11,12) \\to 1$.\nAra toplam: $1+2+3+5+6+4+3+1 = 25$.\n2) **$a \\ge b$ bölgesi:** İlk şart otomatik doğrudur; $6 \\mid ab$ olan $1 \\le b \\le a \\le 12$ ikililerini sayalım.\n$6 \\mid ab$ olması için $ab$ hem çift hem $3$'ün katı olmalıdır. Tüm $a \\ge b$ ikilisi sayısı $\\frac{12\\cdot 13}{2} = 78$'dir. $6$'ya bölünmeyenleri ($2$'ye bölünmeyen tek çarpımlar veya $3$'e bölünmeyenler) çıkaralım:\n- İkisi de tek olan $a \\ge b$: $\\frac{6\\cdot 7}{2} = 21$\n- $3$'e bölünmeyenler $\\{1,2,4,5,7,8,10,11\\}$ ($8$ eleman) içindeki $a \\ge b$: $\\frac{8\\cdot 9}{2} = 36$\n- Hem tek hem $3$'e bölünmeyenler $\\{1,5,7,11\\}$ ($4$ eleman) içindeki $a \\ge b$: $\\frac{4\\cdot 5}{2} = 10$.\nİçerme-dışarma ile $6$'ya bölünmeyenler: $21 + 36 - 10 = 47$. Dolayısıyla $6$'ya bölünenler $78 - 47 = 31$.\nGenel toplam: $25 + 31 = 56$.",
+          "trapNote": "$a < b$ durumunun tek başına yeterli olabilmesi için ikinci koşullu önermenin ön bileşeni yanlış iken değerinin $1$ olduğunu hatırlamak gerekir.",
+          "verifyRef": "verify_mat_05_24"
+        }
+      ]
+    }
+  ],
+  "openEnded": [
+    {
+      "id": "MAT-05-OE1",
+      "title": "Akıllı Sera Sulama ve Sensör Karar Algoritması",
+      "tymmCodes": [
+        "KB2.10",
+        "KB3.2",
+        "MAB2",
+        "MAB4",
+        "Sorumluluk"
+      ],
+      "totalPoints": 10,
+      "context": "Bir tarım teknolojileri ekibi, su tasarrufu (EDE: Sorumluluk) sağlamak için toprak nemi $n$ (%0..100), ortam sıcaklığı $s$ ($^\\circ\\text{C}$) ve su deposu doluluk oranı $d$ (%0..100) verilerini okuyarak sulama süresini (dakika) hesaplayan şekildeki akış şemasını geliştirmiştir.",
+      "svgSpec": {
+        "type": "flowchart",
+        "width": 400,
+        "height": 315,
+        "nodes": [
+          {
+            "id": "S",
+            "kind": "start",
+            "label": "GİRİŞ: n, s, d",
+            "x": 105,
+            "y": 20,
+            "w": 116,
+            "h": 26
+          },
+          {
+            "id": "D0",
+            "kind": "decision",
+            "label": "d < 15 ?",
+            "x": 105,
+            "y": 72,
+            "w": 108,
+            "h": 42
+          },
+          {
+            "id": "E0",
+            "kind": "end",
+            "label": "UYARI: DEPO",
+            "x": 305,
+            "y": 72,
+            "w": 104,
+            "h": 28
+          },
+          {
+            "id": "D1",
+            "kind": "decision",
+            "label": "n < 35 ?",
+            "x": 105,
+            "y": 136,
+            "w": 108,
+            "h": 42
+          },
+          {
+            "id": "D2",
+            "kind": "decision",
+            "label": "s >= 28 ?",
+            "x": 268,
+            "y": 136,
+            "w": 104,
+            "h": 42
+          },
+          {
+            "id": "P2",
+            "kind": "process",
+            "label": "t = 35 - n",
+            "x": 204,
+            "y": 214,
+            "w": 88,
+            "h": 32
+          },
+          {
+            "id": "P1",
+            "kind": "process",
+            "label": "t = 2(35 - n) + 10",
+            "x": 332,
+            "y": 214,
+            "w": 120,
+            "h": 34
+          },
+          {
+            "id": "D3",
+            "kind": "decision",
+            "label": "n<=60 ve s>=32?",
+            "x": 105,
+            "y": 278,
+            "w": 134,
+            "h": 44
+          },
+          {
+            "id": "E1",
+            "kind": "end",
+            "label": "t = 12 / t = 0",
+            "x": 305,
+            "y": 278,
+            "w": 108,
+            "h": 28
+          }
+        ],
+        "edges": [
+          {
+            "from": "S",
+            "to": "D0",
+            "fromSide": "bottom",
+            "toSide": "top"
+          },
+          {
+            "from": "D0",
+            "to": "E0",
+            "fromSide": "right",
+            "toSide": "left",
+            "label": "Evet"
+          },
+          {
+            "from": "D0",
+            "to": "D1",
+            "fromSide": "bottom",
+            "toSide": "top",
+            "label": "Hayır"
+          },
+          {
+            "from": "D1",
+            "to": "D2",
+            "fromSide": "right",
+            "toSide": "left",
+            "label": "Evet"
+          },
+          {
+            "from": "D1",
+            "to": "D3",
+            "fromSide": "bottom",
+            "toSide": "top",
+            "label": "Hayır",
+            "labelDx": -28
+          },
+          {
+            "from": "D2",
+            "to": "P2",
+            "fromSide": "bottom",
+            "toSide": "top",
+            "route": "step-mid",
+            "midY": 178,
+            "label": "Hayır",
+            "labelDx": -16,
+            "labelDy": -8
+          },
+          {
+            "from": "D2",
+            "to": "P1",
+            "fromSide": "right",
+            "toSide": "top",
+            "route": "step-down",
+            "label": "Evet",
+            "labelDx": 0,
+            "labelDy": -8
+          },
+          {
+            "from": "D3",
+            "to": "E1",
+            "fromSide": "right",
+            "toSide": "left",
+            "label": "E:12 / H:0"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "label": "a",
+          "prompt": "$(n=24, s=30, d=40)$ ve $(n=48, s=34, d=50)$ sensör ölçümleri için algoritmanın üreteceği sulama sürelerini izleme yoluyla bulunuz.",
+          "points": 4
+        },
+        {
+          "label": "b",
+          "prompt": "Depo seviyesi yeterli ($d=50$) ve sıcaklık $s=25^\\circ\\text{C}$ iken sistem $26$ dakika sulama yapmıştır. Toprak nemi $n$ kaçtır?",
+          "points": 3
+        },
+        {
+          "label": "c",
+          "prompt": "Bir günlük periyotta her $2$ saatte bir ölçüm yapılıp yalnızca `t > 0` olduğunda pompa çalışıyorsa ve pompa dakikada $4$ litre su tüketiyorsa, yalnızca `(n=24, s=30, d=40)` durumunda harcanacak toplam su kaç litre olur ve neden $d < 15$ kontrolü en başa konmuştur?",
+          "points": 3
+        }
+      ],
+      "rubric": [
+        {
+          "criterion": "1. İleri Yönlü Akış İzleme (a şıkkı)",
+          "maxPoints": 4,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 4,
+              "descriptor": "Her iki ölçüm için karar dallarını doğru izler ve $32$ dk ile $12$ dk sonuçlarını hatasız bulur."
+            },
+            {
+              "label": "Kısmi",
+              "points": 2,
+              "descriptor": "Yalnızca bir durumu doğru izler veya aritmetik hata yapar."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Karar dallarını izleyemez."
+            }
+          ]
+        },
+        {
+          "criterion": "2. Ters Mühendislik (b şıkkı)",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "$s=25 < 28$ ve $t=26$ bilgisinden $35-n=26 \\Rightarrow n=9$ değerini gerekçesiyle bulur."
+            },
+            {
+              "label": "Kısmi",
+              "points": 1,
+              "descriptor": "Doğru dalı seçer fakat $n$ değerini yanlış çözer."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Yanlış dalı kullanır veya çözüm sunmaz."
+            }
+          ]
+        },
+        {
+          "criterion": "3. Sayısal Bağlam ve Güvenlik Muhakemesi (c şıkkı)",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "$32 \\times 4 = 128$ litre hesabını yapar ve $d < 15$ ön koşulunun pompayı susuz çalışmaktan/yanmaktan koruduğunu açıklar."
+            },
+            {
+              "label": "Kısmi",
+              "points": 2,
+              "descriptor": "$128$ litre hesabını yapar ancak erken sonlandırma gerekçesini eksik bırakır."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Hem hesap hem yorum hatalıdır."
+            }
+          ]
+        }
+      ],
+      "sampleSolution": "a) İlk ölçüm $(n=24, s=30, d=40)$: $d=40 \\not< 15$ (Hayır) $\\to n=24 < 35$ (Evet) $\\to s=30 \\ge 28$ (Evet) $\\Rightarrow t = 2(35 - 24) + 10 = 22 + 10 = 32$ dakika.\nİkinci ölçüm $(n=48, s=34, d=50)$: $d \\not< 15 \\to n=48 \\not< 35$ (Hayır) $\\to 48 \\le 60$ ve $34 \\ge 32$ doğru (Evet) $\\Rightarrow t = 12$ dakika.\nb) $t=26$ çıktısı $12$ veya $0$ olmadığına göre $n < 35$ dalı çalışmıştır. $s=25 < 28$ olduğu için `Hayır` dalındaki $t = 35 - n = 26 \\Rightarrow n = 9$ (yüzde 9 nem) bulunur.\nc) $32$ dakikalık sulamada harcanan su $32 \\times 4 = 128$ litredir. `d < 15` kontrolünün en başta yer alması (erken çıkış / guard clause), su yokken pompanın boş yere çalışıp motorun zarar görmesini engeller.",
+      "verifyRef": "verify_mat_05_oe1"
+    },
+    {
+      "id": "MAT-05-OE2",
+      "title": "Öklid Bölme-Kalan Algoritması ve Adım Analizi",
+      "tymmCodes": [
+        "KB2.4",
+        "KB2.16",
+        "MAB1",
+        "MAB2",
+        "E3.7"
+      ],
+      "totalPoints": 10,
+      "context": "İki pozitif tam sayı $a > b$ için en büyük ortak böleni bulan Öklid Algoritması aşağıdaki sözde kodla tanımlanmıştır:",
+      "parts": [
+        {
+          "label": "a",
+          "prompt": "Başlangıçta $(a, b) = (252, 105)$ ikilisi için her adımın `(a, b, q, r)` değerlerini tablo biçiminde izleyin ve en büyük ortak böleni bulunuz.",
+          "points": 4
+        },
+        {
+          "label": "b",
+          "prompt": "Elde edilen tüm bölüm değerlerinin ($q$) toplamını bulun ve her adımda `EBOB(a, b)` değerinin değişmediğini (döngü değişmezi) cebirsel olarak açıklayınız.",
+          "points": 3
+        },
+        {
+          "label": "c",
+          "prompt": "Bu algoritmanın $b \\le 100$ koşulunda en fazla adım sayısına ulaşması için seçilebilecek ardışık iki Fibonacci sayısını ($F_k, F_{k-1} \\le 100$) belirleyiniz.",
+          "points": 3
+        }
+      ],
+      "rubric": [
+        {
+          "criterion": "1. Algoritma İzleme Tablosu (a şıkkı)",
+          "maxPoints": 4,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 4,
+              "descriptor": "$3$ adımın tamamını $(252,105,2,42)$, $(105,42,2,21)$, $(42,21,2,0)$ doğru yazar ve $\\text{EBOB}=21$ bulur."
+            },
+            {
+              "label": "Kısmi",
+              "points": 2,
+              "descriptor": "Adımlardan biri eksiktir veya kalanlardan biri hatalıdır."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Algoritma akışı izlenemez."
+            }
+          ]
+        },
+        {
+          "criterion": "2. Bölüm Toplamı ve Döngü Değişmezi (b şıkkı)",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "Bölüm toplamını $2+2+2=6$ bulur ve $a=qb+r$ eşitliğinden $a$ ve $b$'nin ortak bölenlerinin $b$ ve $r$'nin ortak bölenleriyle aynı olduğunu gösterir."
+            },
+            {
+              "label": "Kısmi",
+              "points": 1,
+              "descriptor": "Yalnızca toplam $6$'yı yazar, cebirsel gerekçeyi sunmaz."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Toplam ve gerekçe hatalıdır."
+            }
+          ]
+        },
+        {
+          "criterion": "3. Fibonacci En Kötü Durum Analizi (c şıkkı)",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "$100$'den küçük en büyük ardışık Fibonacci çifti $(89, 55)$ ikilisini doğru belirler."
+            },
+            {
+              "label": "Kısmi",
+              "points": 1,
+              "descriptor": "Fibonacci dizisi fikrini belirtir ama $(89, 55)$ yerine daha küçük veya $100$ üstü çift seçer."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "En kötü durum girdisini kuramaz."
+            }
+          ]
+        }
+      ],
+      "sampleSolution": "a) Adım 1: $252 = 2 \\cdot 105 + 42 \\Rightarrow (a,b,q,r) = (252, 105, 2, 42)$.\nAdım 2: $105 = 2 \\cdot 42 + 21 \\Rightarrow (105, 42, 2, 21)$.\nAdım 3: $42 = 2 \\cdot 21 + 0 \\Rightarrow (42, 21, 2, 0)$.\n$b=0$ olduğundan döngü durur ve `EBOB(252, 105) = 21` yazdırılır.\nb) Bölüm toplamı $2 + 2 + 2 = 6$'dır. $a = q \\cdot b + r$ eşitliğinde $d \\mid a$ ve $d \\mid b$ ise $d \\mid (a - qb) = r$ olur; tersine $d \\mid b$ ve $d \\mid r$ ise $d \\mid (qb + r) = a$ olur. Dolayısıyla $(a, b)$ ve $(b, r)$ çiftlerinin ortak bölen kümeleri her adımda özdeştir (döngü değişmezi).\nc) Öklid algoritmasında her adımda $q=1$ olduğunda sayılar en yavaş küçülür; bu durum ardışık Fibonacci sayılarında gerçekleşir. $100$'ü aşmayan en büyük iki ardışık Fibonacci sayısı $89$ ve $55$'tir: $(a, b) = (89, 55)$.",
+      "verifyRef": "verify_mat_05_oe2",
+      "codeBlock": "DÖNGÜ (b != 0 iken):\n  q <- a div b\n  r <- a mod b\n  a <- b\n  b <- r\nYAZDIR a"
+    }
+  ]
+}

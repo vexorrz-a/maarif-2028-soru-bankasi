@@ -1,0 +1,1041 @@
+{
+  "meta": {
+    "bookTitle": "MAARİF 2028 · Hibrit TYT Sayısal + Türkçe Soru Bankası",
+    "subject": "Kimya",
+    "subjectKey": "kimya",
+    "gradeLevels": [
+      10
+    ],
+    "themeNumber": 4,
+    "themeId": "KIM-04",
+    "title": "Etkileşim III: Temel Kanunlar, Mol Kavramı ve Stokiyometri",
+    "accentColor": "#0F766E",
+    "accentDark": "#115E59",
+    "pastelBg": "#F0FDFA",
+    "borderColor": "#99F6E4",
+    "estimatedPages": 8
+  },
+  "pusula": {
+    "learningOutcomes": [
+      {
+        "code": "KİM.10.1.3",
+        "text": "Kimyasal tepkime türlerinin (çökelme, asit-baz, indirgenme-yükseltgenme) oluşum sürecine ilişkin bilimsel gözlem ve çıkarım yapabilme",
+        "processComponents": [
+          "Çökelme tepkimelerinde seyirci iyonları ayırt ederek net iyon denklemini yazar.",
+          "Su oluşmayan asit-baz tepkimeleri ile sulu ortam nötralleşme tepkimelerini birbirinden ayırır.",
+          "Yükseltgenme basamağı değişimlerini izleyerek elektron alışverişine dayalı redoks tepkimelerini tanımlar."
+        ]
+      },
+      {
+        "code": "KİM.10.1.4 / KİM.10.1.5",
+        "text": "Mol kavramına ilişkin operasyonel tanımlama yapabilme ve temel kanunlar ile ölçülebilir büyüklükler arasında tümdengelimsel akıl yürütebilme",
+        "processComponents": [
+          "Kütle ($m$), tanecik sayısı ($N$) ve normal koşullardaki gaz hacmi ($V$) arasında mol ($n$) köprüsünü kurar.",
+          "Kütlenin korunumu, sabit oranlar ve katlı oranlar kanunlarını deneysel veri tabloları ve kütle-zaman grafiklerinden test eder."
+        ]
+      },
+      {
+        "code": "KİM.10.1.6",
+        "text": "Kimyasal tepkime denklemlerinde tanecik sayılarının tutarsızlıklarına ilişkin çelişkiyi giderebilme (denklem denkleştirme)",
+        "processComponents": [
+          "Atom türü ve sayısının korunumu ilkesiyle en küçük tam sayılı stokiyometrik katsayıları belirler.",
+          "Kesirli katsayı ortaya çıktığında tüm denklemi uygun tam sayıyla genişletir."
+        ]
+      },
+      {
+        "code": "KİM.10.1.7",
+        "text": "Kimyasal tepkimelerde stokiyometrik ilişkilere yönelik tümdengelimsel akıl yürütebilme (sınırlayıcı bileşen, verim, saflık, karışım ve atom ekonomisi)",
+        "processComponents": [
+          "Sınırlayıcı bileşeni katsayı-mol oranlarıyla saptayarak artan madde ve oluşan ürün miktarlarını hesaplar.",
+          "Saflık yüzdesi, ardışık (zincirleme) tepkime verimi, karışım analizi ve yeşil kimya kapsamında atom ekonomisini birlikte çözer."
+        ]
+      }
+    ],
+    "tymmBadges": {
+      "kb": [
+        "KB2.4",
+        "KB2.7",
+        "KB2.10",
+        "KB2.14",
+        "KB2.16",
+        "KB2.19",
+        "KB3.2"
+      ],
+      "alan": [
+        "FBAB2",
+        "FBAB3",
+        "FBAB4",
+        "FBAB7",
+        "FBAB8",
+        "FBAB9",
+        "FBAB10",
+        "FBAB11",
+        "FBAB12"
+      ],
+      "egilim": [
+        "E1.3",
+        "E2.2",
+        "E3.6",
+        "E3.7",
+        "E3.8"
+      ],
+      "sdb": [
+        "SDB1.2",
+        "SDB2.2",
+        "SDB3.3"
+      ],
+      "ede": [
+        "Sorumluluk",
+        "Tasarruf",
+        "Duyarlılık",
+        "Sağlıklı Yaşam"
+      ],
+      "okuryazarlik": [
+        "Veri Okuryazarlığı",
+        "Görsel Okuryazarlık",
+        "Sürdürülebilirlik Okuryazarlığı"
+      ]
+    },
+    "keyFormulas": [
+      "$n = \\frac{m}{M_A} = \\frac{N}{N_A} = \\frac{V_{\\text{NK}}}{22{,}4\\text{ L}}$ (Normal koşullar: $0^\\circ\\text{C},\\, 1\\text{ atm}$; $N_A \\approx 6{,}02 \\times 10^{23}$)",
+      "Katlı oran (eşit $m_X$ için): $\\frac{m_Y(\\text{I})}{m_Y(\\text{II})}$ | Sınırlayıcı bileşen: $\\min_i \\left(\\frac{n_i}{\\nu_i}\\right)$",
+      "Yüzde verim: $\\%V = \\frac{n_{\\text{gerçek}}}{n_{\\text{kuramsal}}} \\times 100$ | Saflık: $m_{\\text{saf}} = m_{\\text{cevher}} \\cdot \\frac{\\%\\text{saflık}}{100}$",
+      "Atom ekonomisi (Yeşil Kimya): $\\%AE = \\frac{\\nu_{\\text{istenen}} \\cdot M_A(\\text{istenen ürün})}{\\sum \\nu_{\\text{giren}} \\cdot M_A(\\text{giren})} \\times 100$"
+    ],
+    "trapNotes": [
+      "Toplam atom sayısı verilen bir bileşikte (ör. $\\text{NH}_3$) molekül molünü bulmak için atom molü, bir moleküldeki toplam atom sayısına bölünmelidir.",
+      "Katlı oranlar kanununda kütleler eşitlenmeden doğrudan ikinci element kütlelerinin oranlanması en sık yapılan işlemsel hatadır.",
+      "Ağzı açık kapta gaz çıkışı olan tepkimelerde katı kütlesi azalırken, tepkimeye girmemiş madde ve inert safsızlık kapta kalmaya devam eder.",
+      "Sınırlayıcı bileşen başlangıçtaki molü ya da kütlesi en küçük olan madde değil, kendi stokiyometrik katsayısına oranı en küçük olan maddedir."
+    ]
+  },
+  "tests": [
+    {
+      "tier": 1,
+      "title": "BASAMAK 1 · HIZLI SÜREÇ GİRİŞİ",
+      "subtitle": "Denklem Denkleştirme, Atom Korunumu ve Temel Mol Geçişleri",
+      "questions": [
+        {
+          "id": "KIM-04-01",
+          "tier": 1,
+          "tymmCodes": [
+            "KB2.4",
+            "FBAB8",
+            "E3.7"
+          ],
+          "contextTag": "Denklem Denkleştirme",
+          "stem": "Sülfürik asit üretiminde pirit cevherinin kavrulma tepkimesi aşağıda verilmiştir:\n\n$$a\\,\\text{FeS}_2(k) + b\\,\\text{O}_2(g) \\longrightarrow c\\,\\text{Fe}_2\\text{O}_3(k) + d\\,\\text{SO}_2(g)$$\n\nTepkime en küçük pozitif tam sayılarla denkleştirildiğinde katsayıların toplamı ($a + b + c + d$) kaç olur?",
+          "options": {
+            "A": "17",
+            "B": "21",
+            "C": "25",
+            "D": "26",
+            "E": "28"
+          },
+          "answer": "C",
+          "solution": "Atom sayılarının korunumu gereği her element için eşitlik kurulur. Demir ($\\text{Fe}$) denkliğinden $a = 2c$, kükürt ($\\text{S}$) denkliğinden $d = 2a = 4c$ elde edilir. Oksijen ($\\text{O}$) denkliğinden $2b = 3c + 2d = 3c + 8c = 11c$ bulunur. Katsayıların tam sayı olması için $c = 2$ seçilirse $a = 4$, $d = 8$ ve $b = \\frac{11 \\cdot 2}{2} = 11$ olur. Kontrol: Sol tarafta $4\\,\\text{Fe}$, $8\\,\\text{S}$, $22\\,\\text{O}$; sağ tarafta $4\\,\\text{Fe}$, $8\\,\\text{S}$, $6 + 16 = 22\\,\\text{O}$ vardır. $\\text{EBOB}(4, 11, 2, 8) = 1$ olduğundan en küçük tam sayılardır. Toplam katsayı: $a + b + c + d = 4 + 11 + 2 + 8 = 25$ bulunur.",
+          "trapNote": "$\\text{O}_2$ ve $\\text{SO}_2$ içindeki 2 indisini hesaba katmadan oksijen sayımı yapmak ($b = 7$ gibi) ya da $c = 1$ alıp $b = 5{,}5$ sonucunu yukarı yuvarlamak hatalı toplama götürür.",
+          "verifyRef": "validators/kimya/verify_kim_04.py::verify_kim_04_01"
+        },
+        {
+          "id": "KIM-04-02",
+          "tier": 1,
+          "tymmCodes": [
+            "KB2.4",
+            "FBAB9",
+            "E3.7"
+          ],
+          "contextTag": "Mol - Hacim - Tanecik",
+          "stem": "Normal koşullarda (NK, $0^\\circ\\text{C}$, $1\\text{ atm}$) $11{,}2\\text{ L}$ hacim kaplayan $\\text{CH}_4(g)$ ile toplam $1{,}6\\text{ mol}$ atom içeren $\\text{NH}_3(g)$ gazlarından bir karışım hazırlanıyor. Buna göre karışımdaki toplam hidrojen ($\\text{H}$) atomu sayısı kaç $N_A$ tanedir?",
+          "options": {
+            "A": "$3{,}2$",
+            "B": "$1{,}7$",
+            "C": "$2{,}4$",
+            "D": "$3{,}6$",
+            "E": "$6{,}8$"
+          },
+          "answer": "A",
+          "solution": "Önce her bileşiğin molekül mol sayısı hesaplanır. NK'da $1\\text{ mol}$ ideal gaz $22{,}4\\text{ L}$ hacim kapladığından: $n(\\text{CH}_4) = \\frac{11{,}2}{22{,}4} = 0{,}5\\text{ mol}$. Bir mol $\\text{NH}_3$ molekülü $1\\,\\text{N} + 3\\,\\text{H} = 4\\text{ mol}$ atom içerdiğinden: $n(\\text{NH}_3) = \\frac{1{,}6}{4} = 0{,}4\\text{ mol}$. Toplam hidrojen atomu mol sayısı: $n(\\text{H}) = 0{,}5 \\times 4 + 0{,}4 \\times 3 = 2{,}0 + 1{,}2 = 3{,}2\\text{ mol}$. Dolayısıyla karışımda toplam $3{,}2\\,N_A$ tane $\\text{H}$ atomu bulunur.",
+          "trapNote": "Verilen $1{,}6\\text{ mol}$ toplam atom sayısını doğrudan $\\text{NH}_3$ molekül molü sanıp $3$ ile çarpmak ($6{,}8\\,N_A$) en yaygın mol geçiş hatasıdır.",
+          "verifyRef": "validators/kimya/verify_kim_04.py::verify_kim_04_02"
+        }
+      ]
+    },
+    {
+      "tier": 2,
+      "title": "BASAMAK 2 · BAĞLAM, DENEY VE VERİ",
+      "subtitle": "Grafik, Tablo, Tepkime Türleri, Akış Şeması ve Yeşil Kimya",
+      "questions": [
+        {
+          "id": "KIM-04-03",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.10",
+            "FBAB4",
+            "FBAB10",
+            "Görsel Okuryazarlık"
+          ],
+          "contextTag": "Kütle-Zaman Grafiği",
+          "stem": "Kapalı sabit hacimli bir reaktörde X ve Y elementlerinin tam verimle tepkimeye girerek yalnızca $\\text{X}_2\\text{Y}_3$ bileşiğini oluşturmasına ait kütle-zaman grafiği aşağıda verilmiştir. Buna göre (I) artan maddeyi tamamen tüketmek için kaba eklenmesi gereken en az Y kütlesi ile (II) elementlerin atom kütleleri oranı $\\frac{M_X}{M_Y}$ sırasıyla aşağıdakilerden hangisidir?",
+          "svgSpec": {
+            "type": "coordinatePlot",
+            "title": "X ve Y Elementlerinin Kütle-Zaman Değişimi",
+            "width": 330,
+            "height": 205,
+            "padL": 38,
+            "padR": 40,
+            "padT": 22,
+            "padB": 30,
+            "xMin": 0,
+            "xMax": 6,
+            "xStep": 1,
+            "yMin": 0,
+            "yMax": 40,
+            "yStep": 10,
+            "xLabel": "t (dk)",
+            "yLabel": "m (g)",
+            "polylines": [
+              {
+                "points": [
+                  [
+                    0,
+                    36
+                  ],
+                  [
+                    4,
+                    9
+                  ],
+                  [
+                    6,
+                    9
+                  ]
+                ],
+                "color": "#0F766E",
+                "label": "X",
+                "labelPos": [
+                  6,
+                  9
+                ],
+                "labelDx": -10,
+                "labelDy": -10
+              },
+              {
+                "points": [
+                  [
+                    0,
+                    24
+                  ],
+                  [
+                    4,
+                    0
+                  ],
+                  [
+                    6,
+                    0
+                  ]
+                ],
+                "color": "#BE123C",
+                "label": "Y",
+                "labelPos": [
+                  5.5,
+                  0
+                ],
+                "labelDx": -2,
+                "labelDy": -10
+              }
+            ],
+            "lines": [
+              {
+                "x1": 4,
+                "y1": 0,
+                "x2": 4,
+                "y2": 9,
+                "color": "#94A3B8",
+                "dashed": true,
+                "width": 1.1
+              }
+            ],
+            "points": [
+              {
+                "x": 0,
+                "y": 36,
+                "color": "#0F766E",
+                "label": "36",
+                "dx": 14,
+                "dy": -1
+              },
+              {
+                "x": 4,
+                "y": 9,
+                "color": "#0F766E",
+                "label": "(4; 9)",
+                "dx": 0,
+                "dy": -11
+              },
+              {
+                "x": 0,
+                "y": 24,
+                "color": "#BE123C",
+                "label": "24",
+                "dx": 14,
+                "dy": -1
+              },
+              {
+                "x": 4,
+                "y": 0,
+                "color": "#BE123C"
+              }
+            ]
+          },
+          "options": {
+            "A": "$8\\text{ g}$ ve $\\frac{9}{8}$",
+            "B": "$12\\text{ g}$ ve $\\frac{27}{16}$",
+            "C": "$8\\text{ g}$ ve $\\frac{3}{4}$",
+            "D": "$8\\text{ g}$ ve $\\frac{27}{16}$",
+            "E": "$10{,}125\\text{ g}$ ve $\\frac{27}{16}$"
+          },
+          "answer": "D",
+          "solution": "Grafikten $t = 0$ anında $m_X = 36\\text{ g}$, $m_Y = 24\\text{ g}$ alınmıştır. Tepkime $t = 4\\text{ dk}$ anında tamamlandığında $m_Y = 0\\text{ g}$ (sınırlayıcı bileşen Y) ve $m_X = 9\\text{ g}$ kalmıştır. Harcanan kütleler: $\\Delta m_X = 36 - 9 = 27\\text{ g}$ ve $\\Delta m_Y = 24\\text{ g}$. Oluşan bileşikteki sabit kütlece birleşme oranı: $\\frac{m_X}{m_Y} = \\frac{27}{24} = \\frac{9}{8}$. Artan $9\\text{ g}$ X'i tamamen tüketmek için gereken en az Y kütlesi: $9 \\times \\frac{8}{9} = 8\\text{ g}$ olur. Bileşik formülü $\\text{X}_2\\text{Y}_3$ olduğundan $\\frac{2 M_X}{3 M_Y} = \\frac{9}{8} \\implies \\frac{M_X}{M_Y} = \\frac{9}{8} \\times \\frac{3}{2} = \\frac{27}{16}$ bulunur.",
+          "trapNote": "Sabit kütlece birleşme oranı olan $9/8$'i doğrudan atom kütleleri oranı sanmak ya da $2/3$ indisini ters çevirmeden $9/8$ ile çarpmak ($3/4$) tipik hatadır.",
+          "verifyRef": "validators/kimya/verify_kim_04.py::verify_kim_04_03"
+        },
+        {
+          "id": "KIM-04-04",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.7",
+            "KB2.10",
+            "FBAB7",
+            "Veri Okuryazarlığı"
+          ],
+          "contextTag": "Katlı Oranlar Tablosu",
+          "stem": "X ve Y elementlerinin oluşturduğu üç farklı bileşiğe ait deneysel kütle verileri aşağıdaki tabloda verilmiştir. Buna göre Bileşik II'nin basit formülü ve eşit kütlede X ile birleşen Bileşik II'deki Y kütlesinin Bileşik III'teki Y kütlesine katlı oranı $\\left(\\frac{m_{Y,\\text{II}}}{m_{Y,\\text{III}}}\\right)$ aşağıdakilerden hangisidir?",
+          "table": {
+            "headers": [
+              "Bileşik",
+              "X kütlesi (g)",
+              "Toplam bileşik kütlesi (g)",
+              "Basit formül"
+            ],
+            "rows": [
+              [
+                "I",
+                "7",
+                "11",
+                "X₂Y"
+              ],
+              [
+                "II",
+                "14",
+                "38",
+                "?"
+              ],
+              [
+                "III",
+                "7",
+                "23",
+                "Bilinmiyor"
+              ]
+            ]
+          },
+          "options": {
+            "A": "$\\text{XY}_2$ ve $\\frac{3}{4}$",
+            "B": "$\\text{X}_2\\text{Y}_3$ ve $\\frac{3}{4}$",
+            "C": "$\\text{X}_2\\text{Y}_3$ ve $\\frac{3}{2}$",
+            "D": "$\\text{X}_3\\text{Y}_2$ ve $\\frac{4}{3}$",
+            "E": "$\\text{X}_2\\text{Y}_3$ ve $\\frac{4}{3}$"
+          },
+          "answer": "B",
+          "solution": "Önce her bileşikteki Y kütlesi $m_Y = m_{\\text{toplam}} - m_X$ ile bulunur: I'de $m_Y = 11 - 7 = 4\\text{ g}$, II'de $m_Y = 38 - 14 = 24\\text{ g}$, III'te $m_Y = 23 - 7 = 16\\text{ g}$. Bileşik I'in formülü $\\text{X}_2\\text{Y}$ olduğundan $\\frac{2 M_X}{1 M_Y} = \\frac{7}{4} \\implies \\frac{M_X}{M_Y} = \\frac{7}{8}$ elde edilir. Bileşik II'de mol oranı $\\frac{n_X}{n_Y} = \\frac{14/7}{24/8} = \\frac{2}{3}$ olduğundan basit formülü $\\text{X}_2\\text{Y}_3$ olur. Eşit X kütlesi ($7\\text{ g}$) seçildiğinde II'de $m_Y = \\frac{24}{2} = 12\\text{ g}$ ve III'te $m_Y = 16\\text{ g}$ bulunur. Katlı oran: $\\frac{m_{Y,\\text{II}}}{m_{Y,\\text{III}}} = \\frac{12}{16} = \\frac{3}{4}$ olur.",
+          "trapNote": "Bileşik II'deki $24\\text{ g}$ Y'yi $m_X$ kütlelerini ($14\\text{ g}$ ve $7\\text{ g}$) eşitlemeden doğrudan III'teki $16\\text{ g}$ Y'ye bölmek ($3/2$) katlı oran kuralını bozar.",
+          "verifyRef": "validators/kimya/verify_kim_04.py::verify_kim_04_04"
+        },
+        {
+          "id": "KIM-04-05",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.7",
+            "FBAB3",
+            "FBAB12",
+            "E2.2"
+          ],
+          "contextTag": "Tepkime Türleri",
+          "stem": "Aşağıda denkleştirilmiş dört kimyasal tepkime verilmiştir:\n\nI. $\\text{Pb(NO}_3)_2(\\text{suda}) + 2\\text{KI}(\\text{suda}) \\longrightarrow \\text{PbI}_2(k) + 2\\text{KNO}_3(\\text{suda})$\nII. $\\text{Fe}_2\\text{O}_3(k) + 3\\text{CO}(g) \\longrightarrow 2\\text{Fe}(k) + 3\\text{CO}_2(g)$\nIII. $\\text{NH}_3(g) + \\text{HCl}(g) \\longrightarrow \\text{NH}_4\\text{Cl}(k)$\nIV. $\\text{AgNO}_3(\\text{suda}) + \\text{NaCl}(\\text{suda}) \\longrightarrow \\text{AgCl}(k) + \\text{NaNO}_3(\\text{suda})$\n\nBu tepkimelerle ilgili aşağıdaki değerlendirmelerden hangisi doğrudur?",
+          "options": {
+            "A": "I ve IV numaralı tepkimelerde yükseltgenme basamakları değiştiğinden elektron alışverişi gerçekleşir.",
+            "B": "III numaralı tepkimede asit ve baz tepkimeye girerek su oluşturduğu için bu tepkime bir nötralleşme tepkimesidir.",
+            "C": "I numaralı tepkimenin net iyon denklemi $\\text{K}^+(\\text{suda}) + \\text{NO}_3^-(\\text{suda}) \\longrightarrow \\text{KNO}_3(\\text{suda})$ şeklindedir.",
+            "D": "II numaralı tepkimede $\\text{CO}$ bileşiği indirgenen madde olduğundan yükseltgen özellik gösterir.",
+            "E": "II numaralı tepkime indirgenme-yükseltgenme tepkimesidir; I ve IV çökelme tepkimeleridir ve IV'ün net iyon denklemi $\\text{Ag}^+(\\text{suda}) + \\text{Cl}^-(\\text{suda}) \\longrightarrow \\text{AgCl}(k)$ şeklindedir."
+          },
+          "answer": "E",
+          "solution": "II numaralı tepkimede demirin yükseltgenme basamağı $+3$'ten $0$'a düşerken (indirgenme), karbonun yükseltgenme basamağı $+2$'den $+4$'e yükselir (yükseltgenme). Bu nedenle II bir redoks tepkimesidir ve $\\text{CO}$ yükseltgenen (indirgen) maddedir; D seçeneği yanlıştır. I ve IV numaralı tepkimelerde hiçbir atomun yükseltgenme basamağı değişmediğinden redoks değildir (A yanlış); her ikisi de iyonik çökelme tepkimesidir. I'de $\\text{K}^+$ ve $\\text{NO}_3^-$ seyirci iyonlardır, net iyon denklemi $\\text{Pb}^{2+} + 2\\text{I}^- \\rightarrow \\text{PbI}_2(k)$ olur (C yanlış). III gaz fazında su oluşturmadan gerçekleşen bir asit-baz tepkimesidir; nötralleşme sayılmaz (B yanlış). IV'ün net iyon denklemi $\\text{Ag}^+(\\text{suda}) + \\text{Cl}^-(\\text{suda}) \\longrightarrow \\text{AgCl}(k)$ olduğundan E seçeneği doğrudur.",
+          "trapNote": "Her asit-baz tepkimesini nötralleşme sanmak ya da çökelme tepkimelerinde suda çözünen seyirci iyonları net iyon denklemi olarak yazmak kavramsal hatadır.",
+          "verifyRef": "validators/kimya/verify_kim_04.py::verify_kim_04_05"
+        },
+        {
+          "id": "KIM-04-06",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.10",
+            "FBAB4",
+            "FBAB10",
+            "Görsel Okuryazarlık"
+          ],
+          "contextTag": "Sütun Grafiği ve Verim",
+          "stem": "Sabit hacimli kapalı bir kapta gaz fazında gerçekleşen tek basamaklı bir kimyasal tepkimedeki $\\text{A}(g)$, $\\text{B}(g)$, $\\text{C}(g)$ ve $\\text{D}(g)$ maddelerinin başlangıç ve tepkime sonu mol sayıları sütun grafiğinde verilmiştir. Tepkimenin en küçük tam sayılı denklemine göre **yüzde verimi** ve tepkime **%100 verimle** gerçekleşseydi kapta bulunacak **toplam gaz mol sayısı** sırasıyla hangisidir?",
+          "svgSpec": {
+            "type": "groupedBarChart",
+            "title": "Kapalı Kaptaki Gazların Başlangıç ve Son Mol Dağılımı",
+            "width": 340,
+            "height": 195,
+            "maxY": 12,
+            "stepY": 3,
+            "unit": "mol",
+            "categories": [
+              "A(g)",
+              "B(g)",
+              "C(g)",
+              "D(g)"
+            ],
+            "series": [
+              {
+                "name": "Başlangıç",
+                "color": "#64748B",
+                "values": [
+                  6,
+                  12,
+                  2,
+                  0
+                ]
+              },
+              {
+                "name": "Son",
+                "color": "#0F766E",
+                "values": [
+                  3,
+                  3,
+                  8,
+                  3
+                ]
+              }
+            ]
+          },
+          "options": {
+            "A": "%75 ve 16",
+            "B": "%50 ve 16",
+            "C": "%75 ve 14",
+            "D": "%60 ve 17",
+            "E": "%50 ve 14"
+          },
+          "answer": "A",
+          "solution": "Grafikten mol değişimleri: $\\Delta n_A = 3 - 6 = -3$, $\\Delta n_B = 3 - 12 = -9$, $\\Delta n_C = 8 - 2 = +6$, $\\Delta n_D = 3 - 0 = +3\\text{ mol}$. Değişimler $\\text{EBOB}(3, 9, 6, 3) = 3$'e bölünerek denklem $\\text{A}(g) + 3\\text{B}(g) \\longrightarrow 2\\text{C}(g) + \\text{D}(g)$ şeklinde yazılır. Sınırlayıcı bileşen testi: A için $\\frac{6}{1} = 6$, B için $\\frac{12}{3} = 4$ olduğundan sınırlayıcı bileşen $\\text{B}(g)$'dir. Kuramsal olarak B'nin $12\\text{ molü}$ tükendiğinde tepkime $4$ tam birim yürür; gerçekte $9\\text{ mol}$ B harcanıp $3$ birim yürüdüğünden yüzde verim $\\frac{3}{4} \\times 100 = \\%75$ olur. %100 verimde son moller: $n_A = 6 - 4 = 2$, $n_B = 0$, $n_C = 2 + 8 = 10$, $n_D = 0 + 4 = 4\\text{ mol}$. Toplam gaz mol sayısı $2 + 0 + 10 + 4 = 16\\text{ mol}$ olarak bulunur (sağlama: başlangıç $20 - 4 = 16\\text{ mol}$).",
+          "trapNote": "Başlangıç molü daha küçük olduğu için A'yı sınırlayıcı sanmak (%50 verim) veya kapta başlangıçtan var olan $2\\text{ mol}$ C'yi son toplamda unutmak ($14\\text{ mol}$) klasik grafik okuma tuzaklarıdır.",
+          "verifyRef": "validators/kimya/verify_kim_04.py::verify_kim_04_06"
+        },
+        {
+          "id": "KIM-04-07",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.14",
+            "FBAB9",
+            "Sürdürülebilirlik Okuryazarlığı",
+            "Tasarruf"
+          ],
+          "contextTag": "Yeşil Kimya ve Saflık",
+          "stem": "Kireç fırınında sönmemiş kireç ($\\text{CaO}$) üretimi şu denkleme göre ağzı açık kapta yürütülmektedir:\n\n$$\\text{CaCO}_3(k) \\xrightarrow{\\Delta} \\text{CaO}(k) + \\text{CO}_2(g)$$\n\nKütlece $\\%80$ saflıktaki $500\\text{ g}$ kireç taşı cevheri ısıtıldığında tepkime $\\%75$ verimle gerçekleşiyor ve oluşan $\\text{CO}_2(g)$ ortamdan uzaklaşıyor. (Safsızlıklar ısıdan etkilenmemekte ve tepkimeye girmemektedir; $\\text{Ca} = 40,\\; \\text{C} = 12,\\; \\text{O} = 16\\text{ g/mol}$.) Yeşil kimyada atom ekonomisi $\\%AE = \\frac{M_A(\\text{istenen ürün})}{\\sum M_A(\\text{girenler})} \\times 100$ olarak tanımlandığına göre, $\\text{CaO}$ üretiminin **atom ekonomisi** ve işlem sonunda kapta kalan **toplam katı kütlesi** sırasıyla aşağıdakilerden hangisidir?",
+          "options": {
+            "A": "%56 ve $168\\text{ g}$",
+            "B": "%56 ve $268\\text{ g}$",
+            "C": "%56 ve $368\\text{ g}$",
+            "D": "%42 ve $368\\text{ g}$",
+            "E": "%44 ve $268\\text{ g}$"
+          },
+          "answer": "C",
+          "solution": "Mol kütleleri: $M_A(\\text{CaCO}_3) = 40 + 12 + 48 = 100$, $M_A(\\text{CaO}) = 56$, $M_A(\\text{CO}_2) = 44\\text{ g/mol}$. Atom ekonomisi tepkime stokiyometrisine bağlıdır (verimden bağımsızdır): $\\%AE = \\frac{56}{100} \\times 100 = \\%56$. Başlangıç cevherinde saf $\\text{CaCO}_3 = 500 \\times 0{,}80 = 400\\text{ g} = 4\\text{ mol}$, inert safsızlık ise $100\\text{ g}$'dır. %75 verimle $4 \\times 0{,}75 = 3\\text{ mol}$ $\\text{CaCO}_3$ ayrışır; $1\\text{ mol}$ ($100\\text{ g}$) $\\text{CaCO}_3$ tepkimeye girmeden kalır. Oluşan katı $\\text{CaO} = 3 \\times 56 = 168\\text{ g}$, uçan $\\text{CO}_2 = 3 \\times 44 = 132\\text{ g}$'dır. Kapta kalan toplam katı kütlesi: $168\\text{ (CaO)} + 100\\text{ (artan CaCO}_3\\text{)} + 100\\text{ (safsızlık)} = 368\\text{ g}$ (sağlama: $500 - 132 = 368\\text{ g}$).",
+          "trapNote": "Atom ekonomisini yüzde verimle çarpmak ($56 \\times 0{,}75 = 42$) ya da kapta kalan toplam katı kütlesini sorarken yalnızca oluşan $\\text{CaO}$ kütlesini ($168\\text{ g}$) işaretlemek sık yapılan hatadır.",
+          "verifyRef": "validators/kimya/verify_kim_04.py::verify_kim_04_07"
+        },
+        {
+          "id": "KIM-04-08",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.16",
+            "FBAB9",
+            "FBAB10",
+            "Görsel Okuryazarlık"
+          ],
+          "contextTag": "Stokiyometrik Akış Şeması",
+          "stem": "Haber-Bosch amonyak sentezinde ($\\text{N}_2(g) + 3\\text{H}_2(g) \\longrightarrow 2\\text{NH}_3(g)$) kapalı bir kaptaki tepkime sonu toplam gaz mol sayısını ($n_s$) hesaplamak için aşağıdaki akış şeması hazırlanmıştır. Şemada $v$, ondalıklı verim kesrini temsil etmektedir ($\\text{N} = 14,\\; \\text{H} = 1\\text{ g/mol}$). Girdi olarak $m(\\text{N}_2) = 56\\text{ g}$, $m(\\text{H}_2) = 9\\text{ g}$ ve verim $\\%80$ ($v = 0{,}80$) verildiğinde şemanın ürettiği $n_s$ değeri kaç moldür?",
+          "svgSpec": {
+            "type": "flowchart",
+            "width": 376,
+            "height": 334,
+            "nodes": [
+              {
+                "id": "s",
+                "kind": "start",
+                "x": 188,
+                "y": 24,
+                "w": 204,
+                "h": 28,
+                "label": "BAŞLA: N2 + 3H2 -> 2NH3"
+              },
+              {
+                "id": "p1",
+                "kind": "io",
+                "x": 188,
+                "y": 74,
+                "w": 228,
+                "h": 40,
+                "label": "n1 = m(N2)/28 ; n2 = m(H2)/2"
+              },
+              {
+                "id": "d1",
+                "kind": "decision",
+                "x": 188,
+                "y": 140,
+                "w": 142,
+                "h": 54,
+                "label": "n2 >= 3·n1 ?"
+              },
+              {
+                "id": "pL",
+                "kind": "process",
+                "x": 76,
+                "y": 208,
+                "w": 124,
+                "h": 36,
+                "label": "nt = 2·n1"
+              },
+              {
+                "id": "pR",
+                "kind": "process",
+                "x": 300,
+                "y": 208,
+                "w": 124,
+                "h": 36,
+                "label": "nt = (2·n2) / 3"
+              },
+              {
+                "id": "p2",
+                "kind": "process",
+                "x": 188,
+                "y": 266,
+                "w": 180,
+                "h": 42,
+                "label": "ng = nt·v ; ns = n1 + n2 - ng"
+              },
+              {
+                "id": "e",
+                "kind": "end",
+                "x": 188,
+                "y": 316,
+                "w": 176,
+                "h": 28,
+                "label": "YAZDIR: ns (mol)"
+              }
+            ],
+            "edges": [
+              {
+                "from": "s",
+                "to": "p1",
+                "fromSide": "bottom",
+                "toSide": "top"
+              },
+              {
+                "from": "p1",
+                "to": "d1",
+                "fromSide": "bottom",
+                "toSide": "top"
+              },
+              {
+                "from": "d1",
+                "to": "pL",
+                "fromSide": "left",
+                "toSide": "top",
+                "route": "step-down",
+                "label": "Evet"
+              },
+              {
+                "from": "d1",
+                "to": "pR",
+                "fromSide": "right",
+                "toSide": "top",
+                "route": "step-down",
+                "label": "Hayır"
+              },
+              {
+                "from": "pL",
+                "to": "p2",
+                "fromSide": "bottom",
+                "toSide": "left"
+              },
+              {
+                "from": "pR",
+                "to": "p2",
+                "fromSide": "bottom",
+                "toSide": "right"
+              },
+              {
+                "from": "p2",
+                "to": "e",
+                "fromSide": "bottom",
+                "toSide": "top"
+              }
+            ]
+          },
+          "options": {
+            "A": "$2{,}40$",
+            "B": "$3{,}30$",
+            "C": "$3{,}50$",
+            "D": "$4{,}10$",
+            "E": "$5{,}30$"
+          },
+          "answer": "D",
+          "solution": "Girdi değerleriyle başlangıç molleri: $n_1 = \\frac{56}{28} = 2{,}0\\text{ mol }\\text{N}_2$ ve $n_2 = \\frac{9}{2} = 4{,}5\\text{ mol }\\text{H}_2$. Karar düğümünde $n_2 \\ge 3 n_1$ koşulu test edilir: $3 n_1 = 6{,}0$ ve $4{,}5 \\ge 6{,}0$ yanlış olduğundan \\\"Hayır\\\" koluna gidilir ($\\text{H}_2$ sınırlayıcıdır). Kuramsal ürün: $n_t = \\frac{2 \\cdot 4{,}5}{3} = 3{,}0\\text{ mol }\\text{NH}_3$. Gerçek ürün: $n_g = 3{,}0 \\times 0{,}80 = 2{,}40\\text{ mol }\\text{NH}_3$. Toplam gaz mol sayısı: $n_s = n_1 + n_2 - n_g = 2{,}0 + 4{,}5 - 2{,}40 = 4{,}10\\text{ mol}$. Kimyasal sağlama: $1{,}2\\text{ mol }\\text{N}_2$ ve $3{,}6\\text{ mol }\\text{H}_2$ harcanır; kapta $0{,}80\\,\\text{N}_2 + 0{,}90\\,\\text{H}_2 + 2{,}40\\,\\text{NH}_3 = 4{,}10\\text{ mol}$ gaz kalır.",
+          "trapNote": "Başlangıçta $\\text{N}_2$ molü daha küçük ($2 < 4{,}5$) diye \\\"Evet\\\" koluna sapmak ($3{,}30$) ya da yalnızca oluşan $\\text{NH}_3$ molünü ($2{,}40$) sonuç sanmak akış şeması izleme hatasıdır.",
+          "verifyRef": "validators/kimya/verify_kim_04.py::verify_kim_04_08"
+        }
+      ]
+    },
+    {
+      "tier": 3,
+      "title": "BASAMAK 3 · 2028 ÖSYM TAVAN VE ZENGİNLEŞTİRME",
+      "subtitle": "Karışım Analizi, Ardışık Verim, Alaşımlar ve Çok Koşullu Sentez",
+      "questions": [
+        {
+          "id": "KIM-04-09",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.14",
+            "KB2.19",
+            "FBAB9",
+            "E3.7"
+          ],
+          "contextTag": "Hidrokarbon Karışımı",
+          "stem": "$\\text{CH}_4(g)$ ve $\\text{C}_3\\text{H}_8(g)$ gazlarından oluşan toplam $0{,}5\\text{ mol}$'lük bir karışım, $2{,}2\\text{ mol}$ $\\text{O}_2(g)$ ile kapalı bir kapta tamamen yakılıyor. Tepkime sonunda oluşan su buharının tamamı yoğunlaştırılarak uzaklaştırıldığında, geriye kalan kuru gaz karışımı normal koşullarda (NK) $33{,}6\\text{ L}$ hacim kaplamaktadır ($\\text{O}_2$ artmıştır; $\\text{C} = 12,\\; \\text{H} = 1\\text{ g/mol}$). Buna göre başlangıçtaki hidrokarbon karışımının **toplam kütlesi** kaç gramdır?",
+          "options": {
+            "A": "$10{,}8$",
+            "B": "$13{,}6$",
+            "C": "$15{,}0$",
+            "D": "$16{,}4$",
+            "E": "$22{,}0$"
+          },
+          "answer": "B",
+          "solution": "Karışımdaki mol sayıları $n(\\text{CH}_4) = x$ ve $n(\\text{C}_3\\text{H}_8) = y$ olsun; $x + y = 0{,}5$. Yanma denklemleri: $\\text{CH}_4 + 2\\text{O}_2 \\rightarrow \\text{CO}_2 + 2\\text{H}_2\\text{O}$ ve $\\text{C}_3\\text{H}_8 + 5\\text{O}_2 \\rightarrow 3\\text{CO}_2 + 4\\text{H}_2\\text{O}$. Kalan kuru gaz toplamı $\\text{CO}_2 + \\text{O}_{2,\\text{artan}}$ olup NK'da $\\frac{33{,}6}{22{,}4} = 1{,}5\\text{ mol}$dür. Mol dengesi: $(x + 3y) + (2{,}2 - 2x - 5y) = 2{,}2 - x - 2y = 1{,}5 \\implies x + 2y = 0{,}7$. $x + y = 0{,}5$ denkleminden çıkarıldığında $y = 0{,}2\\text{ mol}$ ($\\text{C}_3\\text{H}_8$) ve $x = 0{,}3\\text{ mol}$ ($\\text{CH}_4$) bulunur. Sağlama: harcanan $\\text{O}_2 = 2(0{,}3) + 5(0{,}2) = 1{,}6 < 2{,}2\\text{ mol}$ (oksijen gerçekten artmıştır). Toplam kütle: $m = 0{,}3 \\times 16 + 0{,}2 \\times 44 = 4{,}8 + 8{,}8 = 13{,}6\\text{ g}$ bulunur.",
+          "trapNote": "Kalan $1{,}5\\text{ mol}$ kuru gazın yalnızca $\\text{CO}_2$ olduğunu varsayıp artan $\\text{O}_2$'yi hesaptan düşmek ($22{,}0\\text{ g}$) en kritik dikkatsizlik hatasıdır.",
+          "verifyRef": "validators/kimya/verify_kim_04.py::verify_kim_04_09"
+        },
+        {
+          "id": "KIM-04-10",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.14",
+            "FBAB9",
+            "FBAB10",
+            "Veri Okuryazarlığı"
+          ],
+          "contextTag": "Ardışık Tepkimeler",
+          "stem": "Endüstriyel değme (kontakt) sürecinde kükürt cevherinden $\\text{H}_2\\text{SO}_4$ üretimine ait üç ardışık basamak ve her basamağın yüzde verimi tabloda verilmiştir. Yeterli miktarda $\\text{O}_2$ ve $\\text{H}_2\\text{O}$ kullanılarak kütlece $\\%64$ saflıktaki $m$ gram ham kükürt cevherinden $147\\text{ g}$ saf $\\text{H}_2\\text{SO}_4$ elde edildiğine göre (safsızlıklar tepkimeye girmiyor; $\\text{H} = 1,\\; \\text{O} = 16,\\; \\text{S} = 32\\text{ g/mol}$), $m$ değeri kaçtır?",
+          "table": {
+            "headers": [
+              "Basamak",
+              "Denkleştirilmiş Tepkime",
+              "Yüzde Verim"
+            ],
+            "rows": [
+              [
+                "1",
+                "S(k) + O₂(g) → SO₂(g)",
+                "%80"
+              ],
+              [
+                "2",
+                "2SO₂(g) + O₂(g) → 2SO₃(g)",
+                "%75"
+              ],
+              [
+                "3",
+                "SO₃(g) + H₂O(s) → H₂SO₄(suda)",
+                "%50"
+              ]
+            ]
+          },
+          "options": {
+            "A": "125",
+            "B": "150",
+            "C": "160",
+            "D": "$217{,}6$",
+            "E": "250"
+          },
+          "answer": "E",
+          "solution": "$M_A(\\text{H}_2\\text{SO}_4) = 2(1) + 32 + 4(16) = 98\\text{ g/mol}$ olduğundan elde edilen ürün $n(\\text{H}_2\\text{SO}_4) = \\frac{147}{98} = 1{,}5\\text{ mol}$dür. Verimler geriye doğru tek tek bölünerek ya da toplam verim $\\%V_{\\text{top}} = 0{,}80 \\times 0{,}75 \\times 0{,}50 = 0{,}30$ ($\\text{\\%}30$) üzerinden çözülür: 3. basamağa giren $\\text{SO}_3 = \\frac{1{,}5}{0{,}50} = 3{,}0\\text{ mol}$; 2. basamağa giren $\\text{SO}_2 = \\frac{3{,}0}{0{,}75} = 4{,}0\\text{ mol}$; 1. basamağa giren saf $\\text{S} = \\frac{4{,}0}{0{,}80} = 5{,}0\\text{ mol}$. Saf kükürt kütlesi $m_{\\text{saf}} = 5{,}0 \\times 32 = 160\\text{ g}$ olur. Cevher $\\%64$ saflıkta olduğundan $m = \\frac{160}{0{,}64} = 250\\text{ g}$ bulunur.",
+          "trapNote": "Ardışık verimleri çarpmak yerine en düşük basamak verimini (%50) toplam verim sanmak ($150\\text{ g}$) veya $\\%64$ saflığa bölmek yerine $160 \\times 1{,}36$ yapmak ($217{,}6\\text{ g}$) yaygın tuzaktır.",
+          "verifyRef": "validators/kimya/verify_kim_04.py::verify_kim_04_10"
+        },
+        {
+          "id": "KIM-04-11",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.14",
+            "KB2.19",
+            "FBAB9",
+            "E3.6"
+          ],
+          "contextTag": "Alaşım ve Paralel Tepkime",
+          "stem": "Toplam kütlesi $30{,}0\\text{ g}$ olan homojen bir $\\text{Al}-\\text{Mg}-\\text{Cu}$ alaşımı iki eşit parçaya ($15{,}0\\text{ g}$ ve $15{,}0\\text{ g}$) ayrılıyor:\n\n- **1. parça** yeterince derişik $\\text{NaOH}(\\text{suda})$ çözeltisine atıldığında NK'da $6{,}72\\text{ L}$ $\\text{H}_2(g)$ açığa çıkıyor.\n- **2. parça** yeterince $\\text{HCl}(\\text{suda})$ çözeltisine atıldığında NK'da $12{,}32\\text{ L}$ $\\text{H}_2(g)$ açığa çıkıyor.\n\n($\\text{Al}$ amfoter, $\\text{Mg}$ aktif, $\\text{Cu}$ yarı soy metaldir; $2\\text{Al} + 6\\text{NaOH} \\rightarrow 2\\text{Na}_3\\text{AlO}_3 + 3\\text{H}_2$, $\\text{Al} = 27$, $\\text{Mg} = 24$, $\\text{Cu} = 64\\text{ g/mol}$.) Buna göre başlangıçtaki $30{,}0\\text{ g}$ alaşımın **kütlece yüzde kaçı bakır ($\\text{Cu}$)** içerir?",
+          "options": {
+            "A": "%24",
+            "B": "%36",
+            "C": "%40",
+            "D": "%62",
+            "E": "%6"
+          },
+          "answer": "A",
+          "solution": "Her parça $15{,}0\\text{ g}$'dır. 1. parçada $\\text{NaOH}$ ile yalnızca amfoter $\\text{Al}$ tepkime verir: $n_1(\\text{H}_2) = \\frac{6{,}72}{22{,}4} = 0{,}30\\text{ mol}$. $1\\text{ mol Al} \\rightarrow \\frac{3}{2}\\text{ mol H}_2$ oranından $n(\\text{Al}) = 0{,}30 \\times \\frac{2}{3} = 0{,}20\\text{ mol} \\implies m(\\text{Al}) = 0{,}20 \\times 27 = 5{,}4\\text{ g}$. 2. parçada $\\text{HCl}$ ile hem $\\text{Al}$ hem $\\text{Mg}$ tepkime verir ($\\text{Cu}$ tepkimeye girmez): $n_2(\\text{H}_2) = \\frac{12{,}32}{22{,}4} = 0{,}55\\text{ mol}$. $\\text{Al}$ yine $0{,}30\\text{ mol }\\text{H}_2$ ürettiğinden $\\text{Mg}$ kaynaklı $\\text{H}_2 = 0{,}55 - 0{,}30 = 0{,}25\\text{ mol}$ olur. $\\text{Mg} + 2\\text{HCl} \\rightarrow \\text{MgCl}_2 + \\text{H}_2$ oranından $n(\\text{Mg}) = 0{,}25\\text{ mol} \\implies m(\\text{Mg}) = 0{,}25 \\times 24 = 6{,}0\\text{ g}$. Bir parçadaki bakır kütlesi $m(\\text{Cu}) = 15{,}0 - (5{,}4 + 6{,}0) = 3{,}6\\text{ g}$ olup homojen alaşımda kütlece $\\% \\text{Cu} = \\frac{3{,}6}{15{,}0} \\times 100 = \\%24$ bulunur.",
+          "trapNote": "Tek parçadan bulunan $\\text{Al}$ ve $\\text{Mg}$ kütlelerini ($11{,}4\\text{ g}$) doğrudan $30{,}0\\text{ g}$ başlangıç kütlesinden çıkarmak (%62) veya $\\text{Al}$'nin $1:1$ oranla $\\text{H}_2$ verdiğini sanmak (%6) sık yapılan hatalardır.",
+          "verifyRef": "validators/kimya/verify_kim_04.py::verify_kim_04_11"
+        },
+        {
+          "id": "KIM-04-12",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.10",
+            "KB2.19",
+            "FBAB7",
+            "FBAB9",
+            "Veri Okuryazarlığı"
+          ],
+          "contextTag": "Gravimetrik Atom Kütlesi",
+          "stem": "Bilinmeyen bir X aktif metalinin bileşiklerindeki sabit değerliğini ($+n$) ve atom kütlesini ($M_A(\\text{X})$) belirlemek için yapılan iki ayrı deneyin verileri tabloda verilmiştir. Deney 2'de oluşan oksidin kararlı $\\text{X}_2\\text{O}_n$ katısı olduğu ve tepkimeye girmeyen X metalinin de katı hâlde kapta kaldığı bilinmektedir ($\\text{O} = 16\\text{ g/mol}$). Buna göre X elementinin atom kütlesi ($M_A(\\text{X})$) kaç $\\text{g/mol}$'dür?",
+          "table": {
+            "headers": [
+              "Deney",
+              "Başlangıç Maddesi",
+              "Verim",
+              "Ölçülen Sonuç"
+            ],
+            "rows": [
+              [
+                "1",
+                "0,20 mol X(k) + yeterince HCl(suda)",
+                "%100",
+                "NK'da 6,72 L H₂(g) oluştu"
+              ],
+              [
+                "2",
+                "14,0 g X(k) + yeterince O₂(g)",
+                "%80",
+                "Kapta toplam 18,8 g katı kaldı"
+              ]
+            ]
+          },
+          "options": {
+            "A": "28",
+            "B": "$44{,}8$",
+            "C": "46",
+            "D": "56",
+            "E": "70"
+          },
+          "answer": "D",
+          "solution": "Deney 1'de $n(\\text{H}_2) = \\frac{6{,}72}{22{,}4} = 0{,}30\\text{ mol}$ oluşmuştur. $\\text{X} + n\\text{HCl} \\rightarrow \\text{XCl}_n + \\frac{n}{2}\\text{H}_2$ stokiyometrisinden $\\frac{n}{2} = \\frac{0{,}30}{0{,}20} = 1{,}5 \\implies n = 3$ bulunur. Dolayısıyla Deney 2'deki oksit formülü $\\text{X}_2\\text{O}_3$'tür ($2\\text{X} + \\frac{3}{2}\\text{O}_2 \\rightarrow \\text{X}_2\\text{O}_3$). Deney 2'de katı kütlesindeki artış bağlanan oksijen kütlesine eşittir: $m(\\text{O}) = 18{,}8 - 14{,}0 = 4{,}8\\text{ g}$. Bağlanan oksijen atomu $n(\\text{O}) = \\frac{4{,}8}{16} = 0{,}30\\text{ mol}$ olduğundan tepkimeye giren X miktarı $n(\\text{X}) = \\frac{2}{3} \\times 0{,}30 = 0{,}20\\text{ mol}$dür. Verim $\\%80$ olduğu için tepkimeye giren X kütlesi $14{,}0 \\times 0{,}80 = 11{,}2\\text{ g}$ olup $M_A(\\text{X}) = \\frac{11{,}2}{0{,}20} = 56\\text{ g/mol}$ bulunur.",
+          "trapNote": "Kütle artışındaki $0{,}30\\text{ mol}$ O atomunu $0{,}30\\text{ mol}$ $\\text{O}_2$ molekülü sanıp ikiye katlamak ($28$) ya da $\\%80$ verimi ihmal edip $14{,}0$'ı $0{,}20$'ye bölmek ($70$) yaygın tuzaklardır.",
+          "verifyRef": "validators/kimya/verify_kim_04.py::verify_kim_04_12"
+        },
+        {
+          "id": "KIM-04-13",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.14",
+            "KB3.2",
+            "FBAB8",
+            "E3.8"
+          ],
+          "contextTag": "Çift Koşullu Sınırlayıcı",
+          "stem": "X ve Y elementleri tepkimeye girerek $\\text{X}_2\\text{Y}_3$ bileşiğini oluşturmaktadır. Bu tepkime için iki ayrı deney yapılıyor:\n\n- **Deney 1:** Eşit kütlelerde X ve Y alınarak tam verimle tepkime başlatıldığında $51\\text{ g}$ $\\text{X}_2\\text{Y}_3$ oluşuyor ve elementlerden birinden $3\\text{ g}$ artıyor.\n- **Deney 2:** Eşit mol sayılarında X ve Y alınarak tam verimle $\\text{X}_2\\text{Y}_3$ oluşturulduğunda, oluşan bileşik kütlesinin artan maddenin kütlesine oranı $\\frac{17}{4}$ oluyor.\n\nBuna göre aynı X ve Y elementlerinden oluşan **$\\text{XY}_2$** bileşiğinin kütlece yüzde kaçı **Y** elementidir?",
+          "options": {
+            "A": "%40",
+            "B": "%60",
+            "C": "%64",
+            "D": "%75",
+            "E": "%80"
+          },
+          "answer": "B",
+          "solution": "Deney 1'de kütle korunumundan $2m = 51 + 3 = 54 \\implies m = 27\\text{ g}$ başlangıç kütlesi bulunur. İki olasılık vardır: **Durum 1 (X biter, Y artar):** $m_X = 27\\text{ g},\\, m_Y = 24\\text{ g} \\implies \\frac{2 M_X}{3 M_Y} = \\frac{27}{24} = \\frac{9}{8} \\implies \\frac{M_X}{M_Y} = \\frac{27}{16}$. **Durum 2 (Y biter, X artar):** $m_X = 24\\text{ g},\\, m_Y = 27\\text{ g} \\implies \\frac{2 M_X}{3 M_Y} = \\frac{24}{27} = \\frac{8}{9} \\implies \\frac{M_X}{M_Y} = \\frac{4}{3}$. Deney 2'de eşit mol ($3\\text{ mol X},\\, 3\\text{ mol Y}$) alınırsa $1\\text{ mol }\\text{X}_2\\text{Y}_3$ oluşur ve $1\\text{ mol X}$ artar; oran $\\frac{2 M_X + 3 M_Y}{M_X} = 2 + 3\\frac{M_Y}{M_X}$ olur. Durum 1 için bu oran $2 + 3\\cdot\\frac{16}{27} = \\frac{34}{9} \\ne \\frac{17}{4}$ elenir. Durum 2 için $2 + 3\\cdot\\frac{3}{4} = \\frac{17}{4}$ sağlandığından $\\frac{M_X}{M_Y} = \\frac{4}{3}$ kesindir. $\\text{XY}_2$ bileşiğinde $m_X : m_Y = 4 : (2 \\cdot 3) = 4 : 6 = 2 : 3$ olup kütlece Y yüzdesi $\\frac{3}{2 + 3} \\times 100 = \\%60$ bulunur.",
+          "trapNote": "Deney 1'de hangi elementin arttığını kontrol etmeden varsaymak ya da son aşamada Y yerine X yüzdesini (%40) işaretlemek klasik sınav tuzağıdır.",
+          "verifyRef": "validators/kimya/verify_kim_04.py::verify_kim_04_13"
+        },
+        {
+          "id": "KIM-04-14",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.14",
+            "KB2.19",
+            "KB3.2",
+            "FBAB9",
+            "E3.8"
+          ],
+          "contextTag": "Çok Aşamalı Gaz Analizi",
+          "stem": "Sabit hacimli kapalı bir kapta toplam $2{,}0\\text{ mol}$ $\\text{CO}(g)$, $\\text{H}_2(g)$ ve $\\text{O}_2(g)$ gaz karışımı bulunmaktadır. Suyun tamamının gaz hâlinde bulunduğu yüksek bir $T_1$ sıcaklığında tepkime gerçekleştirilip tekrar $T_1$ sıcaklığına dönüldüğünde kap basıncının başlangıca göre **%30 azaldığı** ölçülüyor. Ardından kap $25^\\circ\\text{C}$'ye soğutularak su buharının tamamı yoğunlaştırıldığında geriye $0{,}6\\text{ mol}$ kuru gaz kalıyor. Bu kuru gaz yeterince $\\text{KOH}(\\text{suda})$ çözeltisinden geçirildiğinde $0{,}2\\text{ mol}$ gaz tutulmadan geçmekte ve bu gazın yakılmasıyla yalnızca $\\text{CO}_2(g)$ oluşmaktadır ($\\text{C} = 12,\\; \\text{H} = 1,\\; \\text{O} = 16\\text{ g/mol}$). Buna göre **başlangıçtaki gaz karışımının toplam kütlesi** kaç gramdır?",
+          "options": {
+            "A": "$32{,}0$",
+            "B": "$32{,}4$",
+            "C": "$37{,}6$",
+            "D": "$38{,}4$",
+            "E": "$48{,}0$"
+          },
+          "answer": "C",
+          "solution": "Sabit $V$ ve $T_1$'de basınç mol sayısıyla orantılıdır: basınç $\\%30$ azaldığından $n_{\\text{son}}(T_1) = 2{,}0 \\times 0{,}70 = 1{,}4\\text{ mol}$ ($\\Delta n = -0{,}6\\text{ mol}$). Her iki yanma denkleminde de ($2\\text{CO} + \\text{O}_2 \\rightarrow 2\\text{CO}_2$ ve $2\\text{H}_2 + \\text{O}_2 \\rightarrow 2\\text{H}_2\\text{O}(g)$) harcanan her $1\\text{ mol }\\text{O}_2$ gaz molünü $1\\text{ mol}$ azaltır. Bu nedenle harcanan $\\text{O}_2 = 0{,}6\\text{ mol}$ ve harcanan $(\\text{CO} + \\text{H}_2) = 1{,}2\\text{ mol}$dür. $25^\\circ\\text{C}$'de yoğunlaşan $\\text{H}_2\\text{O} = 1{,}4 - 0{,}6 = 0{,}8\\text{ mol}$ olduğundan harcanan $\\text{H}_2 = 0{,}8\\text{ mol}$ ve harcanan $\\text{CO} = 1{,}2 - 0{,}8 = 0{,}4\\text{ mol}$dür. $\\text{KOH}$'den geçip yakıldığında yalnızca $\\text{CO}_2$ veren $0{,}2\\text{ mol}$ gaz artan $\\text{CO}(g)$'dir ($\\text{H}_2$ ve $\\text{O}_2$ tükenmiştir). Başlangıç molleri: $n(\\text{CO}) = 0{,}4 + 0{,}2 = 0{,}6$, $n(\\text{H}_2) = 0{,}8$, $n(\\text{O}_2) = 0{,}6\\text{ mol}$. Toplam kütle: $0{,}6 \\times 28 + 0{,}8 \\times 2 + 0{,}6 \\times 32 = 16{,}8 + 1{,}6 + 19{,}2 = 37{,}6\\text{ g}$ bulunur.",
+          "trapNote": "Artan $0{,}2\\text{ mol}$ gazın $\\text{O}_2$ ($38{,}4\\text{ g}$) veya $\\text{H}_2$ ($32{,}4\\text{ g}$) olduğunu varsaymak ya da artan gazı tamamen unutmak ($32{,}0\\text{ g}$) sonucu değiştirir.",
+          "verifyRef": "validators/kimya/verify_kim_04.py::verify_kim_04_14"
+        }
+      ]
+    }
+  ],
+  "openEnded": [
+    {
+      "id": "KIM-04-OE1",
+      "title": "Hava Yastığı Güvenlik Sistemi: Sodyum Azit (NaN₃) Ayrışması ve Stokiyometrik Tasarım",
+      "tymmCodes": [
+        "KB2.10",
+        "KB2.14",
+        "KB2.19",
+        "FBAB9",
+        "FBAB10",
+        "Sürdürülebilirlik Okuryazarlığı",
+        "Sağlıklı Yaşam"
+      ],
+      "totalPoints": 12,
+      "context": "Otomobil hava yastıklarında çarpışma anında katı sodyum azit ($\\text{NaN}_3$) hızla ayrışarak hava yastığını şişiren $\\text{N}_2(g)$ gazını üretir. Oluşan tepkimeye açık $\\text{Na}(k)$ metalini zararsız oksitlere dönüştürmek için kapsüle $\\text{KNO}_3(k)$ eklenir:\n\n**Tepkime 1:** $2\\text{NaN}_3(k) \\longrightarrow 2\\text{Na}(k) + 3\\text{N}_2(g)$\n**Tepkime 2:** $10\\text{Na}(k) + 2\\text{KNO}_3(k) \\longrightarrow \\text{K}_2\\text{O}(k) + 5\\text{Na}_2\\text{O}(k) + \\text{N}_2(g)$\n\nAşağıdaki grafikte sabit miktarda $\\text{KNO}_3(k)$ içeren bir test reaktörüne eklenen saf sodyum azit ($\\text{NaN}_3$) mol sayısına ($n(\\text{azit})$) bağlı olarak oluşan toplam $\\text{N}_2(g)$ ve Tepkime 2'de harcanamayıp serbest kalan $\\text{Na}(k)$ mol sayıları gösterilmiştir ($\\text{Na} = 23,\\; \\text{N} = 14,\\; \\text{K} = 39,\\; \\text{O} = 16\\text{ g/mol}$).",
+      "svgSpec": {
+        "type": "coordinatePlot",
+        "title": "Hava Yastığı Test Reaktörü: Ürün ve Serbest Na Molleri",
+        "width": 344,
+        "height": 216,
+        "padL": 38,
+        "padR": 54,
+        "padT": 24,
+        "padB": 30,
+        "xMin": 0,
+        "xMax": 2,
+        "xStep": 0.5,
+        "yMin": 0,
+        "yMax": 3.5,
+        "yStep": 0.5,
+        "xLabel": "n(azit)",
+        "yLabel": "mol",
+        "lines": [
+          {
+            "x1": 1,
+            "y1": 0,
+            "x2": 1,
+            "y2": 1.6,
+            "color": "#94A3B8",
+            "dashed": true,
+            "width": 1.2
+          }
+        ],
+        "polylines": [
+          {
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                1.6
+              ],
+              [
+                2,
+                3.1
+              ]
+            ],
+            "color": "#0F766E",
+            "label": "N2(g)",
+            "labelPos": [
+              2,
+              3.1
+            ],
+            "labelDx": 5,
+            "labelDy": 2
+          },
+          {
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            "color": "#BE123C",
+            "label": "Na(serb.)",
+            "labelPos": [
+              2,
+              1
+            ],
+            "labelDx": 4,
+            "labelDy": 2
+          }
+        ],
+        "points": [
+          {
+            "x": 1,
+            "y": 1.6,
+            "color": "#0F766E",
+            "label": "(1,0; 1,6)",
+            "dx": -24,
+            "dy": -10
+          },
+          {
+            "x": 2,
+            "y": 3.1,
+            "color": "#0F766E",
+            "label": "(2,0; 3,1)",
+            "dx": -26,
+            "dy": -10
+          },
+          {
+            "x": 1,
+            "y": 0,
+            "color": "#BE123C"
+          },
+          {
+            "x": 2,
+            "y": 1,
+            "color": "#BE123C",
+            "label": "(2,0; 1,0)",
+            "dx": -24,
+            "dy": -10
+          }
+        ],
+        "annotations": [
+          {
+            "x": 1.48,
+            "y": 0.22,
+            "text": "KNO3 biter",
+            "color": "#64748B"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "label": "a",
+          "prompt": "Tepkime 1 ve Tepkime 2'yi birleştirerek **net tepkime denklemini** en küçük tam sayılarla yazınız ve $10\\text{ mol }\\text{NaN}_3$ üzerinden girenler ile ürünlerin toplam kütlelerini karşılaştırarak **kütlenin korunumunu** sayısal olarak doğrulayınız.",
+          "points": 3
+        },
+        {
+          "label": "b",
+          "prompt": "Grafikteki kırılma noktasına ($n(\\text{NaN}_3) = 1{,}0\\text{ mol}$) göre test reaktöründe başlangıçta bulunan $\\text{KNO}_3(k)$ miktarını (mol ve g) belirleyiniz. Ardından $n(\\text{NaN}_3) = 1{,}5\\text{ mol}$ kullanıldığında açığa çıkan $\\text{N}_2(g)$ gazının NK'daki hacmini (L) ve serbest kalan $\\text{Na}(k)$ kütlesini (g) hesaplayınız.",
+          "points": 3
+        },
+        {
+          "label": "c",
+          "prompt": "Ticari bir kapsülde kütlece $\\%80$ saflıkta $162{,}5\\text{ g}$ $\\text{NaN}_3(k)$ ve yeterli miktarda $\\text{KNO}_3(k)$ bulunmaktadır. Tepkime $\\%75$ verimle gerçekleştiğine göre (safsızlıklar tepkimeye girmiyor), açığa çıkan $\\text{N}_2(g)$ mol sayısını, NK'daki hacmini (L) ve harcanan $\\text{KNO}_3(k)$ kütlesini (g) hesaplayınız.",
+          "points": 3
+        },
+        {
+          "label": "d",
+          "prompt": "İstenen tek ürün $\\text{N}_2(g)$ olduğuna göre net tepkimenin kuramsal **atom ekonomisini (%)** hesaplayınız ve güvenlik mühendisliği açısından $\\text{KNO}_3$'ün neden stokiyometrik oranın biraz üzerinde (fazla) konulduğunu grafik verisiyle gerekçelendiriniz.",
+          "points": 3
+        }
+      ],
+      "rubric": [
+        {
+          "criterion": "a) Net denklem ve kütlenin korunumu doğrulaması",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "Net denklemi 10NaN₃ + 2KNO₃ → K₂O + 5Na₂O + 16N₂ şeklinde doğru kurar ve 852 g = 852 g eşitliğini gösterir."
+            },
+            {
+              "label": "Kısmi",
+              "points": 1,
+              "descriptor": "Net denklemi doğru yazar ancak kütle doğrulamasında aritmetik hata yapar veya eksik bırakır."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Net denklemi oluşturamaz veya atom denkliğini sağlayamaz."
+            }
+          ]
+        },
+        {
+          "criterion": "b) Grafik kırılma noktası, N₂ hacmi ve serbest Na hesabı",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "0,20 mol (20,2 g) KNO₃ değerini doğru saptar; 1,5 mol NaN₃ için 2,35 mol (52,64 L) N₂ ve 11,5 g serbest Na hesaplar."
+            },
+            {
+              "label": "Kısmi",
+              "points": 2,
+              "descriptor": "KNO₃ miktarını doğru bulur ancak 1,5 mol noktasında ya N₂ hacmini ya da serbest Na kütlesini hatalı hesaplar."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Kırılma noktasını yorumlayamaz veya hiçbir nicel sonucu doğru bulamaz."
+            }
+          ]
+        },
+        {
+          "criterion": "c) Saflık ve yüzde verimle stokiyometrik hesap",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "130 g saf (2,0 mol) ve 1,5 mol tepkimeye giren NaN₃ üzerinden 2,4 mol (53,76 L) N₂ ve 30,3 g KNO₃ sonuçlarını doğru verir."
+            },
+            {
+              "label": "Kısmi",
+              "points": 1,
+              "descriptor": "Saflık veya verim çarpanlarından yalnızca birini doğru uygular."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Saflık/verim dönüşümünü kuramaz veya geçersiz mol oranı kullanır."
+            }
+          ]
+        },
+        {
+          "criterion": "d) Atom ekonomisi hesabı ve güvenlik gerekçelendirmesi",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "448/852 × 100 ≈ %52,58 atom ekonomisini doğru hesaplar ve KNO₃'ün sınırlayıcı olmasını önleyerek serbest Na riskini sıfırlamayı grafikle gerekçelendirir."
+            },
+            {
+              "label": "Kısmi",
+              "points": 2,
+              "descriptor": "Atom ekonomisini doğru hesaplar ancak güvenlik gerekçesini grafikteki serbest Na eğrisiyle ilişkilendiremez."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Atom ekonomisi formülünü yanlış kurar ve güvenlik gerekçesi sunmaz."
+            }
+          ]
+        }
+      ],
+      "sampleSolution": "**a)** Tepkime 1'deki $2\\text{Na}$ ile Tepkime 2'deki $10\\text{Na}$'yı sadeleştirmek için Tepkime 1, $5$ ile çarpılıp Tepkime 2 ile toplanır: $10\\text{NaN}_3(k) + 2\\text{KNO}_3(k) \\longrightarrow \\text{K}_2\\text{O}(k) + 5\\text{Na}_2\\text{O}(k) + 16\\text{N}_2(g)$. Mol kütleleri: $M_A(\\text{NaN}_3) = 65$, $M_A(\\text{KNO}_3) = 101$, $M_A(\\text{K}_2\\text{O}) = 94$, $M_A(\\text{Na}_2\\text{O}) = 62$, $M_A(\\text{N}_2) = 28\\text{ g/mol}$. Girenler: $10(65) + 2(101) = 650 + 202 = 852\\text{ g}$. Ürünler: $94 + 5(62) + 16(28) = 94 + 310 + 448 = 852\\text{ g}$. Kütle korunumu sağlanmıştır.\n\n**b)** Kırılma noktası $n(\\text{NaN}_3) = 1{,}0\\text{ mol}$ iken $\\text{KNO}_3$ tam tükenmiştir; $10:2$ oranından $n(\\text{KNO}_3) = 0{,}20\\text{ mol}$ ve $m(\\text{KNO}_3) = 0{,}20 \\times 101 = 20{,}2\\text{ g}$ olur. $n(\\text{NaN}_3) = 1{,}5\\text{ mol}$ alındığında ilk $1{,}0\\text{ mol}$ net tepkimeyle $1{,}60\\text{ mol }\\text{N}_2$ üretir; kalan $0{,}5\\text{ mol }\\text{NaN}_3$ yalnızca Tepkime 1'e girerek $0{,}5 \\times 1{,}5 = 0{,}75\\text{ mol }\\text{N}_2$ ve $0{,}5\\text{ mol}$ serbest $\\text{Na}$ üretir. Toplam $\\text{N}_2 = 1{,}60 + 0{,}75 = 2{,}35\\text{ mol} \\implies V(\\text{NK}) = 2{,}35 \\times 22{,}4 = 52{,}64\\text{ L}$. Serbest $\\text{Na} = 0{,}5 \\times 23 = 11{,}5\\text{ g}$.\n\n**c)** Saf $\\text{NaN}_3 = 162{,}5 \\times 0{,}80 = 130{,}0\\text{ g} \\implies n = \\frac{130{,}0}{65} = 2{,}0\\text{ mol}$. $\\%75$ verimde tepkimeye giren $\\text{NaN}_3 = 2{,}0 \\times 0{,}75 = 1{,}5\\text{ mol}$. Net denklemden: $n(\\text{N}_2) = 1{,}5 \\times \\frac{16}{10} = 2{,}4\\text{ mol} \\implies V(\\text{NK}) = 2{,}4 \\times 22{,}4 = 53{,}76\\text{ L}$; harcanan $n(\\text{KNO}_3) = 1{,}5 \\times \\frac{2}{10} = 0{,}30\\text{ mol} \\implies m(\\text{KNO}_3) = 0{,}30 \\times 101 = 30{,}3\\text{ g}$.\n\n**d)** Atom ekonomisi: $\\%AE = \\frac{16 \\times 28}{10 \\times 65 + 2 \\times 101} \\times 100 = \\frac{448}{852} \\times 100 \\approx \\%52{,}58$. Grafikte $n(\\text{NaN}_3) > 1{,}0\\text{ mol}$ bölgesinde kırmızı eğri yükselmekte, yani $\\text{KNO}_3$ sınırlayıcı olduğunda yüksek reaktifliğe sahip metalik $\\text{Na}$ serbest kalmaktadır. $\\text{KNO}_3$ fazla tutulduğunda daima $\\text{NaN}_3$ sınırlayıcı olur, kırmızı eğri sıfırda kalır ve yanıcı/yakıcı sodyum metali oluşumu tamamen önlenir.",
+      "verifyRef": "validators/kimya/verify_kim_04.py::verify_kim_04_oe1"
+    }
+  ]
+}

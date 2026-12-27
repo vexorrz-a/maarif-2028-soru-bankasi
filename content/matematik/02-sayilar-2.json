@@ -1,0 +1,1060 @@
+{
+  "meta": {
+    "bookTitle": "MAARİF 2028 · Hibrit TYT Sayısal + Türkçe Soru Bankası",
+    "subject": "Matematik",
+    "subjectKey": "matematik",
+    "gradeLevels": [
+      10
+    ],
+    "themeNumber": 2,
+    "themeId": "MAT-02",
+    "title": "Sayılar II: Sayı Teorisi, Bölünebilme ve EBOB-EKOK",
+    "accentColor": "#1D4ED8",
+    "accentDark": "#1E3A8A",
+    "pastelBg": "#EFF6FF",
+    "borderColor": "#BFDBFE",
+    "estimatedPages": 10
+  },
+  "pusula": {
+    "learningOutcomes": [
+      {
+        "code": "MAT.10.2.1",
+        "text": "Asal sayılar, aralarında asallık ve asal çarpanlara ayırma yardımıyla bir doğal sayının pozitif/tam bölen sayısını ve bölenler toplamını belirleyebilme",
+        "processComponents": [
+          "Bileşik bir tam sayıyı asal çarpanlarının kuvvetleri biçiminde benzersiz olarak yazar.",
+          "Koşullu bölen sayılarını (belirli bir sayıya bölünen / bölünmeyen, asal olmayan) üs aralıklarıyla hesaplar.",
+          "Pozitif bölen sayısı $\\tau(n)$ ve pozitif bölenler toplamı $\\sigma(n)$ bilgilerinden sayı yapısını tersine çözümler."
+        ]
+      },
+      {
+        "code": "MAT.10.2.2",
+        "text": "En büyük ortak bölen (EBOB) ve en küçük ortak kat (EKOK) kavramlarını kullanarak kaplama, paketleme, paylaşım ve periyodik senkronizasyon problemlerini modelleyebilme",
+        "processComponents": [
+          "$\\text{EBOB}(a,b) \\cdot \\text{EKOK}(a,b) = a \\cdot b$ ve aralarında asal çarpan ayrışımıyla uç değer ve sayma problemlerini çözer.",
+          "Gerçek yaşam kaplama, şişeleme ve senkronizasyon bağlamlarında sınır koşullarını ($r < d$, alt/üst aralıklar) uygular.",
+          "Öklid bölme-kalan değişmezini kullanarak doğrusal cebirsel ifadelerin ortak bölenlerini sınırlar."
+        ]
+      },
+      {
+        "code": "MAT.10.2.3",
+        "text": "$2, 3, 4, 5, 8, 9, 10, 11$ ile bölünebilme kurallarını, aralarında asal bileşik kuralları ve kalan aritmetiğini kullanarak çok adımlı çıkarım yapabilme",
+        "processComponents": [
+          "Aralarında asal çarpanlara ayırarak $36, 44, 45, 72$ gibi bileşik bölenlerin koşullarını eşzamanlı çözümler.",
+          "Büyük kuvvet ve toplamların kalanlarını periyodik döngülerle indirger.",
+          "Eşzamanlı kalan koşullarında ortak fazlalık veya eksiklik ekleyerek çözümü EKOK katlarına indirger."
+        ]
+      }
+    ],
+    "tymmBadges": {
+      "kb": [
+        "KB2.4",
+        "KB2.5",
+        "KB2.10",
+        "KB2.16",
+        "KB3.2"
+      ],
+      "alan": [
+        "MAB1",
+        "MAB2",
+        "MAB3",
+        "MAB4"
+      ],
+      "egilim": [
+        "E1.3",
+        "E3.6",
+        "E3.7",
+        "E3.10"
+      ],
+      "sdb": [
+        "SDB1.2",
+        "SDB3.2",
+        "SDB3.3"
+      ],
+      "ede": [
+        "Sorumluluk",
+        "Tasarruf",
+        "Çalışkanlık"
+      ],
+      "okuryazarlik": [
+        "Veri Okuryazarlığı",
+        "Bilgi Okuryazarlığı",
+        "Dijital Okuryazarlık"
+      ]
+    },
+    "keyFormulas": [
+      "$A = p_1^{a_1} \\cdot p_2^{a_2} \\cdots p_k^{a_k}$ asal ayrışımı için pozitif bölen sayısı $\\tau(A) = (a_1+1)(a_2+1)\\cdots(a_k+1)$ ve pozitif bölenler toplamı $\\sigma(A) = \\prod_{i=1}^{k} \\frac{p_i^{a_i+1}-1}{p_i-1}$ olur.",
+      "Her $a, b \\in \\mathbb{Z}^+$ için $\\text{EBOB}(a, b) \\cdot \\text{EKOK}(a, b) = a \\cdot b$ sağlanır; $\\text{EBOB}(a, b) = d$ ise $a = dx$, $b = dy$ ve $\\text{EBOB}(x, y) = 1$ koşulu aranır.",
+      "Bölme algoritması $A = B \\cdot q + r$ ($0 \\le r < B$) olmak üzere $\\text{EBOB}(A, B) = \\text{EBOB}(B, r)$ (Öklid değişmezi) her adımda korunur.",
+      "$\\text{EBOB}(m, n) = 1$ ise bir tam sayının $m \\cdot n$ ile tam bölünmesi, hem $m$ hem de $n$ ile ayrı ayrı tam bölünmesine denktir.",
+      "$11$ ile bölünebilme: Basamaklara sağdan sola $+, -, +, -, \\dots$ işaretleri verilerek elde edilen toplamın $11$ ile bölümünden kalan, sayının $11$ ile bölümünden kalanına eşittir."
+    ],
+    "trapNotes": [
+      "$1$ sayısı asal değildir; asal olmayan pozitif bölen sayısı bulunurken $\\tau(n)$ değerinden yalnızca farklı asal çarpan adedi çıkarılır. Tüm tam bölenlerin toplamı ise her zaman $0$'dır.",
+      "$a = dx, b = dy$ yazımında $x$ ve $y$ aralarında asal seçilmezse (örneğin $6 \\cdot 10 = 60$ gibi), gerçek EBOB değeri $d$'den büyük çıkar ve verilen EKOK koşulu bozulur.",
+      "Artanlı bölme ve paketleme problemlerinde seçilen bölen $d$, bütün kalanlardan kesinlikle büyük ($d > r_{\\max}$) olmalıdır; $d \\le r_{\\max}$ olan ortak bölenler elenmelidir.",
+      "Periyodik senkronizasyon sorularında 1. buluşma ile $n$. buluşma arasında $n$ değil $(n - 1)$ periyot geçtiği ve saat toplamında $24$ saatlik gün devri unutulmamalıdır."
+    ]
+  },
+  "tests": [
+    {
+      "tier": 1,
+      "title": "BASAMAK 1 · HIZLI SÜREÇ GİRİŞİ",
+      "subtitle": "Asal Çarpan Ayrışımı, Bileşik Bölünebilme ve Temel EBOB-EKOK İlişkileri",
+      "questions": [
+        {
+          "id": "MAT-02-01",
+          "tier": 1,
+          "tymmCodes": [
+            "KB2.4",
+            "MAB1",
+            "E3.7"
+          ],
+          "contextTag": "Koşullu Pozitif Bölen Sayısı",
+          "stem": "$A = 60^2 \\cdot 18^2$ doğal sayısının pozitif tam sayı bölenlerinden kaç tanesi $10$ ile tam bölünür, ancak $9$ ile tam bölünmez?",
+          "options": {
+            "A": "12",
+            "B": "18",
+            "C": "24",
+            "D": "36",
+            "E": "48"
+          },
+          "answer": "C",
+          "solution": "Önce $A$ sayısını asal çarpanlarının kuvvetleri biçiminde yazalım:\n$60 = 2^2 \\cdot 3 \\cdot 5 \\Rightarrow 60^2 = 2^4 \\cdot 3^2 \\cdot 5^2$ ve $18 = 2 \\cdot 3^2 \\Rightarrow 18^2 = 2^2 \\cdot 3^4$.\nBuradan $A = 2^6 \\cdot 3^6 \\cdot 5^2$ elde edilir. $A$'nın herhangi bir pozitif böleni $d = 2^a \\cdot 3^b \\cdot 5^c$ ($0 \\le a \\le 6$, $0 \\le b \\le 6$, $0 \\le c \\le 2$) biçimindedir.\n$10 = 2 \\cdot 5$ ile tam bölünmesi için $a \\ge 1$ ($6$ seçenek: $1,2,3,4,5,6$) ve $c \\ge 1$ ($2$ seçenek: $1,2$) olmalıdır.\n$9 = 3^2$ ile tam bölünmemesi için $b < 2$ olmalıdır; yani $b \\in \\{0, 1\\}$ ($2$ seçenek).\nÇarpma ilkesiyle istenen pozitif bölen sayısı $6 \\cdot 2 \\cdot 2 = 24$ olarak bulunur. (İkinci yol: $10$'un katı olan $6 \\cdot 7 \\cdot 2 = 84$ bölenden $90$'ın katı olan $6 \\cdot 5 \\cdot 2 = 60$ bölen çıkarılırsa $84 - 60 = 24$ elde edilir.)",
+          "trapNote": "$9$ ile bölünmeme koşulunda $3$'ün kuvveti yalnızca $b = 1$ değil $b = 0$ da olabilir; $b = 0$ durumunu unutmak sonucu yarıya ($12$'ye) düşürür.",
+          "verifyRef": "verify_mat_02_01"
+        },
+        {
+          "id": "MAT-02-02",
+          "tier": 1,
+          "tymmCodes": [
+            "KB2.5",
+            "MAB1",
+            "E3.6"
+          ],
+          "contextTag": "44 ile Bileşik Bölünebilme",
+          "stem": "Rakamları birbirinden farklı beş basamaklı $6a43b$ doğal sayısı $44$ ile tam bölünebildiğine göre $a + b$ toplamı kaçtır?",
+          "options": {
+            "A": "8",
+            "B": "11",
+            "C": "13",
+            "D": "14",
+            "E": "15"
+          },
+          "answer": "B",
+          "solution": "$44 = 4 \\cdot 11$ ve $\\text{EBOB}(4, 11) = 1$ olduğundan $6a43b$ sayısı hem $4$ hem de $11$ ile tam bölünmelidir.\n$4$ ile bölünebilme kuralından son iki basamak $3b$, $4$'ün katı olmalıdır; buradan $b \\in \\{2, 6\\}$ elde edilir.\nAncak sayının rakamları birbirinden farklı olduğundan ve $6$ rakamı on binler basamağında yer aldığından $b = 6$ elenir; dolayısıyla $b = 2$ tek seçenektir.\nSayı $6a432$ biçimindedir. $11$ ile bölünebilme kuralına göre sağdan sola işaretli toplam $(2 + 4 + 6) - (3 + a) = 9 - a$ ifadesi $11$'in katı olmalıdır.\n$a$ bir rakam olduğundan $9 - a = 0 \\Rightarrow a = 9$ bulunur. $69432$ sayısının tüm rakamları farklıdır ve $69432 = 44 \\cdot 1578$'dir.\nBuna göre $a + b = 9 + 2 = 11$ olur.",
+          "trapNote": "Rakamları farklı koşulunu göz ardı edip $b = 6$ dalını devam ettirmek $a = 2$ ve $a + b = 8$ hatalı sonucunu verir.",
+          "verifyRef": "verify_mat_02_02"
+        },
+        {
+          "id": "MAT-02-03",
+          "tier": 1,
+          "tymmCodes": [
+            "KB2.10",
+            "MAB2",
+            "E3.7"
+          ],
+          "contextTag": "EBOB-EKOK & Aralarında Asallık",
+          "stem": "$a$ ve $b$ pozitif tam sayıları için $\\text{EBOB}(a, b) = 12$ ve $\\text{EKOK}(a, b) = 720$ olduğuna göre $a + b$ toplamının alabileceği en küçük değer kaçtır?",
+          "options": {
+            "A": "168",
+            "B": "180",
+            "C": "192",
+            "D": "204",
+            "E": "228"
+          },
+          "answer": "D",
+          "solution": "$\\text{EBOB}(a, b) = 12$ olduğundan $a = 12x$ ve $b = 12y$ yazabiliriz; burada $x, y \\in \\mathbb{Z}^+$ ve $\\text{EBOB}(x, y) = 1$ olmalıdır.\nBu durumda $\\text{EKOK}(a, b) = 12 \\cdot x \\cdot y = 720 \\Rightarrow x \\cdot y = 60 = 2^2 \\cdot 3 \\cdot 5$ elde edilir.\n$x$ ve $y$ aralarında asal olacağından aynı asal çarpanın kuvvetleri bölünemez. Aralarında asal $\\{x, y\\}$ çiftleri $\\{1, 60\\}$, $\\{3, 20\\}$, $\\{4, 15\\}$ ve $\\{5, 12\\}$ biçimindedir.\nBu çiftler için $x + y$ toplamları sırasıyla $61, 23, 19$ ve $17$'dir. En küçük toplam $x + y = 17$ değerine $\\{x, y\\} = \\{5, 12\\}$ ile ulaşılır.\nDolayısıyla $(a, b) = (60, 144)$ için $\\min(a + b) = 12 \\cdot 17 = 204$ olur.",
+          "trapNote": "$x \\cdot y = 60$ için birbirine en yakın çarpanlar diye $(6, 10)$ seçilirse $\\text{EBOB}(6, 10) = 2 \\neq 1$ olur; bu durumda $\\text{EBOB}(72, 120) = 24$ çıkar ve $192$ tuzağına düşülür.",
+          "verifyRef": "verify_mat_02_03"
+        }
+      ]
+    },
+    {
+      "tier": 2,
+      "title": "BASAMAK 2 · BAĞLAM, DENEY VE VERİ",
+      "subtitle": "Kaplama, Paketleme, Periyodik Senkronizasyon, Akış Şeması ve Kalan Verisi Analizi",
+      "questions": [
+        {
+          "id": "MAT-02-04",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.10",
+            "MAB2",
+            "E3.7",
+            "Tasarruf"
+          ],
+          "contextTag": "Mimari Kaplama & Sınırlı EBOB",
+          "stem": "Bir restorasyon projesinde eni $336\\text{ cm}$ ve boyu $504\\text{ cm}$ olan dikdörtgen biçimindeki bir avlu, hiç boşluk kalmadan ve taş kesilmeden eş kare doğal taş plakalarla kaplanacaktır. Teknik şartnameye göre kare plakanın bir kenar uzunluğu $15\\text{ cm}$'den büyük, $40\\text{ cm}$'den küçük bir tam sayı olmalıdır. Bu koşulu sağlayan en büyük plaka kullanıldığında avlu için toplam kaç plaka gerekir?",
+          "options": {
+            "A": "96",
+            "B": "144",
+            "C": "216",
+            "D": "294",
+            "E": "384"
+          },
+          "answer": "C",
+          "solution": "Kare plakanın kenar uzunluğu $d\\text{ cm}$ olsun. Hiç kesim yapılmaması için $d$ hem $336$'yı hem de $504$'ü tam bölmelidir; yani $d$, $\\text{EBOB}(336, 504)$ değerinin bir bölenidir.\n$336 = 2^4 \\cdot 3 \\cdot 7$ ve $504 = 2^3 \\cdot 3^2 \\cdot 7$ olduğundan $\\text{EBOB}(336, 504) = 2^3 \\cdot 3 \\cdot 7 = 168\\text{ cm}$ bulunur.\n$168$'in pozitif bölenleri $\\{1, 2, 3, 4, 6, 7, 8, 12, 14, 21, 24, 28, 42, 56, 84, 168\\}$ kümesidir.\n$15 < d < 40$ şartnamesini sağlayan bölenler $21, 24$ ve $28$'dir. En büyük uygun kenar uzunluğu $d = 28\\text{ cm}$ olur.\nGerekli toplam plaka sayısı $\\frac{336}{28} \\cdot \\frac{504}{28} = 12 \\cdot 18 = 216$ olarak hesaplanır.",
+          "trapNote": "$42\\text{ cm}$ plaka $40\\text{ cm}$ üst sınırını aştığı için geçersizdir ($96$ tuzağı); $24\\text{ cm}$ seçmek ise en büyük uygun bölen ($28$) yerine daha küçük bölen kullanmak demektir ($294$ tuzağı).",
+          "verifyRef": "verify_mat_02_04"
+        },
+        {
+          "id": "MAT-02-05",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.4",
+            "MAB3",
+            "Dijital Okuryazarlık"
+          ],
+          "contextTag": "Öklid Bölme Akış Şeması",
+          "stem": "Aşağıdaki akış şeması bir gömülü sistemde $a = 318$ ve $b = 129$ giriş değerleri için Öklid bölme adımlarını çalıştırarak $a + t$ doğrulama kodunu üretmektedir. Burada `div` tam sayı bölümünü, `mod` ise kalanı göstermektedir. Algoritma sonlandığında ekrana yazdırılan $a + t$ değeri kaçtır?",
+          "svgSpec": {
+            "type": "flowchart",
+            "width": 350,
+            "height": 425,
+            "nodes": [
+              {
+                "id": "S",
+                "kind": "start",
+                "x": 165,
+                "y": 24,
+                "w": 96,
+                "h": 28,
+                "label": "BAŞLA"
+              },
+              {
+                "id": "P0",
+                "kind": "io",
+                "x": 165,
+                "y": 74,
+                "w": 188,
+                "h": 34,
+                "label": "a<-318, b<-129, t<-0"
+              },
+              {
+                "id": "D1",
+                "kind": "decision",
+                "x": 165,
+                "y": 138,
+                "w": 116,
+                "h": 48,
+                "label": "b != 0 ?"
+              },
+              {
+                "id": "END",
+                "kind": "end",
+                "x": 294,
+                "y": 138,
+                "w": 96,
+                "h": 28,
+                "label": "YAZDIR a+t"
+              },
+              {
+                "id": "P1",
+                "kind": "process",
+                "x": 165,
+                "y": 204,
+                "w": 186,
+                "h": 34,
+                "label": "q<-a div b, r<-a mod b"
+              },
+              {
+                "id": "D2",
+                "kind": "decision",
+                "x": 165,
+                "y": 268,
+                "w": 118,
+                "h": 48,
+                "label": "r tek mi?"
+              },
+              {
+                "id": "P2",
+                "kind": "process",
+                "x": 82,
+                "y": 332,
+                "w": 106,
+                "h": 32,
+                "label": "t <- t + q"
+              },
+              {
+                "id": "P3",
+                "kind": "process",
+                "x": 248,
+                "y": 332,
+                "w": 106,
+                "h": 32,
+                "label": "t <- t + r"
+              },
+              {
+                "id": "P4",
+                "kind": "process",
+                "x": 165,
+                "y": 388,
+                "w": 144,
+                "h": 32,
+                "label": "a <- b, b <- r"
+              }
+            ],
+            "edges": [
+              {
+                "from": "S",
+                "to": "P0",
+                "fromSide": "bottom",
+                "toSide": "top"
+              },
+              {
+                "from": "P0",
+                "to": "D1",
+                "fromSide": "bottom",
+                "toSide": "top"
+              },
+              {
+                "from": "D1",
+                "to": "END",
+                "fromSide": "right",
+                "toSide": "left",
+                "label": "Hayır",
+                "labelDy": -13
+              },
+              {
+                "from": "D1",
+                "to": "P1",
+                "fromSide": "bottom",
+                "toSide": "top",
+                "label": "Evet",
+                "labelDx": 18
+              },
+              {
+                "from": "P1",
+                "to": "D2",
+                "fromSide": "bottom",
+                "toSide": "top"
+              },
+              {
+                "from": "D2",
+                "to": "P2",
+                "fromSide": "left",
+                "toSide": "top",
+                "route": "step-down",
+                "label": "Evet",
+                "labelDy": -4
+              },
+              {
+                "from": "D2",
+                "to": "P3",
+                "fromSide": "right",
+                "toSide": "top",
+                "route": "step-down",
+                "label": "Hayır",
+                "labelDy": -4
+              },
+              {
+                "from": "P2",
+                "to": "P4",
+                "fromSide": "bottom",
+                "toSide": "left"
+              },
+              {
+                "from": "P3",
+                "to": "P4",
+                "fromSide": "bottom",
+                "toSide": "right"
+              },
+              {
+                "from": "P4",
+                "to": "D1",
+                "fromSide": "bottom",
+                "toSide": "left",
+                "route": "left-loop",
+                "laneX": 16
+              }
+            ]
+          },
+          "options": {
+            "A": "60",
+            "B": "63",
+            "C": "66",
+            "D": "69",
+            "E": "72"
+          },
+          "answer": "E",
+          "solution": "Başlangıçta $a = 318$, $b = 129$ ve $t = 0$'dır. Döngüyü adım adım izleyelim:\n1. adım: $318 = 2 \\cdot 129 + 60 \\Rightarrow q = 2, r = 60$ (çift, Hayır dalı) $\\Rightarrow t = 0 + 60 = 60$, yeni $(a, b) = (129, 60)$.\n2. adım: $129 = 2 \\cdot 60 + 9 \\Rightarrow q = 2, r = 9$ (tek, Evet dalı) $\\Rightarrow t = 60 + 2 = 62$, yeni $(a, b) = (60, 9)$.\n3. adım: $60 = 6 \\cdot 9 + 6 \\Rightarrow q = 6, r = 6$ (çift, Hayır dalı) $\\Rightarrow t = 62 + 6 = 68$, yeni $(a, b) = (9, 6)$.\n4. adım: $9 = 1 \\cdot 6 + 3 \\Rightarrow q = 1, r = 3$ (tek, Evet dalı) $\\Rightarrow t = 68 + 1 = 69$, yeni $(a, b) = (6, 3)$.\n5. adım: $6 = 2 \\cdot 3 + 0 \\Rightarrow q = 2, r = 0$ (çift, Hayır dalı) $\\Rightarrow t = 69 + 0 = 69$, yeni $(a, b) = (3, 0)$.\nArtık $b = 0$ olduğundan döngü sonlanır; burada $a = \\text{EBOB}(318, 129) = 3$'tür. Ekrana yazdırılan değer $a + t = 3 + 69 = 72$ olur.",
+          "trapNote": "Döngü bittiğinde yalnızca birikimli $t = 69$ değerini işaretlemek, çıktı bloğundaki $a = \\text{EBOB}(318, 129) = 3$ eklentisini atlamaya yol açar.",
+          "verifyRef": "verify_mat_02_05"
+        },
+        {
+          "id": "MAT-02-06",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.10",
+            "MAB2",
+            "E3.7"
+          ],
+          "contextTag": "Periyodik Senkronizasyon & Gün Devri",
+          "stem": "Bir gözlemevindeki üç otomatik teleskop kalibrasyon sistemi sırasıyla $14$, $20$ ve $28$ saatte bir tam tarama yapmaktadır. Bu üç sistem ilk kez Salı günü saat $15.00$'te aynı anda tarama yaptığına göre, 4. kez birlikte tarama yapacakları gün ve saat aşağıdakilerden hangisidir?",
+          "options": {
+            "A": "Cumartesi 03.00",
+            "B": "Cuma 03.00",
+            "C": "Cuma 15.00",
+            "D": "Perşembe 23.00",
+            "E": "Pazar 03.00"
+          },
+          "answer": "A",
+          "solution": "Üç sistemin ortak tarama periyodu $\\text{EKOK}(14, 20, 28)$ değeridir.\n$14 = 2 \\cdot 7$, $20 = 2^2 \\cdot 5$ ve $28 = 2^2 \\cdot 7$ olduğundan $\\text{EKOK}(14, 20, 28) = 2^2 \\cdot 5 \\cdot 7 = 140\\text{ saat}$ bulunur.\n1. kez ile 4. kez birlikte tarama arasında $4 - 1 = 3$ periyot vardır; yani toplam $3 \\cdot 140 = 420\\text{ saat}$ geçer.\nSalı $00.00$'ı referans alırsak başlangıç saati $15$ ile birlikte toplam geçen süre $15 + 420 = 435\\text{ saat}$ olur.\n$435 = 18 \\cdot 24 + 3$ olduğundan Salı $00.00$'dan itibaren tam $18$ gün ve $3$ saat ileri gidilir.\n$18 = 2 \\cdot 7 + 4$ olduğundan Salı gününden $4$ gün sonrası Cumartesi, saat ise $03.00$ olur: Cumartesi $03.00$.",
+          "trapNote": "4. buluşma için $3$ yerine $4$ periyot almak Perşembe $23.00$ tuzağına, $15.00 + 12\\text{ saat}$ işleminde gece yarısı gün devrini atlamak ise Cuma $03.00$ hatasına götürür.",
+          "verifyRef": "verify_mat_02_06"
+        },
+        {
+          "id": "MAT-02-07",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.14",
+            "MAB2",
+            "MAB4",
+            "Sorumluluk"
+          ],
+          "contextTag": "Artanlı Paketleme & Bölen Sınırı",
+          "stem": "Bir zeytinyağı kooperatifindeki üç farklı tankta bulunan yağ miktarları ve her tanktan şişeleme sonrasında kalite numunesi olarak ayrılan (artan) yağ miktarları aşağıdaki tabloda verilmiştir. Kalan yağlar birbirine karıştırılmadan tamamı eşit hacimli tam sayı litrelik özdeş cam şişelere doldurulduğuna göre, bu işlem için kullanılabilecek en fazla toplam şişe sayısı kaçtır?",
+          "table": {
+            "headers": [
+              "Tank Adı",
+              "Toplam Yağ (L)",
+              "Artan Miktar (L)"
+            ],
+            "rows": [
+              [
+                "Erken Hasat",
+                "185",
+                "5"
+              ],
+              [
+                "Soğuk Sıkım",
+                "260",
+                "8"
+              ],
+              [
+                "Natürel Sızma",
+                "407",
+                "11"
+              ]
+            ]
+          },
+          "options": {
+            "A": "23",
+            "B": "46",
+            "C": "69",
+            "D": "92",
+            "E": "138"
+          },
+          "answer": "C",
+          "solution": "Bir şişenin hacmi $d\\text{ L}$ olsun. Her tanktan tam şişeler doldurulup sırasıyla $5$, $8$ ve $11\\text{ L}$ arttığına göre bölme kuralı gereği $d > \\max(5, 8, 11) = 11$ olmalıdır.\nŞişelenen miktarlar sırasıyla $185 - 5 = 180\\text{ L}$, $260 - 8 = 252\\text{ L}$ ve $407 - 11 = 396\\text{ L}$ olur.\n$d$ sayısı bu üç miktarın ortak bölenidir. $180 = 36 \\cdot 5$, $252 = 36 \\cdot 7$ ve $396 = 36 \\cdot 11$ olduğundan $\\text{EBOB}(180, 252, 396) = 36\\text{ L}$ bulunur.\n$36$'nın pozitif bölenleri $\\{1, 2, 3, 4, 6, 9, 12, 18, 36\\}$ arasından $d > 11$ koşulunu sağlayan geçerli şişe hacimleri $12$, $18$ ve $36\\text{ L}$'dir.\nToplam şişe sayısının en fazla olması için en küçük geçerli şişe hacmi $d = 12\\text{ L}$ seçilir.\nBu durumda toplam şişe sayısı $\\frac{180}{12} + \\frac{252}{12} + \\frac{396}{12} = 15 + 21 + 33 = 69$ olur.",
+          "trapNote": "Kalanın bölenden küçük olması ($11 < d$) koşulu unutulup $d = 9$ seçilirse $92$, $d = 6$ seçilirse $138$ bulunur; doğrudan EBOB olan $d = 36$ ise en fazla değil en az şişe sayısını ($23$) verir.",
+          "verifyRef": "verify_mat_02_07"
+        },
+        {
+          "id": "MAT-02-08",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.5",
+            "KB2.14",
+            "MAB4",
+            "Veri Okuryazarlığı"
+          ],
+          "contextTag": "Kalan Dağılımı Veri Grafiği",
+          "stem": "Bir üretim tesisindeki Hat A ve Hat B'den çıkan pozitif tam sayı ürün kodları, $6$ ile bölümlerinden elde edilen kalanlara ($r$) göre sınıflandırılarak aşağıdaki sütun grafiğinde gösterilmiştir. Bir kalite yazılımı tüm kodlar arasından $2$ ile tam bölünen ancak $3$ ile tam bölünmeyen kodları X grubuna, $3$ ile tam bölünen ancak $2$ ile tam bölünmeyen kodları ise Y grubuna ayırmaktadır. X ve Y gruplarındaki kod sayıları farkı $m$, bu iki gruptaki tüm kodların toplamının $6$ ile bölümünden kalan $k$ olduğuna göre $m + k$ toplamı kaçtır?",
+          "svgSpec": {
+            "type": "groupedBarChart",
+            "title": "6 ile Bölümden Kalan Dağılımı",
+            "width": 340,
+            "height": 190,
+            "maxY": 20,
+            "stepY": 5,
+            "unit": "Kod Adedi",
+            "categories": [
+              "r = 0",
+              "r = 1",
+              "r = 2",
+              "r = 3",
+              "r = 4",
+              "r = 5"
+            ],
+            "series": [
+              {
+                "name": "Hat A",
+                "color": "#1D4ED8",
+                "values": [
+                  12,
+                  8,
+                  14,
+                  9,
+                  10,
+                  7
+                ]
+              },
+              {
+                "name": "Hat B",
+                "color": "#0EA5E9",
+                "values": [
+                  15,
+                  6,
+                  11,
+                  16,
+                  11,
+                  9
+                ]
+              }
+            ]
+          },
+          "options": {
+            "A": "19",
+            "B": "21",
+            "C": "24",
+            "D": "26",
+            "E": "53"
+          },
+          "answer": "D",
+          "solution": "Bir sayının $6$ ile bölümünden kalan $r \\in \\{0, 1, 2, 3, 4, 5\\}$ iken $2$'ye bölünebilme $r \\in \\{0, 2, 4\\}$ ile, $3$'e bölünebilme $r \\in \\{0, 3\\}$ ile belirlenir.\nDolayısıyla $2$ ile bölünüp $3$ ile bölünmeyen X grubu $r \\in \\{2, 4\\}$ kalan sınıflarından oluşur. Grafikteki toplam adetler:\n$r = 2$ için $14 + 11 = 25$ kod, $r = 4$ için $10 + 11 = 21$ kod; böylece X grubunda $25 + 21 = 46$ kod vardır.\n$3$ ile bölünüp $2$ ile bölünmeyen Y grubu yalnızca $r = 3$ sınıfından oluşur: $9 + 16 = 25$ kod.\nKod sayıları farkı $m = |46 - 25| = 21$ olur. X ve Y gruplarındaki tüm kodların toplamının $6$ ile bölümünden kalan $k$, her kod yerine $6$'ya göre kalanı yazılarak bulunur:\n$25 \\cdot 2 + 21 \\cdot 4 + 25 \\cdot 3 = 50 + 84 + 75 = 209 = 34 \\cdot 6 + 5 \\Rightarrow k = 5$.\nSonuç olarak $m + k = 21 + 5 = 26$ elde edilir.",
+          "trapNote": "$r = 0$ sınıfı hem $2$ hem $3$ ile bölündüğünden X veya Y grubuna alınamaz (alırsanız $m$ şişer ve $53$ tuzağı oluşur); ayrıca $k$ hesabında kalanlar yalnızca $2+4+3=9 \\equiv 3$ diye toplanmamalı, kod adetleriyle çarpılmalıdır ($24$ tuzağı).",
+          "verifyRef": "verify_mat_02_08"
+        },
+        {
+          "id": "MAT-02-09",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.4",
+            "KB2.16",
+            "MAB1",
+            "E3.6"
+          ],
+          "contextTag": "11 ile Bölünebilme & Kalan Aritmetiği",
+          "stem": "Bir sayısal doğrulama modülünde üretilen $N = 7192^{17} + 3^{24} \\cdot 5^{17}$ tam sayısının $11$ ile bölümünden elde edilen doğrulama kalanı kaçtır?",
+          "options": {
+            "A": "2",
+            "B": "5",
+            "C": "7",
+            "D": "8",
+            "E": "10"
+          },
+          "answer": "B",
+          "solution": "Önce $7192$ sayısının $11$ ile bölümünden kalanı işaretli basamak toplamıyla bulalım: $(2 + 1) - (9 + 7) = 3 - 16 = -13$. Negatif kalana $11$'in katı eklenirse $-13 + 22 = 9$ bulunur ($7192 = 653 \\cdot 11 + 9$).\nŞimdi $9, 3$ ve $5$'in kuvvetlerinin $11$'e göre periyodik kalan döngülerini yazalım:\n$9^1 \\equiv 9, \\; 9^2 \\equiv 4, \\; 9^3 \\equiv 3, \\; 9^4 \\equiv 5, \\; 9^5 \\equiv 1 \\pmod{11}$ (periyot $5$). Buradan $9^{17} = (9^5)^3 \\cdot 9^2 \\equiv 1^3 \\cdot 4 = 4 \\pmod{11}$.\n$3^1 \\equiv 3, \\; 3^2 \\equiv 9, \\; 3^3 \\equiv 5, \\; 3^4 \\equiv 4, \\; 3^5 \\equiv 1 \\pmod{11}$ (periyot $5$). Buradan $3^{24} = (3^5)^4 \\cdot 3^4 \\equiv 4 \\pmod{11}$.\n$5^1 \\equiv 5, \\; 5^2 \\equiv 3, \\; 5^3 \\equiv 4, \\; 5^4 \\equiv 9, \\; 5^5 \\equiv 1 \\pmod{11}$ (periyot $5$). Buradan $5^{17} = (5^5)^3 \\cdot 5^2 \\equiv 3 \\pmod{11}$.\nKalanları yerine koyarsak $N \\equiv 4 + 4 \\cdot 3 = 16 \\equiv 5 \\pmod{11}$ elde edilir.",
+          "trapNote": "$11$ kuralında $-13$ sonucunu mutlak değerle $+13 \\equiv 2$ almak $7192 \\equiv 2$ hatasına ve toplamda $8$ tuzağına yol açar; negatif kalan mutlaka $11$'in katı eklenerek $[0, 10]$ aralığına taşınmalıdır.",
+          "verifyRef": "verify_mat_02_09"
+        },
+        {
+          "id": "MAT-02-10",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.10",
+            "KB2.16",
+            "MAB1",
+            "E3.7"
+          ],
+          "contextTag": "Pozitif Bölenler Toplamı Ters Çözümü",
+          "stem": "$p$ ve $q$, $2$'den büyük birbirinden farklı iki asal sayı olmak üzere $K = 2^3 \\cdot p \\cdot q$ sayısının tüm pozitif tam sayı bölenlerinin toplamı $720$'dir. Buna göre $K$ sayısının alabileceği en büyük değerin rakamları toplamı kaçtır?",
+          "options": {
+            "A": "10",
+            "B": "12",
+            "C": "14",
+            "D": "15",
+            "E": "16"
+          },
+          "answer": "A",
+          "solution": "$p$ ve $q$, $2$'den büyük farklı asallar olduğundan $K = 2^3 \\cdot p^1 \\cdot q^1$ biçimi $K$'nin asal çarpan ayrışımıdır.\nPozitif bölenler toplamı formülünden $\\sigma(K) = (1 + 2 + 4 + 8)(1 + p)(1 + q) = 15(p + 1)(q + 1) = 720$ yazılır.\nHer iki taraf $15$'e bölünürse $(p + 1)(q + 1) = 48$ elde edilir. $p, q \\ge 3$ tek asal sayılar olduğundan $p + 1$ ve $q + 1$, $4$'ten büyük veya eşit farklı çift sayılardır.\n$48$'in bu koşulu sağlayan iki farklı çift çarpan ayrışımları yalnızca $4 \\cdot 12$ ve $6 \\cdot 8$'dir:\n1. durum: $\\{p + 1, q + 1\\} = \\{4, 12\\} \\Rightarrow \\{p, q\\} = \\{3, 11\\}$ (ikisi de asal) $\\Rightarrow K = 8 \\cdot 3 \\cdot 11 = 264$.\n2. durum: $\\{p + 1, q + 1\\} = \\{6, 8\\} \\Rightarrow \\{p, q\\} = \\{5, 7\\}$ (ikisi de asal) $\\Rightarrow K = 8 \\cdot 5 \\cdot 7 = 280$.\n$K$'nin alabileceği en büyük değer $280$ olup rakamları toplamı $2 + 8 + 0 = 10$ bulunur.",
+          "trapNote": "$K = 264$ sayısının rakamları toplamı $12$ iken daha büyük olan $K = 280$'in rakamları toplamı $10$'dur; ayrıca $2 \\cdot 24 = 48$ ayrışımında $p = 1$ asal olmadığı için elenmelidir.",
+          "verifyRef": "verify_mat_02_10"
+        }
+      ]
+    },
+    {
+      "tier": 3,
+      "title": "BASAMAK 3 · 2028 ÖSYM TAVAN VE ZENGİNLEŞTİRME",
+      "subtitle": "Çok Aşamalı Sayı Teorisi Sentezi, Parite-Kalan İndirgemesi ve İleri EBOB-EKOK",
+      "questions": [
+        {
+          "id": "MAT-02-11",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.16",
+            "KB3.2",
+            "MAB1",
+            "E3.10"
+          ],
+          "contextTag": "Asal Sayılar: Parite ve Mod 3 İndirgemesi",
+          "stem": "$p < q < r$ asal sayıları $p^2 + q^2 + r^2 = 1382$ eşitliğini sağlamaktadır. Buna göre $M = p \\cdot q \\cdot (r - 1)$ sayısının kaç tane asal olmayan pozitif tam sayı böleni vardır?",
+          "options": {
+            "A": "13",
+            "B": "14",
+            "C": "15",
+            "D": "16",
+            "E": "18"
+          },
+          "answer": "B",
+          "solution": "Eğer $p, q, r$ asallarının üçü de tek olsaydı karelerinin toplamı tek olurdu. $1382$ çift olduğundan asallardan biri çift olmalıdır; $p < q < r$ sıralamasından $p = 2$ zorunludur.\nŞimdi $q^2 + r^2 = 1382 - 4 = 1378$ eşitliğini $3$'e göre inceleyelim: $1378 = 3 \\cdot 459 + 1 \\equiv 1 \\pmod 3$.\n$3$'ten büyük her asal $3k \\pm 1$ biçiminde olduğundan karesi $3$ ile bölündüğünde $1$ kalanını verir. Eğer $q$ ve $r$ ikisi de $3$'ten büyük olsaydı $q^2 + r^2 \\equiv 1 + 1 = 2 \\not\\equiv 1 \\pmod 3$ olurdu.\nDolayısıyla bu iki asaldan biri mutlaka $3$ olmalıdır; $2 < q < r$ olduğundan $q = 3$ bulunur.\nBuradan $r^2 = 1378 - 9 = 1369 = 37^2 \\Rightarrow r = 37$ (asal) tek çözümü elde edilir.\nİstenen sayı $M = 2 \\cdot 3 \\cdot (37 - 1) = 6 \\cdot 36 = 216 = 2^3 \\cdot 3^3$'tür. Toplam pozitif bölen sayısı $\\tau(216) = (3 + 1)(3 + 1) = 16$ olup asal bölenleri yalnızca $2$ ve $3$ ($2$ adet) olduğundan asal olmayan pozitif bölen sayısı $16 - 2 = 14$ olur.",
+          "trapNote": "Pozitif bölen sayısı $16$'dan asal bölenler çıkarılırken $1$'in asal olmadığı unutulursa ($16 - 3 = 13$) ya da asal bölenler hiç çıkarılmazsa ($16$) yanlış seçeneğe gidilir.",
+          "verifyRef": "verify_mat_02_11"
+        },
+        {
+          "id": "MAT-02-12",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.16",
+            "KB3.2",
+            "MAB2",
+            "E3.7"
+          ],
+          "contextTag": "Faktöriyelde Birleşik Asal Kuvvet Optimizasyonu",
+          "stem": "$a, b$ ve $k$ pozitif tam sayılar olmak üzere $40! + 41! = 12^a \\cdot 18^b \\cdot k$ eşitliği sağlanmaktadır. Buna göre $a + b$ toplamının alabileceği en büyük değer kaçtır?",
+          "options": {
+            "A": "15",
+            "B": "16",
+            "C": "17",
+            "D": "18",
+            "E": "19"
+          },
+          "answer": "D",
+          "solution": "Sol tarafı ortak çarpan parantezine alalım: $40! + 41! = 40! \\cdot (1 + 41) = 40! \\cdot 42 = 40! \\cdot 2 \\cdot 3 \\cdot 7$.\nBu ifadedeki en büyük $2$ ve $3$ kuvvetlerini ardışık tam bölme yöntemiyle hesaplayalım:\n$v_2(40!) = \\lfloor 40/2 \\rfloor + \\lfloor 40/4 \\rfloor + \\lfloor 40/8 \\rfloor + \\lfloor 40/16 \\rfloor + \\lfloor 40/32 \\rfloor = 20 + 10 + 5 + 2 + 1 = 38$; $42$'den gelen bir $2$ çarpanı ile $v_2 = 39$ olur.\n$v_3(40!) = \\lfloor 40/3 \\rfloor + \\lfloor 40/9 \\rfloor + \\lfloor 40/27 \\rfloor = 13 + 4 + 1 = 18$; $42$'den gelen bir $3$ çarpanı ile $v_3 = 19$ olur.\nSağ tarafta $12^a \\cdot 18^b = (2^2 \\cdot 3)^a \\cdot (2 \\cdot 3^2)^b = 2^{2a+b} \\cdot 3^{a+2b}$ olduğundan $2a + b \\le 39$ ve $a + 2b \\le 19$ eşitsizlikleri sağlanmalıdır.\n$b$ pozitif tam sayı ($b \\ge 1$) olduğundan ikinci eşitsizlikten $a + b = (a + 2b) - b \\le 19 - 1 = 18$ üst sınırı çıkar.\n$(a, b) = (17, 1)$ seçildiğinde $2(17) + 1 = 35 \\le 39$ ve $17 + 2(1) = 19 \\le 19$ sağlandığından $\\max(a + b) = 18$ değerine ulaşılır.",
+          "trapNote": "İki eşitsizliği taraf tarafa toplayıp $3(a+b) \\le 58 \\Rightarrow 19$ demek ya da $b = 0$ almak $b \\ge 1$ (pozitif tam sayı) şartını ihlal eder; $42$'deki ekstra $3$ çarpanını unutmak ise sonucu $17$'ye düşürür.",
+          "verifyRef": "verify_mat_02_12"
+        },
+        {
+          "id": "MAT-02-13",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.16",
+            "KB3.2",
+            "MAB1",
+            "E3.10"
+          ],
+          "contextTag": "EKOK Tabanlı İkili Sayma & Tümleyen",
+          "stem": "$a < b$ olmak üzere $\\text{EKOK}(a, b) = 360$ koşulunu sağlayan pozitif tam sayı ikililerinden kaç tanesi için $a + b$ toplamı $6$ ile tam bölünmez?",
+          "options": {
+            "A": "12",
+            "B": "22",
+            "C": "30",
+            "D": "52",
+            "E": "60"
+          },
+          "answer": "C",
+          "solution": "$360 = 2^3 \\cdot 3^2 \\cdot 5^1$ olduğundan $a = 2^{x_1} 3^{y_1} 5^{z_1}$ ve $b = 2^{x_2} 3^{y_2} 5^{z_2}$ yazıldığında $\\max(x_1, x_2) = 3$, $\\max(y_1, y_2) = 2$ ve $\\max(z_1, z_2) = 1$ olmalıdır.\nÖnce tüm sıralı $(a, b)$ ikililerinin sayısını bulalım: $(2\\cdot 3 + 1)(2\\cdot 2 + 1)(2\\cdot 1 + 1) = 7 \\cdot 5 \\cdot 3 = 105$.\nŞimdi tümleyen küme olan $6 \\mid (a + b)$ koşulunu (yani hem $2 \\mid (a + b)$ hem de $3 \\mid (a + b)$) sayalım:\n$\\max(x_1, x_2) = 3 \\ge 1$ olduğu için sayılardan en az biri çifttir; dolayısıyla $2 \\mid (a+b)$ yalnızca ikisi de çiftse ($x_1, x_2 \\ge 1$) sağlanır: $(3,1), (3,2), (3,3), (1,3), (2,3)$ olmak üzere $5$ durum.\nBenzer biçimde $\\max(y_1, y_2) = 2 \\ge 1$ olduğundan $3 \\mid (a+b)$ yalnızca ikisi de $3$'ün katıysa ($y_1, y_2 \\ge 1$) sağlanır: $(2,1), (2,2), (1,2)$ olmak üzere $3$ durum. $5$'in üssü için yine $3$ durum vardır.\nBöylece $6 \\mid (a+b)$ olan $5 \\cdot 3 \\cdot 3 = 45$ sıralı ikili, dolayısıyla $6 \\nmid (a+b)$ olan $105 - 45 = 60$ sıralı ikili vardır.\n$a = b = 360$ durumunda $a + b = 720$ sayısı $6$'ya bölündüğünden bu $60$ ikilinin tamamında $a \\neq b$'dir. Simetriden $a < b$ koşulunu sağlayan ikili sayısı $60 / 2 = 30$ olur.",
+          "trapNote": "$6 \\nmid (a+b)$ koşulunu 'hem $2$'ye hem $3$'e bölünmesin' biçiminde yanlış kurmak (De Morgan ihlali) $12$'ye, $a < b$ şartını unutup sıralı ikilileri saymak ise $60$'a götürür.",
+          "verifyRef": "verify_mat_02_13"
+        },
+        {
+          "id": "MAT-02-14",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.10",
+            "KB2.16",
+            "MAB2",
+            "MAB3"
+          ],
+          "contextTag": "Yönlü Çarpan Ağı & EBOB-EKOK",
+          "stem": "Aşağıdaki yönlü çarpan ağında her düğüm bir pozitif tam sayıyı temsil etmekte ve $u \\xrightarrow{k} v$ biçimindeki her yönlü ok $v = k \\cdot u$ eşitliğini (tüm yollar birbiriyle tutarlı olacak biçimde) göstermektedir. $\\text{EBOB}(D, E) + \\text{EKOK}(B, C) = 240$ olduğuna göre $A + x + y + z$ toplamı kaçtır?",
+          "svgSpec": {
+            "type": "dagGraph",
+            "title": "Yönlü Çarpan ve Bölen Ağı",
+            "width": 340,
+            "height": 195,
+            "nodeRadius": 16,
+            "nodes": [
+              {
+                "id": "A",
+                "x": 40,
+                "y": 98,
+                "label": "A"
+              },
+              {
+                "id": "B",
+                "x": 128,
+                "y": 42,
+                "label": "B"
+              },
+              {
+                "id": "C",
+                "x": 128,
+                "y": 154,
+                "label": "C"
+              },
+              {
+                "id": "D",
+                "x": 226,
+                "y": 42,
+                "label": "D"
+              },
+              {
+                "id": "E",
+                "x": 226,
+                "y": 154,
+                "label": "E"
+              },
+              {
+                "id": "F",
+                "x": 305,
+                "y": 98,
+                "label": "F"
+              }
+            ],
+            "edges": [
+              {
+                "from": "A",
+                "to": "B",
+                "weight": 4,
+                "labelT": 0.5
+              },
+              {
+                "from": "A",
+                "to": "C",
+                "weight": 6,
+                "labelT": 0.5
+              },
+              {
+                "from": "B",
+                "to": "D",
+                "weight": "x",
+                "labelT": 0.5
+              },
+              {
+                "from": "C",
+                "to": "E",
+                "weight": "y",
+                "labelT": 0.5
+              },
+              {
+                "from": "C",
+                "to": "D",
+                "weight": 12,
+                "labelT": 0.28
+              },
+              {
+                "from": "B",
+                "to": "E",
+                "weight": 45,
+                "labelT": 0.28
+              },
+              {
+                "from": "D",
+                "to": "F",
+                "weight": 5,
+                "labelT": 0.5
+              },
+              {
+                "from": "E",
+                "to": "F",
+                "weight": "z",
+                "labelT": 0.5
+              }
+            ]
+          },
+          "options": {
+            "A": "50",
+            "B": "55",
+            "C": "58",
+            "D": "60",
+            "E": "62"
+          },
+          "answer": "B",
+          "solution": "Ağdaki tüm düğümleri başlangıç değeri $A$ cinsinden ifade edelim:\n$B = 4A$ ve $C = 6A$ olur. $C \\xrightarrow{12} D$ yolundan $D = 12C = 72A$ bulunur; $B \\xrightarrow{x} D$ tutarlılığı $4A \\cdot x = 72A \\Rightarrow x = 18$ verir.\n$B \\xrightarrow{45} E$ yolundan $E = 45B = 180A$ bulunur; $C \\xrightarrow{y} E$ tutarlılığı $6A \\cdot y = 180A \\Rightarrow y = 30$ verir.\n$D \\xrightarrow{5} F$ yolundan $F = 5D = 360A$ bulunur; $E \\xrightarrow{z} F$ tutarlılığı $180A \\cdot z = 360A \\Rightarrow z = 2$ verir.\nŞimdi $\\text{EKOK}(B, C) = \\text{EKOK}(4A, 6A) = 12A$ ve $\\text{EBOB}(D, E) = \\text{EBOB}(72A, 180A) = 36A$ değerlerini verilen denklemde yerine koyalım:\n$36A + 12A = 48A = 240 \\Rightarrow A = 5$ elde edilir.\nBuna göre $A + x + y + z = 5 + 18 + 30 + 2 = 55$ bulunur.",
+          "trapNote": "$\\text{EBOB}(72A, 180A)$ değerini $12A$ veya $18A$ sanmak $A$'yı yanlış ($10$ veya $8$) çıkarır; ayrıca toplamda yalnızca $x + y + z = 50$'yi hesaplayıp $A = 5$'i eklemeyi unutmayın.",
+          "verifyRef": "verify_mat_02_14"
+        },
+        {
+          "id": "MAT-02-15",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.16",
+            "KB3.2",
+            "MAB2",
+            "E3.7"
+          ],
+          "contextTag": "Eşzamanlı Kalanlar & İkinci Bölünebilme Şartı",
+          "stem": "Bir elektronik laboratuvarındaki mikro-çip stoğu $9$'arlı kutulandığında $5$, $12$'şerli kutulandığında $8$ ve $15$'erli kutulandığında $11$ çip artmaktadır. Toplam çip sayısı $N$, aynı zamanda $7$ ile tam bölünebilen en küçük pozitif tam sayı olduğuna göre $N$ sayısının rakamları toplamı kaçtır?",
+          "options": {
+            "A": "13",
+            "B": "14",
+            "C": "17",
+            "D": "20",
+            "E": "23"
+          },
+          "answer": "E",
+          "solution": "Her üç bölmede de bölen ile kalan arasındaki fark sabittir: $9 - 5 = 12 - 8 = 15 - 11 = 4$.\nBu nedenle $N + 4$ sayısı $9, 12$ ve $15$'in ortak katıdır. $\\text{EKOK}(9, 12, 15) = 2^2 \\cdot 3^2 \\cdot 5 = 180$ olduğundan $N = 180k - 4$ ($k \\in \\mathbb{Z}^+$) yazılır.\n$N$ sayısı $7$ ile tam bölüneceğinden $180k - 4 \\equiv 0 \\pmod 7$ olmalıdır.\n$180 = 25 \\cdot 7 + 5 \\equiv 5 \\pmod 7$ olduğundan $5k \\equiv 4 \\pmod 7$ denklemi elde edilir.\n$k = 1, 2, 3, 4, 5$ değerleri denenirse $5 \\cdot 5 = 25 \\equiv 4 \\pmod 7$ olduğu görülür; dolayısıyla en küçük pozitif çözüm $k = 5$'tir.\nBuradan $N = 180 \\cdot 5 - 4 = 896$ ($896 = 7 \\cdot 128$) bulunur. $N$'nin rakamları toplamı $8 + 9 + 6 = 23$ olur.",
+          "trapNote": "$N + 4 = 180k$ yerine $N = 180k + 4$ kurmak farklı bir $k$ verir; ayrıca $\\text{EKOK}(9, 12, 15)$ değerini $360$ almak $k = 5$ tek çözümünü atlatıp $2156$'ya (rakamlar toplamı $14$) götürür.",
+          "verifyRef": "verify_mat_02_15"
+        },
+        {
+          "id": "MAT-02-16",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.4",
+            "KB2.16",
+            "MAB1",
+            "E3.10"
+          ],
+          "contextTag": "8, 9 ve 11 Kalanlarının Eşzamanlı Çözümü",
+          "stem": "Rakamları sıfırdan farklı altı basamaklı $a43b8c$ doğal sayısının $8$ ile bölümünden kalan $2$, $9$ ile bölümünden kalan $5$ ve $11$ ile bölümünden kalan $3$'tür. Buna göre $a - b + c$ işleminin sonucu kaçtır?",
+          "options": {
+            "A": "5",
+            "B": "7",
+            "C": "9",
+            "D": "11",
+            "E": "13"
+          },
+          "answer": "A",
+          "solution": "1. koşul ($8$ ile bölümden kalan $2$): Son üç basamak $b8c = 100b + 80 + c \\equiv 4b + c \\equiv 2 \\pmod 8$ olmalıdır ($b, c \\in \\{1,\\dots,9\\}$).\nEğer $b$ çift ise $4b \\equiv 0 \\pmod 8 \\Rightarrow c = 2$ olur; eğer $b$ tek ise $4b \\equiv 4 \\pmod 8 \\Rightarrow c = 6$ olur.\n2. koşul ($9$ ile bölümden kalan $5$): $a + 4 + 3 + b + 8 + c = a + b + c + 15 \\equiv 5 \\pmod 9 \\Rightarrow a + b + c \\equiv 8 \\pmod 9$.\n3. koşul ($11$ ile bölümden kalan $3$): $(c + b + 4) - (8 + 3 + a) = b + c - a - 7 \\equiv 3 \\pmod{11} \\Rightarrow a - b - c \\equiv 1 \\pmod{11}$.\nDurum I ($b$ çift, $c = 2$): $a + b \\equiv 6 \\pmod 9 \\Rightarrow a + b \\in \\{6, 15\\}$ ve $a - b \\equiv 3 \\pmod{11} \\Rightarrow a - b \\in \\{3, -8\\}$. Tam sayı sağlayan tek çift $a + b = 15, a - b = 3 \\Rightarrow a = 9, b = 6$ (çift, geçerli!) olur. Böylece $(a, b, c) = (9, 6, 2)$ elde edilir ($943682$).\nDurum II ($b$ tek, $c = 6$): $a + b \\equiv 2 \\pmod 9 \\Rightarrow a + b \\in \\{2, 11\\}$ ve $a - b \\equiv 7 \\pmod{11} \\Rightarrow a - b \\in \\{7, -4\\}$. Tek tam sayı çözümü $a + b = 11, a - b = 7 \\Rightarrow a = 9, b = 2$ çıkar; ancak $b = 2$ çift olduğundan 'b tek' ön koşuluyla çelişir ($286 \\equiv 6 \\not\\equiv 2 \\pmod 8$) ve elenir.\nTek geçerli çözüm $(a, b, c) = (9, 6, 2)$ için $a - b + c = 9 - 6 + 2 = 5$ bulunur.",
+          "trapNote": "Durum II'de elde edilen $(9, 2, 6)$ üçlüsünün $b$'nin tek olması şartıyla çeliştiği kontrol edilmezse $9 - 2 + 6 = 13$ hayalet çözümüne düşülür.",
+          "verifyRef": "verify_mat_02_16"
+        },
+        {
+          "id": "MAT-02-17",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.16",
+            "KB3.2",
+            "MAB1",
+            "E3.10"
+          ],
+          "contextTag": "Bölen Sayısı Oranından Yapısal Karakterizasyon",
+          "stem": "Bir $n$ pozitif tam sayısının pozitif tam sayı bölenlerinin sayısı $\\tau(n)$ ile gösterilmektedir. $\\tau(n) = 12$, $\\tau(2n) = 18$ ve $\\tau(3n) = 16$ eşitliklerinin tamamını sağlayan en küçük üç $n$ pozitif tam sayısının toplamı kaçtır?",
+          "options": {
+            "A": "270",
+            "B": "276",
+            "C": "378",
+            "D": "396",
+            "E": "414"
+          },
+          "answer": "E",
+          "solution": "$n$ sayısını $2$ ve $3$ asal çarpanlarını ayırarak $n = 2^a \\cdot 3^b \\cdot m$ biçiminde yazalım; burada $a, b \\ge 0$ ve $\\text{EBOB}(m, 6) = 1$ olsun.\nBu ayrışımda $\\tau(n) = (a + 1)(b + 1)\\tau(m) = 12$, $\\tau(2n) = (a + 2)(b + 1)\\tau(m) = 18$ ve $\\tau(3n) = (a + 1)(b + 2)\\tau(m) = 16$ olur.\nİlk iki eşitlik oranlanırsa $\\frac{a + 2}{a + 1} = \\frac{18}{12} = \\frac{3}{2} \\Rightarrow a = 1$ elde edilir.\nBirinci ve üçüncü eşitlik oranlanırsa $\\frac{b + 2}{b + 1} = \\frac{16}{12} = \\frac{4}{3} \\Rightarrow b = 2$ elde edilir.\nYerine koyarsak $(1 + 1)(2 + 1)\\tau(m) = 6\\tau(m) = 12 \\Rightarrow \\tau(m) = 2$ bulunur. Yalnızca $2$ pozitif böleni olan tam sayılar asal sayılardır.\n$\\text{EBOB}(m, 6) = 1$ koşulu nedeniyle $m$, $2$ ve $3$'ten farklı bir asal sayı ($m \\in \\{5, 7, 11, 13, \\dots\\}$) olmalıdır; yani $n = 2 \\cdot 3^2 \\cdot m = 18m$.\nEn küçük üç çözüm $m = 5, 7, 11$ için $n_1 = 90$, $n_2 = 126$ ve $n_3 = 198$ olur. Toplamları $90 + 126 + 198 = 414$'tür.",
+          "trapNote": "$m$ yerine $5, 7$ ardından asal olmayan tek sayı $9$'u almak $378$ tuzağına, $\\text{EBOB}(m, 6) = 1$ şartını unutup $m = 3$ denemek ise $270$ hatasına yol açar.",
+          "verifyRef": "verify_mat_02_17"
+        },
+        {
+          "id": "MAT-02-18",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.16",
+            "KB3.2",
+            "MAB1",
+            "MAB2",
+            "E3.10"
+          ],
+          "contextTag": "Öklid Değişmezi & İçerme-Dışlama Sayımı",
+          "stem": "$n$ bir pozitif tam sayı olmak üzere $A = 4n + 15$ ve $B = 7n + 12$ sayılarının en büyük ortak böleni $d = \\text{EBOB}(A, B)$ olarak tanımlanıyor. Buna göre $1 \\le n \\le 200$ aralığında $d > 1$ koşulunu sağlayan kaç farklı $n$ tam sayısı vardır?",
+          "options": {
+            "A": "66",
+            "B": "71",
+            "C": "73",
+            "D": "74",
+            "E": "77"
+          },
+          "answer": "D",
+          "solution": "$d \\mid (4n + 15)$ ve $d \\mid (7n + 12)$ olduğundan $d$, bu iki ifadenin herhangi bir tam sayılı doğrusal bileşimini de böler:\n$d \\mid \\left(7(4n + 15) - 4(7n + 12)\\right) = (28n + 105) - (28n + 48) = 57$.\n$57 = 3 \\cdot 19$ olduğundan $d > 1$ olması için $A$ ve $B$'nin en az birinin değil, ikisinin birden $3$'e veya $19$'a bölünmesi gerekir.\n1. durum ($3 \\mid d$): $4n + 15 \\equiv n \\pmod 3$ ve $7n + 12 \\equiv n \\pmod 3$ olduğundan $3 \\mid d \\iff 3 \\mid n$. $[1, 200]$ aralığında $\\lfloor 200/3 \\rfloor = 66$ değer vardır.\n2. durum ($19 \\mid d$): $4n + 15 \\equiv 0 \\pmod{19} \\iff 4n \\equiv 4 \\pmod{19} \\iff n \\equiv 1 \\pmod{19}$ (bu durumda $7(1)+12 = 19 \\equiv 0$ otomatik sağlanır). $n = 19k + 1 \\le 200$ için $k \\in \\{0, 1, \\dots, 10\\}$ yani $11$ değer ($1, 20, \\dots, 191$) vardır.\nKesişim ($57 \\mid d$): Hem $n \\equiv 0 \\pmod 3$ hem de $n \\equiv 1 \\pmod{19}$ koşulunu sağlayan en küçük pozitif tam sayı $39$'dur ($n \\equiv 39 \\pmod{57}$). $[1, 200]$ aralığında $39, 96, 153$ olmak üzere $3$ değer vardır.\nİçerme-dışlama ilkesiyle $d > 1$ sağlayan toplam $n$ adedi $66 + 11 - 3 = 74$ olarak bulunur.",
+          "trapNote": "$57$'yi asal sanmak $19$ veya $3$ dalını kaçırmaya ($66$ tuzağı), $n = 19k + 1$ sayımında $k = 0$ ($n = 1$) terimini unutup $\\lfloor 200/19 \\rfloor = 10$ almak $73$'e, $57$'nin katı kesişimini çıkarmamak ise $77$'ye götürür.",
+          "verifyRef": "verify_mat_02_18"
+        }
+      ]
+    }
+  ],
+  "openEnded": [
+    {
+      "id": "MAT-02-OE1",
+      "title": "Akıllı Liman Konteyner Terminali: Periyodik Senkronizasyon, Paketleme ve Kod Doğrulama",
+      "tymmCodes": [
+        "KB2.10",
+        "KB2.16",
+        "KB3.2",
+        "MAB1",
+        "MAB2",
+        "MAB3",
+        "Sorumluluk",
+        "Tasarruf"
+      ],
+      "totalPoints": 12,
+      "context": "Bir akıllı liman terminalinde üç otonom taşıma hattı ($H_1, H_2, H_3$) konteynerleri ana aktarma istasyonu $M$'ye getirmekte, $M$ istasyonundan ise iki gümrük deposuna ($D_1, D_2$) düzenli sevkiyat yapılmaktadır. Aşağıdaki yönlü ağ diyagramında kenar üzerindeki sayılar, ilgili hatların dakika cinsinden sabit tur periyotlarını göstermektedir ($H_1 \\to M: 20\\text{ dk}$, $H_2 \\to M: 24\\text{ dk}$, $H_3 \\to M: 36\\text{ dk}$, $M \\to D_1: 15\\text{ dk}$, $M \\to D_2: 25\\text{ dk}$).",
+      "svgSpec": {
+        "type": "dagGraph",
+        "title": "Akıllı Liman Periyodik Aktarım Ağı (dk)",
+        "width": 340,
+        "height": 196,
+        "nodeRadius": 17,
+        "nodes": [
+          {
+            "id": "H1",
+            "x": 48,
+            "y": 32,
+            "label": "H1"
+          },
+          {
+            "id": "H2",
+            "x": 48,
+            "y": 98,
+            "label": "H2"
+          },
+          {
+            "id": "H3",
+            "x": 48,
+            "y": 164,
+            "label": "H3"
+          },
+          {
+            "id": "M",
+            "x": 176,
+            "y": 98,
+            "label": "M"
+          },
+          {
+            "id": "D1",
+            "x": 296,
+            "y": 54,
+            "label": "D1"
+          },
+          {
+            "id": "D2",
+            "x": 296,
+            "y": 142,
+            "label": "D2"
+          }
+        ],
+        "edges": [
+          {
+            "from": "H1",
+            "to": "M",
+            "weight": 20,
+            "labelT": 0.48
+          },
+          {
+            "from": "H2",
+            "to": "M",
+            "weight": 24,
+            "labelT": 0.48
+          },
+          {
+            "from": "H3",
+            "to": "M",
+            "weight": 36,
+            "labelT": 0.48
+          },
+          {
+            "from": "M",
+            "to": "D1",
+            "weight": 15,
+            "labelT": 0.52
+          },
+          {
+            "from": "M",
+            "to": "D2",
+            "weight": 25,
+            "labelT": 0.52
+          }
+        ]
+      },
+      "parts": [
+        {
+          "label": "a",
+          "prompt": "$H_1, H_2$ ve $H_3$ hatları ilk kez saat $06.00$'da aynı anda $M$ istasyonunda buluştuğuna göre, aynı gün $06.00$ ile $23.59$ arasında ($06.00$ dâhil) bu üç hattın toplam kaç kez eşzamanlı buluştuğunu ve son buluşma saatini işlem adımlarıyla belirleyiniz.",
+          "points": 3
+        },
+        {
+          "label": "b",
+          "prompt": "$D_1$ deposunda biriken $258$ adet ve $D_2$ deposunda biriken $402$ adet farklı gümrük grubundaki ürün kutusu birbirine karıştırılmadan eşit kapasiteli standart konteynerlere yüklendiğinde her iki depoda da $6$'şar kutu artmaktadır. Konteyner kapasitesi $10$ kutudan fazla ve $40$ kutudan az bir tam sayı olduğuna göre seçilebilecek en büyük uygun konteyner kapasitesini ve bu durumda kullanılacak toplam konteyner sayısını bulunuz.",
+          "points": 3
+        },
+        {
+          "label": "c",
+          "prompt": "Beş hattın tamamı ($H_1, H_2, H_3, D_1, D_2$) saat $06.00$'da eşzamanlı olarak sefere başladığında, beş hattın yeniden ilk kez aynı anda $M$ istasyonunda hizalanması için geçmesi gereken en az süreyi saat cinsinden hesaplayınız.",
+          "points": 3
+        },
+        {
+          "label": "d",
+          "prompt": "Terminaldeki konteynerlere atanan rakamları birbirinden farklı beş basamaklı $4a72b$ güvenlik kodlarının $45$ ile tam bölünmesi istenmektedir. Bu koşulu sağlayan tüm geçerli beş basamaklı güvenlik kodlarını gerekçesiyle bularak toplam kaç farklı kod üretilebileceğini yazınız.",
+          "points": 3
+        }
+      ],
+      "rubric": [
+        {
+          "criterion": "1. Üçlü Hat Senkronizasyonu ve Gün İçi Sayım (a şıkkı)",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "$\\text{EKOK}(20, 24, 36) = 360\\text{ dk} = 6\\text{ saat}$ değerini doğru bulur; $06.00, 12.00, 18.00$ saatlerini listeleyerek toplam $3$ kez buluşulduğunu ve son buluşmanın $18.00$ olduğunu gösterir."
+            },
+            {
+              "label": "Kısmi",
+              "points": 1,
+              "descriptor": "Ortak periyodu $360\\text{ dk}$ ($6\\text{ saat}$) bulur ancak $06.00$'ı saymayı unutur veya $24.00$'ü gün içine katarak adet/saat hatası yapar."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "EKOK hesabını kuramaz veya geçersiz çözüm sunar."
+            }
+          ]
+        },
+        {
+          "criterion": "2. Artanlı Paketleme ve EBOB Optimizasyonu (b şıkkı)",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "$258 - 6 = 252$ ve $402 - 6 = 396$ farklarının $\\text{EBOB}(252, 396) = 36$ değerini bulur; $10 < 36 < 40$ ve $36 > 6$ koşullarını doğrulayarak $7 + 11 = 18$ konteyner sonucuna ulaşır."
+            },
+            {
+              "label": "Kısmi",
+              "points": 1,
+              "descriptor": "Artan $6$'ları çıkarıp $\\text{EBOB} = 36$ değerini bulur ancak toplam konteyner sayısını ($18$) yanlış hesaplar veya eksik bırakır."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Artan miktarları düşmeden işlem yapar veya EBOB kuramaz."
+            }
+          ]
+        },
+        {
+          "criterion": "3. Beşli Tam Sistem Senkronizasyonu (c şıkkı)",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "$\\text{EKOK}(20, 24, 36, 15, 25) = \\text{EKOK}(360, 75) = 1800\\text{ dk}$ hesabını doğru yapar ve $1800 / 60 = 30\\text{ saat}$ sonucunu bulur."
+            },
+            {
+              "label": "Kısmi",
+              "points": 1,
+              "descriptor": "$1800\\text{ dk}$ sonucunu bulur ancak saate çevirmede işlem hatası yapar veya $5^2$ kuvvetini eksik alır."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Beşli EKOK modelini kuramaz."
+            }
+          ]
+        },
+        {
+          "criterion": "4. 45 ile Bölünebilme ve Rakamları Farklı Tasarım (d şıkkı)",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "$45 = 5 \\cdot 9$ ayrışımından $b = 0 \\Rightarrow a = 5$ ($45720$) ve $b = 5 \\Rightarrow a \\in \\{0, 9\\}$ ($40725, 49725$) durumlarının tamamını bulur, rakam tekrarsızlığını doğrulayarak $3$ farklı kod olduğunu yazar."
+            },
+            {
+              "label": "Kısmi",
+              "points": 1,
+              "descriptor": "$b \\in \\{0, 5\\}$ dallarından birini eksik bırakır veya $a = 0$ çözümünü ($40725$) gözden kaçırarak $2$ kod bulur."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "$5$ ve $9$ ile bölünebilme kurallarını doğru uygulayamaz."
+            }
+          ]
+        }
+      ],
+      "sampleSolution": "a) $H_1, H_2, H_3$ hatlarının periyotları $20 = 2^2 \\cdot 5$, $24 = 2^3 \\cdot 3$ ve $36 = 2^2 \\cdot 3^2$ dakikadır. Ortak buluşma periyodu $\\text{EKOK}(20, 24, 36) = 2^3 \\cdot 3^2 \\cdot 5 = 360\\text{ dk} = 6\\text{ saat}$ olur. Saat $06.00$ ile $23.59$ arasında buluşma saatleri $06.00$, $12.00$ ve $18.00$'dir (bir sonraki buluşma ertesi gün $00.00$'dadır). Toplam $3$ kez eşzamanlı buluşma gerçekleşir ve son buluşma saati $18.00$'dir.\nb) Her iki depoda $6$'şar kutu arttığına göre konteynerlere yüklenen kutu sayıları $258 - 6 = 252$ ve $402 - 6 = 396$'dır. $252 = 2^2 \\cdot 3^2 \\cdot 7$ ve $396 = 2^2 \\cdot 3^2 \\cdot 11$ olduğundan $\\text{EBOB}(252, 396) = 2^2 \\cdot 3^2 = 36$ bulunur. Konteyner kapasitesi $d = 36$ hem $d > 6$ (kalan şartı) hem de $10 < d < 40$ aralığını sağladığından en büyük uygun kapasite $36$ kutudur. Kullanılan toplam konteyner sayısı $\\frac{252}{36} + \\frac{396}{36} = 7 + 11 = 18$ olur.\nc) Beş hattın tamamının yeniden hizalanma süresi $\\text{EKOK}(20, 24, 36, 15, 25)$ değeridir. Önceki adımdan $\\text{EKOK}(20, 24, 36) = 360 = 2^3 \\cdot 3^2 \\cdot 5$ ve $\\text{EKOK}(15, 25) = 75 = 3 \\cdot 5^2$ olduğundan genel ortak kat $2^3 \\cdot 3^2 \\cdot 5^2 = 1800\\text{ dk}$ olur. Saate çevrildiğinde $1800 / 60 = 30\\text{ saat}$ bulunur.\nd) $45 = 5 \\cdot 9$ ve $\\text{EBOB}(5, 9) = 1$ olduğundan $4a72b$ sayısı hem $5$ hem de $9$ ile tam bölünmelidir. $5$ ile bölünebilmeden $b \\in \\{0, 5\\}$ elde edilir.\n- $b = 0$ için rakamlar toplamı $4 + a + 7 + 2 + 0 = 13 + a \\equiv 0 \\pmod 9 \\Rightarrow a = 5$ olur. $45720$ sayısının tüm rakamları farklıdır.\n- $b = 5$ için rakamlar toplamı $4 + a + 7 + 2 + 5 = 18 + a \\equiv 0 \\pmod 9 \\Rightarrow a \\in \\{0, 9\\}$ olur. $a$ binler basamağında olduğundan $0$ değerini alabilir; $40725$ ve $49725$ sayılarının tüm rakamları farklıdır.\nSonuç olarak $40725$, $45720$ ve $49725$ olmak üzere toplam $3$ farklı geçerli güvenlik kodu üretilebilir.",
+      "verifyRef": "verify_mat_02_oe1"
+    }
+  ]
+}

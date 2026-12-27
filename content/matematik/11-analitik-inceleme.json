@@ -1,0 +1,1436 @@
+{
+  "meta": {
+    "bookTitle": "MAARİF 2028 · Hibrit TYT Sayısal + Türkçe Soru Bankası",
+    "subject": "Matematik",
+    "subjectKey": "matematik",
+    "gradeLevels": [
+      10
+    ],
+    "themeNumber": 11,
+    "themeId": "MAT-11",
+    "title": "Analitik İnceleme: Nokta ve Doğrunun Analitiği",
+    "accentColor": "#1D4ED8",
+    "accentDark": "#1E3A8A",
+    "pastelBg": "#EFF6FF",
+    "borderColor": "#BFDBFE",
+    "estimatedPages": 10
+  },
+  "pusula": {
+    "learningOutcomes": [
+      {
+        "code": "MAT.10.5.1",
+        "text": "Dik koordinat sisteminde iki nokta arasındaki uzaklığı, bir doğru parçasını belirli oranda içten ve dıştan bölen noktayı, üçgenin ağırlık merkezini ve köşe koordinatlarıyla üçgen alanını çözümleyebilme",
+        "processComponents": [
+          "İki nokta arası uzaklık ($|AB| = \\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}$) ile içten/dıştan bölme oranlarını yönlü koordinat değişimiyle hatasız hesaplar.",
+          "Üçgenin ağırlık merkezi $G\\left(\\frac{x_1+x_2+x_3}{3},\\,\\frac{y_1+y_2+y_3}{3}\\right)$ ile köşe koordinatlarından alan hesabını sentezler.",
+          "Üçgende iç açıortay ve alan parçalama bağıntılarını analitik koordinat düzlemine aktarır."
+        ]
+      },
+      {
+        "code": "MAT.10.5.2",
+        "text": "Doğrunun eğimini, farklı biçimlerdeki doğru denklemlerini, iki doğrunun paralellik-diklik-kesişme durumlarını ve doğru demetlerini muhakeme ederek kullanabilme",
+        "processComponents": [
+          "Doğruların paralellik ($\\frac{a_1}{a_2}=\\frac{b_1}{b_2}\\ne\\frac{c_1}{c_2}$), çakışıklık ve genel diklik ($a_1a_2+b_1b_2=0$) koşullarını eksenlere paralel özel durumlarla birlikte denetler.",
+          "Üç doğrunun üçgen oluşturmama durumlarını (paralellik ve noktadaşlık) ve parametreye bağlı doğru demetlerinin sabit noktasını belirler.",
+          "Bir doğruya göre yarı düzlem işaret değişimini kullanarak doğru parçası ile kesişme koşullarını kurar."
+        ]
+      },
+      {
+        "code": "MAT.10.5.3",
+        "text": "Noktanın doğruya uzaklığı, paralel iki doğru arasındaki uzaklık, dik izdüşüm ve doğruya göre yansıma modellerini gerçek yaşam ve mühendislik problemlerine uyarlayabilme",
+        "processComponents": [
+          "Noktanın doğruya uzaklığı ($d(P,\\ell)=\\frac{|ax_0+by_0+c|}{\\sqrt{a^2+b^2}}$) ve katsayıları eşitlenmiş paralel doğrular arası uzaklığı ($\\frac{|c_1-c_2|}{\\sqrt{a^2+b^2}}$) hesaplar.",
+          "Doğruya göre yansıma (simetri) ve dik izdüşüm (dikme ayağı) yöntemleriyle en kısa sinyal yolu ve açıortay doğrusu problemlerini çözer.",
+          "Deneysel koordinat verilerinde doğrusallıktan sapan ölçümü tespit ederek analitik sapmayı hesaplar."
+        ]
+      }
+    ],
+    "tymmBadges": {
+      "kb": [
+        "KB2.4",
+        "KB2.10",
+        "KB2.14",
+        "KB2.16",
+        "KB2.18",
+        "KB3.2"
+      ],
+      "alan": [
+        "MAB1",
+        "MAB2",
+        "MAB3",
+        "MAB4"
+      ],
+      "egilim": [
+        "E1.3",
+        "E2.2",
+        "E3.6",
+        "E3.7"
+      ],
+      "sdb": [
+        "SDB1.2",
+        "SDB2.2",
+        "SDB3.3"
+      ],
+      "ede": [
+        "Sorumluluk",
+        "Çalışkanlık",
+        "Estetik"
+      ],
+      "okuryazarlik": [
+        "Görsel Okuryazarlık",
+        "Veri Okuryazarlığı",
+        "Bilgi Okuryazarlığı"
+      ]
+    },
+    "keyFormulas": [
+      "İki nokta arası uzaklık ve oranlı bölme: $|AB| = \\sqrt{(x_2-x_1)^2 + (y_2-y_1)^2}$; $C \\in [AB]$ ve $\\frac{|AC|}{|CB|} = \\frac{p}{q}$ ise $C = \\left(\\frac{qx_1+px_2}{p+q},\\,\\frac{qy_1+py_2}{p+q}\\right)$.",
+      "Üçgen analitiği: $G = \\left(\\frac{x_1+x_2+x_3}{3},\\,\\frac{y_1+y_2+y_3}{3}\\right)$ ve $\\text{Alan}(\\triangle ABC) = \\frac{1}{2}\\left|x_1(y_2-y_3) + x_2(y_3-y_1) + x_3(y_1-y_2)\\right|$.",
+      "Doğrunun eğimi ve diklik: $ax+by+c=0$ ($b \\ne 0$) için $m = -\\frac{a}{b}$; $d_1: a_1x+b_1y+c_1=0$ ve $d_2: a_2x+b_2y+c_2=0$ doğruları $a_1a_2 + b_1b_2 = 0 \\iff d_1 \\perp d_2$ koşulunu (yatay-dikey doğrular dâhil) sağlar.",
+      "Noktanın doğruya ve paralel doğruların birbirine uzaklığı: $d(P, \\ell) = \\frac{|ax_0+by_0+c|}{\\sqrt{a^2+b^2}}$; paralel $ax+by+c_1=0$ ve $ax+by+c_2=0$ doğruları arası uzaklık $\\frac{|c_1-c_2|}{\\sqrt{a^2+b^2}}$ olur.",
+      "Yarı düzlem ve açıortay doğruları: $f(x,y)=ax+by+c$ için $f(A)\\cdot f(B) \\le 0$ ise $AB$ kapalı doğru parçası doğruyu keser; $d_1$ ve $d_2$'ye eşit uzaklıktaki noktalar $\\frac{|a_1x+b_1y+c_1|}{\\sqrt{a_1^2+b_1^2}} = \\frac{|a_2x+b_2y+c_2|}{\\sqrt{a_2^2+b_2^2}}$ ile iki dik açıortay doğrusu oluşturur."
+    ],
+    "trapNotes": [
+      "Paralel iki doğru arasındaki uzaklık formülünü uygulamadan önce iki denklemdeki $x$ ve $y$ katsayıları mutlaka eşitlenmelidir; örneğin $3x-4y+7=0$ ile $6x-8y+m=0$ için ikinci denklem $2$'ye bölünmeden $|7-m|/5$ yazılmamalıdır.",
+      "Doğruların diklik kontrolünde $m_1 \\cdot m_2 = -1$ yalnızca eksenlere paralel olmayan doğrular için geçerlidir; $y = k$ (eğim $0$) ile $x = t$ (eğim tanımsız) doğruları da birbirine diktir ve genel koşul $a_1a_2+b_1b_2=0$ olarak sınanmalıdır.",
+      "Dıştan bölen $D \\notin [AB]$ noktası bulunurken $|AD|$ ile $|BD|$ oranından hangisinin büyük olduğuna bakılarak $D$'nin $A$ tarafında mı yoksa $B$ tarafında mı olduğu mutlaka belirlenmelidir.",
+      "Bir $P(x_0, y_0)$ noktasının $ax+by+c=0$ doğrusuna en yakın noktası (dik izdüşüm $H$) ile yansıması (simetriği $P'$) karıştırılmamalıdır; $H$, $[PP']$ doğru parçasının orta noktasıdır."
+    ]
+  },
+  "tests": [
+    {
+      "tier": 1,
+      "title": "BASAMAK 1 · HIZLI SÜREÇ GİRİŞİ",
+      "subtitle": "İçten-Dıştan Bölme, Orta Dikme Doğrusu ve Paralel Doğrular Arası Uzaklık",
+      "questions": [
+        {
+          "id": "MAT-11-01",
+          "tier": 1,
+          "tymmCodes": [
+            "KB2.4",
+            "MAB1",
+            "E3.7"
+          ],
+          "contextTag": "İçten ve Dıştan Bölme",
+          "stem": "Dik koordinat düzleminde $A(-6, 10)$ ve $B(2, -6)$ noktaları veriliyor. $C \\in [AB]$ noktası $3|AC| = |CB|$ eşitliğini, $A, B, D$ doğrusal ve $D \\notin [AB]$ olmak üzere $D$ noktası ise $3|AD| = 5|BD|$ eşitliğini sağlamaktadır. Buna göre $[CD]$ doğru parçasının orta noktasının orijine uzaklığı kaç birimdir?",
+          "options": {
+            "A": "10",
+            "B": "12",
+            "C": "13",
+            "D": "15",
+            "E": "17"
+          },
+          "answer": "C",
+          "solution": "$A(-6, 10)$ noktasından $B(2, -6)$ noktasına yönlü değişim $\\Delta x = 2 - (-6) = 8$ ve $\\Delta y = -6 - 10 = -16$ olur. $C \\in [AB]$ ve $3|AC| = |CB|$ olduğundan $|AC| : |AB| = 1 : 4$'tür; dolayısıyla $C = \\left(-6 + \\frac{1}{4}\\cdot 8,\\; 10 + \\frac{1}{4}\\cdot(-16)\\right) = (-4, 6)$ bulunur. $D \\notin [AB]$ ve $\\frac{|AD|}{|BD|} = \\frac{5}{3} > 1$ olduğundan $D$ noktası $B$ tarafındadır ($B \\in [AD]$). Bu durumda $|AB| = |AD| - |BD| = 5k - 3k = 2k$ ve $|BD| = 3k = \\frac{3}{2}|AB|$ olur. Buradan $D = \\left(2 + \\frac{3}{2}\\cdot 8,\\; -6 + \\frac{3}{2}\\cdot(-16)\\right) = (14, -30)$ elde edilir. $[CD]$ doğru parçasının orta noktası $M = \\left(\\frac{-4+14}{2},\\; \\frac{6+(-30)}{2}\\right) = (5, -12)$ olur. Orijine uzaklık $|OM| = \\sqrt{5^2 + (-12)^2} = \\sqrt{25 + 144} = 13$ birimdir.",
+          "trapNote": "$3|AD| = 5|BD|$ koşulunda $D \\notin [AB]$ olduğu için $|AD| > |BD|$ nedeniyle $D$'nin $B$ tarafında olduğunu kaçırıp içten bölme yapmak veya $|BD| = \\frac{5}{3}|AB|$ almak hatalı koordinat üretir.",
+          "verifyRef": "verify_mat_11_01"
+        },
+        {
+          "id": "MAT-11-02",
+          "tier": 1,
+          "tymmCodes": [
+            "KB2.10",
+            "MAB1",
+            "E3.7"
+          ],
+          "contextTag": "Orta Dikme Doğrusu ve Alan",
+          "stem": "Dik koordinat düzleminde $A(-2, 1)$ ve $B(6, 5)$ noktalarına eşit uzaklıkta bulunan tüm $P(x, y)$ noktalarının oluşturduğu $d$ doğrusunun koordinat eksenleriyle sınırladığı üçgensel bölgenin alanı kaç birimkaredir?",
+          "options": {
+            "A": "$\\frac{49}{4}$",
+            "B": "$\\frac{25}{2}$",
+            "C": "14",
+            "D": "$\\frac{35}{2}$",
+            "E": "$\\frac{49}{2}$"
+          },
+          "answer": "A",
+          "solution": "$A(-2, 1)$ ve $B(6, 5)$ noktalarına eşit uzaklıktaki noktaların geometrik yeri $[AB]$ doğru parçasının orta dikme doğrusudur. $[AB]$'nin orta noktası $M = \\left(\\frac{-2+6}{2},\\; \\frac{1+5}{2}\\right) = (2, 3)$ ve eğimi $m_{AB} = \\frac{5-1}{6-(-2)} = \\frac{4}{8} = \\frac{1}{2}$ olur. $d \\perp AB$ olduğundan $m_d = -2$'dir. $M(2, 3)$ noktasından geçen $d$ doğrusunun denklemi $y - 3 = -2(x - 2) \\Rightarrow 2x + y - 7 = 0$ olarak bulunur (alternatif olarak $|PA|^2 = |PB|^2 \\Rightarrow (x+2)^2+(y-1)^2 = (x-6)^2+(y-5)^2 \\Rightarrow 16x + 8y = 56 \\Rightarrow 2x + y = 7$). Doğrunun eksenleri kestiği noktalar $x = 0 \\Rightarrow y = 7$ ve $y = 0 \\Rightarrow x = \\frac{7}{2}$ olduğundan dik üçgenin alanı $\\frac{1}{2} \\cdot \\frac{7}{2} \\cdot 7 = \\frac{49}{4}$ birimkaredir.",
+          "trapNote": "Eksenlerle oluşan dik üçgenin alanında $\\frac{1}{2}$ çarpanını unutmak $\\frac{49}{2}$ sonucunu verir; ayrıca orta dikmenin eğimi $m_{AB}$'nin ters işaretli çarpmaya göre tersi ($-2$) olmalıdır.",
+          "verifyRef": "verify_mat_11_02"
+        },
+        {
+          "id": "MAT-11-03",
+          "tier": 1,
+          "tymmCodes": [
+            "KB2.4",
+            "MAB2",
+            "E3.6"
+          ],
+          "contextTag": "Paralel Doğrular Arası Uzaklık",
+          "stem": "Dik koordinat düzleminde $d_1: 3x - 4y + 7 = 0$ ve $d_2: 6x - (k + 2)y + m = 0$ doğruları birbirine paralel olup aralarındaki uzaklık $4$ birimdir. $d_2$ doğrusunun $y$-eksenini pozitif tarafta kestiği bilindiğine göre $k + m$ toplamı kaçtır?",
+          "options": {
+            "A": "21",
+            "B": "33",
+            "C": "46",
+            "D": "54",
+            "E": "60"
+          },
+          "answer": "E",
+          "solution": "$d_1 \\parallel d_2$ olduğundan katsayı oranları eşittir: $\\frac{3}{6} = \\frac{-4}{-(k + 2)} \\Rightarrow k + 2 = 8 \\Rightarrow k = 6$. Böylece $d_2: 6x - 8y + m = 0$ olur. Paralel doğrular arası uzaklık formülünü uygulamak için $d_2$ denklemi $2$'ye bölünerek $3x - 4y + \\frac{m}{2} = 0$ biçimine getirilir. Aralarındaki uzaklık $4$ birim olduğundan $\\frac{\\left|7 - \\frac{m}{2}\\right|}{\\sqrt{3^2 + (-4)^2}} = 4 \\Rightarrow \\left|7 - \\frac{m}{2}\\right| = 20$ elde edilir. Buradan $7 - \\frac{m}{2} = 20 \\Rightarrow m = -26$ veya $7 - \\frac{m}{2} = -20 \\Rightarrow m = 54$ bulunur. $d_2$ doğrusunda $x = 0$ yazılırsa $y = \\frac{m}{8}$ olduğundan $y$-ekseninin pozitif tarafta kesilmesi için $m > 0$ olmalıdır. Dolayısıyla $m = 54$ seçilir ve $k + m = 6 + 54 = 60$ bulunur.",
+          "trapNote": "$d_2$ denklemini $2$'ye bölmeden $\\frac{|7 - m|}{5} = 4$ kurmak $m = 27$ ve $k + m = 33$ tuzak seçeneğine, $y$-ekseninin pozitif tarafı koşulunu incelememek ise $m = -26$ değerine sürükler.",
+          "verifyRef": "verify_mat_11_03"
+        }
+      ]
+    },
+    {
+      "tier": 2,
+      "title": "BASAMAK 2 · BAĞLAM, DENEY VE VERİ",
+      "subtitle": "Grafik, Deneysel Veri, Yansıma Yolu, Üçgen Merkezleri ve Bölge Modellemesi",
+      "questions": [
+        {
+          "id": "MAT-11-04",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.10",
+            "MAB2",
+            "MAB4",
+            "Görsel Okuryazarlık"
+          ],
+          "contextTag": "Drone Koridoru & Ağırlık Merkezi",
+          "stem": "Şekildeki dik koordinat düzleminde bir tarımsal tarama drone'unun izlediği iki ana uçuş koridoru $d_1$ ve $d_2$ doğruları ile modellenmiştir. $d_1$ doğrusu eksenleri $A(-4, 0)$ ve $P(0, 3)$ noktalarında, $d_2$ doğrusu ise eksenleri $B(6, 0)$ ve $Q(0, 8)$ noktalarında keserek $C$ noktasında kesişmektedir. Buna göre taralı $\\triangle PQC$ bölgesinin ağırlık merkezi $G$ noktasının $d_1$ doğrusuna olan uzaklığı ile $d_2$ doğrusuna olan uzaklığının toplamı kaç birimdir?",
+          "svgSpec": {
+            "type": "coordinatePlot",
+            "title": "İki Uçuş Koridorunun Kesimi ve Taralı ΔPQC Bölgesi",
+            "width": 330,
+            "height": 225,
+            "padL": 34,
+            "padR": 22,
+            "padT": 22,
+            "padB": 28,
+            "xMin": -5,
+            "xMax": 7,
+            "yMin": -1,
+            "yMax": 9,
+            "xStep": 2,
+            "yStep": 2,
+            "xTicks": [
+              -4,
+              -2,
+              2,
+              4,
+              6
+            ],
+            "yTicks": [
+              2,
+              4,
+              6,
+              8
+            ],
+            "xLabel": "x",
+            "yLabel": "y",
+            "shadedPolygons": [
+              {
+                "points": [
+                  [
+                    0,
+                    3
+                  ],
+                  [
+                    0,
+                    8
+                  ],
+                  [
+                    2.4,
+                    4.8
+                  ]
+                ],
+                "fill": "#DBEAFE",
+                "opacity": 0.78,
+                "stroke": "#1D4ED8"
+              }
+            ],
+            "lines": [
+              {
+                "x1": -4.8,
+                "y1": -0.6,
+                "x2": 5.2,
+                "y2": 6.9,
+                "color": "#1D4ED8",
+                "width": 2,
+                "label": "d₁",
+                "labelT": 0.9,
+                "labelDx": 10,
+                "labelDy": -2
+              },
+              {
+                "x1": -0.5,
+                "y1": 8.67,
+                "x2": 6.5,
+                "y2": -0.67,
+                "color": "#0F766E",
+                "width": 2,
+                "label": "d₂",
+                "labelT": 0.82,
+                "labelDx": 11,
+                "labelDy": -4
+              }
+            ],
+            "points": [
+              {
+                "x": -4,
+                "y": 0,
+                "color": "#1D4ED8",
+                "label": "A(-4, 0)",
+                "dx": 2,
+                "dy": -11
+              },
+              {
+                "x": 0,
+                "y": 3,
+                "color": "#1D4ED8",
+                "label": "P(0, 3)",
+                "dx": -24,
+                "dy": 4
+              },
+              {
+                "x": 6,
+                "y": 0,
+                "color": "#0F766E",
+                "label": "B(6, 0)",
+                "dx": -2,
+                "dy": -11
+              },
+              {
+                "x": 0,
+                "y": 8,
+                "color": "#0F766E",
+                "label": "Q(0, 8)",
+                "dx": 24,
+                "dy": 2
+              },
+              {
+                "x": 2.4,
+                "y": 4.8,
+                "color": "#BE123C",
+                "label": "C",
+                "dx": 11,
+                "dy": -3
+              }
+            ],
+            "annotations": []
+          },
+          "options": {
+            "A": "$\\frac{5}{3}$",
+            "B": "$\\frac{7}{3}$",
+            "C": "$\\frac{8}{3}$",
+            "D": "3",
+            "E": "$\\frac{10}{3}$"
+          },
+          "answer": "B",
+          "solution": "Eksenleri kestiği noktalardan $d_1: \\frac{x}{-4} + \\frac{y}{3} = 1 \\Rightarrow 3x - 4y + 12 = 0$ ve $d_2: \\frac{x}{6} + \\frac{y}{8} = 1 \\Rightarrow 4x + 3y - 24 = 0$ denklemleri yazılır. Eğimler çarpımı $m_1 \\cdot m_2 = \\frac{3}{4} \\cdot \\left(-\\frac{4}{3}\\right) = -1$ olduğundan $d_1 \\perp d_2$'dir. İki doğrunun ortak çözümünden $9x - 12y = -36$ ve $16x + 12y = 96$ toplanarak $25x = 60 \\Rightarrow x = \\frac{12}{5}$ ve $y = \\frac{24}{5}$ ile $C\\left(\\frac{12}{5}, \\frac{24}{5}\\right)$ bulunur. $\\triangle PQC$ üçgeninin ağırlık merkezi $G = \\left(\\frac{0+0+12/5}{3},\\; \\frac{3+8+24/5}{3}\\right) = \\left(\\frac{4}{5}, \\frac{79}{15}\\right)$ olur. $G$'nin $d_1$'e uzaklığı $d(G, d_1) = \\frac{\\left|3\\cdot\\frac{4}{5} - 4\\cdot\\frac{79}{15} + 12\\right|}{5} = \\frac{|-100/15|}{5} = \\frac{4}{3}$ ve $d_2$'ye uzaklığı $d(G, d_2) = \\frac{\\left|4\\cdot\\frac{4}{5} + 3\\cdot\\frac{79}{15} - 24\\right|}{5} = \\frac{|-5|}{5} = 1$ birimdir (kısa yoldan $P, C \\in d_1$ olduğundan $d(G, d_1) = \\frac{1}{3}d(Q, d_1) = \\frac{4}{3}$ ve $d(G, d_2) = \\frac{1}{3}d(P, d_2) = 1$). Toplam uzaklık $\\frac{4}{3} + 1 = \\frac{7}{3}$ birimdir.",
+          "trapNote": "Ağırlık merkezinin bir kenara uzaklığı karşı köşenin o kenara uzaklığının $\\frac{1}{2}$'si değil $\\frac{1}{3}$'üdür; ayrıca $d_1$ denkleminde $A(-4,0)$ işaretini $+4$ almak tüm kesişimi bozar.",
+          "verifyRef": "verify_mat_11_04"
+        },
+        {
+          "id": "MAT-11-05",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.14",
+            "MAB2",
+            "Veri Okuryazarlığı"
+          ],
+          "contextTag": "Lazer Sensör & Doğrusallık Sapması",
+          "stem": "Bir otonom depo robotunun doğrusal bir kılavuz ray boyunca beş farklı anda lazer tarayıcıyla okunan $(x, y)$ konum ölçümleri (metre cinsinden) aşağıdaki tabloda verilmiştir. Bu beş ölçümden dördü kılavuz rayı temsil eden aynı $d$ doğrusu üzerinde yer almakta, bir ölçüm ise sensör paraziti nedeniyle doğrunun dışında kalmaktadır. Buna göre hatalı ölçümü temsil eden noktanın $d$ doğrusuna olan dik uzaklığı (analitik sapması) kaç metredir?",
+          "table": {
+            "headers": [
+              "Ölçüm Noktası",
+              "$x$ (m)",
+              "$y$ (m)"
+            ],
+            "rows": [
+              [
+                "$P_1$",
+                "4",
+                "5"
+              ],
+              [
+                "$P_2$",
+                "8",
+                "8"
+              ],
+              [
+                "$P_3$",
+                "12",
+                "16"
+              ],
+              [
+                "$P_4$",
+                "16",
+                "14"
+              ],
+              [
+                "$P_5$",
+                "20",
+                "17"
+              ]
+            ]
+          },
+          "options": {
+            "A": "3",
+            "B": "$\\frac{18}{5}$",
+            "C": "$\\frac{15}{4}$",
+            "D": "4",
+            "E": "5"
+          },
+          "answer": "D",
+          "solution": "Tablodaki ardışık noktalar arasındaki eğimler incelendiğinde $m_{P_1P_2} = \\frac{8-5}{8-4} = \\frac{3}{4}$, $m_{P_2P_4} = \\frac{14-8}{16-8} = \\frac{3}{4}$ ve $m_{P_4P_5} = \\frac{17-14}{20-16} = \\frac{3}{4}$ olduğu görülür. O hâlde $P_1(4, 5)$, $P_2(8, 8)$, $P_4(16, 14)$ ve $P_5(20, 17)$ noktaları aynı $d$ doğrusu üzerindedir. $d$ doğrusunun denklemi $y - 5 = \\frac{3}{4}(x - 4) \\Rightarrow 3x - 4y + 8 = 0$ olur. $x = 12$ için doğru üzerindeki ordinat $y = \\frac{3(12)+8}{4} = 11$ iken $P_3(12, 16)$ noktasında $16 \\ne 11$ olduğundan hatalı ölçüm $P_3(12, 16)$'dır. $P_3$ noktasının $d$ doğrusuna olan dik uzaklığı $d(P_3, d) = \\frac{|3(12) - 4(16) + 8|}{\\sqrt{3^2 + (-4)^2}} = \\frac{|36 - 64 + 8|}{5} = \\frac{|-20|}{5} = 4$ metre bulunur.",
+          "trapNote": "$x = 12$ apsisi için ölçülen $16$ ile beklenen $11$ arasındaki düşey fark ($|16 - 11| = 5$) dik uzaklık değildir; doğruya olan en kısa (dik) uzaklık $\\frac{4}{5}$ çarpanı ile $4$ metredir.",
+          "verifyRef": "verify_mat_11_05"
+        },
+        {
+          "id": "MAT-11-06",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.16",
+            "MAB1",
+            "MAB4",
+            "Görsel Okuryazarlık"
+          ],
+          "contextTag": "Optik Yansıma & En Kısa Yol",
+          "stem": "Şekildeki dik koordinat düzleminde $A(-2, 5)$ noktasındaki bir vericiden çıkan yüksek frekanslı sinyal, $d: x - 2y + 2 = 0$ doğrusu boyunca yerleştirilen düzlem yansıtıcı panel üzerindeki bir $P$ noktasından yansıyarak $B(7, 9)$ noktasındaki alıcıya ulaşacaktır. Buna göre sinyalin izlediği $|AP| + |PB|$ toplam yolunun alabileceği en küçük değer kaç birimdir?",
+          "svgSpec": {
+            "type": "coordinatePlot",
+            "title": "Düzlem Panel Üzerinden En Kısa Sinyal Yansıma Yolu",
+            "width": 330,
+            "height": 220,
+            "padL": 34,
+            "padR": 22,
+            "padT": 22,
+            "padB": 28,
+            "xMin": -3,
+            "xMax": 9,
+            "yMin": -1,
+            "yMax": 10,
+            "xStep": 2,
+            "yStep": 2,
+            "xTicks": [
+              -2,
+              2,
+              4,
+              6,
+              8
+            ],
+            "yTicks": [
+              2,
+              4,
+              6,
+              8
+            ],
+            "xLabel": "x",
+            "yLabel": "y",
+            "lines": [
+              {
+                "x1": -2.5,
+                "y1": -0.25,
+                "x2": 8.5,
+                "y2": 5.25,
+                "color": "#1D4ED8",
+                "width": 2.1,
+                "label": "d: x - 2y + 2 = 0",
+                "labelT": 0.72,
+                "labelDx": 10,
+                "labelDy": 15
+              }
+            ],
+            "polylines": [
+              {
+                "points": [
+                  [
+                    -2,
+                    5
+                  ],
+                  [
+                    4.63,
+                    3.32
+                  ],
+                  [
+                    7,
+                    9
+                  ]
+                ],
+                "color": "#BE123C",
+                "width": 1.8,
+                "dashed": true
+              }
+            ],
+            "points": [
+              {
+                "x": -2,
+                "y": 5,
+                "color": "#0F172A",
+                "label": "A(-2, 5)",
+                "dx": 4,
+                "dy": -12
+              },
+              {
+                "x": 7,
+                "y": 9,
+                "color": "#0F172A",
+                "label": "B(7, 9)",
+                "dx": -20,
+                "dy": -8
+              },
+              {
+                "x": 4.63,
+                "y": 3.32,
+                "color": "#BE123C",
+                "label": "P",
+                "dx": 8,
+                "dy": -9
+              }
+            ]
+          },
+          "options": {
+            "A": "13",
+            "B": "$6\\sqrt{5}$",
+            "C": "$10\\sqrt{2}$",
+            "D": "15",
+            "E": "17"
+          },
+          "answer": "A",
+          "solution": "Öncelikle $A(-2, 5)$ ve $B(7, 9)$ noktalarının $d: x - 2y + 2 = 0$ doğrusuna göre konumları sınanır: $f(A) = -2 - 10 + 2 = -10 < 0$ ve $f(B) = 7 - 18 + 2 = -9 < 0$ olduğundan her iki nokta $d$'nin aynı tarafındadır. En kısa yansıma yolu için $A(-2, 5)$ noktasının $d$'ye göre simetriği $A'$ bulunur. $d$'nin eğimi $\\frac{1}{2}$ olduğundan $A$'dan $d$'ye inilen dik doğrunun eğimi $-2$ ve denklemi $y - 5 = -2(x + 2) \\Rightarrow 2x + y - 1 = 0$ olur. Bu dik doğru ile $d: x - 2y + 2 = 0$ doğrusunun kesim noktası (dikme ayağı) $H(0, 1)$ bulunur. $H$, $[AA']$'nin orta noktası olduğundan $A' = (2\\cdot 0 - (-2),\\; 2\\cdot 1 - 5) = (2, -3)$ elde edilir. Her $P \\in d$ için $|AP| = |A'P|$ olduğundan $\\min(|AP| + |PB|) = |A'B| = \\sqrt{(7 - 2)^2 + (9 - (-3))^2} = \\sqrt{5^2 + 12^2} = 13$ birimdir.",
+          "trapNote": "$A$ noktasının dikme ayağı $H(0, 1)$ bulunduktan sonra $A'$ yansımasını almak yerine doğrudan $|HB|$ hesaplamak veya iki noktanın aynı yarı düzlemde olduğunu kontrol etmeden $|AB|$ almak hataya yol açar.",
+          "verifyRef": "verify_mat_11_06"
+        },
+        {
+          "id": "MAT-11-07",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.10",
+            "MAB1",
+            "MAB3",
+            "E3.7"
+          ],
+          "contextTag": "Arama-Kurtarma & İç Açıortay Analitiği",
+          "stem": "Bir arama-kurtarma haritasında üç gözetleme istasyonu $A(-4, -2)$, $B(2, 6)$ ve $C(16, 13)$ noktalarında konumlandırılmıştır. $\\triangle ABC$ üçgeninin $\\widehat{A}$ iç açısının açıortay doğrusu $[BC]$ kenarını $D$ noktasında kesmektedir. Buna göre $A$ ve $D$ noktaları arasındaki $|AD|$ uzaklığı kaç birimdir?",
+          "options": {
+            "A": "$8\\sqrt{2}$",
+            "B": "$9\\sqrt{2}$",
+            "C": "$10\\sqrt{2}$",
+            "D": "$12\\sqrt{2}$",
+            "E": "$8\\sqrt{5}$"
+          },
+          "answer": "C",
+          "solution": "Önce $\\triangle ABC$ üçgeninin $A$ köşesine bitişik kenar uzunlukları hesaplanır: $|AB| = \\sqrt{(2 - (-4))^2 + (6 - (-2))^2} = \\sqrt{6^2 + 8^2} = 10$ ve $|AC| = \\sqrt{(16 - (-4))^2 + (13 - (-2))^2} = \\sqrt{20^2 + 15^2} = 25$ birimdir. Üçgende iç açıortay teoremine göre $D \\in [BC]$ noktası $[BC]$ kenarını $\\frac{|BD|}{|DC|} = \\frac{|AB|}{|AC|} = \\frac{10}{25} = \\frac{2}{5}$ oranında içten böler. Yönlü koordinat artışından $\\vec{BC} = (16 - 2,\\; 13 - 6) = (14, 7)$ olduğundan $D = \\left(2 + \\frac{2}{7}\\cdot 14,\\; 6 + \\frac{2}{7}\\cdot 7\\right) = (6, 8)$ bulunur. Buradan $|AD| = \\sqrt{(6 - (-4))^2 + (8 - (-2))^2} = \\sqrt{10^2 + 10^2} = 10\\sqrt{2}$ birim elde edilir (kontrol: $|BC| = 7\\sqrt{5} \\Rightarrow |BD| = 2\\sqrt{5},\\; |DC| = 5\\sqrt{5}$ ve $|AD|^2 = |AB||AC| - |BD||DC| = 250 - 50 = 200 \\Rightarrow |AD| = 10\\sqrt{2}$).",
+          "trapNote": "$D$ noktasını $[BC]$'nin orta noktası $(9, \\frac{19}{2})$ sanmak veya içten bölme formülünde $2$ ve $5$ ağırlıklarını $B$ ile $C$ köşelerine ters çaprazlamadan uygulamak yanlış nokta verir.",
+          "verifyRef": "verify_mat_11_07"
+        },
+        {
+          "id": "MAT-11-08",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.14",
+            "MAB1",
+            "MAB4",
+            "Görsel Okuryazarlık"
+          ],
+          "contextTag": "Jeodezik Üçgen & Diklik Merkezi",
+          "stem": "Şekildeki dik koordinat düzleminde köşeleri $A(-2, -3)$, $B(5, -2)$ ve $C(1, 6)$ olan jeodezik ölçüm üçgeni verilmiştir. Bu üçgenin üç kenarına ait yükseklik doğrularının kesiştiği nokta (diklik merkezi) $H$ olduğuna göre $H$ noktasının koordinatları aşağıdakilerden hangisidir?",
+          "svgSpec": {
+            "type": "coordinatePlot",
+            "title": "Jeodezik ΔABC Ölçüm Üçgeni",
+            "width": 325,
+            "height": 225,
+            "padL": 34,
+            "padR": 22,
+            "padT": 22,
+            "padB": 28,
+            "xMin": -4,
+            "xMax": 7,
+            "yMin": -4,
+            "yMax": 7,
+            "xStep": 2,
+            "yStep": 2,
+            "xTicks": [
+              -2,
+              2,
+              4,
+              6
+            ],
+            "yTicks": [
+              -2,
+              2,
+              4,
+              6
+            ],
+            "xLabel": "x",
+            "yLabel": "y",
+            "shadedPolygons": [
+              {
+                "points": [
+                  [
+                    -2,
+                    -3
+                  ],
+                  [
+                    5,
+                    -2
+                  ],
+                  [
+                    1,
+                    6
+                  ]
+                ],
+                "fill": "#EFF6FF",
+                "opacity": 0.85,
+                "stroke": "#1D4ED8"
+              }
+            ],
+            "lines": [
+              {
+                "x1": -2,
+                "y1": -3,
+                "x2": 5,
+                "y2": -2,
+                "color": "#1D4ED8",
+                "width": 1.9
+              },
+              {
+                "x1": 5,
+                "y1": -2,
+                "x2": 1,
+                "y2": 6,
+                "color": "#1D4ED8",
+                "width": 1.9
+              },
+              {
+                "x1": 1,
+                "y1": 6,
+                "x2": -2,
+                "y2": -3,
+                "color": "#1D4ED8",
+                "width": 1.9
+              }
+            ],
+            "points": [
+              {
+                "x": -2,
+                "y": -3,
+                "color": "#1D4ED8",
+                "label": "A(-2, -3)",
+                "dx": 4,
+                "dy": 13
+              },
+              {
+                "x": 5,
+                "y": -2,
+                "color": "#1D4ED8",
+                "label": "B(5, -2)",
+                "dx": 4,
+                "dy": 13
+              },
+              {
+                "x": 1,
+                "y": 6,
+                "color": "#1D4ED8",
+                "label": "C(1, 6)",
+                "dx": 22,
+                "dy": -4
+              }
+            ]
+          },
+          "options": {
+            "A": "$(1, -2)$",
+            "B": "$(1, 1)$",
+            "C": "$(2, 1)$",
+            "D": "$(3, -1)$",
+            "E": "$(2, -1)$"
+          },
+          "answer": "E",
+          "solution": "Diklik merkezi $H$, herhangi iki yüksekliğin kesim noktasıdır. Önce $[BC]$ kenarının eğimi $m_{BC} = \\frac{6 - (-2)}{1 - 5} = \\frac{8}{-4} = -2$ bulunur; $A(-2, -3)$ köşesinden $[BC]$'ye inen $h_a$ yüksekliğinin eğimi $\\frac{1}{2}$ olup denklemi $y + 3 = \\frac{1}{2}(x + 2) \\Rightarrow x - 2y = 4$ olur. Ardından $[AC]$ kenarının eğimi $m_{AC} = \\frac{6 - (-3)}{1 - (-2)} = \\frac{9}{3} = 3$ bulunur; $B(5, -2)$ köşesinden $[AC]$'ye inen $h_b$ yüksekliğinin eğimi $-\\frac{1}{3}$ olup denklemi $y + 2 = -\\frac{1}{3}(x - 5) \\Rightarrow x + 3y = -1$ olur. $x - 2y = 4$ ve $x + 3y = -1$ denklemleri çıkarıldığında $5y = -5 \\Rightarrow y = -1$ ve $x = 2$ bulunur. Kontrol: $m_{AB} = \\frac{1}{7}$ ve $C(1, 6)$ ile $H(2, -1)$ arasındaki eğim $m_{CH} = \\frac{-1 - 6}{2 - 1} = -7$ olup $m_{AB} \\cdot m_{CH} = -1$ sağlanır. Dolayısıyla $H(2, -1)$'dir.",
+          "trapNote": "Yükseklik denklemini yazarken kenarın orta noktasından geçirmek (kenar orta dikme bulmak) veya eğimin sadece işaretini değiştirip çarpmaya göre tersini almamak yanlış merkez verir.",
+          "verifyRef": "verify_mat_11_08"
+        },
+        {
+          "id": "MAT-11-09",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.16",
+            "MAB2",
+            "MAB3",
+            "Veri Okuryazarlığı"
+          ],
+          "contextTag": "Otonom Kargo Ağı & Üç Doğrunun Durumu",
+          "stem": "Bir otonom kargo dağıtım ağında üç ana rota doğrusu aşağıdaki tabloda verilen denklemlerle tanımlanmıştır. Bu üç doğrunun dik koordinat düzleminde **bir üçgen oluşturmaması** için $k$ gerçel sayısının alabileceği tüm farklı değerlerin toplamı kaçtır?",
+          "table": {
+            "headers": [
+              "Rota",
+              "Doğru Denklemi",
+              "Parametre Durumu"
+            ],
+            "rows": [
+              [
+                "$d_1$",
+                "$2x - y + 3 = 0$",
+                "Sabit ana hat"
+              ],
+              [
+                "$d_2$",
+                "$x + 2y - 11 = 0$",
+                "Sabit çapraz hat"
+              ],
+              [
+                "$d_3$",
+                "$kx + 4y - 23 = 0$",
+                "$k \\in \\mathbb{R}$ ayarlı hat"
+              ]
+            ]
+          },
+          "options": {
+            "A": "-6",
+            "B": "-3",
+            "C": "-2",
+            "D": "2",
+            "E": "5"
+          },
+          "answer": "B",
+          "solution": "$d_1$ ($m_1 = 2$) ve $d_2$ ($m_2 = -\\frac{1}{2}$) doğruları paralel olmayıp (hatta birbirine diktir) tek bir $K$ noktasında kesişirler. $y = 2x + 3$ ifadesi $d_2$'de yerine yazılırsa $x + 2(2x + 3) - 11 = 0 \\Rightarrow 5x = 5 \\Rightarrow x = 1$ ve $y = 5$ ile $K(1, 5)$ elde edilir. Üç doğrunun üçgen oluşturmaması için üç ayrı durum vardır: (1) $d_3 \\parallel d_1 \\Rightarrow \\frac{k}{2} = \\frac{4}{-1} \\Rightarrow k_1 = -8$. (2) $d_3 \\parallel d_2 \\Rightarrow \\frac{k}{1} = \\frac{4}{2} \\Rightarrow k_2 = 2$. (3) Üç doğrunun noktadaş olması, yani $K(1, 5) \\in d_3 \\Rightarrow k(1) + 4(5) - 23 = 0 \\Rightarrow k_3 = 3$. Bu üç değer birbirinden farklı olup toplamları $k_1 + k_2 + k_3 = -8 + 2 + 3 = -3$ bulunur.",
+          "trapNote": "Yalnızca paralellik koşullarını ($k = -8$ ve $k = 2$) inceleyip üç doğrunun tek noktada kesişmesi ($K(1, 5) \\in d_3 \\Rightarrow k = 3$) durumunu unutmak $-6$ tuzak seçeneğine götürür.",
+          "verifyRef": "verify_mat_11_09"
+        },
+        {
+          "id": "MAT-11-10",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.14",
+            "MAB1",
+            "MAB4",
+            "Görsel Okuryazarlık"
+          ],
+          "contextTag": "Kooperatif Parseli & Koordinat Alan Sentezi",
+          "stem": "Şekildeki dik koordinat düzleminde $A(1, 2)$, $B(9, 6)$ ve $C(6, 12)$ noktaları bir tarım kooperatifinin üç ana deposunu göstermektedir. $[AB]$ kenarı üzerinde $|AD| = 3|DB|$ olacak biçimde $D$ noktası, $[AC]$ kenarı üzerinde ise $3|AE| = 2|EC|$ olacak biçimde $E$ noktası işaretlenmektedir. Buna göre $\\triangle ABC$ üçgensel bölgesinden $\\triangle ADE$ üçgensel bölgesi çıkarıldığında geriye kalan taralı bölgenin alanı kaç birimkaredir?",
+          "svgSpec": {
+            "type": "coordinatePlot",
+            "title": "ΔABC Deposu ve Oranlı Bölünmüş Taralı Bölge",
+            "width": 325,
+            "height": 230,
+            "padL": 34,
+            "padR": 22,
+            "padT": 22,
+            "padB": 28,
+            "xMin": 0,
+            "xMax": 10,
+            "yMin": 0,
+            "yMax": 13,
+            "xStep": 2,
+            "yStep": 2,
+            "xTicks": [
+              2,
+              4,
+              6,
+              8,
+              10
+            ],
+            "yTicks": [
+              2,
+              4,
+              6,
+              8,
+              10,
+              12
+            ],
+            "xLabel": "x",
+            "yLabel": "y",
+            "shadedPolygons": [
+              {
+                "points": [
+                  [
+                    7,
+                    5
+                  ],
+                  [
+                    9,
+                    6
+                  ],
+                  [
+                    6,
+                    12
+                  ],
+                  [
+                    3,
+                    6
+                  ]
+                ],
+                "fill": "#BFDBFE",
+                "opacity": 0.78,
+                "stroke": "#1D4ED8"
+              }
+            ],
+            "lines": [
+              {
+                "x1": 1,
+                "y1": 2,
+                "x2": 9,
+                "y2": 6,
+                "color": "#1E3A8A",
+                "width": 1.8
+              },
+              {
+                "x1": 9,
+                "y1": 6,
+                "x2": 6,
+                "y2": 12,
+                "color": "#1E3A8A",
+                "width": 1.8
+              },
+              {
+                "x1": 6,
+                "y1": 12,
+                "x2": 1,
+                "y2": 2,
+                "color": "#1E3A8A",
+                "width": 1.8
+              },
+              {
+                "x1": 7,
+                "y1": 5,
+                "x2": 3,
+                "y2": 6,
+                "color": "#BE123C",
+                "width": 1.8,
+                "dashed": true
+              }
+            ],
+            "points": [
+              {
+                "x": 1,
+                "y": 2,
+                "color": "#1E3A8A",
+                "label": "A(1, 2)",
+                "dx": 16,
+                "dy": 12
+              },
+              {
+                "x": 9,
+                "y": 6,
+                "color": "#1E3A8A",
+                "label": "B(9, 6)",
+                "dx": 4,
+                "dy": 13
+              },
+              {
+                "x": 6,
+                "y": 12,
+                "color": "#1E3A8A",
+                "label": "C(6, 12)",
+                "dx": 22,
+                "dy": -3
+              },
+              {
+                "x": 7,
+                "y": 5,
+                "color": "#BE123C",
+                "label": "D",
+                "dx": 8,
+                "dy": 10
+              },
+              {
+                "x": 3,
+                "y": 6,
+                "color": "#BE123C",
+                "label": "E",
+                "dx": -11,
+                "dy": -3
+              }
+            ]
+          },
+          "options": {
+            "A": "15",
+            "B": "18",
+            "C": "19",
+            "D": "21",
+            "E": "24"
+          },
+          "answer": "D",
+          "solution": "Önce $\\triangle ABC$ üçgeninin alanı köşe koordinatlarıyla hesaplanır: $\\vec{AB} = (8, 4)$ ve $\\vec{AC} = (5, 10)$ olduğundan $\\text{Alan}(\\triangle ABC) = \\frac{1}{2}|8\\cdot 10 - 4\\cdot 5| = \\frac{1}{2}|80 - 20| = 30$ birimkaredir. Verilen oranlardan $\\frac{|AD|}{|AB|} = \\frac{3}{4}$ ve $3|AE| = 2|EC| \\Rightarrow \\frac{|AE|}{|AC|} = \\frac{2}{5}$ elde edilir. Koordinatlar üzerinden $D = (1, 2) + \\frac{3}{4}(8, 4) = (7, 5)$ ve $E = (1, 2) + \\frac{2}{5}(5, 10) = (3, 6)$ bulunur. Buradan $\\vec{AD} = (6, 3)$, $\\vec{AE} = (2, 4)$ ve $\\text{Alan}(\\triangle ADE) = \\frac{1}{2}|6\\cdot 4 - 3\\cdot 2| = 9$ birimkaredir (alternatif olarak $\\frac{\\text{Alan}(\\triangle ADE)}{\\text{Alan}(\\triangle ABC)} = \\frac{3}{4} \\cdot \\frac{2}{5} = \\frac{3}{10} \\Rightarrow \\text{Alan}(\\triangle ADE) = 9$). Geriye kalan taralı bölgenin alanı $30 - 9 = 21$ birimkaredir.",
+          "trapNote": "$3|AE| = 2|EC|$ eşitliğinde $|AE| : |EC| = 2 : 3$ yerine tersine $3 : 2$ almak veya $\\triangle ADE$ alanını ($9$) toplam alandan çıkarmayı unutmak hatalı sonuca götürür.",
+          "verifyRef": "verify_mat_11_10"
+        }
+      ]
+    },
+    {
+      "tier": 3,
+      "title": "BASAMAK 3 · 2028 ÖSYM TAVAN VE ZENGİNLEŞTİRME",
+      "subtitle": "Doğru Demeti, Açıortay Doğruları, Eşlik Analitiği, Yarı Düzlem ve İleri Alan Sentezi",
+      "questions": [
+        {
+          "id": "MAT-11-11",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.16",
+            "KB3.2",
+            "MAB2",
+            "E3.6"
+          ],
+          "contextTag": "Doğru Demeti & Dik İzdüşüm",
+          "stem": "$m \\in \\mathbb{R}$ olmak üzere, $(m + 2)x + (3 - 2m)y - 4m - 15 = 0$ denklem ailesiyle verilen tüm doğruların ortak olarak geçtiği sabit $P$ noktası belirleniyor. $P$ noktasının $d: 3x - 4y + 11 = 0$ doğrusuna en yakın noktası $H(a, b)$ olduğuna göre $a + b$ toplamı kaçtır?",
+          "options": {
+            "A": "5",
+            "B": "7",
+            "C": "8",
+            "D": "9",
+            "E": "11"
+          },
+          "answer": "C",
+          "solution": "Denklem $m$ parametresine göre düzenlendiğinde $m(x - 2y - 4) + (2x + 3y - 15) = 0$ biçimine gelir. Bu eşitliğin tüm $m \\in \\mathbb{R}$ değerleri için sağlanması $x - 2y - 4 = 0$ ve $2x + 3y - 15 = 0$ sisteminin ortak çözümünü gerektirir. İlk denklemden $x = 2y + 4$ alınıp ikincide yazılırsa $2(2y + 4) + 3y - 15 = 0 \\Rightarrow 7y = 7 \\Rightarrow y = 1$ ve $x = 6$ ile sabit nokta $P(6, 1)$ bulunur. $P(6, 1)$ noktasının $d: 3x - 4y + 11 = 0$ doğrusuna en yakın noktası $H(a, b)$, $P$'den $d$'ye indirilen dikmenin ayağıdır. $d$'nin eğimi $\\frac{3}{4}$ olduğundan $PH$ doğrusunun eğimi $-\\frac{4}{3}$ ve denklemi $y - 1 = -\\frac{4}{3}(x - 6) \\Rightarrow 4x + 3y = 27$ olur. $3x - 4y = -11$ ve $4x + 3y = 27$ ortak çözümünden $9x - 12y = -33$ ile $16x + 12y = 108$ toplanarak $25x = 75 \\Rightarrow a = 3$ ve $b = 5$ elde edilir. Buradan $a + b = 3 + 5 = 8$ bulunur.",
+          "trapNote": "Sabit nokta $P(6, 1)$ bulunduğunda işlemi sonlandırıp $6 + 1 = 7$ yazmak veya dikme ayağı $H(3, 5)$ yerine yansıma noktası $P'(0, 9)$ için $0 + 9 = 9$ bulmak en sık yapılan hatalardır.",
+          "verifyRef": "verify_mat_11_11"
+        },
+        {
+          "id": "MAT-11-12",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.16",
+            "KB3.2",
+            "MAB1",
+            "MAB3"
+          ],
+          "contextTag": "Açıortay Doğruları & Kesişim Üçgeni",
+          "stem": "Dik koordinat düzleminde $d_1: 3x - 4y + 1 = 0$ ve $d_2: 5x + 12y - 17 = 0$ doğruları $K$ noktasında kesişmektedir. Her iki doğruya da eşit uzaklıkta bulunan noktaların oluşturduğu iki açıortay doğrusundan eğimi pozitif olanı $x$-eksenini $A$ noktasında, eğimi negatif olanı ise $x$-eksenini $B$ noktasında kesmektedir. Buna göre $\\triangle KAB$ üçgeninin alanı kaç birimkaredir?",
+          "options": {
+            "A": "$\\frac{55}{16}$",
+            "B": "$\\frac{65}{16}$",
+            "C": "$\\frac{75}{16}$",
+            "D": "$\\frac{65}{8}$",
+            "E": "$\\frac{75}{8}$"
+          },
+          "answer": "B",
+          "solution": "Önce $d_1$ ve $d_2$'nin kesim noktası $K$ bulunur: $9x - 12y + 3 = 0$ ile $5x + 12y - 17 = 0$ toplandığında $14x = 14 \\Rightarrow x = 1$ ve $y = 1$ olduğundan $K(1, 1)$'dir. İki doğruya eşit uzaklıktaki $(x, y)$ noktaları $\\frac{|3x - 4y + 1|}{\\sqrt{3^2 + (-4)^2}} = \\frac{|5x + 12y - 17|}{\\sqrt{5^2 + 12^2}} \\Rightarrow 13(3x - 4y + 1) = \\pm 5(5x + 12y - 17)$ denklemini sağlar. Artı işareti için $39x - 52y + 13 = 25x + 60y - 85 \\Rightarrow 14x - 112y + 98 = 0 \\Rightarrow x - 8y + 7 = 0$ (eğim $\\frac{1}{8} > 0$) elde edilir ve $x$-eksenini $A(-7, 0)$ noktasında keser. Eksi işareti için $39x - 52y + 13 = -25x - 60y + 85 \\Rightarrow 64x + 8y - 72 = 0 \\Rightarrow 8x + y - 9 = 0$ (eğim $-8 < 0$) elde edilir ve $x$-eksenini $B\\left(\\frac{9}{8}, 0\\right)$ noktasında keser. Taban uzunluğu $|AB| = \\frac{9}{8} - (-7) = \\frac{65}{8}$ ve $K(1, 1)$'den $x$-eksenine yükseklik $1$ birim olduğundan $\\text{Alan}(\\triangle KAB) = \\frac{1}{2} \\cdot \\frac{65}{8} \\cdot 1 = \\frac{65}{16}$ birimkaredir.",
+          "trapNote": "Mutlak değer açılımında her iki işareti ($\\pm$) birlikte alıp iki dik açıortay doğrusunu ayrı ayrı çıkarmak gerekir; ayrıca $|AB|$ uzunluğunda $x_A = -7$ değerinin işaretini atlayıp $7 - \\frac{9}{8}$ hesaplamak hatalıdır.",
+          "verifyRef": "verify_mat_11_12"
+        },
+        {
+          "id": "MAT-11-13",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.18",
+            "KB3.2",
+            "MAB1",
+            "MAB4",
+            "Görsel Okuryazarlık"
+          ],
+          "contextTag": "Dik Üçgen Eşliği & Analitik Modelleme",
+          "stem": "Şekildeki dik koordinat düzleminde $A(0, 6)$ noktası, $x$-ekseninin pozitif tarafında bulunan $B$ noktası ve I. bölgede bulunan $C$ noktası ile $m(\\widehat{ABC}) = 90^\\circ$ ve $|AB| = |BC|$ olacak biçimde bir ikizkenar dik $\\triangle ABC$ üçgeni oluşturulmuştur. $C$ noktası $d: 2x - 3y - 10 = 0$ doğrusu üzerinde yer almakta ve $AC$ doğrusu $x$-eksenini $D$ noktasında kesmektedir. Buna göre taralı $\\triangle BCD$ üçgeninin alanı kaç birimkaredir?",
+          "svgSpec": {
+            "type": "coordinatePlot",
+            "title": "İkizkenar Dik ΔABC ve Taralı ΔBCD Bölgesi",
+            "width": 335,
+            "height": 210,
+            "padL": 32,
+            "padR": 22,
+            "padT": 20,
+            "padB": 28,
+            "xMin": -1,
+            "xMax": 13,
+            "yMin": -1,
+            "yMax": 7,
+            "xStep": 2,
+            "yStep": 2,
+            "showXLabels": false,
+            "showYLabels": false,
+            "xLabel": "x",
+            "yLabel": "y",
+            "shadedPolygons": [
+              {
+                "points": [
+                  [
+                    2,
+                    0
+                  ],
+                  [
+                    8,
+                    2
+                  ],
+                  [
+                    12,
+                    0
+                  ]
+                ],
+                "fill": "#DBEAFE",
+                "opacity": 0.85,
+                "stroke": "#1D4ED8"
+              }
+            ],
+            "lines": [
+              {
+                "x1": 0,
+                "y1": 6,
+                "x2": 2,
+                "y2": 0,
+                "color": "#0F172A",
+                "width": 1.9
+              },
+              {
+                "x1": 2,
+                "y1": 0,
+                "x2": 8,
+                "y2": 2,
+                "color": "#0F172A",
+                "width": 1.9
+              },
+              {
+                "x1": 0,
+                "y1": 6,
+                "x2": 12,
+                "y2": 0,
+                "color": "#1D4ED8",
+                "width": 1.9
+              },
+              {
+                "x1": 4.25,
+                "y1": -0.5,
+                "x2": 12.5,
+                "y2": 5.0,
+                "color": "#0F766E",
+                "width": 1.7,
+                "dashed": true,
+                "label": "d: 2x - 3y - 10 = 0",
+                "labelT": 0.78,
+                "labelDx": -18,
+                "labelDy": -14
+              }
+            ],
+            "points": [
+              {
+                "x": 0,
+                "y": 6,
+                "color": "#0F172A",
+                "label": "A(0, 6)",
+                "dx": 23,
+                "dy": -3
+              },
+              {
+                "x": 2,
+                "y": 0,
+                "color": "#0F172A",
+                "label": "B",
+                "dx": -2,
+                "dy": 13
+              },
+              {
+                "x": 8,
+                "y": 2,
+                "color": "#BE123C",
+                "label": "C",
+                "dx": 1,
+                "dy": -10
+              },
+              {
+                "x": 12,
+                "y": 0,
+                "color": "#1D4ED8",
+                "label": "D",
+                "dx": 2,
+                "dy": 13
+              }
+            ]
+          },
+          "options": {
+            "A": "10",
+            "B": "12",
+            "C": "15",
+            "D": "18",
+            "E": "20"
+          },
+          "answer": "A",
+          "solution": "$B(a, 0)$ ($a > 0$) alınsın. $C$ köşesinden $x$-eksenine inilen dikmenin ayağı $H(x_C, 0)$ olsun. $m(\\widehat{ABC}) = 90^\\circ$ ve $|AB| = |BC|$ olduğundan $\\triangle AOB \\cong \\triangle BHC$ (AKA eşliği) elde edilir. Buradan $|BH| = |OA| = 6$ ve $|CH| = |OB| = a$ olup $C$ noktasının koordinatları $C(a + 6,\\; a)$ bulunur. $C$ noktası $d: 2x - 3y - 10 = 0$ doğrusu üzerinde olduğundan $2(a + 6) - 3a - 10 = 0 \\Rightarrow -a + 2 = 0 \\Rightarrow a = 2$ olur. Böylece $B(2, 0)$ ve $C(8, 2)$ elde edilir. $A(0, 6)$ ve $C(8, 2)$ noktalarından geçen $AC$ doğrusunun eğimi $m_{AC} = \\frac{2 - 6}{8 - 0} = -\\frac{1}{2}$ ve denklemi $y = -\\frac{1}{2}x + 6$'dır. $y = 0$ için $x = 12$ olduğundan $D(12, 0)$ bulunur. Taban $|BD| = 12 - 2 = 10$ ve yükseklik $y_C = 2$ olduğu için $\\text{Alan}(\\triangle BCD) = \\frac{1}{2} \\cdot 10 \\cdot 2 = 10$ birimkaredir (kontrol: $\\text{Alan}(\\triangle AOD) - \\text{Alan}(\\triangle AOB) - \\text{Alan}(\\triangle ABC) = 36 - 6 - 20 = 10$).",
+          "trapNote": "Eş dik üçgenlerden $|BH| = 6$ değerini $x_C = 6$ sanmak ($B$'nin $a$ apsisini eklemeyi unutmak) $C(6, a)$ hatasına ve yanlış $a$ değerine yol açar.",
+          "verifyRef": "verify_mat_11_13"
+        },
+        {
+          "id": "MAT-11-14",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.16",
+            "KB3.2",
+            "MAB2",
+            "E3.6"
+          ],
+          "contextTag": "Yarı Düzlem Eşitsizliği & Doğru Parçası",
+          "stem": "Dik koordinat düzleminde $A(-1, 3)$ ve $B(3, 10)$ noktaları veriliyor. $k \\in \\mathbb{R}$ olmak üzere, $d_k: kx - y - k - 1 = 0$ doğrusunun $[AB]$ kapalı doğru parçası ile **hiç ortak noktası olmaması** ($d_k \\cap [AB] = \\emptyset$) için $k$'nin alabileceği tüm tam sayı değerlerinin toplamı kaçtır?",
+          "options": {
+            "A": "9",
+            "B": "10",
+            "C": "12",
+            "D": "14",
+            "E": "16"
+          },
+          "answer": "D",
+          "solution": "$f_k(x, y) = kx - y - k - 1$ olarak tanımlansın. $d_k$ doğrusunun $[AB]$ kapalı doğru parçası ile kesişmemesi için $A$ ve $B$ noktalarının $d_k$ doğrusunun kesinlikle aynı tarafında bulunması, yani $f_k(A) \\cdot f_k(B) > 0$ koşulunun sağlanması gerekir. Değerler yerine yazılırsa $f_k(-1, 3) = -k - 3 - k - 1 = -2(k + 2)$ ve $f_k(3, 10) = 3k - 10 - k - 1 = 2k - 11$ bulunur. Buna göre $-2(k + 2)(2k - 11) > 0 \\iff (k + 2)(2k - 11) < 0 \\iff -2 < k < \\frac{11}{2}$ elde edilir. Geometrik olarak $d_k: y + 1 = k(x - 1)$ sabit $P(1, -1)$ noktasından geçen doğrular ailesidir; $x_P = 1 \\in (-1, 3)$ olduğundan dikey $x = 1$ doğrusu $[AB]$'yi keser ve $[AB]$'yi kesmeyen eğimler tam olarak $(m_{PA}, m_{PB}) = (-2, \\frac{11}{2})$ açık aralığındadır. Bu aralıktaki tam sayılar $\\{-1, 0, 1, 2, 3, 4, 5\\}$ olup toplamları $(-1) + 0 + 1 + 2 + 3 + 4 + 5 = 14$'tür.",
+          "trapNote": "$[AB]$ kapalı doğru parçası uç noktaları içerdiğinden $k = -2$ (doğrunun $A$'dan geçtiği sınır) çözüm kümesine dâhil edilemez; $-2$'yi eklemek $12$ tuzak seçeneğini verir.",
+          "verifyRef": "verify_mat_11_14"
+        },
+        {
+          "id": "MAT-11-15",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.18",
+            "KB3.2",
+            "MAB1",
+            "MAB3"
+          ],
+          "contextTag": "Eşkenar Üçgen & Ağırlık Merkezi Sentezi",
+          "stem": "Dik koordinat düzleminde bir $\\triangle ABC$ eşkenar üçgeninin $A(1, 4)$ köşesi veriliyor. Bu üçgenin $B$ ve $C$ köşeleri $d: 3x - 4y - 62 = 0$ doğrusu üzerinde yer almaktadır. Buna göre $\\triangle ABC$ üçgeninin ağırlık merkezi $G(a, b)$ olmak üzere $a - b$ farkı kaçtır?",
+          "options": {
+            "A": "4",
+            "B": "11",
+            "C": "14",
+            "D": "15",
+            "E": "18"
+          },
+          "answer": "B",
+          "solution": "$\\triangle ABC$ eşkenar üçgen olduğundan $A(1, 4)$ köşesinden $[BC] \\subset d$ kenarına inilen dikmenin ayağı $H$, aynı zamanda $[BC]$ kenarının orta noktasıdır. Dolayısıyla ağırlık merkezi $G$, $[AH]$ yüksekliği üzerinde $|AG| : |GH| = 2 : 1$ oranıyla yer alır. $d: 3x - 4y - 62 = 0$ doğrusunun eğimi $\\frac{3}{4}$ olduğundan $AH$ doğrusunun eğimi $-\\frac{4}{3}$ ve denklemi $y - 4 = -\\frac{4}{3}(x - 1) \\Rightarrow 4x + 3y = 16$ olur. $3x - 4y = 62$ ve $4x + 3y = 16$ denklemleri ortak çözüldüğünde $9x - 12y = 186$ ile $16x + 12y = 64$ toplanır; $25x = 250 \\Rightarrow x = 10$ ve $y = -8$ ile $H(10, -8)$ bulunur (kontrol: $|AH| = \\sqrt{9^2 + (-12)^2} = 15 = \\frac{|3(1)-4(4)-62|}{5}$). $G$ noktası $[AH]$'yi $2 : 1$ oranında böldüğünden $G = \\frac{1 \\cdot A + 2 \\cdot H}{3} = \\left(\\frac{1 + 20}{3},\\; \\frac{4 - 16}{3}\\right) = (7, -4)$ elde edilir. Buna göre $a - b = 7 - (-4) = 11$'dir.",
+          "trapNote": "$G$ noktasının $A$'ya $2$ birim, $H$'ye $1$ birim uzaklıkta olduğunu ters çevirip $\\frac{2A + H}{3} = (4, 0)$ almak $4$ seçeneğine, yalnızca $H(10, -8)$ için fark almak ise $18$ seçeneğine sürükler.",
+          "verifyRef": "verify_mat_11_15"
+        },
+        {
+          "id": "MAT-11-16",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.16",
+            "KB3.2",
+            "MAB2",
+            "MAB3"
+          ],
+          "contextTag": "Sabit Alanlı Üçgenler & Paralel Geometrik Yer",
+          "stem": "Dik koordinat düzleminde $A(-1, 2)$ ve $B(5, -6)$ noktaları veriliyor. $C$ köşesi $d: 3x + 4y + 2 = 0$ doğrusu üzerinde bulunan ve alanı $35$ birimkare olan tüm farklı $\\triangle ABC$ üçgenlerinin $C$ köşeleri $C_1$ ve $C_2$ noktaları olarak işaretleniyor. Buna göre $|C_1 C_2|$ uzunluğu kaç birimdir?",
+          "options": {
+            "A": "14",
+            "B": "25",
+            "C": "35",
+            "D": "40",
+            "E": "50"
+          },
+          "answer": "E",
+          "solution": "Önce taban uzunluğu ve $AB$ doğrusunun denklemi bulunur: $|AB| = \\sqrt{(5 - (-1))^2 + (-6 - 2)^2} = \\sqrt{6^2 + (-8)^2} = 10$ birim, eğim $m_{AB} = -\\frac{4}{3}$ ve $AB$ doğrusu $4x + 3y - 2 = 0$ olur. $\\text{Alan}(\\triangle ABC) = \\frac{1}{2}|AB| \\cdot h = 35 \\Rightarrow 5h = 35 \\Rightarrow h = 7$ birim elde edilir. $AB$ doğrusuna $7$ birim uzaklıktaki noktalar $\\frac{|4x + 3y - 2|}{\\sqrt{4^2 + 3^2}} = 7 \\Rightarrow 4x + 3y - 2 = \\pm 35$ biçiminde iki paralel doğru ($\\ell_1: 4x + 3y = 37$ ve $\\ell_2: 4x + 3y = -33$) oluşturur. $C_1$ ve $C_2$ noktaları bu doğruların $d: 3x + 4y = -2$ ile kesimleridir. $12x + 16y = -8$ denkleminden $12x + 9y = 111$ çıkarıldığında $7y_1 = -119 \\Rightarrow y_1 = -17$, $x_1 = 22$ ile $C_1(22, -17)$; aynı şekilde $12x + 9y = -99$ çıkarıldığında $7y_2 = 91 \\Rightarrow y_2 = 13$, $x_2 = -18$ ile $C_2(-18, 13)$ bulunur. Buradan $|C_1 C_2| = \\sqrt{(22 - (-18))^2 + (-17 - 13)^2} = \\sqrt{40^2 + (-30)^2} = 50$ birimdir.",
+          "trapNote": "$d$ doğrusunun $AB$ doğrusuna dik olduğunu varsayarak $|C_1 C_2| = 2h = 14$ yazmak büyük bir tuzaktır; $m_{AB} = -\\frac{4}{3}$ ve $m_d = -\\frac{3}{4}$ eğimleri dar bir açıyla kesişir.",
+          "verifyRef": "verify_mat_11_16"
+        },
+        {
+          "id": "MAT-11-17",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.16",
+            "KB3.2",
+            "MAB2",
+            "E3.6"
+          ],
+          "contextTag": "Parametrik Doğru Durumları & Özel Koşullar",
+          "stem": "Dik koordinat düzleminde $a, b \\in \\mathbb{R}$ olmak üzere, $d_1: (a - 2)x + 3y - 6 = 0$ ve $d_2: 2x + (b + 1)y + 4 = 0$ doğruları veriliyor. Buna göre,\nI. $d_1$ ve $d_2$ doğruları birbirine dik ise $2a + 3b = 1$'dir.\nII. $ab + a - 2b = 8$ ise $d_1 \\cap d_2 = \\emptyset$'dir.\nIII. $a = 2$ ve $b = -1$ iken $d_1$ ve $d_2$ doğruları birbirine diktir.\nifadelerinden hangileri **her zaman doğrudur**?",
+          "options": {
+            "A": "Yalnız I",
+            "B": "I ve II",
+            "C": "I ve III",
+            "D": "II ve III",
+            "E": "I, II ve III"
+          },
+          "answer": "C",
+          "solution": "$d_1$ denkleminde $y$ katsayısı $3 \\ne 0$, $d_2$ denkleminde $x$ katsayısı $2 \\ne 0$ olduğundan her $(a, b) \\in \\mathbb{R}^2$ için iki denklem de daima birer doğru belirtir. I. İki doğrunun genel diklik koşulu (yatay ve dikey doğrular dâhil) $A_1A_2 + B_1B_2 = 0$'dır: $(a - 2)\\cdot 2 + 3(b + 1) = 0 \\Rightarrow 2a + 3b - 1 = 0 \\Rightarrow 2a + 3b = 1$; bu nedenle I her zaman doğrudur. II. $(a - 2)(b + 1) - 3\\cdot 2 = 0 \\iff ab + a - 2b = 8$ koşulu yalnızca eğim (doğrultu) eşitliğini verir, doğrular çakışık da olabilir. Karşıt örnek olarak $a = -1$ ve $b = -3$ alınırsa $(-1)(-3) + (-1) - 2(-3) = 8$ sağlanır; ancak $d_1: -3x + 3y - 6 = 0 \\iff x - y + 2 = 0$ ve $d_2: 2x - 2y + 4 = 0 \\iff x - y + 2 = 0$ çakışık olduğundan $d_1 \\cap d_2 \\ne \\emptyset$'dir. Dolayısıyla II yanlıştır. III. $a = 2$ ve $b = -1$ için $d_1: 3y - 6 = 0 \\Rightarrow y = 2$ (yatay) ve $d_2: 2x + 4 = 0 \\Rightarrow x = -2$ (dikey) doğruları birbirine diktir. Dolayısıyla I ve III her zaman doğrudur.",
+          "trapNote": "III. öncülde $x = -2$ doğrusunun eğimi tanımsız olduğu için $m_1 \\cdot m_2 = -1$ testine takılıp dik olmadığını sanmak ve II. öncülde çakışıklık karşıt örneğini ($a = -1, b = -3$) gözden kaçırmak iki kritik ÖSYM tuzağıdır.",
+          "verifyRef": "verify_mat_11_17"
+        },
+        {
+          "id": "MAT-11-18",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.18",
+            "KB3.2",
+            "MAB1",
+            "MAB3",
+            "E3.7"
+          ],
+          "contextTag": "Üçgen Alanını İki Eşit Parçaya Bölen Doğru",
+          "stem": "Dik koordinat düzleminde köşeleri $A(-1, 1)$, $B(11, 5)$ ve $C(8, 13)$ olan $\\triangle ABC$ üçgeni veriliyor. $[AB]$ kenarı üzerindeki $P(8, 4)$ noktasından geçen bir $d$ doğrusu, $\\triangle ABC$ üçgensel bölgesinin alanını iki eşit parçaya bölmektedir. Buna göre $d$ doğrusunun eğimi kaçtır?",
+          "options": {
+            "A": "$-\\frac{8}{3}$",
+            "B": "$-\\frac{7}{3}$",
+            "C": "-2",
+            "D": "$-\\frac{5}{3}$",
+            "E": "$-\\frac{2}{3}$"
+          },
+          "answer": "D",
+          "solution": "Önce $P(8, 4)$ noktasının $[AB]$ kenarını bölme oranı belirlenir: $\\vec{AB} = (12, 4)$ ve $\\vec{AP} = (9, 3) = \\frac{3}{4}\\vec{AB}$ olduğundan $P \\in [AB]$ ve $\\frac{|AP|}{|AB|} = \\frac{3}{4}$'tür. Köşeden çizilen $[PC]$ doğru parçası $\\triangle ABC$ alanını $3 : 1$ oranında böldüğünden $\\text{Alan}(\\triangle PAC) = \\frac{3}{4}\\text{Alan}(\\triangle ABC) > \\frac{1}{2}\\text{Alan}(\\triangle ABC)$ olur. O hâlde $P$'den geçip alanı iki eşit parçaya bölen $d$ doğrusu $[BC]$ kenarını değil, $[AC]$ kenarını bir $Q$ noktasında keser ve $\\text{Alan}(\\triangle APQ) = \\frac{1}{2}\\text{Alan}(\\triangle ABC)$ koşulunu sağlar. Ortak $\\widehat{A}$ açısına göre $\\frac{\\text{Alan}(\\triangle APQ)}{\\text{Alan}(\\triangle ABC)} = \\frac{|AP|}{|AB|} \\cdot \\frac{|AQ|}{|AC|} = \\frac{1}{2} \\Rightarrow \\frac{3}{4} \\cdot \\frac{|AQ|}{|AC|} = \\frac{1}{2} \\Rightarrow \\frac{|AQ|}{|AC|} = \\frac{2}{3}$ bulunur. $\\vec{AC} = (9, 12)$ olduğundan $Q = (-1, 1) + \\frac{2}{3}(9, 12) = (5, 9)$ elde edilir (kontrol: $\\text{Alan}(\\triangle ABC) = \\frac{1}{2}|12\\cdot 12 - 4\\cdot 9| = 54$ ve $\\text{Alan}(\\triangle APQ) = \\frac{1}{2}|9\\cdot 8 - 3\\cdot 6| = 27$). $P(8, 4)$ ve $Q(5, 9)$ noktalarından geçen $d$ doğrusunun eğimi $m_d = \\frac{9 - 4}{5 - 8} = -\\frac{5}{3}$'tür.",
+          "trapNote": "Alanı iki eşit parçaya bölen doğrunun $[AC]$ kenarının orta noktasından $M_{AC}\\left(\\frac{7}{2}, 7\\right)$ geçtiğini varsaymak (yalnızca $P$ köşe olsaydı geçerliydi!) $-\\frac{2}{3}$ tuzak seçeneğini üretir.",
+          "verifyRef": "verify_mat_11_18"
+        }
+      ]
+    }
+  ],
+  "openEnded": [
+    {
+      "id": "MAT-11-OE1",
+      "title": "Orman Yangını Erken Uyarı İHA Koridoru ve Analitik Güvenlik Analizi",
+      "tymmCodes": [
+        "KB2.14",
+        "KB2.16",
+        "KB3.2",
+        "MAB1",
+        "MAB2",
+        "MAB4",
+        "Görsel Okuryazarlık",
+        "Sorumluluk"
+      ],
+      "totalPoints": 12,
+      "context": "Bir orman yangını erken uyarı sahasının dik koordinat düzlemindeki haritasında (eksenlerde $1\\text{ birim} = 1\\text{ km}$) iki sabit gözlem kulesi $A(-2, 1)$ ve $B(10, 10)$ noktalarında, ana komuta merkezi ise $C(-1, 8)$ noktasında konumlandırılmıştır. İHA'ların ana ikmal hattı $A$ ve $B$ kulelerinden geçen $d_1$ doğrusu boyunca uzanmaktadır.",
+      "svgSpec": {
+        "type": "coordinatePlot",
+        "title": "İHA Gözetleme Sahası, Ana İkmal Hattı d₁ ve Acil İniş Hattı",
+        "width": 355,
+        "height": 235,
+        "padL": 34,
+        "padR": 48,
+        "padT": 22,
+        "padB": 28,
+        "xMin": -4,
+        "xMax": 12,
+        "yMin": -1,
+        "yMax": 12,
+        "xStep": 2,
+        "yStep": 2,
+        "xTicks": [
+          -2,
+          2,
+          4,
+          6,
+          8,
+          10
+        ],
+        "yTicks": [
+          2,
+          4,
+          6,
+          8,
+          10
+        ],
+        "xLabel": "x (km)",
+        "yLabel": "y (km)",
+        "shadedPolygons": [
+          {
+            "points": [
+              [
+                -2,
+                1
+              ],
+              [
+                10,
+                10
+              ],
+              [
+                -1,
+                8
+              ]
+            ],
+            "fill": "#EFF6FF",
+            "opacity": 0.85,
+            "stroke": "#1D4ED8"
+          }
+        ],
+        "lines": [
+          {
+            "x1": -3.6,
+            "y1": -0.2,
+            "x2": 11.2,
+            "y2": 10.9,
+            "color": "#1D4ED8",
+            "width": 2.0,
+            "label": "d₁",
+            "labelT": 0.92,
+            "labelDx": 9,
+            "labelDy": 6
+          },
+          {
+            "x1": -2,
+            "y1": 1,
+            "x2": -1,
+            "y2": 8,
+            "color": "#1E3A8A",
+            "width": 1.6
+          },
+          {
+            "x1": -1,
+            "y1": 8,
+            "x2": 10,
+            "y2": 10,
+            "color": "#1E3A8A",
+            "width": 1.6
+          },
+          {
+            "x1": -1,
+            "y1": 8,
+            "x2": 2,
+            "y2": 4,
+            "color": "#BE123C",
+            "width": 1.8,
+            "dashed": true,
+            "label": "d₂",
+            "labelT": 0.55,
+            "labelDx": 11,
+            "labelDy": -3
+          }
+        ],
+        "points": [
+          {
+            "x": -2,
+            "y": 1,
+            "color": "#1D4ED8",
+            "label": "A(-2, 1)",
+            "dx": 4,
+            "dy": 13
+          },
+          {
+            "x": 10,
+            "y": 10,
+            "color": "#1D4ED8",
+            "label": "B(10, 10)",
+            "dx": -16,
+            "dy": -10
+          },
+          {
+            "x": -1,
+            "y": 8,
+            "color": "#0F766E",
+            "label": "C(-1, 8)",
+            "dx": -6,
+            "dy": -11
+          },
+          {
+            "x": 2,
+            "y": 4,
+            "color": "#BE123C",
+            "label": "P",
+            "dx": 10,
+            "dy": 9
+          }
+        ]
+      },
+      "parts": [
+        {
+          "label": "a",
+          "prompt": "$A(-2, 1)$ ve $B(10, 10)$ kulelerinden geçen $d_1$ ana ikmal hattının kapalı denklemini ($ax + by + c = 0$ biçiminde) bulunuz ve $[AB]$ doğru parçasını $|AP| : |PB| = 1 : 2$ oranında içten bölen $P$ ara aktarma istasyonunun koordinatlarını hesaplayınız.",
+          "points": 3
+        },
+        {
+          "label": "b",
+          "prompt": "Komuta merkezi $C(-1, 8)$ noktasından $d_1$ hattına dik olarak inen $d_2$ acil iniş hattının denklemini yazınız; $d_2$'nin $d_1$'i tam olarak $P$ noktasında kestiğini göstererek $C$ noktasının $d_1$ doğrusuna en kısa uzaklığını (km cinsinden) hesaplayınız.",
+          "points": 3
+        },
+        {
+          "label": "c",
+          "prompt": "$\\triangle ABC$ gözetleme üçgeninin ağırlık merkezi $G$ noktasının koordinatlarını bulunuz ve $\\triangle ABC$ bölgesinin alanını ($\\text{km}^2$ cinsinden) iki farklı yöntemle hesaplayınız.",
+          "points": 3
+        },
+        {
+          "label": "d",
+          "prompt": "$d_1$ ana hattına paralel ve $d_1$'den $C$ komuta merkeziyle aynı tarafta $3\\text{ km}$ uzaklıkta bir $d_3$ güvenlik tampon sınırı belirlenmiştir. $d_3$ doğrusunun denklemini yazınız; ağırlık merkezi $G$'nin $d_3$ doğrusuna uzaklığını hesaplayarak $G$'nin $d_1$ ile $d_3$ arasındaki tampon şeridin içinde kalıp kalmadığını analitik olarak gerekçelendiriniz.",
+          "points": 3
+        }
+      ],
+      "rubric": [
+        {
+          "criterion": "a) d₁ Doğru Denklemi ve Oranlı Bölme Noktası P",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam Performans",
+              "points": 3,
+              "descriptor": "$m_{AB} = \\frac{3}{4}$ eğiminden $d_1: 3x - 4y + 10 = 0$ denklemini ve $P(2, 4)$ koordinatlarını eksiksiz ve doğru bulur."
+            },
+            {
+              "label": "Kısmi Performans",
+              "points": 2,
+              "descriptor": "$d_1$ denklemini veya $P(2, 4)$ noktasından yalnızca birini doğru hesaplar ya da diğerinde basit işaret hatası yapar."
+            },
+            {
+              "label": "Başlangıç Düzeyi",
+              "points": 1,
+              "descriptor": "Yalnızca eğim $m_{AB} = \\frac{3}{4}$ değerini veya bölme oranı formülünü doğru kurar, sonucu tamamlayamaz."
+            },
+            {
+              "label": "Yetersiz / Boş",
+              "points": 0,
+              "descriptor": "Yanıt boş bırakılmış veya doğru denklemi ile bölme işlemi hatalı kurulmuştur."
+            }
+          ]
+        },
+        {
+          "criterion": "b) Dik Doğru d₂, Kesişim Doğrulaması ve En Kısa Uzaklık",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam Performans",
+              "points": 3,
+              "descriptor": "$m_{d_2} = -\\frac{4}{3}$ ile $d_2: 4x + 3y - 20 = 0$ denklemini kurar, $P(2, 4) \\in d_1 \\cap d_2$ olduğunu doğrular ve $d(C, d_1) = 5\\text{ km}$ sonucunu bulur."
+            },
+            {
+              "label": "Kısmi Performans",
+              "points": 2,
+              "descriptor": "$d_2$ denklemini veya $5\\text{ km}$ uzaklığını doğru bulur, ancak $P(2, 4)$ kesişim doğrulamasını eksik bırakır."
+            },
+            {
+              "label": "Başlangıç Düzeyi",
+              "points": 1,
+              "descriptor": "Diklik eğimini ($-\\frac{4}{3}$) veya noktanın doğruya uzaklık formülünü yazar fakat sayısal hatayla sonlandırır."
+            },
+            {
+              "label": "Yetersiz / Boş",
+              "points": 0,
+              "descriptor": "Diklik koşulu ve uzaklık hesabı kurulmamış veya tamamen hatalıdır."
+            }
+          ]
+        },
+        {
+          "criterion": "c) Ağırlık Merkezi G ve Çift Yöntemli Alan Hesabı",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam Performans",
+              "points": 3,
+              "descriptor": "$G\\left(\\frac{7}{3}, \\frac{19}{3}\\right)$ koordinatlarını bulur ve $\\text{Alan}(\\triangle ABC) = \\frac{75}{2}\\text{ km}^2$ değerini hem taban-yükseklik hem köşe koordinatlarıyla doğrular."
+            },
+            {
+              "label": "Kısmi Performans",
+              "points": 2,
+              "descriptor": "$G$ ve $\\frac{75}{2}\\text{ km}^2$ alanını doğru hesaplar, ancak alanı yalnızca tek yöntemle gösterir."
+            },
+            {
+              "label": "Başlangıç Düzeyi",
+              "points": 1,
+              "descriptor": "Yalnızca $G$'yi veya yalnızca $|AB| = 15\\text{ km}$ taban uzunluğunu doğru bulur."
+            },
+            {
+              "label": "Yetersiz / Boş",
+              "points": 0,
+              "descriptor": "Ağırlık merkezi ve üçgen alanı hesabı geçersizdir."
+            }
+          ]
+        },
+        {
+          "criterion": "d) Paralel Tampon Sınırı d₃ ve G'nin Bölge Analizi",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam Performans",
+              "points": 3,
+              "descriptor": "Yarı düzlem yönünü doğru seçerek $d_3: 3x - 4y + 25 = 0$ denklemini yazar, $d(G, d_3) = \\frac{4}{3}\\text{ km}$ (ve $d(G, d_1) = \\frac{5}{3}\\text{ km}$) değerleriyle $G$'nin tampon şerit içinde kaldığını kanıtlar."
+            },
+            {
+              "label": "Kısmi Performans",
+              "points": 2,
+              "descriptor": "$d_3$ denklemini doğru bulur ve $d(G, d_3) = \\frac{4}{3}\\text{ km}$ hesaplar, ancak şerit içi konum gerekçesini eksik bırakır."
+            },
+            {
+              "label": "Başlangıç Düzeyi",
+              "points": 1,
+              "descriptor": "Paralel doğru uzaklık denkleminden $c \\in \\{-5, 25\\}$ değerlerini bulur ancak doğru tarafı seçemez veya $G$'yi incelemez."
+            },
+            {
+              "label": "Yetersiz / Boş",
+              "points": 0,
+              "descriptor": "Paralel doğru denklemi ve bölge yorumu kurulmamıştır."
+            }
+          ]
+        }
+      ],
+      "sampleSolution": "a) $A(-2, 1)$ ve $B(10, 10)$ noktalarından geçen $d_1$ doğrusunun eğimi $m_{AB} = \\frac{10 - 1}{10 - (-2)} = \\frac{9}{12} = \\frac{3}{4}$ olur. Denklemi $y - 1 = \\frac{3}{4}(x + 2) \\Rightarrow 3x - 4y + 10 = 0$'dır. $|AP| : |PB| = 1 : 2$ olduğundan $P = \\left(\\frac{2(-2) + 1(10)}{3},\\; \\frac{2(1) + 1(10)}{3}\\right) = (2, 4)$ bulunur.\nb) $d_2 \\perp d_1$ olduğundan $m_{d_2} = -\\frac{4}{3}$ olur. $C(-1, 8)$ noktasından geçen $d_2$ doğrusunun denklemi $y - 8 = -\\frac{4}{3}(x + 1) \\Rightarrow 4x + 3y - 20 = 0$'dır. $P(2, 4)$ noktası hem $3(2) - 4(4) + 10 = 0$ hem de $4(2) + 3(4) - 20 = 0$ denklemlerini sağladığından $d_1 \\cap d_2 = \\{P(2, 4)\\}$ olur. $C$ noktasının $d_1$'e en kısa uzaklığı $d(C, d_1) = \\frac{|3(-1) - 4(8) + 10|}{\\sqrt{3^2 + (-4)^2}} = \\frac{|-25|}{5} = 5\\text{ km}$ (aynı zamanda $|CP| = \\sqrt{(2 - (-1))^2 + (4 - 8)^2} = 5\\text{ km}$).\nc) $\\triangle ABC$'nin ağırlık merkezi $G = \\left(\\frac{-2 + 10 + (-1)}{3},\\; \\frac{1 + 10 + 8}{3}\\right) = \\left(\\frac{7}{3}, \\frac{19}{3}\\right)$ bulunur. Alan hesabı (1. yöntem): $|AB| = \\sqrt{12^2 + 9^2} = 15\\text{ km}$ ve yükseklik $|CP| = 5\\text{ km}$ olduğundan $\\text{Alan}(\\triangle ABC) = \\frac{1}{2} \\cdot 15 \\cdot 5 = \\frac{75}{2} = 37{,}5\\text{ km}^2$'dir. (2. yöntem, köşe koordinatları): $\\vec{AB} = (12, 9)$ ve $\\vec{AC} = (1, 7)$ için $\\frac{1}{2}|12\\cdot 7 - 9\\cdot 1| = \\frac{75}{2}\\text{ km}^2$ elde edilir.\nd) $d_3 \\parallel d_1$ olduğundan $d_3: 3x - 4y + c = 0$ biçimindedir. $\\frac{|c - 10|}{5} = 3 \\Rightarrow c = 25$ veya $c = -5$ bulunur. $f_1(x, y) = 3x - 4y + 10$ için $f_1(C) = -25 < 0$ olduğundan $C$ tarafındaki paralel doğru $3x - 4y = -25$, yani $d_3: 3x - 4y + 25 = 0$'dır (kontrol: $d(C, d_3) = \\frac{|-3 - 32 + 25|}{5} = 2\\text{ km}$ ve $2 + 3 = 5\\text{ km}$). Ağırlık merkezi $G\\left(\\frac{7}{3}, \\frac{19}{3}\\right)$ için $d(G, d_1) = \\frac{|7 - 76/3 + 10|}{5} = \\frac{5}{3}\\text{ km}$ ve $d(G, d_3) = \\frac{|7 - 76/3 + 25|}{5} = \\frac{4}{3}\\text{ km}$ bulunur. $d(G, d_1) + d(G, d_3) = \\frac{5}{3} + \\frac{4}{3} = 3\\text{ km} = d(d_1, d_3)$ ve $f_1(G) = -\\frac{25}{3} < 0$, $f_3(G) = +\\frac{20}{3} > 0$ olduğundan $G$ noktası $d_1$ ile $d_3$ arasındaki güvenlik tampon şeridinin kesinlikle içinde kalır.",
+      "verifyRef": "verify_mat_11_oe1"
+    }
+  ]
+}

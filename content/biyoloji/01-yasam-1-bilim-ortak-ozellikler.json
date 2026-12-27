@@ -1,0 +1,931 @@
+{
+  "meta": {
+    "bookTitle": "MAARİF 2028 · Hibrit TYT Sayısal + Türkçe Soru Bankası",
+    "subject": "Biyoloji",
+    "subjectKey": "biyoloji",
+    "gradeLevels": [
+      9
+    ],
+    "themeNumber": 1,
+    "themeId": "BIY-01",
+    "title": "Yaşam I: Bilimsel Araştırma Süreci ve Canlıların Ortak Özellikleri",
+    "accentColor": "#15803D",
+    "accentDark": "#14532D",
+    "pastelBg": "#F0FDF4",
+    "borderColor": "#BBF7D0",
+    "estimatedPages": 7
+  },
+  "pusula": {
+    "learningOutcomes": [
+      {
+        "code": "BİY.9.1.1",
+        "text": "Bilimin doğasını, bilimsel araştırma basamaklarını, kontrollü deney tasarımını ve bilimsel araştırma etiğini çözümleyebilme",
+        "processComponents": [
+          "Gözlem, hipotez, tahmin ve kontrollü deney döngüsünü akış şeması üzerinde kurgular ve revizyon gereksinimini belirler.",
+          "Bağımsız, bağımlı ve kontrol değişkenlerini ayırır; karıştırıcı değişkenlerin deney geçerliliğini nasıl bozduğunu saptar.",
+          "Deney verilerini yanlışlanabilirlik, hata payı ve güven aralığı ölçütleriyle değerlendirir; uydurma, çarpıtma ve intihal ihlallerini ayırt eder."
+        ]
+      },
+      {
+        "code": "BİY.9.1.2",
+        "text": "Canlıların ortak özelliklerini, metabolik bilançoyu, homeostazi-adaptasyon ilişkilerini ve biyolojik organizasyon basamaklarını analiz edebilme",
+        "processComponents": [
+          "Anabolizma ($A$) ve katabolizma ($K$) verilerinden net birikimi ($A - K$), $A/K$ oranını ve metabolik denge eşiğini hesaplar.",
+          "Bireysel yaşam için zorunlu özellikler ile türün devamına yönelik özellikleri, kalıtsal adaptasyon ile geçici uyumu birbirinden ayırır.",
+          "Hücreden biyosfere organizasyon basamaklarını tek/çok hücreli canlılar ve beliren özellikler bağlamında yorumlar."
+        ]
+      }
+    ],
+    "tymmBadges": {
+      "kb": [
+        "KB2.4",
+        "KB2.10",
+        "KB2.14",
+        "KB2.16",
+        "KB2.18",
+        "KB3.2"
+      ],
+      "alan": [
+        "FBAB1",
+        "FBAB4",
+        "FBAB6",
+        "FBAB7",
+        "FBAB8",
+        "FBAB12",
+        "FBAB13"
+      ],
+      "egilim": [
+        "E1.1",
+        "E3.2",
+        "E3.6",
+        "E3.7",
+        "E3.10"
+      ],
+      "sdb": [
+        "SDB1.2",
+        "SDB2.2",
+        "SDB3.3"
+      ],
+      "ede": [
+        "Dürüstlük",
+        "Sorumluluk",
+        "Sağlıklı Yaşam",
+        "Sabır"
+      ],
+      "okuryazarlik": [
+        "Bilgi Okuryazarlığı",
+        "Veri Okuryazarlığı",
+        "Görsel Okuryazarlık"
+      ]
+    },
+    "keyFormulas": [
+      "$\\text{Toplam Metabolizma} = A + K$, $\\quad \\text{Net Değişim} = A - K$, $\\quad A > K \\text{ ise büyüme, } A = K \\text{ ise denge, } A < K \\text{ ise yıkım baskındır.}$",
+      "$\\text{Küp modelinde yüzey alanı/hacim oranı: } \\frac{A_y}{V} = \\frac{6a^2}{a^3} = \\frac{6}{a}$ (boyut arttıkça birim hacim başına ısı kaybı azalır).",
+      "$24\\text{ saatlik döngüde } t\\text{ saat aydınlık varsa metabolik denge: } a \\cdot t = 24 \\cdot k \\iff (a - k) \\cdot t = k \\cdot (24 - t).$",
+      "$\\text{Yüzde değişim} = \\frac{\\text{Son değer} - \\text{İlk değer}}{\\text{İlk değer}} \\times 100$ ve $Q_{10} = \\frac{R_{T+10}}{R_T}$ (her $+10\\,^\\circ\\text{C}$'deki hız çarpanı)."
+    ],
+    "trapNotes": [
+      "Tek bir deneyde desteklenen hipotez doğrudan bilimsel yasa veya kurama dönüşmez; yalnızca o deney koşullarıyla tutarlılık gösterir ve her zaman yanlışlanabilir kalır.",
+      "Canlıların ortak özelliklerinden üreme bireyin tekil yaşamını sürdürmesi için zorunlu değildir; ayrıca aktif yer değiştirme ve ototrofluk tüm canlılarda ortak değildir.",
+      "Katabolizma hızı en yüksek olan veya A/K oranı en düşük olan grubun toplam metabolizması (A + K) her zaman en düşük olmak zorunda değildir.",
+      "Işıklı ortamda çalışan bir canlıda katabolizma durmaz; brüt anabolizma hesaplanırken hem aydınlık hem karanlık evredeki yıkım kaybı eklenmelidir."
+    ]
+  },
+  "tests": [
+    {
+      "tier": 1,
+      "title": "TEST 01 · BASAMAK 1 · HIZLI SÜREÇ GİRİŞİ",
+      "subtitle": "Bilimsel Araştırma Döngüsü ve Canlıların Ortak Özellikleri Süzgeci",
+      "questions": [
+        {
+          "id": "BIY-01-01",
+          "tier": 1,
+          "tymmCodes": [
+            "KB2.10",
+            "FBAB6",
+            "FBAB13",
+            "E3.6"
+          ],
+          "contextTag": "Bilimsel Yöntem",
+          "stem": "Bir öğrenci grubu, karanlık ve nemli petri kaplarındaki fasulye tohumlarının $24\\,^\\circ\\text{C}$'de $10\\,^\\circ\\text{C}$'ye göre daha hızlı çimlendiğini gözlemleyerek aşağıdaki bilimsel araştırma akış şemasını oluşturuyor. Yapılan ilk kontrollü deneyden elde edilen veriler, grubun başlangıç hipotezini desteklemediğine göre aşağıdaki değerlendirmelerden hangisi bilimsel araştırma sürecine uygun ve doğrudur?",
+          "svgSpec": {
+            "type": "flowchart",
+            "width": 360,
+            "height": 348,
+            "nodes": [
+              {
+                "id": "n1",
+                "kind": "start",
+                "x": 205,
+                "y": 26,
+                "w": 138,
+                "h": 28,
+                "label": "Gözlem ve Problem"
+              },
+              {
+                "id": "n2",
+                "kind": "process",
+                "x": 205,
+                "y": 78,
+                "w": 138,
+                "h": 32,
+                "label": "Hipotez Kurma"
+              },
+              {
+                "id": "n3",
+                "kind": "io",
+                "x": 205,
+                "y": 132,
+                "w": 146,
+                "h": 32,
+                "label": "Tahmin (Eğer... ise...)"
+              },
+              {
+                "id": "n4",
+                "kind": "process",
+                "x": 205,
+                "y": 186,
+                "w": 138,
+                "h": 32,
+                "label": "Kontrollü Deney"
+              },
+              {
+                "id": "n5",
+                "kind": "decision",
+                "x": 205,
+                "y": 250,
+                "w": 144,
+                "h": 54,
+                "label": "Veri destekler mi?"
+              },
+              {
+                "id": "n6",
+                "kind": "end",
+                "x": 205,
+                "y": 320,
+                "w": 148,
+                "h": 30,
+                "label": "Raporlama ve Çıkarım"
+              }
+            ],
+            "edges": [
+              {
+                "from": "n1",
+                "to": "n2",
+                "fromSide": "bottom",
+                "toSide": "top"
+              },
+              {
+                "from": "n2",
+                "to": "n3",
+                "fromSide": "bottom",
+                "toSide": "top"
+              },
+              {
+                "from": "n3",
+                "to": "n4",
+                "fromSide": "bottom",
+                "toSide": "top"
+              },
+              {
+                "from": "n4",
+                "to": "n5",
+                "fromSide": "bottom",
+                "toSide": "top"
+              },
+              {
+                "from": "n5",
+                "to": "n6",
+                "fromSide": "bottom",
+                "toSide": "top",
+                "label": "Evet",
+                "labelDx": 12
+              },
+              {
+                "from": "n5",
+                "to": "n2",
+                "fromSide": "left",
+                "toSide": "left",
+                "route": "left-loop",
+                "laneX": 58,
+                "label": "Hayır"
+              }
+            ]
+          },
+          "options": {
+            "A": "Veri 'Evet' koluna ulaşsaydı hipotez tek bir deneyin ardından kesin bilimsel yasaya dönüşürdü.",
+            "B": "Hipotezle çelişen deney verileri aykırı kabul edilip silinmeli ve ilk hipotez değişmeden raporlanmalıdır.",
+            "C": "'Hayır' kolu üzerinden hipotez yenilenmeli veya değiştirilmeli, diğer değişkenler sabit tutularak yeni tahmin ve kontrollü deney kurulmalıdır.",
+            "D": "Revizyon aşamasında zaman kazanmak için sıcaklık, nem ve ışık aynı anda değiştirilerek tek kapta test edilmelidir.",
+            "E": "Bilimsel yöntemde tahmin basamağı gözlemden önce gelir ve kontrol grubu kurulma gereğini ortadan kaldırır."
+          },
+          "answer": "C",
+          "solution": "Akış şemasında karar düğümü ('Veri destekler mi?') olumsuz sonuç verdiğinde 'Hayır' kolu doğrudan 'Hipotez Kurma' basamağına geri döner. Bu döngü gereği araştırmacı, desteklenmeyen hipotezi revize eder veya terk edip yeni bir sınanabilir hipotez kurar; ardından 'Eğer... ise...' biçiminde yeni bir tahmin yazarak kontrol değişkenlerini sabit tutup tek bağımsız değişkeni değiştirdiği kontrollü deneyi tekrarlar. Tek deney hipotezi yasaya dönüştürmez (A yanlış), aykırı veriyi silmek etik dışıdır (B yanlış), birden fazla değişkeni aynı anda değiştirmek sonucu geçersiz kılar (D yanlış) ve gözlem ile kontrol grubu sürecin temelidir (E yanlış). Dolayısıyla doğru seçenek C'dir.",
+          "trapNote": "Tek bir deneyde desteklenen hipotezin doğrudan 'yasa' olduğunu veya olumsuz verinin 'deney hatası' sayılıp atılması gerektiğini düşünme.",
+          "verifyRef": "verify_biy_01_01"
+        },
+        {
+          "id": "BIY-01-02",
+          "tier": 1,
+          "tymmCodes": [
+            "KB2.4",
+            "FBAB2",
+            "FBAB8",
+            "E3.7"
+          ],
+          "contextTag": "Ortak Özellikler",
+          "stem": "Bir öğrenci dört canlı grubunu (ökaryot çok hücreli bitki, prokaryot tek hücreli ototrof bakteri, ökaryot tek hücreli heterotrof amip ve ökaryot çok hücreli mantar) aşağıdaki altı özellik açısından değerlendiriyor:\nI. Hücresel yapıya sahip olma\nII. Aktif yer değiştirme hareketi yapma\nIII. İnorganik maddelerden organik besin sentezleme (ototrofluk)\nIV. ATP sentezi ve hidrolizi gerçekleştirme\nV. İç ve dış uyaranlara tepki vererek homeostaziyi koruma\nVI. Bireyin kendi yaşamı için zorunlu olmaksızın türün devamını sağlayan üreme\n\nBu özelliklerden hangileri, incelenen dört grubun tamamında ortak olma VE bireyin tekil yaşamını sürdürmesi için doğrudan zorunlu olma koşullarını birlikte sağlar?",
+          "options": {
+            "A": "I, II, IV ve V",
+            "B": "I, IV ve V",
+            "C": "I, III ve IV",
+            "D": "I, IV, V ve VI",
+            "E": "IV, V ve VI"
+          },
+          "answer": "B",
+          "solution": "Her özellik iki ölçüt için ayrı ayrı test edilir: (1) dört grubun tamamında ortaklık, (2) bireysel yaşam için zorunluluk. I (hücresel yapı), IV (ATP sentezi/hidrolizi) ve V (uyarılara tepki ile homeostazi) hem dört grubun tamamında ortaktır hem de tekil bireyin canlılığını sürdürmesi için doğrudan gereklidir. II (aktif yer değiştirme) bitki ve mantarlarda bulunmaz; tüm canlılarda ortak olan yalnızca tepki/hareket yeteneğidir. III (ototrofluk) amip ve mantarda görülmez. VI (üreme) dört grupta ortaktır fakat bireyin değil neslin devamı için zorunludur; kısır bir birey yaşamını sürdürebilir. Bu nedenle iki koşulu birlikte sağlayan küme I, IV ve V'tir (B).",
+          "trapNote": "Üremeyi bireysel yaşam için zorunlu sanmak ya da aktif yer değiştirmeyi bitki ve mantarlar dâhil tüm canlılara genellemek.",
+          "verifyRef": "verify_biy_01_02"
+        }
+      ]
+    },
+    {
+      "tier": 2,
+      "title": "TEST 02 · BASAMAK 2 · BAĞLAM, DENEY VE VERİ",
+      "subtitle": "Kontrollü Deney Değişkenleri, Metabolik Grafik, Etik ve Yüzey/Hacim Modelleri",
+      "questions": [
+        {
+          "id": "BIY-01-03",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.14",
+            "FBAB7",
+            "FBAB8",
+            "Veri Okuryazarlığı"
+          ],
+          "contextTag": "Kontrollü Deney",
+          "stem": "Bir laboratuvarda tuzluluk oranının mercimek tohumlarının ortalama kökçük uzamasına etkisini araştırmak için her birinde 40 özdeş tohum bulunan dört deney grubu 72 saat boyunca izlenerek aşağıdaki tablo oluşturuluyor. Tablodaki deney düzeni ve sayısal bulgulara göre aşağıdaki çıkarımlardan hangisi doğrudur?",
+          "table": {
+            "headers": [
+              "Grup",
+              "Tuz (%)",
+              "Sıcaklık (°C)",
+              "Nem (%)",
+              "Işık",
+              "Kökçük Uzaması (mm)"
+            ],
+            "rows": [
+              [
+                "Grup 1 (Kontrol)",
+                "0",
+                "22",
+                "80",
+                "Karanlık",
+                "18,0"
+              ],
+              [
+                "Grup 2",
+                "1",
+                "22",
+                "80",
+                "Karanlık",
+                "14,4"
+              ],
+              [
+                "Grup 3",
+                "2",
+                "22",
+                "80",
+                "Karanlık",
+                "9,0"
+              ],
+              [
+                "Grup 4",
+                "2",
+                "30",
+                "60",
+                "Aydınlık",
+                "5,4"
+              ]
+            ]
+          },
+          "options": {
+            "A": "Grup 1-3 karşılaştırmasında bağımsız değişken kökçük uzaması, bağımlı değişken tuz derişimidir.",
+            "B": "Grup 1 ve Grup 4 birlikte ele alındığında tuzun %0'dan %2'ye çıkması uzamayı tek başına %70 azaltmıştır.",
+            "C": "Grup 3 ve Grup 4 karşılaştırılarak sıcaklığın 22 °C'den 30 °C'ye yükselmesinin tekil etkisi kesin olarak hesaplanabilir.",
+            "D": "Grup 1-3 verilerinde bağımsız değişken tuz derişimi olup tuzluluğun %0'dan %2'ye çıkması uzamayı %50 azaltmıştır; ancak Grup 3 ve Grup 4 arasındaki fark sıcaklığın tekil etkisine bağlanamaz.",
+            "E": "Tuzluluğun %0'dan %1'e çıkması ortalama kökçük uzamasında %36 oranında düşüş oluşturmuştur."
+          },
+          "answer": "D",
+          "solution": "Grup 1, 2 ve 3'te sıcaklık ($22\\,^\\circ\\text{C}$), nem (%80), ışık (karanlık), tohum sayısı (40) ve süre (72 saat) sabittir; yalnızca tuz derişimi değiştiği için bağımsız değişken tuz derişimi, bağımlı değişken ise kökçük uzamasıdır (A yanlış). Grup 1'den Grup 3'e düşüş: $\\frac{18{,}0 - 9{,}0}{18{,}0} \\times 100 = \\frac{9{,}0}{18{,}0} \\times 100 = \\%50$. Grup 1'den Grup 2'ye düşüş ise $\\frac{18{,}0 - 14{,}4}{18{,}0} \\times 100 = \\frac{3{,}6}{18{,}0} \\times 100 = \\%20$'dir (mutlak düşüş $3{,}6\\text{ mm}$ olduğundan %36 yazan E yanlış). Grup 3 ve Grup 4 arasında sıcaklık ($22 \\to 30\\,^\\circ\\text{C}$), nem (%80 $\\to$ %60) ve ışık (karanlık $\\to$ aydınlık) olmak üzere üç değişken aynı anda değişmiştir; bu karıştırıcı etkenler nedeniyle tek başına sıcaklık (C) veya tuz (B) etkisi ayrıştırılamaz. Doğru yanıt D'dir.",
+          "trapNote": "Mutlak farkı (3,6 mm) yüzde değişim (%36) sanmak ya da birden fazla değişkenin değiştiği Grup 3-4 çiftinden tek etken çıkarmak.",
+          "verifyRef": "verify_biy_01_03"
+        },
+        {
+          "id": "BIY-01-04",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.4",
+            "FBAB4",
+            "FBAB8",
+            "Görsel Okuryazarlık",
+            "Veri Okuryazarlığı"
+          ],
+          "contextTag": "Metabolizma Verisi",
+          "stem": "Aşağıdaki gruplandırılmış sütun grafiğinde dört farklı yaşam evresini temsil eden K, L, M ve N biyolojik gruplarının saatlik anabolizma ($A$) ve katabolizma ($K$) enerji hızları (kJ/saat) verilmiştir. Buna göre, **toplam metabolizma hızı ($A + K$) en düşük olan grup** ile **yıkımın yapımdan baskın olduğu grubun** toplam metabolizma hızlarının toplamı kaç kJ/saat'tir?",
+          "svgSpec": {
+            "type": "groupedBarChart",
+            "width": 330,
+            "height": 190,
+            "maxY": 200,
+            "stepY": 50,
+            "unit": "kJ/saat",
+            "title": "Dört Biyolojik Grubun Anabolizma ve Katabolizma Hızları",
+            "categories": [
+              "Grup K",
+              "Grup L",
+              "Grup M",
+              "Grup N"
+            ],
+            "series": [
+              {
+                "name": "Anabolizma (A)",
+                "color": "#15803D",
+                "values": [
+                  180,
+                  120,
+                  90,
+                  84
+                ]
+              },
+              {
+                "name": "Katabolizma (K)",
+                "color": "#64748B",
+                "values": [
+                  120,
+                  96,
+                  90,
+                  112
+                ]
+              }
+            ]
+          },
+          "options": {
+            "A": "376",
+            "B": "360",
+            "C": "392",
+            "D": "396",
+            "E": "412"
+          },
+          "answer": "A",
+          "solution": "Her grup için toplam metabolizma ($A + K$), net değişim ($A - K$) ve $A/K$ oranı hesaplanır:\n- Grup K: $A + K = 180 + 120 = 300$, $A - K = +60$, $A/K = 1{,}50$\n- Grup L: $A + K = 120 + 96 = 216$, $A - K = +24$, $A/K = 1{,}25$\n- Grup M: $A + K = 90 + 90 = 180$, $A - K = 0$, $A/K = 1{,}00$\n- Grup N: $A + K = 84 + 112 = 196$, $A - K = -28$, $A/K = 0{,}75$\nToplam metabolizma hızı en düşük olan grup Grup M'dir ($180\\text{ kJ/saat}$). Yıkımın yapımdan baskın olduğu ($K > A$) tek grup ise Grup N'dir ($196\\text{ kJ/saat}$). İstenen toplam: $180 + 196 = 376\\text{ kJ/saat}$ olur. Doğru yanıt A'dır.",
+          "trapNote": "A/K oranı en düşük olan Grup N'nin toplam metabolizma hızının da (A + K) en düşük olduğunu varsayıp 196 + 196 = 392 işaretlemek.",
+          "verifyRef": "verify_biy_01_04"
+        },
+        {
+          "id": "BIY-01-05",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.18",
+            "FBAB13",
+            "Dürüstlük",
+            "Sorumluluk"
+          ],
+          "contextTag": "Bilimsel Etik",
+          "stem": "Bir biyoloji araştırma projesinin yürütülmesi ve raporlanması sırasında aşağıdaki beş uygulama kaydedilmiştir:\nI. Hipotezle çelişen bir deney tekrarındaki ölçümü, hiçbir teknik arıza kanıtı olmaksızın veri setinden çıkararak ortalamayı beklenen yöne kaydırmak.\nII. Başka bir araştırmacının yayımladığı gözlem bulgularını kaynak göstermeden kendi çalışmasının özgün verisiymiş gibi rapora eklemek.\nIII. Laboratuvarda gerçekte yapılmayan bir deney grubuna ait sayısal değerleri masa başında türeterek sonuç tablosuna yazmak.\nIV. Beklentiyi desteklemeyen verileri hata payı ve deneysel sınırlılıklarıyla birlikte şeffafça paylaşmak.\nV. Deney materyalini sağlayan kurumun mali katkısını yayının bildirim bölümünde açıklamak.\n\nBu uygulamalardan hangileri bilimsel araştırma etiğindeki **çarpıtma, intihal ve uydurma** ihlallerini **verilen sırayla** örnekler?",
+          "options": {
+            "A": "I, III ve II",
+            "B": "II, I ve III",
+            "C": "I, II ve IV",
+            "D": "III, II ve I",
+            "E": "I, II ve III"
+          },
+          "answer": "E",
+          "solution": "Her eylem bilimsel etik ölçütleriyle eşleştirilir:\n- I: Gerçek veriyi kasıtlı seçerek/silerek eğilimi değiştirmek **çarpıtma** (falsification) ihlalidir.\n- II: Başkasının bilimsel bulgusunu kaynak göstermeden sahiplenmek **intihal** (plagiarism) ihlalidir.\n- III: Yapılmamış bir deneye ait verileri sıfırdan üretmek **uydurma** (fabrication) ihlalidir.\n- IV: Olumsuz sonuçları şeffaf biçimde raporlamak etik ve doğru bilimsel tutumdur.\n- V: Mali desteği açıklamak çıkar çatışması beyanıdır ve etik şeffaflık gereğidir.\nİstenen sıra (çarpıtma, intihal, uydurma) sırasıyla I, II ve III olduğundan doğru seçenek E'dir.",
+          "trapNote": "Mevcut veriyi seçici silme (çarpıtma) ile hiç olmayan veriyi sıfırdan üretmeyi (uydurma) birbirine karıştırıp sıralamayı ters almak.",
+          "verifyRef": "verify_biy_01_05"
+        },
+        {
+          "id": "BIY-01-06",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.10",
+            "FBAB4",
+            "FBAB8",
+            "E3.7"
+          ],
+          "contextTag": "Adaptasyon ve Homeostazi",
+          "stem": "Canlılarda vücut şekli ve büyüklüğü, birim hacim başına düşen yüzey alanı ($A_y / V$) üzerinden ortamla ısı alışverişini doğrudan etkiler. Aynı yoğunluktaki üç kübik canlı modeli (K, L, M) için kenar uzunlukları ($a$), yüzey alanları ($A_y = 6a^2$) ve hacimler ($V = a^3$) tabloda verilmiştir. Ayrıca K modeline sahip bir birey $30\\,^\\circ\\text{C}$'den $10\\,^\\circ\\text{C}$'ye alındığında geçici titreme ve kıvrılma tepkisiyle iç dengesini koruduğu, bu bireyin $30\\,^\\circ\\text{C}$'de büyüyen yavrularının ise söz konusu geçici değişimi kalıtımla devralmadığı gözleniyor. Buna göre aşağıdakilerden hangisi doğrudur?",
+          "table": {
+            "headers": [
+              "Model",
+              "Kenar $a$ (cm)",
+              "Yüzey Alanı ($\\text{cm}^2$)",
+              "Hacim ($\\text{cm}^3$)",
+              "$A_y / V$ ($\\text{cm}^{-1}$)"
+            ],
+            "rows": [
+              [
+                "Model K",
+                "2",
+                "24",
+                "8",
+                "?"
+              ],
+              [
+                "Model L",
+                "4",
+                "96",
+                "64",
+                "?"
+              ],
+              [
+                "Model M",
+                "6",
+                "216",
+                "216",
+                "?"
+              ]
+            ]
+          },
+          "options": {
+            "A": "Yüzey/hacim oranı K'de 1, M'de 3 olup K soğuk iklimde en az ısı kaybeden modeldir.",
+            "B": "M'nin hacmi K'nin 9 katı olduğundan $(A_y/V)_K / (A_y/V)_M$ oranı 9 bulunur.",
+            "C": "K bireyinin 10 °C'deki titreme tepkisi yavrulara aktarılabilen kalıtsal bir adaptasyondur.",
+            "D": "$(A_y/V)_K / (A_y/V)_M = 3$ olup birim hacim başına ısı kaybı en az olan M soğuk iklim adaptasyonuna en uygundur; K bireyinin soğuğa geçici tepkisi ise homeostaziye yönelik uyumdur, kalıtsal adaptasyon değildir.",
+            "E": "Model L'nin yüzey/hacim oranı $2\\text{ cm}^{-1}$ olup L ve M aynı ısı kayıp hızına sahiptir."
+          },
+          "answer": "D",
+          "solution": "Küp geometrisinde $\\frac{A_y}{V} = \\frac{6a^2}{a^3} = \\frac{6}{a}$ olduğundan:\n- Model K ($a=2$): $24/8 = 3\\text{ cm}^{-1}$ (birim hacim başına en fazla ısı kaybı)\n- Model L ($a=4$): $96/64 = 1{,}5\\text{ cm}^{-1}$\n- Model M ($a=6$): $216/216 = 1\\text{ cm}^{-1}$ (birim hacim başına en az ısı kaybı)\nOran $\\frac{(A_y/V)_K}{(A_y/V)_M} = \\frac{3}{1} = 3$ bulunur (hacim oranı $216/8 = 27$, yüzey oranı $216/24 = 9$'dur; B yanlış). Soğuk iklimde ısıyı koruma açısından küçük $A_y/V$ oranına sahip M en avantajlıdır (A ve E yanlış). K bireyinin $10\\,^\\circ\\text{C}$'de verdiği titreme ve kıvrılma tepkisi iç dengeyi korumaya yönelik geçici homeostatik uyumdur; yavrulara aktarılmadığı için kalıtsal adaptasyon değildir (C yanlış). Doğru yanıt D'dir.",
+          "trapNote": "Yüzey alanı büyüdükçe birim hacim başına ısı kaybının arttığını sanmak veya geçici homeostazi/aklimasyon tepkisini kalıtsal adaptasyonla karıştırmak.",
+          "verifyRef": "verify_biy_01_06"
+        },
+        {
+          "id": "BIY-01-07",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.4",
+            "FBAB2",
+            "FBAB8",
+            "FBAB12"
+          ],
+          "contextTag": "Hücresel Yapı ve Beslenme",
+          "stem": "Bir araştırmacı sulak alandan izole ettiği beş örneği (X, Y, Z, T ve W) çekirdek/zarlı organel varlığı, hücre sayısı, ışık enerjisiyle organik besin üretimi, ATP sentezi-hidrolizi ve homeostazi ölçütleri açısından test ederek tabloyu oluşturuyor. Tablodaki verilere göre aşağıdaki çıkarımlardan hangisi kesinlikle doğrudur?",
+          "table": {
+            "headers": [
+              "Örnek",
+              "Hücresel Yapı",
+              "Zarlı Organel",
+              "Hücre Sayısı",
+              "Işıkla Besin Üretimi",
+              "ATP Dönüşümü",
+              "Homeostazi"
+            ],
+            "rows": [
+              [
+                "X",
+                "Var",
+                "Yok",
+                "Tek",
+                "Var",
+                "Var",
+                "Var"
+              ],
+              [
+                "Y",
+                "Var",
+                "Var",
+                "Çok",
+                "Var",
+                "Var",
+                "Var"
+              ],
+              [
+                "Z",
+                "Var",
+                "Var",
+                "Tek",
+                "Yok",
+                "Var",
+                "Var"
+              ],
+              [
+                "T",
+                "Var",
+                "Yok",
+                "Tek",
+                "Yok",
+                "Var",
+                "Var"
+              ],
+              [
+                "W",
+                "Yok",
+                "Yok",
+                "Yok",
+                "Yok",
+                "Yok",
+                "Yok"
+              ]
+            ]
+          },
+          "options": {
+            "A": "X ve T, ışıkla besin üretme bakımından ayrıldıkları için farklı hücre tiplerine (prokaryot-ökaryot) aittir.",
+            "B": "Canlıların ortak özelliklerini ölçen hücresel yapı, ATP dönüşümü ve homeostazi ölçütlerinin tamamını yalnızca X, Y, Z ve T sağlar; X ile Y aynı beslenme biçimini paylaşmalarına karşın hücre tipi ve hücre sayısı bakımından farklıdır.",
+            "C": "Z örneği çekirdek taşıdığı ve ışıkla besin üretmediği için kesinlikle çok hücreli bir hayvandır.",
+            "D": "W örneği hazır organik besin almadığı için ototrof bir prokaryot olarak sınıflandırılır.",
+            "E": "Zarlı organelleri olmadığından X ve T canlılarında metabolik atık uzaklaştırma (boşaltım) ve uyarılara tepki gerçekleşmez."
+          },
+          "answer": "B",
+          "solution": "Tabloda hücresel yapı, ATP sentezi/hidrolizi ve homeostazi ölçütlerinin tamamında 'Var' değerini taşıyan örnekler yalnızca X, Y, Z ve T'dir; W hiçbir hücresel canlılık ölçütünü tek başına göstermediğinden (virüs benzeri yapı) hücresel canlı kabul edilmez (D yanlış). X ve T zarlı organel taşımayan tek hücreli prokaryotlardır; yalnızca beslenme biçimleri farklıdır (A yanlış). Z tek hücreli bir ökaryot olduğundan çok hücreli hayvan olamaz (C yanlış). Boşaltım ve uyarılara tepki tüm canlı hücrelerde ortaktır, zarlı organel gerektirmez (E yanlış). X ve Y ışıkla organik besin üreten ototroflar olmakla birlikte X prokaryot tek hücreli, Y ökaryot çok hücrelidir. Doğru yanıt B'dir.",
+          "trapNote": "Prokaryot canlılarda zarlı organel yok diye boşaltım/homeostazi olmayacağını sanmak ya da hücresel yapı göstermeyen W'yi ototrof canlı saymak.",
+          "verifyRef": "verify_biy_01_07"
+        }
+      ]
+    },
+    {
+      "tier": 3,
+      "title": "TEST 03 · BASAMAK 3 · 2028 ÖSYM TAVAN VE ZENGİNLEŞTİRME",
+      "subtitle": "Deney Güvenilirliği, Termoregülasyon Eğrisi, Organizasyon, Yanlışlanabilirlik ve Kütle Bilançosu",
+      "questions": [
+        {
+          "id": "BIY-01-08",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.16",
+            "KB3.2",
+            "FBAB8",
+            "FBAB12",
+            "FBAB13"
+          ],
+          "contextTag": "Kör Ölçüm ve Güven Aralığı",
+          "stem": "Bir öğrenci ekibi 'Çözelti Z' adlı maddenin buğday fidelerinin 10 günlük boy uzamasını artırıp artırmadığını sınamak için iki ayrı deney tasarlıyor:\n\n**Tasarım 1:** Çözelti Z grubundaki $n = 4$ saksıya günde $50\\text{ mL}$ çözelti verilip pencere önüne konuyor; kontrol grubundaki $n = 4$ saksı hiç sulanmadan karanlık dolaba yerleştiriliyor. 10. gün ortalamaları: Çözelti Z $= 12{,}4\\text{ cm}$, Kontrol $= 1{,}8\\text{ cm}$.\n\n**Tasarım 2:** Her iki grupta $n = 60$ özdeş saksı aynı ışık, sıcaklık ($23\\,^\\circ\\text{C}$), nem ve toprakta tutuluyor. Deney grubuna $50\\text{ mL}$ distile su içinde Çözelti Z, kontrol grubuna ise yalnızca $50\\text{ mL}$ distile su veriliyor. Ölçümleri yapan gözlemci hangi saksının hangi gruba ait olduğunu bilmeden (kör ölçüm) ölçüyor. 10. gün ortalamaları ve hata payları: Çözelti Z $= 11{,}2 \\pm 0{,}4\\text{ cm}$, Kontrol $= 11{,}0 \\pm 0{,}4\\text{ cm}$.\n\nBuna göre aşağıdaki yargılardan hangisi kesinlikle doğrudur?",
+          "options": {
+            "A": "Tasarım 1'de iki grup arasındaki 10,6 cm'lik büyük fark, Çözelti Z'nin etkinliğini Tasarım 2'ye göre daha güçlü kanıtlar.",
+            "B": "Tasarım 2'de Çözelti Z ortalaması 11,2 cm > 11,0 cm olduğundan hata payına bakılmaksızın madde büyümede anlamlı artış sağlamıştır.",
+            "C": "Tasarım 1'deki fark su, ışık ve konum gibi karıştırıcı etkenler ile hatalı kontrolden etkilendiği için nedensellik göstermez; doğru kontrol ve kör ölçümün kurulduğu Tasarım 2'de güven aralıkları ([10,8; 11,6] ve [10,6; 11,4]) örtüştüğünden Çözelti Z'nin anlamlı bir etki oluşturduğu söylenemez.",
+            "D": "Tasarım 2'de gözlemciye kör ölçüm uygulanması, kontrol grubunun (yalnızca distile su) tamamen gereksiz hâle gelmesini sağlar.",
+            "E": "Tasarım 1'de örneklem büyüklüğünün küçük olması (n = 4), rastgele ölçüm hatalarının ortalamaya etkisini Tasarım 2'ye kıyasla azaltır."
+          },
+          "answer": "C",
+          "solution": "Tasarım 1'de üç büyük yöntemsel hata vardır: (1) su miktarı (50 mL vs 0 mL), ışık ve konum aynı anda değişmiştir (3 karıştırıcı etken), (2) gerçek negatif kontrol distile su olmalıydı, (3) örneklem ($n = 4$) rastgele hataya çok açıktır. Bu nedenle $12{,}4 - 1{,}8 = 10{,}6\\text{ cm}$ fark Çözelti Z'ye bağlanamaz (A ve E yanlış). Tasarım 2'de kontrol grubu ve kör ölçüm doğrudur; kör ölçüm yalnızca gözlemci yanlılığını azaltır, kontrol grubunun yerini tutmaz (D yanlış). Güven aralıkları hesaplanırsa Çözelti Z $[11{,}2 - 0{,}4;\\, 11{,}2 + 0{,}4] = [10{,}8;\\, 11{,}6]\\text{ cm}$ ve Kontrol $[11{,}0 - 0{,}4;\\, 11{,}0 + 0{,}4] = [10{,}6;\\, 11{,}4]\\text{ cm}$ bulunur. İki aralık $[10{,}8;\\, 11{,}4]$ boyunca ($0{,}6\\text{ cm}$) örtüştüğü ve ortalama fark ($0{,}2\\text{ cm}$) hata payı ($\\pm 0{,}4\\text{ cm}$) içinde kaldığı için anlamlı bir etki kanıtlanmamıştır (B yanlış). Doğru yanıt C'dir.",
+          "trapNote": "Etki büyüklüğü büyük diye hatalı tasarımı üstün saymak veya hata payı/güven aralığı örtüşmesini göz ardı edip salt 11,2 > 11,0 karşılaştırmasıyla anlamlılık iddia etmek.",
+          "verifyRef": "verify_biy_01_08"
+        },
+        {
+          "id": "BIY-01-09",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.10",
+            "FBAB4",
+            "FBAB8",
+            "Görsel Okuryazarlık",
+            "Veri Okuryazarlığı"
+          ],
+          "contextTag": "Homeostazi Eğrisi",
+          "stem": "Aşağıdaki çizgi grafiği, aynı kütleye sahip iki farklı hayvan türünün (Tür X ve Tür Y) farklı ortam sıcaklıklarındaki birim kütle başına saatlik oksijen tüketim hızlarını ($\\text{mL O}_2 / (\\text{g}\\cdot\\text{saat})$) göstermektedir. Özdeş kütleye ($m = 10\\text{ g}$) sahip Tür X ve Tür Y bireyleri önce $10\\,^\\circ\\text{C}$'de $3$ saat, hemen ardından $40\\,^\\circ\\text{C}$'de $2$ saat ayrı ayrı izleniyor. Buna göre bu $5$ saatlik toplam sürede **sabit iç sıcaklığını metabolik olarak koruyabilen (endoterm)** türün tükettiği toplam $\\text{O}_2$ miktarı, diğer türünkünden kaç $\\text{mL}$ fazladır?",
+          "svgSpec": {
+            "type": "lineChart",
+            "width": 345,
+            "height": 200,
+            "minY": 0,
+            "maxY": 70,
+            "stepY": 10,
+            "unit": "mL/(g·sa)",
+            "title": "Ortam Sıcaklığına Bağlı Metabolik Hız",
+            "categories": [
+              "0 °C",
+              "10 °C",
+              "20 °C",
+              "30 °C",
+              "40 °C"
+            ],
+            "series": [
+              {
+                "name": "Tür X (Endoterm)",
+                "color": "#15803D",
+                "values": [
+                  60,
+                  46,
+                  34,
+                  34,
+                  42
+                ]
+              },
+              {
+                "name": "Tür Y (Ektoterm)",
+                "color": "#0F766E",
+                "dashed": true,
+                "values": [
+                  4,
+                  8,
+                  16,
+                  32,
+                  64
+                ]
+              }
+            ]
+          },
+          "options": {
+            "A": "100",
+            "B": "160",
+            "C": "540",
+            "D": "1340",
+            "E": "700"
+          },
+          "answer": "E",
+          "solution": "Grafikte Tür X'in $20\\,^\\circ\\text{C}$-$30\\,^\\circ\\text{C}$ arasında minimum sabit tüketim ($34$, termal nötr bölge) gösterip hem soğukta ($46$, $60$) hem aşırı sıcakta ($42$) metabolizmasını artırması sabit iç sıcaklıklı (endoterm) yapıyı gösterir. Tür Y ise her $+10\\,^\\circ\\text{C}$ artışta hızını tam $2$ katına çıkarır ($4 \\to 8 \\to 16 \\to 32 \\to 64$, $Q_{10} = 2$ ektoterm tepkisi).\nTür X toplam $\\text{O}_2$: $10\\text{ g} \\times (3 \\times 46 + 2 \\times 42) = 10 \\times (138 + 84) = 10 \\times 222 = 2220\\text{ mL}$.\nTür Y toplam $\\text{O}_2$: $10\\text{ g} \\times (3 \\times 8 + 2 \\times 64) = 10 \\times (24 + 128) = 10 \\times 152 = 1520\\text{ mL}$.\nFark: $2220 - 1520 = 700\\text{ mL}$ bulunur. Doğru yanıt E'dir.",
+          "trapNote": "Kütle çarpanını (10 g) ya da saat sürelerini (3 saat, 2 saat) unutmak; veya Tür X için 40 °C'de bazal değeri (34) okuyup 540 mL bulmak.",
+          "verifyRef": "verify_biy_01_09"
+        },
+        {
+          "id": "BIY-01-10",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.4",
+            "FBAB2",
+            "FBAB8",
+            "E3.7"
+          ],
+          "contextTag": "Organizasyon Basamakları",
+          "stem": "Biyolojik organizasyon basamakları, tek hücreli-çok hücreli canlılar ve beliren (emergens) özelliklerle ilgili aşağıdaki ifadeler verilmiştir:\nI. Bir göldeki yalnızca aynı türe ait kurbağa bireyleri popülasyon, aynı göldeki kurbağalar, sazlıklar ve bakterilerin tümü komünite oluşturur; bu topluluğa sıcaklık, ışık ve çözünmüş oksijen gibi abiyotik etkenler eklendiğinde ekosistem basamağına ulaşılır.\nII. Tek hücreli ökaryot paramesyumda yaşamsal görev paylaşımı organeller düzeyinde yürür; bu canlıda doku, organ ve sistem organizasyon basamakları bulunmaz.\nIII. Çok hücreli bir bitkide farklılaşmış hücrelerin bir araya gelerek oluşturduğu doku ve organ düzeyleri, tek bir hücrede ayrı ayrı bulunmayan yeni (beliren) işlevsel özellikler sergiler.\nIV. Ekosistem yalnızca aynı tür canlıların karşılıklı etkileşiminden oluşan en küçük ekolojik birim olup cansız çevre etkenlerini kapsamaz.\nV. Prokaryot bir bakteride çekirdek zarı ve zarlı organeller olmadığından bu canlıda organel düzeyi tamamen eksiktir ve bakteri hücresel organizasyon basamağına ulaşamaz.\n\nBu ifadelerden hangileri doğrudur?",
+          "options": {
+            "A": "I ve II",
+            "B": "I, II ve III",
+            "C": "I, III ve V",
+            "D": "II, III ve IV",
+            "E": "I, II, III ve V"
+          },
+          "answer": "B",
+          "solution": "İfadeler tek tek biyolojik organizasyon ilkeleriyle denetlenir:\n- I doğrudur: Aynı tür = popülasyon, tüm canlı türleri = komünite, canlı + cansız (abiyotik) çevre = ekosistem.\n- II doğrudur: Tek hücreli canlılarda organizmanın tamamı tek hücre olduğundan doku, organ ve sistem basamakları yoktur.\n- III doğrudur: Üst organizasyon basamaklarında alt parçaların tekil hâlde göstermediği beliren (emergens) özellikler ortaya çıkar.\n- IV yanlıştır: Aynı tür bireyleri popülasyondur; ekosistem mutlaka biyotik ve abiyotik ögeleri birlikte kapsar.\n- V yanlıştır: Bakterilerde zarsız organel olan ribozom bulunur; ayrıca bakteri doğrudan hücre (ve organizma) düzeyindedir.\nDoğru küme I, II ve III'tür (B).",
+          "trapNote": "Prokaryot bakterilerde zarlı organel olmadığı için zarsız organelin (ribozom) ve hücresel organizasyon düzeyinin de bulunmadığını sanmak.",
+          "verifyRef": "verify_biy_01_10"
+        },
+        {
+          "id": "BIY-01-11",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.16",
+            "KB3.2",
+            "FBAB6",
+            "FBAB12",
+            "FBAB13"
+          ],
+          "contextTag": "Yanlışlanabilirlik",
+          "stem": "Yangın sonrası çam ormanında yetişen endemik bir bitkinin (Tür K) tohumlarının çimlenmesini hangi etkenin başlattığını belirlemek için dört alternatif hipotez kuruluyor:\n- **H1:** Yalnızca ısı şoku ($60\\,^\\circ\\text{C}$) çimlenmeyi başlatır; pH ve duman etkisizdir.\n- **H2:** Yalnızca asidik ortam ($\\text{pH } 4{,}5$) çimlenmeyi başlatır; ısı ve duman etkisizdir.\n- **H3:** Duman bileşiği ile asidik ortam **birlikte** gereklidir; tek başlarına hiçbiri çimlenmeyi başlatamaz.\n- **H4:** Duman bileşiği tek başına yeterlidir; ısı ve pH'tan bağımsız olarak çimlenmeyi başlatır.\n\nHer grupta $n = 100$ özdeş tohumun 7 günlük çimlenme yüzdeleri (anlamlı çimlenme eşiği $\\ge \\%50$) tabloda verildiğine göre aşağıdaki yargılardan hangisi kesinlikle doğrudur?",
+          "table": {
+            "headers": [
+              "Grup",
+              "Isı Şoku",
+              "pH",
+              "Duman Bileşiği",
+              "Çimlenen Tohum (%)"
+            ],
+            "rows": [
+              [
+                "Grup 1 (Kontrol)",
+                "20 °C",
+                "7,0",
+                "Yok",
+                "4"
+              ],
+              [
+                "Grup 2",
+                "60 °C",
+                "7,0",
+                "Yok",
+                "5"
+              ],
+              [
+                "Grup 3",
+                "20 °C",
+                "4,5",
+                "Yok",
+                "6"
+              ],
+              [
+                "Grup 4",
+                "20 °C",
+                "7,0",
+                "Var",
+                "82"
+              ],
+              [
+                "Grup 5",
+                "20 °C",
+                "4,5",
+                "Var",
+                "84"
+              ],
+              [
+                "Grup 6",
+                "60 °C",
+                "4,5",
+                "Var",
+                "81"
+              ]
+            ]
+          },
+          "options": {
+            "A": "Grup 4 bulgusu hem H2 hem de H3 hipotezini tek başına çürütürken, H4 tüm deney gruplarıyla tutarlıdır; ancak ek etkenler sınanmadığından H4 bilimsel bir yasaya dönüşmemiştir.",
+            "B": "Grup 2 bulgusu yalnızca H1'i değil, H3 hipotezini de tek başına çürütür.",
+            "C": "Grup 5 ve Grup 6 farkı, ısı şokunun çimlenmeyi kesin olarak %3 baskıladığını kanıtlar.",
+            "D": "H4 hipotezi altı grubun tamamıyla örtüştüğü için artık yanlışlanamaz bir bilimsel yasa hâline gelmiştir.",
+            "E": "Grup 3 verisi H2 hipotezini güçlü biçimde desteklerken H4 hipotezini çürütür."
+          },
+          "answer": "A",
+          "solution": "Anlamlı çimlenme eşiği (%50) üzerinden her hipotezin öngörüsü 6 grup ile karşılaştırılır:\n- Grup 1 (Kontrol, %4), Grup 2 (yalnız ısı, %5) ve Grup 3 (yalnız asit, %6) anlamlı çimlenme göstermez; bu sonuç H1'i (Grup 2'de) ve H2'yi (Grup 3'te) çürütür, ancak H3 ile uyumludur (B ve E yanlış).\n- Grup 4'te ($20\\,^\\circ\\text{C}$, $\\text{pH } 7{,}0$, duman Var) %82 çimlenme gözlenmiştir. Isı yokken ve ortam nötrken yüksek çimlenme olması H1, H2 ve H3'ün her birini tek başına çürütür!\n- H4 altı grubun tamamını (G1-G3 düşük, G4-G6 yüksek) doğru öngörür; buna rağmen tek bir deney dizisi bir hipotezi yanlışlanamaz bilimsel yasaya çevirmez (D yanlış). Grup 5 (%84) ile Grup 6 (%81) arasındaki %3 fark kontrol/örnekleme varyasyonu dâhilinde olduğundan kesin baskılama kanıtı değildir (C yanlış). Doğru yanıt A'dır.",
+          "trapNote": "Tüm gruplarla örtüşen bir hipotezin 'yanlışlanamaz yasa' olduğunu düşünmek veya G2 (%5) gibi negatif bir sonucun H3'ü de çürüttüğünü sanmak.",
+          "verifyRef": "verify_biy_01_11"
+        },
+        {
+          "id": "BIY-01-12",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.10",
+            "FBAB4",
+            "FBAB8",
+            "E3.7"
+          ],
+          "contextTag": "Kütle Bilançosu",
+          "stem": "Tek hücreli yeşil bir mikroalg kültürü kullanılarak başlangıç kuru kütlesi $120\\text{ g}$ olan iki özdeş kapalı biyoreaktör (Tüp A ve Tüp B) $24$ saat boyunca izleniyor. Kültürde saatlik katabolik kütle kaybı hızı ($k$) sabit olup hem aydınlık hem karanlık evrede devam etmektedir; brüt anabolik kütle sentezi ($a$) ise yalnızca aydınlıkta gerçekleşmekte ve sabittir.\n- **Tüp B (Kontrol):** $24$ saat sürekli karanlıkta tutulmuş ve son kuru kütlesi $72\\text{ g}$ ölçülmüştür.\n- **Tüp A:** $12$ saat aydınlık ve ardından $12$ saat karanlıkta tutulmuş, $24$ saat sonunda kuru kütlesi $144\\text{ g}$ ölçülmüştür.\n\nBuna göre, aynı kültürde $24$ saatlik bir döngü sonunda net kuru kütle değişiminin **sıfır** (toplam anabolizma $=$ toplam katabolizma) olması için aydınlık süresinin kaç saat olması gerekir?",
+          "options": {
+            "A": "4",
+            "B": "6",
+            "C": "12",
+            "D": "8",
+            "E": "16"
+          },
+          "answer": "D",
+          "solution": "Önce Tüp B'den (24 saat karanlık, $a = 0$) katabolizma hızı bulunur:\n$24 \\cdot k = 120 - 72 = 48\\text{ g} \\Rightarrow k = \\frac{48}{24} = 2{,}0\\text{ g/saat}$.\nArdından Tüp A'da 24 saat boyunca toplam katabolizma yine $24 \\cdot 2 = 48\\text{ g}$ olur. Net kütle artışı $144 - 120 = +24\\text{ g}$ olduğundan $12$ saatlik aydınlık evredeki brüt anabolizma: $12 \\cdot a = 24 + 48 = 72\\text{ g} \\Rightarrow a = \\frac{72}{12} = 6{,}0\\text{ g/saat}$.\nİki yöntemle denge süresi ($t$):\n1) Toplam denge: $a \\cdot t = 24 \\cdot k \\Rightarrow 6t = 48 \\Rightarrow t = 8\\text{ saat}$.\n2) Net denge (aydınlık net $= 6 - 2 = 4\\text{ g/saat}$): $4t = 2(24 - t) \\Rightarrow 6t = 48 \\Rightarrow t = 8\\text{ saat}$.\nDoğru yanıt D'dir.",
+          "trapNote": "Aydınlıkta katabolizmanın durduğunu sanıp a = 4 bularak t = 12 işaretlemek veya aydınlık (8 saat) yerine karanlık süresini (16 saat) seçmek.",
+          "verifyRef": "verify_biy_01_12"
+        }
+      ]
+    }
+  ],
+  "openEnded": [
+    {
+      "id": "BIY-01-OE1",
+      "title": "Su Mercimeğinde Tuzluluk Stresi, Metabolik Denge ve Bilimsel Etik",
+      "tymmCodes": [
+        "KB2.14",
+        "KB2.18",
+        "FBAB4",
+        "FBAB7",
+        "FBAB8",
+        "FBAB13",
+        "Dürüstlük"
+      ],
+      "totalPoints": 12,
+      "context": "Bir araştırma grubu, tatlı su mercimeği sürgünlerinde tuzluluk oranının anabolizma ($A$) ve katabolizma ($K$) hızları üzerindeki etkisini incelemek için dört deney grubu hazırlamıştır. Her grupta $n = 25$ özdeş sürgün (başlangıç kuru kütlesi $1000\\text{ mg}$) bulunmakta olup tüm gruplar $22\\,^\\circ\\text{C}$ sıcaklıkta, $\\text{pH } 7{,}0$'da ve günde $12$ saat aynı şiddette ışık altında $5$ gün boyunca gözlemlenmiştir. Gruplara ait günlük ortalama anabolizma ve katabolizma hızları grafikte verilmiştir.",
+      "svgSpec": {
+        "type": "groupedBarChart",
+        "width": 350,
+        "height": 195,
+        "maxY": 100,
+        "stepY": 20,
+        "unit": "mg/gün",
+        "title": "Tuzluluk Gruplarında Günlük Anabolizma ve Katabolizma",
+        "categories": [
+          "G1 (%0)",
+          "G2 (%0,5)",
+          "G3 (%1,0)",
+          "G4 (%1,5)"
+        ],
+        "series": [
+          {
+            "name": "Anabolizma",
+            "color": "#15803D",
+            "values": [
+              80,
+              60,
+              48,
+              36
+            ]
+          },
+          {
+            "name": "Katabolizma",
+            "color": "#0F766E",
+            "values": [
+              40,
+              40,
+              48,
+              54
+            ]
+          }
+        ]
+      },
+      "parts": [
+        {
+          "label": "a",
+          "prompt": "Bu kontrollü deneydeki bağımsız değişkeni, bağımlı değişkenleri ve en az üç kontrol değişkenini yazınız; G1 (%0 tuz) grubunun neden zorunlu olduğunu açıklayınız.",
+          "points": 3
+        },
+        {
+          "label": "b",
+          "prompt": "G1, G2, G3 ve G4 gruplarının her biri için günlük net kütle değişimini ($A - K$) ve $A/K$ oranını hesaplayınız; metabolik dengenin ($A = K$) hangi tuzlulukta sağlandığını belirtiniz.",
+          "points": 3
+        },
+        {
+          "label": "c",
+          "prompt": "Aynı günlük hızların sürdüğü varsayılırsa, 5 gün sonunda G1 ve G4 gruplarının ulaşacağı kuru kütle değerlerini (mg) ve bu iki grup arasındaki kütle farkını (mg) hesaplayınız.",
+          "points": 3
+        },
+        {
+          "label": "d",
+          "prompt": "Araştırmacı G4'te gözlenen kütle kaybını gizleyip yalnızca G1 ve G2 verilerini raporlasaydı hangi bilimsel etik ihlalini yapmış olurdu? Ayrıca tuzluluğun %1,0'ı aşmasıyla katabolizma hızının artmasını homeostazi ve enerji gereksinimi kavramlarıyla açıklayınız.",
+          "points": 3
+        }
+      ],
+      "rubric": [
+        {
+          "criterion": "1. Deney Değişkenleri ve Kontrol Grubu (a şıkkı)",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "Bağımsız (tuzluluk oranı), bağımlı (anabolizma/katabolizma hızları) ve en az 3 kontrol değişkenini (sıcaklık, pH, ışık süresi/şiddeti, örneklem n=25, başlangıç kütlesi) doğru yazar; G1'in karşılaştırma tabanı (negatif kontrol) olduğunu açıklar."
+            },
+            {
+              "label": "Kısmi",
+              "points": 2,
+              "descriptor": "Bağımsız ve bağımlı değişkenleri doğru yazar ancak kontrol değişkenlerinden biri eksiktir veya G1'in gerekçesi yüzeyseldir."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Bağımsız/bağımlı değişkenleri karıştırır veya yanıt vermez."
+            }
+          ]
+        },
+        {
+          "criterion": "2. Net Değişim ve A/K Oranları (b şıkkı)",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "Dört grubun net değişim (+40, +20, 0, -18 mg/gün) ve A/K oranlarını (2,0; 1,5; 1,0; 2/3 veya 0,67) eksiksiz hesaplar; dengenin %1,0 tuzlulukta (G3) sağlandığını belirtir."
+            },
+            {
+              "label": "Kısmi",
+              "points": 1,
+              "descriptor": "Denge grubu G3'ü (%1,0) doğru belirtir ancak hesaplamalardan en az ikisinde hata yapar."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Net değişim ve A/K hesapları hatalıdır."
+            }
+          ]
+        },
+        {
+          "criterion": "3. 5 Günlük Kütle Tahmini ve Fark (c şıkkı)",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "G1 = 1200 mg, G4 = 910 mg ve fark = 290 mg değerlerini adım adım doğru hesaplar."
+            },
+            {
+              "label": "Kısmi",
+              "points": 2,
+              "descriptor": "G1 ve G4 değerlerinden birini doğru bulur veya işaret hatasıyla 110 mg / 90 mg gibi kısmi fark üretir."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Kütle projeksiyonu ve fark hesabı hatalıdır."
+            }
+          ]
+        },
+        {
+          "criterion": "4. Bilimsel Etik ve Homeostazi Yorumu (d şıkkı)",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "G4 verisini gizlemenin çarpıtma (falsification / seçici veri raporlama) etik ihlali olduğunu doğru adlandırır; tuz stresinde iç dengeyi (homeostazi) korumak için enerji gereksinimi ve dolayısıyla katabolizmanın arttığını açıklar."
+            },
+            {
+              "label": "Kısmi",
+              "points": 2,
+              "descriptor": "Etik ihlal veya homeostazi yorumundan yalnızca birini eksiksiz ve bilimsel olarak doğru sunar."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Her iki açıklama da eksik veya bilimsel açıdan hatalıdır."
+            }
+          ]
+        }
+      ],
+      "sampleSolution": "a) Bağımsız değişken: ortama eklenen tuzluluk oranı (%0, %0,5, %1,0, %1,5). Bağımlı değişkenler: günlük anabolizma ($A$) ve katabolizma ($K$) hızları (mg/gün). Kontrol değişkenleri: sıcaklık ($22\\,^\\circ\\text{C}$), $\\text{pH } 7{,}0$, günde $12$ saat sabit ışık şiddeti, her gruptaki özdeş sürgün sayısı ($n = 25$) ve başlangıç kuru kütlesi ($1000\\text{ mg}$). G1 (%0 tuz) grubu, tuz eklenmediğindeki temel metabolik hızı gösteren negatif kontrol grubudur; tuz stresinin etkisini yalnızca G1 ile karşılaştırarak ayırt edebiliriz.\nb) Her grup için $A - K$ ve $A/K$:\n- G1 (%0): $80 - 40 = +40\\text{ mg/gün}$, $A/K = 80/40 = 2{,}0$\n- G2 (%0,5): $60 - 40 = +20\\text{ mg/gün}$, $A/K = 60/40 = 1{,}5$\n- G3 (%1,0): $48 - 48 = 0\\text{ mg/gün}$, $A/K = 48/48 = 1{,}0$\n- G4 (%1,5): $36 - 54 = -18\\text{ mg/gün}$, $A/K = 36/54 = 2/3 \\approx 0{,}67$\nMetabolik denge ($A = K$) %1,0 tuzlulukta (G3) sağlanmıştır.\nc) 5 gün sonunda kuru kütle değerleri:\n- G1: $1000 + 5 \\times (+40) = 1000 + 200 = 1200\\text{ mg}$\n- G4: $1000 + 5 \\times (-18) = 1000 - 90 = 910\\text{ mg}$\nİki grup arasındaki fark: $1200 - 910 = 290\\text{ mg}$'dır.\nd) G4 verilerini kasıtlı olarak gizlemek ve yalnızca olumlu G1-G2 verilerini sunmak bilimsel etikte **çarpıtma (falsification)** ihlalidir (seçici veri raporlama). Tuzluluk %1,0'ı aştığında hücreler su kaybı ve iyon dengesi bozulmasına karşı iç dengelerini (homeostazi) korumak için daha fazla ATP harcamak zorunda kalır; bu artan enerji gereksinimi katabolizma hızının 48'den 54 mg/gün düzeyine çıkmasına yol açarken yapım (anabolizma) gerileyerek net kütle kaybı oluşturur.",
+      "verifyRef": "verify_biy_01_oe1"
+    }
+  ]
+}

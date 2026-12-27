@@ -1,0 +1,1150 @@
+{
+  "meta": {
+    "bookTitle": "MAARİF 2028 · Hibrit TYT Sayısal + Türkçe Soru Bankası",
+    "subject": "Matematik",
+    "subjectKey": "matematik",
+    "gradeLevels": [
+      9,
+      10
+    ],
+    "themeNumber": 8,
+    "themeId": "MAT-08",
+    "title": "Veriden Olasılığa ve Koşullu Olasılık",
+    "accentColor": "#1D4ED8",
+    "accentDark": "#1E3A8A",
+    "pastelBg": "#EFF6FF",
+    "borderColor": "#BFDBFE",
+    "estimatedPages": 10
+  },
+  "pusula": {
+    "learningOutcomes": [
+      {
+        "code": "MAT.9.7.1",
+        "text": "Rastgele deneylerden elde edilen verilerle deneysel olasılığı hesaplayabilme ve deneysel olasılık ile teorik olasılık arasındaki ilişkiyi yorumlayabilme",
+        "processComponents": [
+          "Deneme sayısı arttıkça göreli sıklığın (deneysel olasılığın) teorik olasılık etrafında kararlılaşmasını grafik ve tablo verileri üzerinden analiz eder.",
+          "Kümülatif (birikimli) deney verilerinden belirli ara deneme bloklarına ait deneysel olasılıkları geri-hesaplama yoluyla bulur.",
+          "Örnek uzay, olay işlemleri (birleşim, kesişim, tümleyen, fark) ve De Morgan kurallarıyla olasılık denklemleri kurar."
+        ]
+      },
+      {
+        "code": "MAT.10.7.1",
+        "text": "Koşullu olasılık kavramını örnek uzayın daraltılmasıyla ilişkilendirerek iki yönlü tablo, ağaç diyagramı ve sayma modellerinde uygulayabilme",
+        "processComponents": [
+          "$P(B) > 0$ olmak üzere $P(A \\mid B) = \\frac{P(A \\cap B)}{P(B)}$ bağıntısını hem indirgenmiş örnek uzayda hem de cebirsel olay işlemlerinde kullanır.",
+          "İki yönlü çapraz tablolarda satır/sütun koşullu olasılıklarını hesaplar ve alt gruplar birleştirildiğinde oluşan oran değişimlerini (Simpson etkisi) çözümler."
+        ]
+      },
+      {
+        "code": "MAT.10.7.2",
+        "text": "Bağımlı ve bağımsız olayları ayırt edebilme; toplam olasılık ve ters koşullu (Bayes tarzı) çıkarım yapabilme",
+        "processComponents": [
+          "Bağımsızlık ölçütünü ($P(A \\cap B) = P(A)\\cdot P(B)$ veya $P(A \\mid B) = P(A)$) iki yönlü tablo ve cebirsel kısıtlarla test eder; ikili bağımsızlık ile üçlü bağımsızlık farkını ayırt eder.",
+          "Olasılık ağaç diyagramları ve yönlü durum geçiş ağları üzerinden toplam olasılık ve ardışık bilgi güncellemesiyle ters koşullu olasılık hesaplar."
+        ]
+      }
+    ],
+    "tymmBadges": {
+      "kb": [
+        "KB2.4",
+        "KB2.10",
+        "KB2.14",
+        "KB2.16",
+        "KB2.18",
+        "KB3.2"
+      ],
+      "alan": [
+        "MAB1",
+        "MAB2",
+        "MAB3",
+        "MAB4"
+      ],
+      "egilim": [
+        "E1.3",
+        "E2.2",
+        "E3.6",
+        "E3.7"
+      ],
+      "sdb": [
+        "SDB1.2",
+        "SDB2.2",
+        "SDB3.3"
+      ],
+      "ede": [
+        "Dürüstlük",
+        "Sorumluluk",
+        "Sağlıklı Yaşam"
+      ],
+      "okuryazarlik": [
+        "Veri Okuryazarlığı",
+        "Görsel Okuryazarlık",
+        "Bilgi Okuryazarlığı"
+      ]
+    },
+    "keyFormulas": [
+      "Koşullu olasılık ($P(B) > 0$): $P(A \\mid B) = \\frac{P(A \\cap B)}{P(B)}$ ve çarpım kuralı: $P(A \\cap B) = P(B)\\cdot P(A \\mid B)$.",
+      "Olay işlemleri ve De Morgan: $P(A \\cup B) = P(A) + P(B) - P(A \\cap B)$ ve $P(A' \\cap B') = 1 - P(A \\cup B)$.",
+      "Bağımsız olaylar: $P(A \\cap B) = P(A)\\cdot P(B) \\iff P(A \\mid B) = P(A)$; ayrıca $A$ ile $B$ bağımsızsa $(A, B')$, $(A', B)$ ve $(A', B')$ çiftleri de bağımsızdır.",
+      "Toplam olasılık ve ters koşullu çıkarım (Bayes): $B_1, B_2, \\dots, B_k$ örnek uzayın ayrık bölünümü ise $P(A) = \\sum_{i=1}^{k} P(B_i)P(A \\mid B_i)$ ve $P(B_j \\mid A) = \\frac{P(B_j)P(A \\mid B_j)}{P(A)}$."
+    ],
+    "trapNotes": [
+      "$P(A \\mid B)$ ile $P(B \\mid A)$ genellikle eşit değildir: tıbbi testlerde duyarlılık $P(T^+ \\mid H)$ yüksek olsa bile hastalık prevalansı $P(H)$ düşükse pozitif kestirim değeri $P(H \\mid T^+)$ düşük kalabilir.",
+      "Ayrık (kesişimi boş) iki olayın olasılıkları sıfırdan büyükse bu olaylar bağımsız olamaz; çünkü $P(A \\cap B) = 0 \\ne P(A)\\cdot P(B)$ olur.",
+      "Üç olayın ikişer ikişer bağımsız olması, üçünün birlikte (karşılıklı) bağımsız olmasını garanti etmez; $P(A \\cap B \\cap C) = P(A)P(B)P(C)$ ayrıca sağlanmalıdır.",
+      "İki yönlü tablolarda alt grupların örneklem büyüklükleri dengesizse, her alt grupta üstün görünen bir seçenek toplam tabloda geride kalabilir (Simpson etkisi)."
+    ]
+  },
+  "tests": [
+    {
+      "tier": 1,
+      "title": "BASAMAK 1 · HIZLI SÜREÇ GİRİŞİ",
+      "subtitle": "Olay İşlemleri, İndirgenmiş Örnek Uzay ve Temel Bağımsızlık",
+      "questions": [
+        {
+          "id": "MAT-08-01",
+          "tier": 1,
+          "tymmCodes": [
+            "KB2.4",
+            "MAB1",
+            "E3.7"
+          ],
+          "contextTag": "De Morgan & Koşullu Olasılık",
+          "stem": "Bir $E$ örnek uzayına ait $A$ ve $B$ olayları için $P(A') = \\frac{2}{5}$, $P(B) = \\frac{1}{2}$ ve $P(A' \\cap B') = \\frac{1}{4}$ veriliyor. Buna göre $P(A \\mid B)$ koşullu olasılığı kaçtır?",
+          "options": {
+            "A": "$\\frac{7}{20}$",
+            "B": "$\\frac{1}{2}$",
+            "C": "$\\frac{7}{10}$",
+            "D": "$\\frac{7}{12}$",
+            "E": "$\\frac{3}{5}$"
+          },
+          "answer": "C",
+          "solution": "Önce tümleyen özelliğinden $P(A) = 1 - P(A') = 1 - \\frac{2}{5} = \\frac{3}{5}$ bulunur. De Morgan kuralına göre $A' \\cap B' = (A \\cup B)'$ olduğundan $P(A \\cup B) = 1 - P(A' \\cap B') = 1 - \\frac{1}{4} = \\frac{3}{4}$ elde edilir. Birleşim formülünden $P(A \\cap B) = P(A) + P(B) - P(A \\cup B) = \\frac{3}{5} + \\frac{1}{2} - \\frac{3}{4} = \\frac{12 + 10 - 15}{20} = \\frac{7}{20}$ olur. Son olarak koşullu olasılık tanımından $P(A \\mid B) = \\frac{P(A \\cap B)}{P(B)} = \\frac{7/20}{1/2} = \\frac{7}{10}$ bulunur.",
+          "trapNote": "$P(A \\mid B)$ hesaplanırken paydaya $P(A)$ yazılırsa $P(B \\mid A) = \\frac{7}{12}$ elde edilir; payda her zaman bilinen koşul olayı $P(B)$ olmalıdır.",
+          "verifyRef": "verify_mat_08_01"
+        },
+        {
+          "id": "MAT-08-02",
+          "tier": 1,
+          "tymmCodes": [
+            "KB2.10",
+            "MAB1",
+            "E3.6"
+          ],
+          "contextTag": "Bağımsız Sensörler & Koşullu Olasılık",
+          "stem": "Bir kimya laboratuvarında birbirinden bağımsız çalışan $S_1$ ve $S_2$ gaz dedektörleri, gerçekleşen bir sızıntıyı sırasıyla $\\frac{3}{4}$ ve $\\frac{2}{3}$ olasılıkla algılamaktadır. Bir sızıntı anında en az bir dedektörün uyarı verdiği bilindiğine göre, yalnızca bir dedektörün uyarı vermiş olma olasılığı kaçtır?",
+          "options": {
+            "A": "$\\frac{5}{11}$",
+            "B": "$\\frac{5}{12}$",
+            "C": "$\\frac{1}{2}$",
+            "D": "$\\frac{6}{11}$",
+            "E": "$\\frac{7}{11}$"
+          },
+          "answer": "A",
+          "solution": "$S_1$ ve $S_2$ bağımsız olduğundan her ikisinin de uyarı vermeme olasılığı $P(S_1' \\cap S_2') = \\left(1 - \\frac{3}{4}\\right)\\left(1 - \\frac{2}{3}\\right) = \\frac{1}{4}\\cdot\\frac{1}{3} = \\frac{1}{12}$ olur. Dolayısıyla en az birinin uyarı verme olasılığı $P(S_1 \\cup S_2) = 1 - \\frac{1}{12} = \\frac{11}{12}$ bulunur. Yalnızca bir dedektörün uyarı verme olasılığı $P(S_1 \\cap S_2') + P(S_1' \\cap S_2) = \\frac{3}{4}\\cdot\\frac{1}{3} + \\frac{1}{4}\\cdot\\frac{2}{3} = \\frac{3}{12} + \\frac{2}{12} = \\frac{5}{12}$ olur. Koşullu olasılık tanımıyla istenen olasılık $\\frac{5/12}{11/12} = \\frac{5}{11}$ olarak bulunur.",
+          "trapNote": "Yalnızca bir dedektörün uyarması olasılığı olan $\\frac{5}{12}$ değerini, 'en az birinin uyardığı bilindiğine göre' koşulunun olasılığı $\\frac{11}{12}$ ile bölmeyi unutmayın.",
+          "verifyRef": "verify_mat_08_02"
+        },
+        {
+          "id": "MAT-08-03",
+          "tier": 1,
+          "tymmCodes": [
+            "KB2.14",
+            "MAB2",
+            "E3.7"
+          ],
+          "contextTag": "İndirgenmiş Örnek Uzay",
+          "stem": "Hilesiz iki standart zar aynı anda atılıyor. Üst yüze gelen iki sayının toplamının çift olduğu ve çarpımlarının 12'den büyük olduğu bilindiğine göre, bu iki sayıdan en az birinin tek olma olasılığı kaçtır?",
+          "options": {
+            "A": "$\\frac{1}{3}$",
+            "B": "$\\frac{2}{5}$",
+            "C": "$\\frac{4}{9}$",
+            "D": "$\\frac{4}{7}$",
+            "E": "$\\frac{3}{7}$"
+          },
+          "answer": "E",
+          "solution": "İki zar atışında eş olasılıklı örnek uzay 36 sıralı $(a, b)$ ikilisinden oluşur. Toplamın çift olması için iki sayı ya ikisi de çift ya da ikisi de tek olmalıdır. İkisi de çift iken $a \\cdot b > 12$ koşulunu sağlayan ikililer: $(4, 4)$, $(4, 6)$, $(6, 4)$ ve $(6, 6)$ olmak üzere 4 tanedir ($(2, 6)$ ve $(6, 2)$ ikililerinin çarpımı 12 olduğundan $12$'den büyük değildir). İkisi de tek iken $a \\cdot b > 12$ koşulunu sağlayan ikililer: $(3, 5)$, $(5, 3)$ ve $(5, 5)$ olmak üzere 3 tanedir. İndirgenmiş örnek uzayda toplam $4 + 3 = 7$ eş olasılıklı sonuç vardır ve bunların 3'ünde en az bir sayı (dolayısıyla ikisi de) tektir. İstenen koşullu olasılık $\\frac{3}{7}$ bulunur.",
+          "trapNote": "Çarpımın 12'den büyük olması kesin eşitsizlik ($a\\cdot b > 12$) gerektirir; $(2,6)$ ve $(6,2)$ ikililerini dahil etmek veya sıralı ikili yerine sırasız küme saymak hatalı sonuç verir.",
+          "verifyRef": "verify_mat_08_03"
+        }
+      ]
+    },
+    {
+      "tier": 2,
+      "title": "BASAMAK 2 · BAĞLAM, DENEY VE VERİ",
+      "subtitle": "Deneysel-Teorik Veri Grafikleri, İki Yönlü Tablolar ve Ağaç Diyagramları",
+      "questions": [
+        {
+          "id": "MAT-08-04",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.10",
+            "MAB3",
+            "Veri Okuryazarlığı",
+            "Görsel Okuryazarlık"
+          ],
+          "contextTag": "Deneysel vs Teorik Olasılık Grafiği",
+          "stem": "Dört farklı renk bölgesine ayrılmış bir çark toplam 200 kez çevriliyor. Aşağıdaki sütun grafiğinde her rengin 200 denemedeki deneysel (gözlenen) ve teorik (beklenen) gelme sayıları gösterilmiştir. Çarkın Mavi veya Mor bölgede durması olayı $K$ ile gösterildiğine göre, $K$ olayının gerçekleşmediği bilindiğinde çarkın Yeşil bölgede durmasının deneysel koşullu olasılığı ($p_1$) ile teorik koşullu olasılığı ($p_2$) arasındaki $p_1 - p_2$ farkı kaçtır?",
+          "svgSpec": {
+            "type": "groupedBarChart",
+            "title": "200 Çark Denemesinde Deneysel ve Teorik Gelme Sayıları",
+            "width": 350,
+            "height": 195,
+            "maxY": 90,
+            "stepY": 15,
+            "unit": "Adet (N=200)",
+            "categories": [
+              "Mavi",
+              "Yeşil",
+              "Turuncu",
+              "Mor"
+            ],
+            "series": [
+              {
+                "name": "Deneysel",
+                "color": "#1D4ED8",
+                "values": [
+                  65,
+                  75,
+                  45,
+                  15
+                ]
+              },
+              {
+                "name": "Teorik",
+                "color": "#94A3B8",
+                "values": [
+                  80,
+                  60,
+                  40,
+                  20
+                ]
+              }
+            ]
+          },
+          "options": {
+            "A": "$\\frac{1}{80}$",
+            "B": "$\\frac{1}{40}$",
+            "C": "$\\frac{3}{80}$",
+            "D": "$\\frac{3}{40}$",
+            "E": "$\\frac{3}{20}$"
+          },
+          "answer": "B",
+          "solution": "$K = \\{\\text{Mavi}, \\text{Mor}\\}$ olayının gerçekleşmemesi, $K' = \\{\\text{Yeşil}, \\text{Turuncu}\\}$ olayının gerçekleşmesi anlamına gelir. Deneysel verilerde Yeşil 75, Turuncu 45 kez gözlendiğinden $n_{\\text{den}}(K') = 75 + 45 = 120$ olur ve $p_1 = \\frac{75}{120} = \\frac{5}{8}$ bulunur. Teorik verilerde Yeşil 60, Turuncu 40 beklendiğinden $n_{\\text{teo}}(K') = 60 + 40 = 100$ olur ve $p_2 = \\frac{60}{100} = \\frac{3}{5}$ elde edilir. İki koşullu olasılığın farkı $p_1 - p_2 = \\frac{5}{8} - \\frac{3}{5} = \\frac{25 - 24}{40} = \\frac{1}{40}$ bulunur.",
+          "trapNote": "Koşulu ihmal edip Yeşil frekans farkını toplam 200'e bölmek ($\\frac{75-60}{200}=\\frac{3}{40}$) koşullu örnek uzayların (120 ve 100) farklı olduğunu gözden kaçırmaktır.",
+          "verifyRef": "verify_mat_08_04"
+        },
+        {
+          "id": "MAT-08-05",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.14",
+            "MAB3",
+            "Veri Okuryazarlığı",
+            "Görsel Okuryazarlık"
+          ],
+          "contextTag": "Kümülatif Deneysel Olasılık Eğrisi",
+          "stem": "Bir biyokimya laboratuvarında yeni sentezlenen bir enzimin tepkime verme deneysel olasılığı, toplam deneme sayısı $N$ arttıkça kümülatif (ilk $N$ denemedeki toplam) yüzde olarak ölçülmüş ve aşağıdaki çizgi grafiğinde verilmiştir (kesikli çizgi teorik olasılık olan %40 düzeyini göstermektedir). Buna göre 201. denemeden 500. denemeye kadar (201 ve 500 dahil) gerçekleştirilen son 300 denemede enzimin tepkime verme deneysel olasılığı kaçtır?",
+          "svgSpec": {
+            "type": "lineChart",
+            "title": "Deneme Sayısına Göre Kümülatif Deneysel Olasılık",
+            "width": 350,
+            "height": 195,
+            "minY": 35,
+            "maxY": 60,
+            "stepY": 5,
+            "unit": "Olasılık (%)",
+            "categories": [
+              "N=50",
+              "N=100",
+              "N=200",
+              "N=400",
+              "N=500"
+            ],
+            "series": [
+              {
+                "name": "Deneysel (%)",
+                "color": "#1D4ED8",
+                "values": [
+                  58,
+                  52,
+                  48,
+                  44,
+                  42
+                ]
+              },
+              {
+                "name": "Teorik (%)",
+                "color": "#DC2626",
+                "dashed": true,
+                "values": [
+                  40,
+                  40,
+                  40,
+                  40,
+                  40
+                ]
+              }
+            ]
+          },
+          "options": {
+            "A": "$\\frac{17}{50}$",
+            "B": "$\\frac{2}{5}$",
+            "C": "$\\frac{21}{50}$",
+            "D": "$\\frac{19}{50}$",
+            "E": "$\\frac{9}{20}$"
+          },
+          "answer": "D",
+          "solution": "Grafikteki değerler ilk $N$ denemeye ait kümülatif yüzdelerdir. İlk 200 denemedeki tepkime sayısı $200 \\times \\frac{48}{100} = 96$, ilk 500 denemedeki toplam tepkime sayısı ise $500 \\times \\frac{42}{100} = 210$ olarak bulunur. Dolayısıyla 201. ile 500. deneme arasındaki 300 denemede gözlenen tepkime sayısı $210 - 96 = 114$ olur. Bu aralıktaki deneysel olasılık $\\frac{114}{300} = \\frac{19}{50}$ (%38) olarak hesaplanır.",
+          "trapNote": "$N=200$'deki %48 ile $N=500$'deki %42'nin aritmetik ortalamasını (%45 = $\\frac{9}{20}$) almak veya yalnızca 401..500 bloğunu ($\\frac{34}{100} = \\frac{17}{50}$) hesaplamak kümülatif yapıyı bozar.",
+          "verifyRef": "verify_mat_08_05"
+        },
+        {
+          "id": "MAT-08-06",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.16",
+            "MAB1",
+            "Veri Okuryazarlığı"
+          ],
+          "contextTag": "İki Yönlü Tablo & Bağımsızlık Testi",
+          "stem": "Bir fen lisesindeki 150 öğrencinin sınıf düzeyi ile seçtikleri tek atölyeye (Yapay Zeka veya Siber Güvenlik) göre dağılımı aşağıdaki iki yönlü tabloda verilmiştir. Bu okuldan rastgele seçilen bir öğrencinin 9. sınıf olması olayı ile Yapay Zeka atölyesini seçmesi olayı bağımsız olduğuna göre, Siber Güvenlik atölyesinde olduğu bilinen bir öğrencinin 10. sınıf olma olasılığı kaçtır?",
+          "table": {
+            "headers": [
+              "Sınıf Düzeyi",
+              "Yapay Zeka (YZ)",
+              "Siber Güvenlik (SG)",
+              "Toplam"
+            ],
+            "rows": [
+              [
+                "9. Sınıf",
+                "$x$",
+                "$24$",
+                "$x + 24$"
+              ],
+              [
+                "10. Sınıf",
+                "$54$",
+                "$y$",
+                "$54 + y$"
+              ],
+              [
+                "Toplam",
+                "$x + 54$",
+                "$24 + y$",
+                "$150$"
+              ]
+            ]
+          },
+          "options": {
+            "A": "$\\frac{6}{25}$",
+            "B": "$\\frac{3}{5}$",
+            "C": "$\\frac{2}{5}$",
+            "D": "$\\frac{9}{25}$",
+            "E": "$\\frac{18}{25}$"
+          },
+          "answer": "B",
+          "solution": "Toplam öğrenci sayısından $x + 24 + 54 + y = 150 \\implies x + y = 72$ bulunur. 9. sınıf olma ile YZ seçme bağımsız olduğundan $P(9 \\cap \\text{YZ}) = P(9)\\cdot P(\\text{YZ}) \\implies \\frac{x}{150} = \\frac{x+24}{150}\\cdot\\frac{x+54}{150}$ yazılır. Bu ifade $2\\times 2$ tablolarda çapraz çarpım eşitliğine denktir: $x \\cdot y = 24 \\cdot 54 = 1296$. $x + y = 72$ ve $xy = 1296$ denklem sisteminde $(x - y)^2 = 72^2 - 4\\cdot 1296 = 5184 - 5184 = 0$ olduğundan tek çözüm $x = y = 36$ elde edilir. Buna göre Siber Güvenlik seçen $24 + 36 = 60$ öğrencinin 36'sı 10. sınıftır ve $P(\\text{10. Sınıf} \\mid \\text{SG}) = \\frac{36}{60} = \\frac{3}{5}$ bulunur.",
+          "trapNote": "$P(\\text{10. Sınıf} \\mid \\text{SG}) = \\frac{36}{60} = \\frac{3}{5}$ yerine $P(\\text{SG} \\mid \\text{10. Sınıf}) = \\frac{36}{90} = \\frac{2}{5}$ veya koşulsuz $P(10 \\cap \\text{SG}) = \\frac{6}{25}$ hesaplanmamalıdır.",
+          "verifyRef": "verify_mat_08_06"
+        },
+        {
+          "id": "MAT-08-07",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.10",
+            "MAB2",
+            "MAB3",
+            "Görsel Okuryazarlık"
+          ],
+          "contextTag": "Ağaç Diyagramı & Ters Koşullu Çıkarım",
+          "stem": "Bir mikroçip fabrikasında günlük üretimin tamamı $A$, $B$ ve $C$ üretim hatlarında yapılmakta ve her işlemci kalite kontrol sonucunda Onaylı ($O_1, O_2, O_3$) ya da Kusurlu ($K_1, K_2, K_3$) olarak sınıflandırılmaktadır. Aşağıdaki olasılık ağaç diyagramında her dalın gerçekleşme olasılığı okların üzerinde verilmiştir. Fabrikadan rastgele seçilen bir işlemcinin kusurlu olduğu bilindiğine göre, bu işlemcinin $A$ hattında üretilmiş olma olasılığı kaçtır?",
+          "svgSpec": {
+            "type": "dagGraph",
+            "title": "Üretim Hatları Kalite Kontrol Olasılık Ağacı",
+            "width": 360,
+            "height": 280,
+            "nodeRadius": 15,
+            "nodes": [
+              {
+                "id": "S",
+                "label": "Üretim",
+                "pill": true,
+                "x": 42,
+                "y": 140,
+                "rx": 28
+              },
+              {
+                "id": "A",
+                "label": "A",
+                "x": 162,
+                "y": 47
+              },
+              {
+                "id": "B",
+                "label": "B",
+                "x": 162,
+                "y": 140
+              },
+              {
+                "id": "C",
+                "label": "C",
+                "x": 162,
+                "y": 233
+              },
+              {
+                "id": "O1",
+                "label": "O1",
+                "x": 318,
+                "y": 22
+              },
+              {
+                "id": "K1",
+                "label": "K1",
+                "x": 318,
+                "y": 72
+              },
+              {
+                "id": "O2",
+                "label": "O2",
+                "x": 318,
+                "y": 115
+              },
+              {
+                "id": "K2",
+                "label": "K2",
+                "x": 318,
+                "y": 165
+              },
+              {
+                "id": "O3",
+                "label": "O3",
+                "x": 318,
+                "y": 208
+              },
+              {
+                "id": "K3",
+                "label": "K3",
+                "x": 318,
+                "y": 258
+              }
+            ],
+            "edges": [
+              {
+                "from": "S",
+                "to": "A",
+                "weight": "0.5",
+                "labelT": 0.52
+              },
+              {
+                "from": "S",
+                "to": "B",
+                "weight": "0.3",
+                "labelT": 0.52
+              },
+              {
+                "from": "S",
+                "to": "C",
+                "weight": "0.2",
+                "labelT": 0.52
+              },
+              {
+                "from": "A",
+                "to": "O1",
+                "weight": "0.9",
+                "labelT": 0.55
+              },
+              {
+                "from": "A",
+                "to": "K1",
+                "weight": "0.1",
+                "labelT": 0.55
+              },
+              {
+                "from": "B",
+                "to": "O2",
+                "weight": "0.8",
+                "labelT": 0.55
+              },
+              {
+                "from": "B",
+                "to": "K2",
+                "weight": "0.2",
+                "labelT": 0.55
+              },
+              {
+                "from": "C",
+                "to": "O3",
+                "weight": "0.7",
+                "labelT": 0.55
+              },
+              {
+                "from": "C",
+                "to": "K3",
+                "weight": "0.3",
+                "labelT": 0.55
+              }
+            ]
+          },
+          "options": {
+            "A": "$\\frac{1}{6}$",
+            "B": "$\\frac{1}{20}$",
+            "C": "$\\frac{6}{17}$",
+            "D": "$\\frac{5}{17}$",
+            "E": "$\\frac{1}{2}$"
+          },
+          "answer": "D",
+          "solution": "Ağaç diyagramındaki kusurlu dalların birleşik olasılıkları çarpım kuralıyla hesaplanır: $P(A \\cap K) = 0{,}5 \\times 0{,}1 = 0{,}05$, $P(B \\cap K) = 0{,}3 \\times 0{,}2 = 0{,}06$ ve $P(C \\cap K) = 0{,}2 \\times 0{,}3 = 0{,}06$. Toplam olasılık kuralından $P(K) = 0{,}05 + 0{,}06 + 0{,}06 = 0{,}17$ elde edilir. Bayes tarzı ters koşullu olasılıkla $P(A \\mid K) = \\frac{P(A \\cap K)}{P(K)} = \\frac{0{,}05}{0{,}17} = \\frac{5}{17}$ bulunur.",
+          "trapNote": "Hatların üretim paylarını ($0{,}5$; $0{,}3$; $0{,}2$) yok sayarak yalnızca hata oranlarını oranlamak ($\\frac{0{,}1}{0{,}1+0{,}2+0{,}3}=\\frac{1}{6}$) klasik temel oran ihmalidir.",
+          "verifyRef": "verify_mat_08_07"
+        },
+        {
+          "id": "MAT-08-08",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.14",
+            "MAB2",
+            "E3.7"
+          ],
+          "contextTag": "Yerine Koymasız Çekiliş & Koşullu Olasılık",
+          "stem": "Bir deney kutusunda özdeş görünümlü 5 kırmızı, 4 mavi ve 3 sarı bilye bulunmaktadır. Kutudan art arda ve yerine koymadan 3 bilye çekiliyor. Çekilen bu 3 bilyenin tam olarak iki farklı renkte olduğu bilindiğine göre, bu bilyeler arasında hiç sarı bilye bulunmama olasılığı kaçtır?",
+          "options": {
+            "A": "$\\frac{7}{22}$",
+            "B": "$\\frac{21}{55}$",
+            "C": "$\\frac{15}{29}$",
+            "D": "$\\frac{12}{29}$",
+            "E": "$\\frac{14}{29}$"
+          },
+          "answer": "E",
+          "solution": "Yerine koymadan 3 bilye seçimi $\\binom{12}{3} = 220$ eş olasılıklı üçlü oluşturur. Hepsinin aynı renkte olma sayısı $\\binom{5}{3} + \\binom{4}{3} + \\binom{3}{3} = 10 + 4 + 1 = 15$, üçünün de farklı renkte olma sayısı $5 \\times 4 \\times 3 = 60$ tanedir. Dolayısıyla tam olarak iki farklı renk içeren üçlü sayısı $220 - 15 - 60 = 145$ olur. Hiç sarı içermeyen ve tam iki renkli üçlüler yalnızca kırmızı ve maviden oluşur: $\\binom{5}{2}\\binom{4}{1} + \\binom{5}{1}\\binom{4}{2} = 10\\cdot 4 + 5\\cdot 6 = 40 + 30 = 70$. İstenen koşullu olasılık $\\frac{70}{145} = \\frac{14}{29}$ bulunur.",
+          "trapNote": "Sarı içermeyen tüm üçlüleri ($\\binom{9}{3}=84$) paya yazmak, 3 kırmızı ve 3 mavi gibi tek renkli durumları hatalı biçimde dahil etmek demektir.",
+          "verifyRef": "verify_mat_08_08"
+        },
+        {
+          "id": "MAT-08-09",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.10",
+            "MAB3",
+            "Veri Okuryazarlığı",
+            "Sağlıklı Yaşam"
+          ],
+          "contextTag": "Klinik Tarama Verisi & Kestirim Değeri",
+          "stem": "Bir hastanede 500 kişilik bir tarama grubuna uygulanan hızlı tanı testinin kesin laboratuvar sonuçlarıyla karşılaştırması aşağıdaki iki yönlü tabloda özetlenmiştir. Bu verilere göre testin duyarlılığı olan $P(T^+ \\mid H)$ ile pozitif kestirim değeri olan $P(H \\mid T^+)$ arasındaki $P(T^+ \\mid H) - P(H \\mid T^+)$ farkı kaçtır?",
+          "table": {
+            "headers": [
+              "Klinik Durum",
+              "Test Pozitif ($T^+$)",
+              "Test Negatif ($T^-$)",
+              "Toplam"
+            ],
+            "rows": [
+              [
+                "Hasta ($H$)",
+                "$36$",
+                "$4$",
+                "$40$"
+              ],
+              [
+                "Sağlıklı ($H'$)",
+                "$44$",
+                "$416$",
+                "$460$"
+              ],
+              [
+                "Toplam",
+                "$80$",
+                "$420$",
+                "$500$"
+              ]
+            ]
+          },
+          "options": {
+            "A": "$\\frac{9}{20}$",
+            "B": "$\\frac{1}{10}$",
+            "C": "$\\frac{9}{25}$",
+            "D": "$\\frac{11}{20}$",
+            "E": "$\\frac{19}{20}$"
+          },
+          "answer": "A",
+          "solution": "Tablodan gerçek hasta sayısı $s(H) = 40$, test pozitif sayısı $s(T^+) = 80$ ve hem hasta hem pozitif kişi sayısı $s(H \\cap T^+) = 36$ olarak okunur. Testin duyarlılığı $P(T^+ \\mid H) = \\frac{36}{40} = \\frac{9}{10}$, pozitif kestirim değeri ise $P(H \\mid T^+) = \\frac{36}{80} = \\frac{9}{20}$ bulunur. İki koşullu olasılık arasındaki fark $\\frac{9}{10} - \\frac{9}{20} = \\frac{9}{20}$ (%45 puan) olur.",
+          "trapNote": "$P(T^+ \\mid H)$ için satır toplamına ($40$), $P(H \\mid T^+)$ için sütun toplamına ($80$) bölünmelidir; yanlış pozitif oranı $\\frac{44}{80} = \\frac{11}{20}$ ile karıştırılmamalıdır.",
+          "verifyRef": "verify_mat_08_09"
+        },
+        {
+          "id": "MAT-08-10",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.14",
+            "KB2.16",
+            "MAB2",
+            "E3.7"
+          ],
+          "contextTag": "İki Aşamalı Kutu Aktarımı & Bayes",
+          "stem": "A kutusunda 4 beyaz ve 2 siyah; B kutusunda 3 beyaz ve 5 siyah özdeş top vardır. Önce A kutusundan rastgele 2 top aynı anda çekilip renklerine bakılmadan B kutusuna atılıyor. Ardından B kutusundan rastgele 1 top çekiliyor. B kutusundan çekilen bu topun beyaz olduğu bilindiğine göre, A kutusundan B kutusuna aktarılan 2 topun aynı renkte olma olasılığı kaçtır?",
+          "options": {
+            "A": "$\\frac{11}{50}$",
+            "B": "$\\frac{6}{13}$",
+            "C": "$\\frac{33}{65}$",
+            "D": "$\\frac{7}{15}$",
+            "E": "$\\frac{32}{65}$"
+          },
+          "answer": "C",
+          "solution": "A kutusundaki 6 toptan 2 top $\\binom{6}{2} = 15$ eş olasılıklı yolla seçilir ve B kutusunda 10 top olur: 1) 2 beyaz aktarımı ($C_1$): $\\binom{4}{2}=6$ yol, $P(C_1)=\\frac{6}{15}$; B'de 5 beyaz olur ve $P(W_B \\mid C_1)=\\frac{5}{10}$. 2) 1 beyaz 1 siyah aktarımı ($C_2$): $4\\cdot 2=8$ yol, $P(C_2)=\\frac{8}{15}$; B'de 4 beyaz olur ve $P(W_B \\mid C_2)=\\frac{4}{10}$. 3) 2 siyah aktarımı ($C_3$): $\\binom{2}{2}=1$ yol, $P(C_3)=\\frac{1}{15}$; B'de 3 beyaz olur ve $P(W_B \\mid C_3)=\\frac{3}{10}$. Toplam olasılık: $P(W_B) = \\frac{6\\cdot 5 + 8\\cdot 4 + 1\\cdot 3}{150} = \\frac{30 + 32 + 3}{150} = \\frac{65}{150}$. Aynı renkte aktarım $C_1 \\cup C_3$ olduğundan $P((C_1 \\cup C_3) \\cap W_B) = \\frac{30 + 3}{150} = \\frac{33}{150}$ olur. İstenen koşullu olasılık $\\frac{33/150}{65/150} = \\frac{33}{65}$ bulunur.",
+          "trapNote": "'Aynı renkte' koşulunda yalnızca 2 beyaz aktarımını ($30/65 = 6/13$) almak, 2 siyah aktarımının ($3/65$) da aynı renkli olduğunu gözden kaçırmaktır.",
+          "verifyRef": "verify_mat_08_10"
+        }
+      ]
+    },
+    {
+      "tier": 3,
+      "title": "BASAMAK 3 · 2028 ÖSYM TAVAN VE ZENGİNLEŞTİRME",
+      "subtitle": "İleri Bağımsızlık Analizi, Simpson Etkisi, Olasılıksal Ağlar ve Ardışık Bayes",
+      "questions": [
+        {
+          "id": "MAT-08-11",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.16",
+            "KB2.18",
+            "MAB1",
+            "E3.6"
+          ],
+          "contextTag": "İkili ve Üçlü Bağımsızlık Ayrımı",
+          "stem": "Hilesiz iki madeni para aynı anda atılıyor ve eş olasılıklı örnek uzay $E = \\{YY, YT, TY, TT\\}$ olarak tanımlanıyor. Bu uzayda $A = \\{YY, YT\\}$ (ilk para yazı), $B = \\{YY, TY\\}$ (ikinci para yazı) ve $C = \\{YY, TT\\}$ (iki paranın yüzü aynı) olayları veriliyor. Buna göre aşağıdaki yargılardan hangileri doğrudur?\nI. $A$, $B$ ve $C$ olayları ikişer ikişer bağımsızdır.\nII. $P(C \\mid A \\cap B) = P(C)$ eşitliği sağlanır.\nIII. $P(A \\cup B \\mid C) = \\frac{1}{2}$ eşitliği sağlanır.",
+          "options": {
+            "A": "Yalnız I",
+            "B": "I ve II",
+            "C": "II ve III",
+            "D": "I ve III",
+            "E": "I, II ve III"
+          },
+          "answer": "D",
+          "solution": "$P(A) = P(B) = P(C) = \\frac{2}{4} = \\frac{1}{2}$ değerine eşittir. İkili kesişimler $A \\cap B = A \\cap C = B \\cap C = \\{YY\\}$ olduğundan hepsinin olasılığı $\\frac{1}{4} = \\frac{1}{2}\\cdot\\frac{1}{2}$ olur; dolayısıyla I. yargı doğrudur (ikişer ikişer bağımsızdırlar). Ancak $A \\cap B = \\{YY\\} \\subset C$ olduğundan $P(C \\mid A \\cap B) = \\frac{P(\\{YY\\})}{P(\\{YY\\})} = 1 \\ne \\frac{1}{2} = P(C)$ olur (çünkü $P(A \\cap B \\cap C) = \\frac{1}{4} \\ne \\frac{1}{8}$); yani II. yargı yanlıştır. Son olarak $A \\cup B = \\{YY, YT, TY\\}$ ve $(A \\cup B) \\cap C = \\{YY\\}$ olduğundan $P(A \\cup B \\mid C) = \\frac{1/4}{2/4} = \\frac{1}{2}$ bulunur ve III. yargı doğrudur. Doğru yargılar I ve III'tür.",
+          "trapNote": "Üç olayın ikişer ikişer bağımsız olması, $C$'nin $A \\cap B$ veya $A \\cup B$ ile bağımsız olmasını sağlamaz; III. yargıda $P(A \\cup B) = \\frac{3}{4}$ değerini doğrudan almak hataya yol açar.",
+          "verifyRef": "verify_mat_08_11"
+        },
+        {
+          "id": "MAT-08-12",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.14",
+            "KB3.2",
+            "MAB3",
+            "Veri Okuryazarlığı"
+          ],
+          "contextTag": "Simpson Etkisi & Koşullu Oran Dengeleme",
+          "stem": "İki farklı tedavi protokolünün ($X$ ve $Y$) Hafif Evre ve Ağır Evre hastalarındaki iyileşme sayıları aşağıdaki tabloda verilmiştir. Tablo incelendiğinde $X$ protokolü hem Hafif Evrede (%90 > %85) hem de Ağır Evrede (%40 > %30) daha yüksek iyileşme olasılığına sahip olmasına rağmen, tüm hastalar birleştirildiğinde $Y$ protokolünün genel iyileşme olasılığı daha yüksek çıkmaktadır. $X$ protokolünün her iki evredeki iyileşme oranları (%90 ve %40) ile Ağır Evre hasta sayısı (80) sabit kalmak koşuluyla, $X$'in genel iyileşme olasılığının $Y$'nin mevcut genel iyileşme olasılığına eşitlenmesi için $X$ protokolündeki Hafif Evre hasta sayısı kaç kişi artırılmalıdır?",
+          "table": {
+            "headers": [
+              "Hastalık Evresi",
+              "Protokol $X$ (İyileşen / Toplam)",
+              "Protokol $Y$ (İyileşen / Toplam)"
+            ],
+            "rows": [
+              [
+                "Hafif Evre",
+                "$18 / 20$",
+                "$68 / 80$"
+              ],
+              [
+                "Ağır Evre",
+                "$32 / 80$",
+                "$6 / 20$"
+              ],
+              [
+                "Genel Toplam",
+                "$50 / 100$",
+                "$74 / 100$"
+              ]
+            ]
+          },
+          "options": {
+            "A": "150",
+            "B": "120",
+            "C": "160",
+            "D": "170",
+            "E": "200"
+          },
+          "answer": "A",
+          "solution": "Mevcut tabloda $P(\\text{İyileşme} \\mid Y) = \\frac{68+6}{80+20} = \\frac{74}{100} = 0{,}74$ ve $P(\\text{İyileşme} \\mid X) = \\frac{18+32}{20+80} = \\frac{50}{100} = 0{,}50$ değerindedir. $X$ protokolündeki yeni Hafif Evre hasta sayısına $n$ diyelim. Hafif Evre iyileşme oranı $\\%90$ sabit kaldığından iyileşen hasta sayısı $0{,}90 n$ olur; Ağır Evrede ise 80 hastadan 32'si iyileşmeye devam eder. Genel iyileşme olasılığının $0{,}74$ olması için $\\frac{32 + 0{,}90n}{80 + n} = 0{,}74$ denklemi kurulur. Buradan $32 + 0{,}90n = 59{,}2 + 0{,}74n \\implies 0{,}16n = 27{,}2 \\implies n = 170$ bulunur (kontrol: $\\frac{32 + 153}{80 + 170} = \\frac{185}{250} = 0{,}74$). Başlangıçta 20 Hafif Evre hasta bulunduğundan artış miktarı $170 - 20 = 150$ kişi olur.",
+          "trapNote": "Soruda yeni Hafif Evre hasta sayısı (170) değil, kaç kişi artırılması gerektiği ($170 - 20 = 150$) sorulmaktadır.",
+          "verifyRef": "verify_mat_08_12"
+        },
+        {
+          "id": "MAT-08-13",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.16",
+            "KB3.2",
+            "MAB2",
+            "E3.7"
+          ],
+          "contextTag": "Ardışık Bayes Güncellemesi & Tahmin",
+          "stem": "Bir deney kutusunda dıştan özdeş 5 madeni para vardır: bunlardan 3 tanesi hilesiz ($P(T) = \\frac{1}{2}$), 2 tanesi ise tura gelme olasılığı $\\frac{3}{4}$ olan hileli paralardır. Kutudan rastgele 1 para seçilip art arda 2 kez atıldığında ikisinin de tura geldiği görülüyor. Aynı para 3. kez atıldığında yine tura gelme olasılığı kaçtır?",
+          "options": {
+            "A": "$\\frac{3}{5}$",
+            "B": "$\\frac{5}{8}$",
+            "C": "$\\frac{13}{20}$",
+            "D": "$\\frac{7}{10}$",
+            "E": "$\\frac{3}{4}$"
+          },
+          "answer": "C",
+          "solution": "Hilesiz para seçilmesi $H_0$ ($P(H_0)=\\frac{3}{5}$), hileli para seçilmesi $H_1$ ($P(H_1)=\\frac{2}{5}$) olsun. İlk iki atışın tura ($2T$) gelmesi: $P(H_0 \\cap 2T) = \\frac{3}{5}\\cdot\\left(\\frac{1}{2}\\right)^2 = \\frac{3}{20} = \\frac{6}{40}$ ve $P(H_1 \\cap 2T) = \\frac{2}{5}\\cdot\\left(\\frac{3}{4}\\right)^2 = \\frac{9}{40}$. Toplam $P(2T) = \\frac{6+9}{40} = \\frac{15}{40} = \\frac{3}{8}$ bulunur. Güncellenmiş (sonsal) olasılıklar $P(H_0 \\mid 2T) = \\frac{6}{15} = \\frac{2}{5}$ ve $P(H_1 \\mid 2T) = \\frac{9}{15} = \\frac{3}{5}$ olur. Üçüncü atışın tura gelme olasılığı $P(T_3 \\mid 2T) = \\frac{2}{5}\\cdot\\frac{1}{2} + \\frac{3}{5}\\cdot\\frac{3}{4} = \\frac{1}{5} + \\frac{9}{20} = \\frac{13}{20}$ bulunur (alternatif: $\\frac{P(3T)}{P(2T)} = \\frac{39/160}{3/8} = \\frac{13}{20}$).",
+          "trapNote": "Aynı paranın ardışık atışlarını koşulsuz bağımsız sanıp ilk atış olasılığı olan $\\frac{3}{5}$ değerini işaretlemek, ilk 2 turanın paranın hileli olma ihtimalini artırdığını göz ardı etmektir.",
+          "verifyRef": "verify_mat_08_13"
+        },
+        {
+          "id": "MAT-08-14",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.14",
+            "KB2.18",
+            "MAB2",
+            "MAB3",
+            "Görsel Okuryazarlık"
+          ],
+          "contextTag": "Olasılıksal Rota Ağı & Koşullu Geçiş",
+          "stem": "Bir otonom kargo dronu başlangıç istasyonu $S$'den ayrılarak aşağıdaki yönlü rota ağı üzerinden hedef istasyonu $T$'ye veya yedek istasyon $Y$'ye ulaşmaktadır. Dron, her düğümde çıkan oklardan birini oklar üzerindeki olasılıklarla ve önceki seçimlerden bağımsız olarak tercih etmektedir. Dronun $T$ hedef istasyonuna ulaştığı bilindiğine göre, bu uçuş sırasında $C$ aktarma düğümünden geçmiş olma olasılığı kaçtır?",
+          "svgSpec": {
+            "type": "dagGraph",
+            "title": "Otonom Dron Olasılıksal Rota Ağı",
+            "width": 360,
+            "height": 210,
+            "nodeRadius": 16,
+            "nodes": [
+              {
+                "id": "S",
+                "label": "S",
+                "x": 40,
+                "y": 105
+              },
+              {
+                "id": "A",
+                "label": "A",
+                "x": 142,
+                "y": 44
+              },
+              {
+                "id": "B",
+                "label": "B",
+                "x": 142,
+                "y": 166
+              },
+              {
+                "id": "C",
+                "label": "C",
+                "x": 236,
+                "y": 105
+              },
+              {
+                "id": "T",
+                "label": "T",
+                "x": 324,
+                "y": 44
+              },
+              {
+                "id": "Y",
+                "label": "Y",
+                "x": 324,
+                "y": 166
+              }
+            ],
+            "edges": [
+              {
+                "from": "S",
+                "to": "A",
+                "weight": "0.6",
+                "labelT": 0.5
+              },
+              {
+                "from": "S",
+                "to": "B",
+                "weight": "0.4",
+                "labelT": 0.5
+              },
+              {
+                "from": "A",
+                "to": "T",
+                "weight": "0.4",
+                "labelT": 0.5
+              },
+              {
+                "from": "A",
+                "to": "C",
+                "weight": "0.6",
+                "labelT": 0.5
+              },
+              {
+                "from": "B",
+                "to": "C",
+                "weight": "0.5",
+                "labelT": 0.5
+              },
+              {
+                "from": "B",
+                "to": "Y",
+                "weight": "0.5",
+                "labelT": 0.5
+              },
+              {
+                "from": "C",
+                "to": "T",
+                "weight": "0.5",
+                "labelT": 0.5
+              },
+              {
+                "from": "C",
+                "to": "Y",
+                "weight": "0.5",
+                "labelT": 0.5
+              }
+            ]
+          },
+          "options": {
+            "A": "$\\frac{7}{25}$",
+            "B": "$\\frac{7}{13}$",
+            "C": "$\\frac{9}{26}$",
+            "D": "$\\frac{6}{13}$",
+            "E": "$\\frac{14}{25}$"
+          },
+          "answer": "B",
+          "solution": "$S$'den $T$'ye ulaşan tüm ayrık rotaların olasılıkları hesaplanır: 1) $S \\to A \\to T$: $0{,}6 \\times 0{,}4 = 0{,}24$; 2) $S \\to A \\to C \\to T$: $0{,}6 \\times 0{,}6 \\times 0{,}5 = 0{,}18$; 3) $S \\to B \\to C \\to T$: $0{,}4 \\times 0{,}5 \\times 0{,}5 = 0{,}10$. Toplam $P(T) = 0{,}24 + 0{,}18 + 0{,}10 = 0{,}52$ olur. $C$ düğümünden geçerek $T$'ye ulaşma olasılığı $P(C \\cap T) = 0{,}18 + 0{,}10 = 0{,}28$ bulunur. Koşullu olasılık tanımından $P(C \\mid T) = \\frac{0{,}28}{0{,}52} = \\frac{28}{52} = \\frac{7}{13}$ elde edilir.",
+          "trapNote": "Yalnızca $S \\to A \\to C \\to T$ rotasını alıp $S \\to B \\to C \\to T$ rotasını unutmak ($\\frac{9}{26}$) veya $P(T)$'ye bölmeden $0{,}28 = \\frac{7}{25}$ bırakmak yaygın hatalardır.",
+          "verifyRef": "verify_mat_08_14"
+        },
+        {
+          "id": "MAT-08-15",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.16",
+            "KB3.2",
+            "MAB1",
+            "MAB2"
+          ],
+          "contextTag": "Bağımsızlık & Cebirsel Kısıt Sistemi",
+          "stem": "Aynı örnek uzaydaki bağımsız $A$ ve $B$ olayları için $P(A \\cap B') = \\frac{1}{4}$, $P(A' \\cap B) = \\frac{1}{6}$ ve $P(A' \\cap B') < \\frac{1}{4}$ koşulları sağlanmaktadır. Buna göre $P(A \\mid A \\cup B)$ koşullu olasılığı kaçtır?",
+          "options": {
+            "A": "$\\frac{6}{11}$",
+            "B": "$\\frac{2}{3}$",
+            "C": "$\\frac{8}{11}$",
+            "D": "$\\frac{3}{4}$",
+            "E": "$\\frac{9}{11}$"
+          },
+          "answer": "E",
+          "solution": "$P(A)=a$ ve $P(B)=b$ diyelim. $A$ ve $B$ bağımsız olduğundan $(A, B')$ ve $(A', B)$ de bağımsızdır: $a(1-b) = \\frac{1}{4}$ ve $(1-a)b = \\frac{1}{6}$. İki eşitlik taraf tarafa çıkarılırsa $a - b = \\frac{1}{4} - \\frac{1}{6} = \\frac{1}{12} \\implies a = b + \\frac{1}{12}$ bulunur. İkinci denklemde yerine yazılırsa $\\left(\\frac{11}{12} - b\\right)b = \\frac{1}{6} \\implies 12b^2 - 11b + 2 = 0 \\implies (3b - 2)(4b - 1) = 0$ elde edilir. İlk kök $b=\\frac{1}{4}, a=\\frac{1}{3}$ için $P(A' \\cap B') = \\frac{2}{3}\\cdot\\frac{3}{4} = \\frac{1}{2} \\not< \\frac{1}{4}$ olduğundan elenir. İkinci kök $b=\\frac{2}{3}, a=\\frac{3}{4}$ için $P(A' \\cap B') = \\frac{1}{4}\\cdot\\frac{1}{3} = \\frac{1}{12} < \\frac{1}{4}$ koşulu sağlanır. Bu durumda $P(A \\cup B) = 1 - \\frac{1}{12} = \\frac{11}{12}$ ve $A \\subset (A \\cup B)$ olduğundan $P(A \\mid A \\cup B) = \\frac{P(A)}{P(A \\cup B)} = \\frac{3/4}{11/12} = \\frac{9}{11}$ bulunur.",
+          "trapNote": "İkinci dereceden denklemin diğer kökü olan $(a,b)=(\\frac{1}{3},\\frac{1}{4})$ seçilirse $\\frac{2}{3}$ çeldiricisi çıkar; $P(A' \\cap B') < \\frac{1}{4}$ eşitsizliği mutlaka kontrol edilmelidir.",
+          "verifyRef": "verify_mat_08_15"
+        },
+        {
+          "id": "MAT-08-16",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.14",
+            "KB2.18",
+            "MAB2",
+            "Veri Okuryazarlığı"
+          ],
+          "contextTag": "Çift Sensörlü Güvenilirlik & Koşullu Bağımsızlık",
+          "stem": "Bir veri merkezinin soğutma sisteminde aşırı ısınma ($I$) her gün $\\frac{1}{10}$ olasılıkla meydana gelmektedir. Sistemi izleyen ve sistemin o günkü durumuna göre birbirinden koşullu bağımsız çalışan $S_1$ ile $S_2$ sensörlerinin uyarı verme olasılıkları aşağıdaki tabloda verilmiştir. Merkezde yalnızca iki sensör birden aynı anda uyarı verdiğinde acil alarm ($K$) devreye girmektedir. Bir gün acil alarmın ($K$) devreye girdiği bilindiğine göre, sistemde gerçekten aşırı ısınma ($I$) yaşanmış olma olasılığı kaçtır?",
+          "table": {
+            "headers": [
+              "Sistem Durumu",
+              "$S_1$ Uyarı Olasılığı",
+              "$S_2$ Uyarı Olasılığı"
+            ],
+            "rows": [
+              [
+                "Aşırı Isınma Var ($I$)",
+                "$\\frac{4}{5}$",
+                "$\\frac{3}{4}$"
+              ],
+              [
+                "Normal Çalışma ($I'$)",
+                "$\\frac{1}{5}$",
+                "$\\frac{1}{10}$"
+              ]
+            ]
+          },
+          "options": {
+            "A": "$\\frac{3}{13}$",
+            "B": "$\\frac{4}{13}$",
+            "C": "$\\frac{10}{13}$",
+            "D": "$\\frac{3}{5}$",
+            "E": "$\\frac{30}{31}$"
+          },
+          "answer": "C",
+          "solution": "$P(I) = \\frac{1}{10}$ ve $P(I') = \\frac{9}{10}$ veriliyor. Koşullu bağımsızlık gereği, aşırı ısınma varken her iki sensörün birden uyarma olasılığı $P(K \\mid I) = \\frac{4}{5}\\cdot\\frac{3}{4} = \\frac{3}{5}$; normal çalışmada ise her ikisinin birden hatalı uyarma olasılığı $P(K \\mid I') = \\frac{1}{5}\\cdot\\frac{1}{10} = \\frac{1}{50}$ olur. Birleşik olasılıklar $P(I \\cap K) = \\frac{1}{10}\\cdot\\frac{3}{5} = \\frac{3}{50} = \\frac{30}{500}$ ve $P(I' \\cap K) = \\frac{9}{10}\\cdot\\frac{1}{50} = \\frac{9}{500}$ bulunur. Toplam $P(K) = \\frac{30+9}{500} = \\frac{39}{500}$ olduğundan $P(I \\mid K) = \\frac{30/500}{39/500} = \\frac{30}{39} = \\frac{10}{13}$ elde edilir.",
+          "trapNote": "Ön olasılıkları ($\\frac{1}{10}$ ve $\\frac{9}{10}$) çarpmayı unutmak $\\frac{30}{31}$ sonucuna, yalnızca $S_1$ sensörüyle hesap yapmak ise $\\frac{4}{13}$ sonucuna götürür.",
+          "verifyRef": "verify_mat_08_16"
+        },
+        {
+          "id": "MAT-08-17",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.14",
+            "KB2.16",
+            "MAB1",
+            "MAB2",
+            "E3.7"
+          ],
+          "contextTag": "Sayma, Bölünebilme & Sınır Asimetrisi",
+          "stem": "$A = \\{0, 1, 2, 3, 4, 5, 6\\}$ kümesinin elemanları kullanılarak rakamları birbirinden farklı üç basamaklı doğal sayılar yazılıyor. Bu sayılar arasından rastgele seçilen bir sayının 6 ile tam bölündüğü bilindiğine göre, 4 ile de tam bölünme olasılığı kaçtır?",
+          "options": {
+            "A": "$\\frac{19}{39}$",
+            "B": "$\\frac{6}{13}$",
+            "C": "$\\frac{19}{40}$",
+            "D": "$\\frac{1}{2}$",
+            "E": "$\\frac{20}{39}$"
+          },
+          "answer": "A",
+          "solution": "Rakamları 3 ile bölümünden kalanlara göre $R_0=\\{0,3,6\\}$, $R_1=\\{1,4\\}$, $R_2=\\{2,5\\}$ olarak ayıralım. 6 ile tam bölünme, sayının çift ve rakamları toplamının 3'ün katı olmasıdır; birler basamağına göre sayalım: 1) Birler=0: Diğer iki rakam ya $\\{3,6\\}$ (360, 630: 2 sayı, 1'i 4'ün katı) ya da $R_1 \\times R_2$ sırasıyla (8 sayı; onlar çift $\\{2,4\\}$ ise 4'ün katı: 4 sayı) $\\to$ 10 sayıdan 5'i. 2) Birler=6: Diğer iki rakam ya $\\{0,3\\}$ (başta 0 olamayacağından yalnız 306: 1 sayı, 0'ı 4'ün katı) ya da $R_1 \\times R_2$ (8 sayı; onlar tek $\\{1,5\\}$ ise 4'ün katı: 4 sayı) $\\to$ 9 sayıdan 4'ü. 3) Birler=2: Diğer iki rakam $R_0 \\times R_1$ (toplam $3\\cdot 2\\cdot 2 - 2 = 10$ sayı; onlar tek $\\{1,3\\}$ olan 312, 612, 132, 432: 4 sayı) $\\to$ 10 sayıdan 4'ü. 4) Birler=4: Diğer iki rakam $R_0 \\times R_2$ (10 sayı; onlar çift $\\{0,2,6\\}$ olan 204, 504, 324, 624, 264, 564: 6 sayı) $\\to$ 10 sayıdan 6'sı. Toplam 6'nın katı $10+9+10+10=39$ sayı vardır ve bunların $5+4+4+6=19$ tanesi 4'ün katıdır. İstenen olasılık $\\frac{19}{39}$ bulunur.",
+          "trapNote": "'6'nın katlarının yarısı 12'nin katıdır' sezgisiyle $\\frac{1}{2}$ işaretlemek, 0 rakamının yüzler basamağına gelememesinin oluşturduğu 036 asimetrisini gözden kaçırmaktır.",
+          "verifyRef": "verify_mat_08_17"
+        },
+        {
+          "id": "MAT-08-18",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.18",
+            "KB3.2",
+            "MAB2",
+            "MAB4",
+            "E3.6"
+          ],
+          "contextTag": "Hibrit Bilgi Güncelleme & Stratejik Bayes",
+          "stem": "Bir siber güvenlik tatbikatında kapalı 4 sunucudan ($S_1, S_2, S_3, S_4$) rastgele tam olarak 1 tanesine sızılmıştır. Analist önce $S_1$ sunucusunu işaretliyor. Ardından bir tarama botu, $S_1$ dışındaki 3 sunucudan birini seçip raporluyor:\n- Bot $\\frac{2}{3}$ olasılıkla akıllı modda çalışır ve $S_1$ dışındaki güvenli (sızılmamış) sunuculardan birini kesin olarak seçip 'Güvenli' raporu verir.\n- Bot $\\frac{1}{3}$ olasılıkla rastgele modda çalışır, $S_1$ dışındaki 3 sunucudan birini eşit olasılıkla seçer ve bu sunucunun gerçek durumunu ('Güvenli' veya 'Sızılmış') raporlar.\nBotun seçtiği sunucu için 'Güvenli' raporu verdiği bilindiğine göre, sızılan sunucunun $S_1$ olma olasılığı kaçtır?",
+          "options": {
+            "A": "$\\frac{1}{4}$",
+            "B": "$\\frac{3}{11}$",
+            "C": "$\\frac{5}{18}$",
+            "D": "$\\frac{1}{3}$",
+            "E": "$\\frac{8}{11}$"
+          },
+          "answer": "B",
+          "solution": "$A$: 'Sızılan sunucu $S_1$' ($P(A)=\\frac{1}{4}$, $P(A')=\\frac{3}{4}$) ve $G$: 'Bot Güvenli raporu verir' olsun. $A$ durumunda $S_1$ dışındaki 3 sunucunun tamamı güvenlidir; dolayısıyla bot ister akıllı ister rastgele modda çalışsın kesin olarak 'Güvenli' raporu verir: $P(G \\mid A) = 1 \\implies P(A \\cap G) = \\frac{1}{4}\\cdot 1 = \\frac{3}{12}$. $A'$ durumunda $S_1$ dışındaki 3 sunucudan 2'si güvenli, 1'i sızılmıştır: akıllı modda ($\\frac{2}{3}$) kesin 'Güvenli' ($1$), rastgele modda ($\\frac{1}{3}$) ise $\\frac{2}{3}$ olasılıkla 'Güvenli' raporlar. Buna göre $P(G \\mid A') = \\frac{2}{3}\\cdot 1 + \\frac{1}{3}\\cdot\\frac{2}{3} = \\frac{8}{9}$ ve $P(A' \\cap G) = \\frac{3}{4}\\cdot\\frac{8}{9} = \\frac{2}{3} = \\frac{8}{12}$ olur. Toplam $P(G) = \\frac{3}{12} + \\frac{8}{12} = \\frac{11}{12}$ olduğundan $P(A \\mid G) = \\frac{3/12}{11/12} = \\frac{3}{11}$ bulunur.",
+          "trapNote": "Akıllı mod sonucu ($\\frac{1}{4}$) ile rastgele mod sonucunun ($\\frac{1}{3}$) ağırlıklı ortalamasını ($\\frac{2}{3}\\cdot\\frac{1}{4}+\\frac{1}{3}\\cdot\\frac{1}{3}=\\frac{5}{18}$) almak yanlıştır; modlar gözlem öncesi olasılıklardır, gözlem sonrası Bayes birleşimi yapılmalıdır.",
+          "verifyRef": "verify_mat_08_18"
+        }
+      ]
+    }
+  ],
+  "openEnded": [
+    {
+      "id": "MAT-08-OE1",
+      "title": "Halk Sağlığı Tarama Testi: Ağaç Diyagramı, Toplam Olasılık ve Çift Test Bayes Analizi",
+      "tymmCodes": [
+        "KB2.10",
+        "KB2.16",
+        "KB3.2",
+        "MAB2",
+        "MAB3",
+        "Veri Okuryazarlığı",
+        "Sağlıklı Yaşam"
+      ],
+      "totalPoints": 12,
+      "context": "Bir halk sağlığı çalışmasında yüksek risk grubundaki bireylerin %10'unda ($0{,}1$) belirtisiz seyreden bir metabolik bozukluk ($H$) bulunmaktadır; kalan %90'ı ($0{,}9$) sağlıklıdır ($H'$). Bu gruba uygulanan hızlı biyokimyasal tarama testinin duyarlılık, özgüllük ve hata olasılıkları aşağıdaki olasılık ağaç diyagramında verilmiştir ($T^+$: Test Pozitif, $T^-$: Test Negatif).",
+      "svgSpec": {
+        "type": "dagGraph",
+        "title": "Halk Sağlığı Tarama Testi Olasılık Ağacı",
+        "width": 350,
+        "height": 215,
+        "nodeRadius": 16,
+        "nodes": [
+          {
+            "id": "S",
+            "label": "Grup",
+            "pill": true,
+            "x": 40,
+            "y": 108,
+            "rx": 24
+          },
+          {
+            "id": "H",
+            "label": "H",
+            "x": 156,
+            "y": 54
+          },
+          {
+            "id": "Hp",
+            "label": "H'",
+            "x": 156,
+            "y": 162
+          },
+          {
+            "id": "TP1",
+            "label": "T+",
+            "x": 304,
+            "y": 26
+          },
+          {
+            "id": "TN1",
+            "label": "T-",
+            "x": 304,
+            "y": 82
+          },
+          {
+            "id": "TP2",
+            "label": "T+",
+            "x": 304,
+            "y": 134
+          },
+          {
+            "id": "TN2",
+            "label": "T-",
+            "x": 304,
+            "y": 190
+          }
+        ],
+        "edges": [
+          {
+            "from": "S",
+            "to": "H",
+            "weight": "0.1",
+            "labelT": 0.52
+          },
+          {
+            "from": "S",
+            "to": "Hp",
+            "weight": "0.9",
+            "labelT": 0.52
+          },
+          {
+            "from": "H",
+            "to": "TP1",
+            "weight": "0.9",
+            "labelT": 0.54
+          },
+          {
+            "from": "H",
+            "to": "TN1",
+            "weight": "0.1",
+            "labelT": 0.54
+          },
+          {
+            "from": "Hp",
+            "to": "TP2",
+            "weight": "0.2",
+            "labelT": 0.54
+          },
+          {
+            "from": "Hp",
+            "to": "TN2",
+            "weight": "0.8",
+            "labelT": 0.54
+          }
+        ]
+      },
+      "parts": [
+        {
+          "label": "a",
+          "prompt": "Rastgele seçilen bir bireyin ilk tarama testinin pozitif ($T^+$) çıkma olasılığını toplam olasılık kuralıyla hesaplayınız.",
+          "points": 2
+        },
+        {
+          "label": "b",
+          "prompt": "İlk testi pozitif çıkan bir bireyin gerçekten hasta ($H$) olma olasılığını ($P(H \\mid T^+)$) bulunuz ve testin duyarlılığı %90 olmasına rağmen bu oranın neden %50'nin altında kaldığını açıklayınız.",
+          "points": 3
+        },
+        {
+          "label": "c",
+          "prompt": "İlk testi pozitif çıkan bireylere, sonucu ilkinden koşullu bağımsız ve aynı doğruluk oranlarına sahip ikinci bir doğrulama testi uygulanıyor. Her iki testi de pozitif çıkan bir bireyin gerçekten hasta olma olasılığını ($P(H \\mid T_1^+ \\cap T_2^+)$) kesir olarak hesaplayınız.",
+          "points": 4
+        },
+        {
+          "label": "d",
+          "prompt": "İlk testi negatif ($T^-$) çıkan bir bireyin gerçekte hasta olma olasılığını ($P(H \\mid T^-)$) bulunuz ve 10000 kişilik bu taramada ilk testte negatif sonuç alan kaç kişinin aslında hasta olmasının beklendiğini hesaplayınız.",
+          "points": 3
+        }
+      ],
+      "rubric": [
+        {
+          "criterion": "1. Toplam Olasılık Hesabı (a şıkkı)",
+          "maxPoints": 2,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 2,
+              "descriptor": "Her iki pozitif dalı doğru çarpar ($0{,}1\\cdot 0{,}9 = 0{,}09$ ve $0{,}9\\cdot 0{,}2 = 0{,}18$) ve $P(T^+) = 0{,}27 = \\frac{27}{100}$ sonucuna ulaşır."
+            },
+            {
+              "label": "Kısmi",
+              "points": 1,
+              "descriptor": "Toplam olasılık kurulumunu yazar ancak dallardan birinde çarpma/toplama hatası yapar."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Dalları birleştiremez veya ilgisiz oran kullanır."
+            }
+          ]
+        },
+        {
+          "criterion": "2. Pozitif Kestirim Değeri ve Temel Oran Yorumu (b şıkkı)",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "$P(H \\mid T^+) = \\frac{0{,}09}{0{,}27} = \\frac{1}{3}$ değerini bulur ve sağlıklı nüfusun hasta nüfustan 9 kat büyük olması nedeniyle yanlış pozitiflerin ($0{,}18$) gerçek pozitifleri ($0{,}09$) aştığını açıklar."
+            },
+            {
+              "label": "Kısmi",
+              "points": 2,
+              "descriptor": "$\\frac{1}{3}$ değerini doğru hesaplar ancak temel oran (prevalans) yorumunu eksik bırakır."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Koşullu olasılığı kuramaz ve yorum sunamaz."
+            }
+          ]
+        },
+        {
+          "criterion": "3. Çift Doğrulama Testi Bayes Analizi (c şıkkı)",
+          "maxPoints": 4,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 4,
+              "descriptor": "Koşullu bağımsızlıkla $P(H \\cap T_1^+ \\cap T_2^+) = 0{,}1\\cdot 0{,}9^2 = 0{,}081$ ve $P(H' \\cap T_1^+ \\cap T_2^+) = 0{,}9\\cdot 0{,}2^2 = 0{,}036$ (veya sonsal güncelleme) üzerinden $P(H \\mid T_1^+ \\cap T_2^+) = \\frac{81}{117} = \\frac{9}{13}$ sonucunu tam gerekçeyle bulur."
+            },
+            {
+              "label": "Kısmi",
+              "points": 2,
+              "descriptor": "Kare alma veya sonsal güncelleme fikrini kurar fakat payda toplamında veya sadeleştirmede hata yapar."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "İki testi koşulsuz bağımsız kabul eder ($0{,}27^2$ gibi) veya sonuca ulaşamaz."
+            }
+          ]
+        },
+        {
+          "criterion": "4. Yanlış Negatif Riski ve Beklenen Kişi Sayısı (d şıkkı)",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "$P(T^-) = 0{,}73$ ve $P(H \\cap T^-) = 0{,}01$ değerlerinden $P(H \\mid T^-) = \\frac{1}{73}$ olasılığını bulur ve 10000 kişide $100$ hasta bireyin negatif sonuç alacağını hesaplar."
+            },
+            {
+              "label": "Kısmi",
+              "points": 1,
+              "descriptor": "Yalnızca $\\frac{1}{73}$ olasılığını veya yalnızca $100$ kişi sayısını doğru bulur."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Her iki hesap da hatalıdır."
+            }
+          ]
+        }
+      ],
+      "sampleSolution": "a) Ağaç diyagramındaki iki pozitif dal toplanır: $P(H \\cap T^+) = 0{,}1 \\times 0{,}9 = 0{,}09$ ve $P(H' \\cap T^+) = 0{,}9 \\times 0{,}2 = 0{,}18$. Toplam olasılık $P(T^+) = 0{,}09 + 0{,}18 = 0{,}27 = \\frac{27}{100}$ (27/100) bulunur.\nb) Bayes ters koşullu olasılığından $P(H \\mid T^+) = \\frac{P(H \\cap T^+)}{P(T^+)} = \\frac{0{,}09}{0{,}27} = \\frac{1}{3}$ (1/3, yaklaşık %33,3) elde edilir. Testin duyarlılığı %90 olmasına rağmen oranın %50'nin altında kalmasının nedeni temel orandır (prevalans): sağlıklı bireyler (%90) hasta bireylerin (%10) 9 katı olduğundan, sağlıklı gruptaki %20'lik yanlış pozitif oranı ($0{,}18$), hasta gruptaki %90'lık gerçek pozitiflerin ($0{,}09$) iki katı kadar hatalı pozitif üretmektedir.\nc) İkinci test ilkinden koşullu bağımsız olduğundan: $P(H \\cap T_1^+ \\cap T_2^+) = 0{,}1 \\times 0{,}9^2 = 0{,}081$ ve $P(H' \\cap T_1^+ \\cap T_2^+) = 0{,}9 \\times 0{,}2^2 = 0{,}036$. Toplam $P(T_1^+ \\cap T_2^+) = 0{,}081 + 0{,}036 = 0{,}117$ olur. Buradan $P(H \\mid T_1^+ \\cap T_2^+) = \\frac{0{,}081}{0{,}117} = \\frac{81}{117} = \\frac{9}{13}$ (9/13, yaklaşık %69,2) bulunur (alternatif olarak b şıkkındaki $\\frac{1}{3}$ sonsal olasılığı yeni ön olasılık alınırsa $\\frac{(1/3)\\cdot 0{,}9}{(1/3)\\cdot 0{,}9 + (2/3)\\cdot 0{,}2} = \\frac{9}{13}$ elde edilir).\nd) $P(T^-) = 1 - P(T^+) = 0{,}73$ (veya $0{,}1\\cdot 0{,}1 + 0{,}9\\cdot 0{,}8 = 0{,}01 + 0{,}72 = 0{,}73$) ve $P(H \\cap T^-) = 0{,}01$ olduğundan $P(H \\mid T^-) = \\frac{0{,}01}{0{,}73} = \\frac{1}{73}$ (1/73) bulunur. 10000 kişilik taramada beklenen yanlış negatif (hem hasta hem negatif) kişi sayısı $10000 \\times P(H \\cap T^-) = 10000 \\times 0{,}01 = 100$ kişidir (aynı biçimde $7300 \\times \\frac{1}{73} = 100$).",
+      "verifyRef": "verify_mat_08_oe1"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "name": "tymm-2028-soru-bankasi",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "MAARİF 2028 - Sayısal Odaklı Hibrit TYT Soru Bankası",
+  "author": "vexorrz-a",
+  "license": "SEE LICENSE IN LICENSE",
+  "homepage": "https://github.com/vexorrz-a/maarif-2028-soru-bankasi",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/vexorrz-a/maarif-2028-soru-bankasi.git"
+  },
+  "scripts": {
+    "validate:js": "node scripts/validate-bank.mjs",
+    "validate:py": "python3 validators/run_all.py",
+    "validate": "npm run validate:js && npm run validate:py",
+    "build:pilot": "node scripts/build-pdf.mjs --pilot",
+    "build:fasikul": "node scripts/build-pdf.mjs --fasikul",
+    "build:master": "node scripts/build-pdf.mjs --master",
+    "audit:visual": "node scripts/visual-audit.mjs --pilot"
+  },
+  "dependencies": {
+    "@fontsource/jetbrains-mono": "^5.2.5",
+    "@fontsource/plus-jakarta-sans": "^5.2.5",
+    "katex": "^0.16.21",
+    "pdf-lib": "^1.17.1"
+  }
+}

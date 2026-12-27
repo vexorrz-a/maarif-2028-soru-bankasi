@@ -1,0 +1,1100 @@
+{
+  "meta": {
+    "bookTitle": "MAARİF 2028 · Hibrit TYT Sayısal + Türkçe Soru Bankası",
+    "subject": "TYT Türkçe",
+    "subjectKey": "turkce",
+    "gradeLevels": [
+      9,
+      10
+    ],
+    "themeNumber": 2,
+    "themeId": "TRK-02",
+    "title": "Mantıksal Cümle İlişkileri ve Kesin Çıkarım",
+    "accentColor": "#BE123C",
+    "accentDark": "#881337",
+    "pastelBg": "#FFF1F2",
+    "borderColor": "#FECDD3",
+    "estimatedPages": 10
+  },
+  "pusula": {
+    "learningOutcomes": [
+      {
+        "code": "T.O.9.4 / T.O.10.5",
+        "text": "Bilimsel ve kurgulanmış metinlerdeki cümleler arası anlam ilişkilerini (neden-sonuç, amaç-sonuç, koşul, karşılaştırma, varsayım) ve kanıtlanabilirlik düzeyini (nesnel-öznel) çözümleyebilme",
+        "processComponents": [
+          "Gerekçe bildiren gerçekleşmiş neden ile henüz gerçekleşmemiş amacı bağlam içindeki ipuçlarıyla ayırt eder.",
+          "Koşul cümlelerinde gerekli koşul ile yeterli koşul arasındaki mantıksal farkı çözümler.",
+          "Ölçümle desteklenen nesnel karşılaştırmaları öznel değerlendirme sözcüklerinden ayrıştırır."
+        ]
+      },
+      {
+        "code": "T.O.10.6 / T.Y.10.3",
+        "text": "Anlam bozmadan cümle birleştirebilme; tablo, grafik ve mantıksal akış şemalarından kapsam kaymasına düşmeden kesin çıkarım yapabilme",
+        "processComponents": [
+          "Birden fazla cümleyi birleştirirken niceleyicileri ('bazı', 'tüm'), olasılık kiplerini ve nedensellik yönünü eksiksiz korur.",
+          "Sayısal verilerde mutlak fark ile oransal farkı, korelasyon ile nedenselliği ve karıştırıcı değişkenleri denetler.",
+          "Koşullu önerme, karşıt ters ve varlıksal niceleyicilerle zorunlu sonuçları çeldiricilerden ayırır."
+        ]
+      }
+    ],
+    "tymmBadges": {
+      "kb": [
+        "KB2.4",
+        "KB2.7",
+        "KB2.10",
+        "KB2.14",
+        "KB2.16",
+        "KB2.18",
+        "KB2.19",
+        "KB2.20",
+        "KB3.3"
+      ],
+      "alan": [
+        "T.O",
+        "T.Y"
+      ],
+      "egilim": [
+        "E1.3",
+        "E3.4",
+        "E3.6",
+        "E3.7",
+        "E3.10"
+      ],
+      "sdb": [
+        "SDB1.2",
+        "SDB3.3"
+      ],
+      "ede": [
+        "Dürüstlük",
+        "Sorumluluk"
+      ],
+      "okuryazarlik": [
+        "Veri Okuryazarlığı",
+        "Görsel Okuryazarlık",
+        "Bilgi Okuryazarlığı",
+        "Sürdürülebilirlik Okuryazarlığı"
+      ]
+    },
+    "keyFormulas": [
+      "Neden-sonuçta gerekçe gerçekleşmiştir; amaç-sonuçta hedeflenen eylem henüz kesinleşmemiş bir erek niteliğindedir (`amacıyla` testi).",
+      "Gerekli koşul ($K \\Rightarrow T$) ile yeterli koşul ($T \\Rightarrow K$) yer değiştirilemez; yalnızca karşıt ters ($T' \\Rightarrow K'$) asıl önermeye denktir.",
+      "Grafiklerde mutlak artış ($b - a$) ile oransal artış ($\\frac{b - a}{a} \\times 100$) ve toplam oran ($\\frac{\\sum \\Delta}{\\sum a}$) ayrı ayrı hesaplanmalıdır.",
+      "Anlam bozmadan cümle birleştirmede üç kırmızı çizgi vardır: niceleyici korunur (`bazı` $\\neq$ `tüm`), kip sertleşmez (`olabilir` $\\neq$ `olmuştur`), yeni nedensellik eklenmez."
+    ],
+    "trapNotes": [
+      "`diye` ve `için` edatları hem neden-sonuç hem amaç-sonuç kurabilir; `soğuduğu için` neden, `soğusun diye` amaç bildirir.",
+      "`en düşük / en yüksek` ifadeleri somut bir ölçüm ölçütüne dayandığında nesnel yargı oluşturur; gizli öznellik `etkileyici, zarif, umut verici` gibi değerlendirme sıfatlarından doğar.",
+      "Bir metindeki `bazı, kısmen, azalabilir, belirli alanlarda` sınırlarını `her zaman, tamamen, kesinlikle, tüm` biçimine çeviren şıklar kapsam kayması tuzağıdır.",
+      "Karşılaştırma verilerinde iki grup arasındaki oran (ör. test pozitifken hasta olma = pozitif tahmin değeri) taban oranına bağlıdır; duyarlılıkla karıştırılmamalıdır."
+    ]
+  },
+  "tests": [
+    {
+      "tier": 1,
+      "title": "TEST 01 · BASAMAK 1 · HIZLI SÜREÇ GİRİŞİ",
+      "subtitle": "Neden-Sonuç, Amaç-Sonuç, Koşul, Nesnel-Öznel ve Varsayım Ayrımı",
+      "questions": [
+        {
+          "id": "TRK-02-01",
+          "tier": 1,
+          "tymmCodes": [
+            "KB2.7",
+            "KB2.14",
+            "T.O"
+          ],
+          "contextTag": "Isıl Tasarım & Cümle İlişkileri",
+          "stem": "Bilgisayar soğutma sistemleri üzerine hazırlanmış bir teknik rapordan alınan cümleler şunlardır:\n(I) Soğutma bloğu aşırı ısındığı için işlemci saat hızını otomatik olarak düşürdü.\n(II) İşlemci aşırı ısınmasın diye bakır ısı borularının çapı genişletildi.\n(III) Bakır borudaki akışkan faz değiştirdiğinden ısı taşınımı hız kazandı.\n(IV) Termal macun yenilendikten sonra çekirdek sıcaklığı sekiz derece gerilediği için fan devri azaldı.\n(V) Fan devri ancak kasa içi hava akışı dengeli kalırsa düşük seviyede tutulabilir.\n\nBuna göre numaralanmış cümlelerin anlam ilişkileriyle ilgili aşağıdaki eşleştirmelerden hangisi doğrudur?",
+          "options": {
+            "A": "I: Neden-sonuç, II: Amaç-sonuç, V: Koşul",
+            "B": "I: Amaç-sonuç, II: Neden-sonuç, V: Koşul",
+            "C": "II: Neden-sonuç, III: Koşul, IV: Amaç-sonuç",
+            "D": "I: Koşul, III: Neden-sonuç, V: Amaç-sonuç",
+            "E": "II: Amaç-sonuç, III: Amaç-sonuç, IV: Koşul"
+          },
+          "answer": "A",
+          "solution": "I. cümlede bloğun aşırı ısınması gerçekleşmiş bir gerekçedir, bu nedenle I neden-sonuç ilişkisidir. II. cümlede 'aşırı ısınmasın diye' ifadesi, boru çapının genişletilme ereğini ('aşırı ısınmaması amacıyla') gösterir; henüz garantiye alınmış bir olay değil hedeftir, yani II amaç-sonuçtur. III ve IV. cümlelerdeki '-diğinden' ve '-diği için' ekleri gerçekleşmiş nedenleri sonuca bağladığından ikisi de neden-sonuçtur. V. cümlede ise 'ancak ... kalırsa' yapısı açık bir koşul-sonuç ilişkisi kurar. Dolayısıyla doğru eşleştirme yalnızca A seçeneğindeki 'I: Neden-sonuç, II: Amaç-sonuç, V: Koşul' grubudur.",
+          "trapNote": "'diye' edatı konuşma ve teknik dilde sıkça neden bildirdiğinden II. cümleyi neden-sonuç sanmak en yaygın hatadır; yerine 'amacıyla' getirildiğinde anlam uyuşur.",
+          "verifyRef": "verify_trk_02_01"
+        },
+        {
+          "id": "TRK-02-02",
+          "tier": 1,
+          "tymmCodes": [
+            "KB2.10",
+            "KB2.14",
+            "T.O",
+            "E3.6"
+          ],
+          "contextTag": "Malzeme Bilimi & Nesnel-Öznel",
+          "stem": "Aşağıdaki bilimsel içerikli cümlelerden hangisi kanıtlanabilirlik (nesnellik-öznellik) açısından diğerlerinden farklıdır?",
+          "options": {
+            "A": "Grafenin tek atom kalınlığındaki altıgen örgüsü, araştırmacılara oldukça etkileyici bir dayanıklılık perspektifi sunmaktadır.",
+            "B": "Laboratuvarda üretilen silika aerojel, kırılgan yapısına rağmen estetik açıdan zarif bir yalıtım malzemesi sayılır.",
+            "C": "Silika aerojel örnekleri arasında $0{,}001\\text{ g/cm}^3$ yoğunluk değeriyle bu deney setinde ölçülen en düşük kütle-hacim oranına sahip örnek X-4 olmuştur.",
+            "D": "Karbon nanotüplerin ısı iletkenliği konusundaki potansiyeli, modern malzeme biliminin en umut verici sayfasını açmaktadır.",
+            "E": "Seramik kaplamaların üretim süreci, mühendislerin sabır sınırlarını zorlayan zahmetli aşamalardan oluşmaktadır."
+          },
+          "answer": "C",
+          "solution": "Kanıtlanabilirlik denetiminde belirleyici olan, yargının ölçüm veya gözlemle doğrulanıp doğrulanamadığıdır. A seçeneğinde 'etkileyici', B'de 'estetik açıdan zarif', D'de 'en umut verici' ve E'de 'sabır sınırlarını zorlayan zahmetli' ifadeleri kişisel değerlendirme içerdiğinden dört cümle de özneldir. C seçeneğinde 'en düşük' sözcüğü geçse de bu üstünlük belirli bir deney setindeki $0{,}001\\text{ g/cm}^3$ yoğunluk ölçümüne dayanır; aynı örnekler tekrar tartılıp hacimlendiğinde herkesçe doğrulanabilir. Bu yüzden C nesnel yargıdır ve diğerlerinden ayrılır.",
+          "trapNote": "'en' zarfını görünce cümleyi otomatik olarak öznel işaretlemek büyük bir tuzaktır; sayısal ölçüme bağlı üstünlük bildirimleri nesneldir.",
+          "verifyRef": "verify_trk_02_02"
+        },
+        {
+          "id": "TRK-02-03",
+          "tier": 1,
+          "tymmCodes": [
+            "KB2.14",
+            "KB2.19",
+            "T.O"
+          ],
+          "contextTag": "Astrofizik & Varsayım Ayrımı",
+          "stem": "Aşağıdaki astrofizik içerikli cümlelerin hangisinde varsayım anlamı taşımakta olan bir yargıya yer verilmiştir?",
+          "options": {
+            "A": "Bu ötegezegenin atmosferinde su buharı bulunması, yaşam izi taşıma ihtimalini artırıyor.",
+            "B": "Teleskop kalibrasyonu zamanında biterse ilk tayf verileri sabaha karşı alınacak.",
+            "C": "Yeni kızılötesi algılayıcı sayesinde yıldız oluşum bölgeleri daha net görülecektir.",
+            "D": "Beklendiği gibi düşük yoğunluklu gaz bulutu, kısa sürede yüksek kütleli bir yıldız üretemedi.",
+            "E": "Kabul edelim ki güneş rüzgârları bir anlığına tamamen durdu; bu durumda Dünya'nın manyetosfer kuyruğu nasıl bir şekil alırdı?"
+          },
+          "answer": "E",
+          "solution": "Varsayım cümlesi, gerçekleşmemiş bir durumu kısa süreliğine 'gerçekleşmiş gibi' ele alarak akıl yürütme başlatır. A'da 'ihtimalini artırıyor' ifadesi olasılık, B'de 'biterse' koşul, C'de 'görülecektir' tahmin/beklenti, D'de ise gerçekleşmiş bir sonucun gözlemlenen beklentiyle örtüşmesi söz konusudur. E seçeneğindeki 'Kabul edelim ki güneş rüzgârları bir anlığına tamamen durdu' kurgusu, olguda gerçekleşmeyen bir durumu geçici bir ön kabul olarak ortaya koyduğu için açık bir varsayım cümlesidir.",
+          "trapNote": "Olasılık ('ihtimal') ve koşul ('-se/-sa') cümlelerini varsayımla karıştırmamak gerekir; varsayımda olay geçici olarak 'olmuş sayılır'.",
+          "verifyRef": "verify_trk_02_03"
+        }
+      ]
+    },
+    {
+      "tier": 2,
+      "title": "TEST 02 · BASAMAK 2 · BAĞLAM, DENEY VE VERİ",
+      "subtitle": "Cümle Birleştirme, Grafik/Tablo Destekli Çıkarım ve Koşul Analizi",
+      "questions": [
+        {
+          "id": "TRK-02-04",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.10",
+            "KB2.16",
+            "T.Y",
+            "T.O"
+          ],
+          "contextTag": "Klinik Tıp & Cümle Birleştirme",
+          "stem": "Aşağıda verilen iki bilimsel yargıyı inceleyiniz:\n• mRNA tabanlı bazı aşı adayları, geleneksel inaktif aşılara kıyasla daha kısa sürede tasarlanabilmektedir.\n• Bu aşı adaylarının uzun süreli stabilite testleri ise soğuk zincir gereksinimleri nedeniyle hâlâ devam etmektedir.\n\nBu iki cümlede ifade edilenlerin anlamca doğru bir biçimde birleştirilmiş hâli aşağıdakilerden hangisidir?",
+          "options": {
+            "A": "Soğuk zincir gereksinimini ortadan kaldırdığı için tüm mRNA aşıları, geleneksel inaktif aşılardan daha kısa sürede tasarlanıp piyasaya sürülmektedir.",
+            "B": "Geleneksel inaktif aşılara göre daha kısa sürede tasarlanabilen bazı mRNA tabanlı aşı adaylarının uzun süreli stabilite testleri, soğuk zincir gereksinimleri nedeniyle hâlâ sürmektedir.",
+            "C": "Üretim maliyetlerini önemli ölçüde düşürdüğü için tercih edilen mRNA aşı adaylarının tamamının stabilite testleri, soğuk zincir sorunları yüzünden henüz başlamamıştır.",
+            "D": "Geleneksel inaktif aşılara kıyasla daha yüksek koruyuculuk sağlayan bazı mRNA aşı adayları, uzun süreli stabilite testleri devam ettiği için yalnızca laboratuvarda tasarlanabilmektedir.",
+            "E": "Tasarım süresi kısa olan bazı mRNA tabanlı aşı adayları, soğuk zincir gereksinimlerine bağlı stabilite testlerini başarıyla tamamladıktan sonra kullanıma sunulmuştur."
+          },
+          "answer": "B",
+          "solution": "İlk cümledeki dört temel öge şunlardır: 'bazı' niceleyicisi, 'geleneksel inaktif aşılara kıyasla', 'daha kısa sürede' ve 'tasarlanabilmektedir'. İkinci cümlede ise stabilite testlerinin 'soğuk zincir gereksinimleri nedeniyle' sürdüğü belirtilir. A'da 'tüm' genellemesi ve zıt anlamlı bir sebep (ortadan kaldırma) uydurulmuştur. C'de kaynak metinde olmayan 'maliyet düşüşü' ile 'henüz başlamamıştır' çarpıtması vardır. D'de 'tasarlanabilme' yerine 'yüksek koruyuculuk' eklenmiş ve nedensellik ters çevrilmiştir. E'de ise sürmekte olan testler 'tamamlanmış' gösterilmiştir. B seçeneği hiçbir niceleyiciyi, nedeni veya zaman kipini bozmadan iki yargıyı bire bir birleştirir.",
+          "trapNote": "Cümle birleştirme sorularında kulağa bilimsel gelen 'maliyet', 'yüksek koruyuculuk' gibi dış bilgiler eklendiğinde o seçenek ne kadar akıcı olursa olsun yanlıştır.",
+          "verifyRef": "verify_trk_02_04"
+        },
+        {
+          "id": "TRK-02-05",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.7",
+            "KB2.10",
+            "T.O",
+            "Veri Okuryazarlığı",
+            "Görsel Okuryazarlık"
+          ],
+          "contextTag": "Çevre Mühendisliği & Grafik",
+          "stem": "Aşağıdaki sütun grafiğinde dört farklı filtrasyon membranının (M1, M2, M3, M4) iki ayrı ortam koşulunda (pH 5 ve pH 8) gösterdiği ağır metal giderim oranları yüzde (%) olarak verilmiştir. Bu grafikten hareketle aşağıdaki karşılaştırma ve çıkarım cümlelerinden hangisi kesin olarak doğrudur?",
+          "svgSpec": {
+            "type": "groupedBarChart",
+            "title": "Membranların pH 5 ve pH 8 Giderim Oranları",
+            "width": 350,
+            "height": 195,
+            "maxY": 100,
+            "stepY": 20,
+            "unit": "Giderim (%)",
+            "categories": [
+              "M1",
+              "M2",
+              "M3",
+              "M4"
+            ],
+            "series": [
+              {
+                "name": "pH 5",
+                "color": "#BE123C",
+                "values": [
+                  40,
+                  60,
+                  50,
+                  75
+                ]
+              },
+              {
+                "name": "pH 8",
+                "color": "#334155",
+                "values": [
+                  60,
+                  75,
+                  45,
+                  90
+                ]
+              }
+            ]
+          },
+          "options": {
+            "A": "pH değerinin 5'ten 8'e yükseltilmesi, test edilen bütün membranlarda ağır metal giderim oranını artırmıştır.",
+            "B": "pH 5'ten pH 8'e geçildiğinde oransal olarak en düşük artışı gösteren membran M2 olmuştur.",
+            "C": "M4 membranı, pH 8 ortamında hem mutlak puan hem de oransal artış bakımından M1 membranını geride bırakmıştır.",
+            "D": "pH 8'e geçildiğinde M2 ve M4 membranları eşit puanlık artış gösterse de M2'nin oransal artışı (%25), M4'ün oransal artışından (%20) büyüktür.",
+            "E": "Dört membranın pH 8'deki aritmetik ortalama giderim oranı, pH 5'teki ortalamaya göre tam %15 artış göstermiştir."
+          },
+          "answer": "D",
+          "solution": "Her membran için pH 5'ten pH 8'e mutlak ve oransal değişimleri hesaplayalım: M1 için 40'tan 60'a (+20 puan; oransal artış 20/40 = %50). M2 için 60'tan 75'e (+15 puan; oransal artış 15/60 = %25). M3 için 50'den 45'e (-5 puan; oransal değişim -%10 azalış). M4 için 75'ten 90'a (+15 puan; oransal artış 15/75 = %20). M3 düştüğü için A elenir. Oransal artışı en düşük olan pozitif membran M4 (%20), toplamda düşen ise M3'tür; B elenir. M1 (+20 puan, %50) her iki ölçüte göre M4'ten (+15 puan, %20) büyüktür; C elenir. Ortalama pH 5 değeri (40+60+50+75)/4 = 225/4 = 56,25; ortalama pH 8 değeri (60+75+45+90)/4 = 270/4 = 67,5 olup mutlak fark 11,25 puan, oransal artış ise 45/225 = %20'dir; E (%15) yanlıştır. M2 ve M4 eşit mutlak artış (+15 puan) gösterdiği hâlde %25 > %20 olduğu için D kesinlikle doğrudur.",
+          "trapNote": "Eşit puanlık artış (+15) eşit oransal artış anlamına gelmez; başlangıç taban değeri küçük olan membran (60 vs 75) oransal olarak daha hızlı büyür.",
+          "verifyRef": "verify_trk_02_05"
+        },
+        {
+          "id": "TRK-02-06",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.10",
+            "KB2.19",
+            "T.O",
+            "Bilgi Okuryazarlığı"
+          ],
+          "contextTag": "Yapay Zekâ & Kapsam Kayması",
+          "stem": "Büyük dil modellerinin ürettiği yanıtların akıcı ve tutarlı görünmesi, bu yanıtların olgusal doğruluk taşıdığı anlamına gelmez. Yakın tarihli değerlendirme çalışmalarının bir bölümü, geri çağırım destekli (RAG) mimarilerin kaynak uydurma sıklığını belirli alanlarda azalttığını gösterse de veri tabanındaki eksik veya güncel olmayan belgeler modeli yine yanılgıya sürükleyebilmektedir. Dolayısıyla yüksek doğruluk gerektiren klinik karar süreçlerinde bu tür sistemler tek başına onay mercii olarak kullanılmamalıdır.\n\nBu parçadan kesin olarak çıkarılabilecek yargı aşağıdakilerden hangisidir?",
+          "options": {
+            "A": "Bir yanıtın dilsel açıdan akıcı olması, içerdiği bilginin doğruluğu için yeterli bir ölçüt değildir.",
+            "B": "Geri çağırım destekli (RAG) mimariler kullanıldığında yapay zekâ modellerinin tüm alanlardaki kaynak uydurma hataları tamamen ortadan kalkar.",
+            "C": "Klinik karar süreçlerinde yapay zekâ sistemlerinin yardımcı araç olarak bile kullanılması kesinlikle yasaklanmıştır.",
+            "D": "Veri tabanı sürekli güncellenen her model, hiçbir koşulda olgusal hata üretmez.",
+            "E": "Akıcı yanıtlar üretemeyen geleneksel yazılımlar, olgusal doğruluk bakımından her zaman daha güvenilirdir."
+          },
+          "answer": "A",
+          "solution": "İlk cümlede 'akıcı ve tutarlı görünmesi, olgusal doğruluk taşıdığı anlamına gelmez' denerek dilsel akıcılığın doğruluk için yeterli bir ölçüt olmadığı doğrudan ifade edilmiştir; bu nedenle A kesin çıkarımdır. B seçeneği 'belirli alanlarda azalttığını' sınırlamasını 'tüm alanlarda tamamen ortadan kalkar' biçimine genişleterek kapsam kayması yapar. C seçeneği 'tek başına onay mercii olmamalıdır' önerisini 'yardımcı araç olarak bile yasaklanmıştır' düzeyine taşır. D seçeneği gerekli koşul yanılgısına düşer; eksik belgenin hataya yol açabilmesi, güncel belgenin sıfır hatayı garantilemesi demek değildir. E ise parçada hiç söz edilmeyen geleneksel yazılımlarla dayanaksız bir karşılaştırma kurar.",
+          "trapNote": "'X'in eksikliği hataya sürükleyebilir' yargısından 'X varsa hata hiç oluşmaz' sonucunu çıkarmak en sık yapılan mantıksal ters çevirme hatasıdır.",
+          "verifyRef": "verify_trk_02_06"
+        },
+        {
+          "id": "TRK-02-07",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.10",
+            "KB2.16",
+            "KB2.19",
+            "T.O",
+            "E3.6"
+          ],
+          "contextTag": "Ekoloji & Gerekli-Yeterli Koşul",
+          "stem": "Bir sulak alanda göçmen kuş popülasyonunun kararlı kalabilmesi için su tuzluluğunun belirli bir eşiği aşmaması zorunludur; ancak tuzluluğun eşik altında kalması, yoğun besin kirliliği sürdükçe popülasyonu korumaya tek başına yetmemektedir.\n\nBu bilimsel tespitten aşağıdaki kesin çıkarımlardan hangisine ulaşılır?",
+          "options": {
+            "A": "Su tuzluluğu eşik değerin altında tutulursa göçmen kuş popülasyonu kesinlikle kararlı kalır.",
+            "B": "Su tuzluluğu eşiği aşsa bile yoğun besin kirliliği önlendiğinde popülasyon kararlı kalır.",
+            "C": "Göçmen kuş popülasyonu kararlı kalabiliyorsa su tuzluluğu eşiği aşmamış ve yoğun besin kirliliği sürmemiştir.",
+            "D": "Su tuzluluğunun eşik altında kalması ile yoğun besin kirliliğinin bitmesi birlikte popülasyonun kararlılığını garanti eder.",
+            "E": "Yoğun besin kirliliğinin bulunmadığı sulak alanlarda su tuzluluğu hiçbir zaman eşiği aşmaz."
+          },
+          "answer": "C",
+          "solution": "Önermeleri sembolleştirerek doğruluk tablosuyla denetleyelim: K = popülasyon kararlı kalır, T = tuzluluk eşiği aşmaz, B = yoğun besin kirliliği sürer. Birinci tespit $K \\Rightarrow T$ (zorunluluk) der. İkinci tespit ise tuzluluk uygun olsa bile kirlilik sürdüğünde korunmanın sağlanamadığını, yani $(T \\land B) \\Rightarrow K'$ olduğunu bildirir. K doğruysa birinci koşul gereği T kesinlikle doğrudur; T doğru iken B de doğru olsaydı ikinci koşul K'yi yanlış yapacağından çelişki çıkardı, dolayısıyla B kesinlikle yanlıştır. Yani $K \\Rightarrow (T \\land B')$ her geçerli durumda doğrudur (C). A (T=1, B=1, K=0), B (T=0, B=0, K=0), D (başka etkenlerle T=1, B=0, K=0) ve E (B=0, T=0, K=0) seçenekleri geçerli karşıt durumlarda yanlışlanır.",
+          "trapNote": "Bir koşulun 'zorunlu' olması onun 'yeterli' olduğu anlamına gelmez; başka gizli etkenler (habitat kaybı vb.) yüzünden D seçeneği garanti edilemez.",
+          "verifyRef": "verify_trk_02_07"
+        },
+        {
+          "id": "TRK-02-08",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.4",
+            "KB2.19",
+            "T.O",
+            "Görsel Okuryazarlık"
+          ],
+          "contextTag": "Biyomedikal & Mantık Akış Şeması",
+          "stem": "Bir biyomedikal analiz laboratuvarında numunelerin hangi işleme alınacağını belirleyen karar akış şeması aşağıda verilmiştir. Şemadaki koşul-sonuç kurallarına göre aşağıdaki ifadelerden hangisi her zaman doğrudur?",
+          "svgSpec": {
+            "type": "flowchart",
+            "width": 460,
+            "height": 300,
+            "nodes": [
+              {
+                "id": "S",
+                "kind": "start",
+                "x": 190,
+                "y": 26,
+                "w": 116,
+                "h": 28,
+                "label": "Numune Girişi"
+              },
+              {
+                "id": "D1",
+                "kind": "decision",
+                "x": 190,
+                "y": 88,
+                "w": 118,
+                "h": 48,
+                "label": "pH < 6,5?"
+              },
+              {
+                "id": "P1",
+                "kind": "process",
+                "x": 76,
+                "y": 168,
+                "w": 112,
+                "h": 34,
+                "label": "Tampon Ekle"
+              },
+              {
+                "id": "D2",
+                "kind": "decision",
+                "x": 266,
+                "y": 168,
+                "w": 116,
+                "h": 48,
+                "label": "T > 40°C?"
+              },
+              {
+                "id": "E2",
+                "kind": "io",
+                "x": 266,
+                "y": 262,
+                "w": 124,
+                "h": 34,
+                "label": "Kod-2: Kabul"
+              },
+              {
+                "id": "E1",
+                "kind": "io",
+                "x": 394,
+                "y": 262,
+                "w": 118,
+                "h": 34,
+                "label": "Kod-1: Reddet"
+              }
+            ],
+            "edges": [
+              {
+                "from": "S",
+                "to": "D1",
+                "fromSide": "bottom",
+                "toSide": "top"
+              },
+              {
+                "from": "D1",
+                "to": "P1",
+                "fromSide": "left",
+                "toSide": "top",
+                "route": "step-down",
+                "label": "Evet"
+              },
+              {
+                "from": "D1",
+                "to": "D2",
+                "fromSide": "right",
+                "toSide": "top",
+                "route": "step-down",
+                "label": "Hayır"
+              },
+              {
+                "from": "P1",
+                "to": "D2",
+                "fromSide": "right",
+                "toSide": "left"
+              },
+              {
+                "from": "D2",
+                "to": "E2",
+                "fromSide": "bottom",
+                "toSide": "top",
+                "label": "Hayır",
+                "labelDx": 10
+              },
+              {
+                "from": "D2",
+                "to": "E1",
+                "fromSide": "right",
+                "toSide": "top",
+                "route": "step-down",
+                "label": "Evet"
+              }
+            ]
+          },
+          "options": {
+            "A": "Kod-2 ile kabul edilen her numunenin başlangıçtaki pH değeri 6,5'e eşit veya büyüktür.",
+            "B": "Tampon eklenen hiçbir numune Kod-1 ile reddedilmemiştir.",
+            "C": "Sıcaklığı tam 40°C olan bir numune, pH değerinden bağımsız olarak Kod-1 ile reddedilir.",
+            "D": "Başlangıç pH'ı 6,5'in altında olan bir numuneye tampon eklenmesi, o numunenin kesinlikle kabul edileceğini gösterir.",
+            "E": "Kod-1 ile reddedilen bir numunenin sıcaklığı kesinlikle 40°C'nin üzerindedir; ancak tampon eklenip eklenmediği yalnızca çıkış kodundan anlaşılamaz."
+          },
+          "answer": "E",
+          "solution": "Akış şemasındaki tüm yollar pH kararından bağımsız olarak 'T > 40°C?' düğümünde birleşir. pH < 6,5 ise 'Tampon Ekle' adımı uygulanır ama numune yine de sıcaklık kontrolüne girer; pH >= 6,5 ise tampon eklenmeden doğrudan sıcaklık kontrolüne geçer. Bu nedenle pH = 5,8 ve T = 30°C olan bir numune tampon aldıktan sonra Kod-2'ye gider (A elenir). pH = 5,8 ve T = 45°C olan bir numune tampon almasına karşın T > 40°C olduğu için Kod-1'e düşer (B ve D elenir). Koşul katı biçimde T > 40°C olduğundan tam T = 40°C durumunda 'Hayır' dalına gidilir ve Kod-2 çıkar (C elenir). Kod-1 çıkışı yalnızca T > 40°C dalından elde edilir; pH < 6,5 ve pH >= 6,5 yollarının ikisi de buraya ulaşabildiğinden tampon geçmişi çıkış kodundan bilinemez (E).",
+          "trapNote": "Akış şemasındaki bir ara işlemin ('Tampon Ekle') doğrudan kabul çıkışına bağlandığını varsaymak ve katı eşitsizlikte ('>') sınır değeri (40°C) yanlış değerlendirmek en kritik iki hatadır.",
+          "verifyRef": "verify_trk_02_08"
+        },
+        {
+          "id": "TRK-02-09",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.7",
+            "KB2.14",
+            "T.O",
+            "E3.7"
+          ],
+          "contextTag": "Kriptografi & Anlam İlişkileri",
+          "stem": "(I) Asimetrik şifreleme yöntemleri arasında eliptik eğri tabanlı algoritmalar, aynı güvenlik düzeyine daha kısa anahtar uzunluklarıyla ulaşır. (II) Anahtar boyutunun küçülmesi bellek tüketimini ve işlem süresini azalttığından gömülü cihazlarda bu yöntem sıkça tercih edilir. (III) Ne var ki yeterli işlem gücüne sahip kuantum bilgisayarlar geliştirilirse mevcut asimetrik algoritmaların matematiksel dayanağı geçerliliğini yitirecektir. (IV) Araştırmacılar, gelecekteki olası veri ihlallerini önlemek için kuantum sonrası şifreleme standartları üzerinde çalışmaktadır.\n\nBu parçadaki numaralanmış cümlelerle ilgili aşağıdaki belirlemelerden hangisi yanlıştır?",
+          "options": {
+            "A": "I. cümlede güvenlik düzeyi sabit tutularak iki algoritma grubu anahtar uzunluğu bakımından karşılaştırılmıştır.",
+            "B": "II. cümlede gömülü cihazlardaki bellek tüketimini azaltma amacıyla yeni bir şifreleme yöntemi icat edildiği belirtilmiştir.",
+            "C": "III. cümlede mevcut algoritmaların geçersizleşmesi, belirli bir teknolojik gelişmenin gerçekleşme koşuluna bağlanmıştır.",
+            "D": "IV. cümlede henüz gerçekleşmemiş bir olumsuzluğu engellemeye dönük amaç-sonuç ilişkisi vardır.",
+            "E": "Parçada karşılaştırma, neden-sonuç, koşul ve amaç-sonuç ilişkilerinin tamamına yer verilmiştir."
+          },
+          "answer": "B",
+          "solution": "I. cümlede 'daha kısa anahtar uzunluklarıyla' ifadesi açık bir karşılaştırma kurar (A doğru). II. cümlede '-diğinden' eki ile bellek ve işlem süresi avantajının zaten gerçekleşmiş bir neden olarak tercih edilme sonucunu doğurduğu anlatılır; burada yeni bir yöntem icat etme amacı değil, mevcut yöntemin neden tercih edildiğini açıklayan bir neden-sonuç ilişkisi vardır (B yanlıştır). III. cümlede 'geliştirilirse' koşul eki mevcuttur (C doğru). IV. cümlede 'olası veri ihlallerini önlemek için' yapısı amaç-sonuçtur (D doğru). Dolayısıyla dört temel anlam ilişkisinin tamamı parçada bulunur (E doğru).",
+          "trapNote": "Sebep bildiren bir tercih açıklamasını ('X azalttığından tercih edilir') amaç-sonuç cümlesi ('X'i azaltmak amacıyla icat edildi') biçiminde okumak cümle ilişkisini tersine çevirir.",
+          "verifyRef": "verify_trk_02_09"
+        },
+        {
+          "id": "TRK-02-10",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.10",
+            "KB2.19",
+            "T.O",
+            "Veri Okuryazarlığı"
+          ],
+          "contextTag": "Klinik İstatistik & Tablo Analizi",
+          "stem": "Yeni bir hızlı tanı testinin 1000 kişilik gönüllü grubunda verdiği sonuçların dağılımı aşağıdaki tabloda gösterilmiştir. Tablodaki verilere göre aşağıdakilerden hangisine kesin olarak ulaşılır?",
+          "table": {
+            "headers": [
+              "Grup",
+              "Test Pozitif",
+              "Test Negatif",
+              "Toplam"
+            ],
+            "rows": [
+              [
+                "Hasta",
+                "90",
+                "10",
+                "100"
+              ],
+              [
+                "Sağlıklı",
+                "90",
+                "810",
+                "900"
+              ],
+              [
+                "Genel Toplam",
+                "180",
+                "820",
+                "1000"
+              ]
+            ]
+          },
+          "options": {
+            "A": "Testi pozitif çıkan bir katılımcının gerçekten hasta olma olasılığı %90'dır.",
+            "B": "Sağlıklı bireylerde yanlış pozitif sonuç sayısı, hasta bireylerdeki doğru pozitif sonuç sayısından fazladır.",
+            "C": "Testi negatif çıkan her 100 katılımcıdan en az 5'i aslında hastadır.",
+            "D": "Testin gerçek hastaları pozitif saptama oranı (%90) ile sağlıklı bireyleri negatif ayırma oranı (%90) birbirine eşit olmasına karşın pozitif sonuç verenlerin yarısı (%50) sağlıklıdır.",
+            "E": "Testin hatalı sonuç verdiği toplam katılımcı sayısı 80'dir."
+          },
+          "answer": "D",
+          "solution": "Tablodan kesin kesirleri hesaplayalım: Gerçek hastaları pozitif yakalama oranı (duyarlılık) 90/100 = 9/10 = %90'dır. Sağlıklı bireyleri negatif ayırma oranı (özgüllük) 810/900 = 9/10 = %90'dır. Ancak test pozitif çıkan toplam 180 kişiden 90'ı hasta, 90'ı sağlıklı olduğundan pozitif bir sonucun gerçek hasta olma oranı 90/180 = 1/2 = %50'dir (A yanlıştır, D doğrudur). Yanlış pozitif sayısı (90) ile doğru pozitif sayısı (90) eşittir (B elenir). Negatif çıkan 820 kişide 10 gerçek hasta vardır; oran 10/820 = 1/82 (yaklaşık %1,22) olup %5'ten çok küçüktür (C elenir). Toplam hatalı test sayısı ise 10 yanlış negatif + 90 yanlış pozitif = 100'dür (E'deki 80 yanlıştır).",
+          "trapNote": "Testin %90 duyarlı olması, 'test pozitifse %90 hastasın' demek değildir; sağlıklı nüfus çok daha büyük olduğu için taban oranı yanılgısı doğar.",
+          "verifyRef": "verify_trk_02_10"
+        }
+      ]
+    },
+    {
+      "tier": 3,
+      "title": "TEST 03 · BASAMAK 3 · 2028 ÖSYM TAVAN VE ZENGİNLEŞTİRME",
+      "subtitle": "Çok Öncüllü Birleştirme, Epistemik Sınırlar ve Zorunlu Çıkarım",
+      "questions": [
+        {
+          "id": "TRK-02-11",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.10",
+            "KB2.16",
+            "KB3.3",
+            "T.Y",
+            "T.O"
+          ],
+          "contextTag": "Malzeme Bilimi & Üçlü Birleştirme",
+          "stem": "Aşağıdaki üç cümlede ifade edilen yargıları inceleyiniz:\n• Bazı biyobozunur polimerler, laboratuvar koşullarında mekanik dayanıklılık bakımından geleneksel plastiklere yaklaşabilmektedir.\n• Bununla birlikte bu malzemelerin nemli ve yüksek sıcaklıklı doğal ortamlardaki çözünme hızları öngörülebilir biçimde kontrol edilememektedir.\n• Mevcut üretim maliyetleri düşürülmedikçe bu polimerlerin endüstriyel ölçekte yaygınlaşması mümkün görünmemektedir.\n\nBu üç cümlenin anlam kaybına uğramadan ve yeni bir nedensellik eklenmeden birleştirilmiş biçimi aşağıdakilerden hangisidir?",
+          "options": {
+            "A": "Laboratuvar koşullarında mekanik dayanıklılıkça geleneksel plastiklere yaklaşabilen bazı biyobozunur polimerler bulunmasına rağmen bu malzemelerin nemli ve yüksek sıcaklıklı doğal ortamlardaki çözünme hızları öngörülebilir biçimde denetlenememekte; ayrıca üretim maliyetleri düşürülmedikçe endüstriyel ölçekte yaygınlaşmaları mümkün görünmemektedir.",
+            "B": "Laboratuvar koşullarında geleneksel plastiklerle aynı mekanik dayanıklılığa ulaşan biyobozunur polimerlerin tamamı, doğal ortamlarda kontrolsüz biçimde çözündüğü için henüz yaygınlaşamamıştır.",
+            "C": "Nemli ve yüksek sıcaklıklı doğal ortamlardaki çözünme hızları öngörülemediğinden üretim maliyetleri yükselen bazı biyobozunur polimerler, dayanıklılık bakımından geleneksel plastiklere yaklaşsa da endüstride kullanılamamaktadır.",
+            "D": "Üretim maliyetleri düşürüldüğü anda geleneksel plastiklerin yerini tamamen alacağı öngörülen bazı biyobozunur polimerler, laboratuvarda yüksek dayanıklılık göstermekte ancak doğal ortamda hızla çözünmektedir.",
+            "E": "Nemli ve yüksek sıcaklıklı ortamlarda dayanıklılığını koruyabilen bazı biyobozunur polimerler, mevcut üretim maliyetleri azaldığında dahi laboratuvar dışında yaygınlaşamayacaktır."
+          },
+          "answer": "A",
+          "solution": "Verilen üç cümle üç bağımsız sınırı birlikte taşır: (1) 'bazı' polimerlerin 'laboratuvarda' dayanıklılıkça 'yaklaşabilmesi', (2) nemli/sıcak doğal ortamda çözünme hızının 'öngörülebilir biçimde kontrol edilememesi', (3) maliyet düşürülmedikçe endüstriyel yaygınlaşmanın 'mümkün görünmemesi'. B seçeneği 'bazı' yerine 'tamamı' ve 'yaklaşabilme' yerine 'aynı' diyerek kapsam kayması yapar. C seçeneği ikinci cümleyi üçüncüye yapay bir neden olarak bağlar ('çözünme hızı öngörülemediğinden maliyetleri yükselen'). D seçeneği gerekli koşulu yeterli koşula çevirir ('maliyet düştüğü anda yerini tamamen alacağı'). E seçeneği ise anlamı tersine çevirir ve dayanıklılıkla çözünme hızını karıştırır. A seçeneği üç yargıyı yeni nedensellik kurmadan eksiksiz korur.",
+          "trapNote": "Üçlü birleştirmede en sinsi çeldirici, metinde art arda gelen iki sorunu '-diğinden' ekiyle birbirinin sebebiymiş gibi bağlayan C seçeneğidir.",
+          "verifyRef": "verify_trk_02_11"
+        },
+        {
+          "id": "TRK-02-12",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.10",
+            "KB2.18",
+            "KB2.19",
+            "T.O",
+            "Veri Okuryazarlığı",
+            "Görsel Okuryazarlık"
+          ],
+          "contextTag": "Batarya Kimyası & Çizgi Grafik",
+          "stem": "Özdeş sıcaklık koşullarında 1200 şarj-deşarj çevrimi boyunca test edilen LFP ve NMC tipi iki batarya hücresinin kalan kapasite yüzdeleri aşağıdaki çizgi grafiğinde verilmiştir. Grafikteki verilere göre aşağıdaki yargılardan hangisi kesin olarak doğrudur?",
+          "svgSpec": {
+            "type": "lineChart",
+            "title": "Çevrim Sayısına Göre Kalan Kapasite (%)",
+            "width": 350,
+            "height": 195,
+            "minY": 60,
+            "maxY": 100,
+            "stepY": 10,
+            "unit": "Kapasite (%)",
+            "categories": [
+              "0",
+              "400",
+              "800",
+              "1200"
+            ],
+            "series": [
+              {
+                "name": "LFP",
+                "color": "#BE123C",
+                "values": [
+                  100,
+                  96,
+                  92,
+                  88
+                ]
+              },
+              {
+                "name": "NMC",
+                "color": "#334155",
+                "dashed": true,
+                "values": [
+                  100,
+                  92,
+                  82,
+                  70
+                ]
+              }
+            ]
+          },
+          "options": {
+            "A": "NMC hücresinin her 400 çevrimlik dönemdeki kapasite kaybı sabit kalırken LFP hücresinin kaybı giderek hızlanmıştır.",
+            "B": "1200 çevrim sonunda LFP hücresinin toplam kapasite kaybı, NMC hücresinin yalnızca ilk 400 çevrimdeki kaybından daha azdır.",
+            "C": "NMC hücresinin yalnızca 800 ile 1200. çevrimler arasındaki kapasite kaybı (12 puan), LFP hücresinin 0'dan 1200. çevrime kadar olan toplam kaybına eşittir; aynı aralıkta NMC, LFP'nin tam 3 katı kayıp yaşamıştır.",
+            "D": "İki hücre arasındaki kalan kapasite farkı 400. çevrimden sonra giderek azalmaya başlamıştır.",
+            "E": "Aynı test eğilimi göz önünde tutulduğunda 1600. çevrimde NMC hücresinin kapasitesi kesinlikle %56 olarak ölçülecektir."
+          },
+          "answer": "C",
+          "solution": "400'er çevrimlik aralıklardaki kapasite düşüşlerini çıkaralım: LFP için 100→96 (-4), 96→92 (-4), 92→88 (-4) olup kayıp sabittir ve toplam 12 puandır. NMC için 100→92 (-8), 92→82 (-10), 82→70 (-12) olup kayıp giderek hızlanır ve toplam 30 puandır (30/12 = 2,5 kat). Dolayısıyla A tersini söylediği için yanlıştır. LFP'nin toplam kaybı (12), NMC'nin ilk 400 çevrimdeki kaybından (8) büyük olduğundan B elenir. İki hücre arasındaki fark 400'de 4 puan (96-92), 800'de 10 puan (92-82), 1200'de 18 puandır (88-70); fark artmaktadır, D elenir. E seçeneği ölçüm aralığı dışına taşarak 'kesinlikle %56' dediği için dışkestirim (ekstrapolasyon) hatası yapar. 800-1200 aralığında NMC 12 puan kaybetmiştir; bu değer LFP'nin toplam 12 puanlık kaybına eşit ve aynı aralıktaki 4 puanlık kaybının tam 3 katıdır (12/4 = 3), yani C kesinlikle doğrudur.",
+          "trapNote": "Ölçüm grafiğindeki örüntüyü (8, 10, 12 → 14) veri alanı dışına taşıyıp 'kesinlikle %56 ölçülecektir' demek tipik bir epistemik kesinlik tuzağıdır.",
+          "verifyRef": "verify_trk_02_12"
+        },
+        {
+          "id": "TRK-02-13",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.10",
+            "KB2.19",
+            "KB3.3",
+            "T.O",
+            "E3.10"
+          ],
+          "contextTag": "Evrimsel Biyoloji & Örtülü Varsayım",
+          "stem": "Bir adadaki iki farklı kuş türünün gaga uzunluklarının, son kırk yılda yaşanan kuraklıkla eş zamanlı olarak belirgin biçimde arttığı ölçülmüştür. Araştırmacılar, sert kabuklu tohumların oranındaki yükselmenin bu değişime yol açtığını öne sürmekte ve yalnızca gaga morfolojisine bakarak adadaki tüm omurgalı türlerinin benzer bir seçilim baskısı altında olduğunu iddia etmektedir.\n\nAraştırmacıların ikinci cümledeki bu son genellemeye ulaşabilmeleri için aşağıdakilerden hangisini örtülü olarak varsaymış olmaları gerekir?",
+          "options": {
+            "A": "Sert kabuklu tohumların besin değerinin diğer tohum türlerinden kesinlikle daha yüksek olduğunu",
+            "B": "Belirli bir beslenme nişindeki iki kuş türünde görülen morfolojik yönelimin, farklı ekosistem rollerine sahip diğer omurgalılar için de geçerli olduğunu",
+            "C": "Gaga uzunluğundaki artışın kırk yıl boyunca her yıl sabit ve eşit miktarda gerçekleştiğini",
+            "D": "Adadaki iklim kayıtlarının gelecek kırk yıl içinde hiçbir sapma göstermeyeceğini",
+            "E": "İki kuş türünün gaga yapılarının kırk yıl öncesinde birbiriyle tamamen özdeş olduğunu"
+          },
+          "answer": "B",
+          "solution": "Örtülü varsayım, bir öncülden sonuca sıçranırken açıkça yazılmayan ama argümanın ayakta kalması için doğru kabul edilmesi zorunlu olan köprü yargıdır. Metindeki öncül 'yalnızca iki kuş türünün gaga morfolojisi', sonuç ise 'adadaki tüm omurgalı türlerinin benzer seçilim baskısı altında olduğu' genellemesidir. Bu sıçrama ancak iki kuş türünde gözlenen eğilimin diğer omurgalı grupları (memeliler, sürüngenler vb.) için de temsil edici ve geçerli olduğu varsayıldığında kurulabilir (B). A, C, D ve E seçenekleri verilen iddiayı desteklemek için zorunlu olmayan ek veya yanlış kısıtlamalar getirmektedir.",
+          "trapNote": "Örtülü varsayım sorularında kulağa bilimsel ve ayrıntılı gelen seçenekler yerine, öncülle sonuç arasındaki mantıksal boşluğu doğrudan kapatan cümle aranır.",
+          "verifyRef": "verify_trk_02_13"
+        },
+        {
+          "id": "TRK-02-14",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.10",
+            "KB2.19",
+            "KB3.3",
+            "T.O",
+            "Veri Okuryazarlığı"
+          ],
+          "contextTag": "Nörobilim & Karıştırıcı Değişken",
+          "stem": "Bir üniversitede üç farklı öğrenci grubunun sınav öncesi uyku süresi, kafein kullanım oranı ve ortalama bellek testi puanları aşağıdaki tabloda derlenmiştir. Tablodaki verilere göre aşağıdaki kesin çıkarım ve yöntem eleştirilerinden hangisi doğrudur?",
+          "table": {
+            "headers": [
+              "Grup",
+              "Kişi Sayısı",
+              "Ortalama Uyku (saat)",
+              "Kafein Kullanımı",
+              "Ortalama Puan"
+            ],
+            "rows": [
+              [
+                "Grup X",
+                "40",
+                "5",
+                "Var (%80)",
+                "64"
+              ],
+              [
+                "Grup Y",
+                "40",
+                "7",
+                "Var (%20)",
+                "76"
+              ],
+              [
+                "Grup Z",
+                "40",
+                "8",
+                "Yok (%0)",
+                "80"
+              ]
+            ]
+          },
+          "options": {
+            "A": "Grup Z'nin ortalama puanı Grup X'inkinden %20 daha yüksek olduğundan her bir saatlik ek uyku puanı kesin olarak 4 puan artırmaktadır.",
+            "B": "Kafein kullanımının bellek puanı üzerindeki etkisi, uykunun etkisinden deneysel olarak tamamen ayrıştırılmıştır.",
+            "C": "Grup X'teki kafein kullanan kişi sayısı (32), Grup Y'deki kafein kullanan kişi sayısının (8) tam 3 katıdır.",
+            "D": "Grup Z'nin puanı Grup X'e göre %25 (16 puan) yüksek olsa da uyku süresi ile kafein kullanım oranı tüm gruplarda birlikte değiştiğinden puan farkının yalnızca uykuya bağlanması yöntem açısından geçersizdir.",
+            "E": "Üç grupta toplam 120 kişi yer aldığı hâlde kafein kullanmayanların toplam sayısı 48'dir."
+          },
+          "answer": "D",
+          "solution": "Tablodaki sayısal değerleri Python kesin oran mantığıyla denetleyelim: Grup Z (80) ile Grup X (64) arasındaki fark 16 puandır; oransal artış 16/64 = 1/4 = %25'tir (A'daki %20 yanlıştır). Ayrıca Grup X'ten Y'ye +2 saatte +12 puan (saatte 6), Y'den Z'ye +1 saatte +4 puan artmıştır; doğrusal bir 'her saat 4 puan' bağı yoktur. Kafein kullananlar: X'te 40 × 0,80 = 32 kişi, Y'de 40 × 0,20 = 8 kişi, Z'de 0 kişi; yani toplam 40 kişi kafein kullanır, 120 - 40 = 80 kişi kullanmaz (E'deki 48 yanlıştır). 32/8 = 4 kat olduğundan C'deki 3 kat yanlıştır. En kritik yöntem sorunu ise uyku süresi (5→7→8) ile kafein oranının (%80→%20→%0) tüm gruplarda birlikte değişmesidir; hiçbir iki grupta değişkenlerden biri sabit tutulmamıştır (B yanlıştır, D doğrudur).",
+          "trapNote": "Puan artışı yüzdesi hesaplanırken büyük değeri taban almak (16/80 = %20) yerine başlangıç grubu X'i taban almak (16/64 = %25) gerekir.",
+          "verifyRef": "verify_trk_02_14"
+        },
+        {
+          "id": "TRK-02-15",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.10",
+            "KB2.16",
+            "KB2.19",
+            "T.O",
+            "E3.6"
+          ],
+          "contextTag": "Malzeme Testi & Niceleyici Mantığı",
+          "stem": "Bir malzeme laboratuvarında geliştirilen prototipler hakkında üç kesin rapor sunulmuştur:\n• Rapor 1: Yüksek basınç testinden geçen hiçbir prototip, korozyon testinde başarısız olmamıştır.\n• Rapor 2: Isıl şok testini geçemeyen en az bir prototip, korozyon testinde başarısız olmuştur.\n• Rapor 3: Isıl şok testini geçemeyen tüm prototipler sertifikasyon adayıdır.\n\nBu üç rapor birlikte doğru kabul edildiğinde aşağıdakilerden hangisi kesin olarak doğrudur?",
+          "options": {
+            "A": "Sertifikasyon adayı olan en az bir prototip, yüksek basınç testinden geçememiştir.",
+            "B": "Yüksek basınç testinden geçemeyen hiçbir prototip sertifikasyon adayı değildir.",
+            "C": "Sertifikasyon adayı olan her prototip, korozyon testinde başarısız olmuştur.",
+            "D": "Korozyon testini geçen bütün prototipler, yüksek basınç testinden de geçmiştir.",
+            "E": "Isıl şok testini geçen hiçbir prototip sertifikasyon adayı olamaz."
+          },
+          "answer": "A",
+          "solution": "Kısaltmalar: B = yüksek basınçtan geçti, K = korozyonda başarısız oldu, I = ısıl şoktan geçti, S = sertifikasyon adayı. Rapor 1: $B \\Rightarrow K'$ (karşıt ters: $K \\Rightarrow B'$). Rapor 2: en az bir $w$ prototipi için $I'(w) \\land K(w)$ doğrudur. Rapor 3: $I' \\Rightarrow S$. Rapor 2'deki $w$ prototipine bakalım: $K(w)$ doğru olduğundan Rapor 1 gereği $B'(w)$ zorunludur; $I'(w)$ doğru olduğundan Rapor 3 gereği $S(w)$ zorunludur. Dolayısıyla $w$ hem sertifikasyon adayıdır hem de yüksek basınçtan geçememiştir (A kesinlikle doğru, B doğrudan çelişkili). Evrene başka prototipler ekleyerek C ($I', K', B', S$), D ($I, K', B', S'$) ve E ($I, K', B, S$) seçeneklerinin tamamı kolayca çürütülebilir.",
+          "trapNote": "'Yüksek basınçtan geçen korozyonda başarısız olmaz' önermesinin tersini ('korozyonu geçen yüksek basınçtan geçmiştir') doğru sanmak klasik bir mantık hatasıdır.",
+          "verifyRef": "verify_trk_02_15"
+        },
+        {
+          "id": "TRK-02-16",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.4",
+            "KB2.10",
+            "KB2.19",
+            "T.O",
+            "Görsel Okuryazarlık",
+            "E1.3"
+          ],
+          "contextTag": "Otonom İHA & Çok Koşullu Akış",
+          "stem": "Otonom bir insansız hava aracının kalkış izni karar mekanizması aşağıdaki akış şemasıyla modellenmiştir. Bu şemaya göre aşağıdaki yargılardan hangisi her koşulda kesin olarak doğrudur?",
+          "svgSpec": {
+            "type": "flowchart",
+            "width": 470,
+            "height": 345,
+            "nodes": [
+              {
+                "id": "S",
+                "kind": "start",
+                "x": 165,
+                "y": 24,
+                "w": 116,
+                "h": 28,
+                "label": "Kalkış İsteği"
+              },
+              {
+                "id": "D1",
+                "kind": "decision",
+                "x": 165,
+                "y": 86,
+                "w": 134,
+                "h": 48,
+                "label": "Rüzgâr > 35?"
+              },
+              {
+                "id": "E1",
+                "kind": "io",
+                "x": 66,
+                "y": 166,
+                "w": 108,
+                "h": 34,
+                "label": "Uçuş İptal"
+              },
+              {
+                "id": "D2",
+                "kind": "decision",
+                "x": 280,
+                "y": 166,
+                "w": 122,
+                "h": 48,
+                "label": "Pil >= %40?"
+              },
+              {
+                "id": "D3",
+                "kind": "decision",
+                "x": 176,
+                "y": 246,
+                "w": 124,
+                "h": 48,
+                "label": "Yedek Pil?"
+              },
+              {
+                "id": "E4",
+                "kind": "io",
+                "x": 398,
+                "y": 246,
+                "w": 110,
+                "h": 34,
+                "label": "Tam Görev"
+              },
+              {
+                "id": "E2",
+                "kind": "io",
+                "x": 68,
+                "y": 318,
+                "w": 108,
+                "h": 34,
+                "label": "Şarj Bekle"
+              },
+              {
+                "id": "E3",
+                "kind": "io",
+                "x": 292,
+                "y": 318,
+                "w": 120,
+                "h": 34,
+                "label": "Kısıtlı Uçuş"
+              }
+            ],
+            "edges": [
+              {
+                "from": "S",
+                "to": "D1",
+                "fromSide": "bottom",
+                "toSide": "top"
+              },
+              {
+                "from": "D1",
+                "to": "E1",
+                "fromSide": "left",
+                "toSide": "top",
+                "route": "step-down",
+                "label": "Evet"
+              },
+              {
+                "from": "D1",
+                "to": "D2",
+                "fromSide": "right",
+                "toSide": "top",
+                "route": "step-down",
+                "label": "Hayır"
+              },
+              {
+                "from": "D2",
+                "to": "D3",
+                "fromSide": "left",
+                "toSide": "top",
+                "route": "step-down",
+                "label": "Hayır"
+              },
+              {
+                "from": "D2",
+                "to": "E4",
+                "fromSide": "right",
+                "toSide": "top",
+                "route": "step-down",
+                "label": "Evet"
+              },
+              {
+                "from": "D3",
+                "to": "E2",
+                "fromSide": "left",
+                "toSide": "top",
+                "route": "step-down",
+                "label": "Hayır"
+              },
+              {
+                "from": "D3",
+                "to": "E3",
+                "fromSide": "right",
+                "toSide": "top",
+                "route": "step-down",
+                "label": "Evet"
+              }
+            ]
+          },
+          "options": {
+            "A": "Yedek pili bulunan her araç, rüzgâr hızına bakılmaksızın en azından kısıtlı uçuş yapabilir.",
+            "B": "Rüzgâr hızı tam 35 km/s iken pil düzeyi %35 olan ve yedek pili bulunmayan bir araç tam görevle havalanır.",
+            "C": "Tam görev kararı alınan bir uçuşta yedek pilin mevcut olması zorunludur.",
+            "D": "Şarj bekleme kararı verilen bir aracın bulunduğu ortamda rüzgâr hızı 35 km/s'nin üzerindedir.",
+            "E": "Kısıtlı uçuş kararı çıkan bir durumda rüzgâr hızı 35 km/s'yi aşmamıştır, pil düzeyi %40'ın altındadır ve yedek pil mevcuttur."
+          },
+          "answer": "E",
+          "solution": "Değişkenleri tanımlayalım: R (rüzgâr > 35), P (pil >= %40), Y (yedek pil var). Şemanın tüm 8 olası durumu şöyledir: R doğruysa (4 durum) sonuç her zaman 'Uçuş İptal'dir; dolayısıyla yedek pil olsa bile iptal çıkabilir (A elenir) ve 'Şarj Bekle' kararı asla R doğruyken verilemez (D elenir). R yanlış ve P doğruysa (2 durum) yedek pil durumundan bağımsız olarak 'Tam Görev' çıkar (C elenir). R = 35 durumunda R > 35 yanlış, P = %35 < %40 yanlış ve Y yanlış olduğundan 'Şarj Bekle' çıkar (B elenir). Kısıtlı uçuş ise yalnızca (R yanlış, P yanlış, Y doğru) tekil durumunda oluştuğu için E her koşulda kesinlikle doğrudur.",
+          "trapNote": "Birden fazla karar düğümünü içeren şemalarda, üstteki baskın koşulu ('Rüzgâr > 35?') atlayıp alt düğümden ('Yedek Pil?') tek başına sonuç çıkarmak yaygın bir hatadır.",
+          "verifyRef": "verify_trk_02_16"
+        },
+        {
+          "id": "TRK-02-17",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.7",
+            "KB2.14",
+            "KB2.19",
+            "T.O",
+            "Sürdürülebilirlik Okuryazarlığı"
+          ],
+          "contextTag": "Kent İklimi & Bütüncül Analiz",
+          "stem": "(I) Kentsel ısı adası etkisi, koyu renkli yüzeylerin güneş ışınımını soğurup yeniden yaymasıyla ortaya çıkar. (II) Bir metropolde yapılan üç yıllık uydu ölçümlerinde, yansıtıcı çatı kaplaması uygulanan pilot mahallelerin yaz öğle sıcaklıklarının kontrol mahallelerine göre ortalama $2{,}4\\text{ }^\\circ\\text{C}$ daha düşük olduğu saptanmıştır. (III) Bu veriler, yansıtıcı çatı uygulamasının pilot mahallelerdeki enerji tüketimini düşürmeye yönelik umut verici sonuçlar doğurduğunu düşündürmektedir. (IV) Ne var ki söz konusu kaplamaların kış aylarında ısıtma gereksinimini ne ölçüde artırdığı henüz uzun dönemli saha verileriyle test edilmemiştir. (V) Tutalım ki tüm şehir çatıları bu malzemeyle kaplandı; böylesi bir dönüşümün kış enerji faturasına etkisi mutlaka ayrıca modellenmelidir.\n\nNumaralanmış cümlelerle ilgili aşağıdaki yargılardan hangisi kesin olarak yanlıştır?",
+          "options": {
+            "A": "I. cümlede bir doğa olayının gerçekleşme biçimini açıklayan nesnel bir neden-sonuç ilişkisi kurulmuştur.",
+            "B": "II. cümlede, yansıtıcı çatıların kış aylarında da ortalama $2{,}4\\text{ }^\\circ\\text{C}$ sıcaklık farkı yarattığı kesin olarak kanıtlanmıştır.",
+            "C": "III. cümlede hem öznel değerlendirme içeren bir ifade ('umut verici') hem de kesinlik taşımayan bir çıkarım ('düşündürmektedir') vardır.",
+            "D": "IV. cümlede araştırmanın veri bakımından eksik kalan bir boyutu nesnel biçimde dile getirilmiştir.",
+            "E": "V. cümlede gerçekleşmemiş bir durum varsayım olarak öne sürülmüş ve bu varsayıma bağlı bir gereklilik belirtilmiştir."
+          },
+          "answer": "B",
+          "solution": "I. cümle koyu yüzeylerin soğurma mekanizmasını nesnel neden-sonuçla açıklar (A doğru). II. cümledeki ölçüm yalnızca 'yaz öğle sıcaklıkları' için geçerlidir; bu sonucu kış aylarına genişletmek ağır bir kapsam kaymasıdır, zaten IV. cümle de kış etkisinin henüz test edilmediğini açıkça bildirir (B kesinlikle yanlıştır). III. cümledeki 'umut verici' öznel, 'düşündürmektedir' olasılık temelli temkinli bir çıkarımdır (C doğru). IV. cümle veri eksiğini değerlendirme katmadan saptar (D doğru). V. cümledeki 'Tutalım ki ... kaplandı' varsayımdır ve ardından 'modellenmelidir' gerekliliği gelir (E doğru).",
+          "trapNote": "Metinde sayısal bir veriyi ($2{,}4\\text{ }^\\circ\\text{C}$) aynen görüp doğru sanmak kolaydır; ancak o sayının hangi mevsim ve saat aralığında ölçüldüğü ('yaz öğle') mutlaka denetlenmelidir.",
+          "verifyRef": "verify_trk_02_17"
+        },
+        {
+          "id": "TRK-02-18",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.10",
+            "KB2.16",
+            "KB2.19",
+            "KB3.3",
+            "T.O",
+            "E3.4"
+          ],
+          "contextTag": "Yapay Zekâ İlaç Keşfi & Zorunlu Çıkarım",
+          "stem": "Yapay zekâ destekli bir antibiyotik keşif hattında aşağıdaki dört öncülün aynı anda doğru olduğu bilinmektedir:\n• Öncül 1: Derin öğrenme modelince elenen her molekül, toksisite filtresine takılmıştır.\n• Öncül 2: Toksisite filtresine takılan hiçbir molekül klinik faza geçememiştir.\n• Öncül 3: En az bir molekül, derin öğrenme modelince elenmemiş olduğu hâlde sentez maliyeti nedeniyle üretilmemiştir.\n• Öncül 4: Sentez maliyeti nedeniyle üretilmeyen hiçbir molekül klinik faza geçmemiştir.\n\nBu dört öncül doğruyken aşağıdaki yargılardan hangisi kesin olarak doğrudur?",
+          "options": {
+            "A": "Derin öğrenme modelince elenmeyen her molekül klinik faza geçmiştir.",
+            "B": "Toksisite filtresine takılmayan bütün moleküller üretim aşamasına alınmıştır.",
+            "C": "Klinik faza geçmeyi başaran bir molekül varsa bu molekül derin öğrenme modelince elenmemiş, toksisite filtresine takılmamış ve sentez maliyeti nedeniyle üretim dışı kalmamıştır.",
+            "D": "Sentez maliyeti nedeniyle üretilmeyen en az bir molekül, derin öğrenme modelince elenmiştir.",
+            "E": "Klinik faza geçemeyen bütün moleküller toksisite filtresine takılmıştır."
+          },
+          "answer": "C",
+          "solution": "Semboller: E (elendi), T (toksisiteye takıldı), K (klinik faza geçti), U (üretildi). Öncül 1: $E \\Rightarrow T$. Öncül 2: $T \\Rightarrow K'$. Öncül 3: en az bir $w$ molekülü için $E'(w) \\land U'(w)$. Öncül 4: $U' \\Rightarrow K'$. Şimdi klinik faza geçen bir $x$ molekülü ($K(x)$) varsayalım: Öncül 2'nin karşıt tersinden $T'(x)$, Öncül 1'in karşıt tersinden $E'(x)$, Öncül 4'ün karşıt tersinden ise $U(x)$ zorunlu olarak çıkar. Dolayısıyla $K \\Rightarrow (E' \\land T' \\land U)$ her durumda kesinlikle doğrudur (C). Buna karşılık Öncül 3'teki $w$ molekülü $(E', T', U', K')$ durumunda olabileceğinden A, B, D ve E seçeneklerinin tamamı bu tek geçerli karşıt modelle bile çürütülebilir.",
+          "trapNote": "Dört öncülü tek tek incelemek yerine her koşullu önermenin karşıt tersini ('klinik faza geçtiyse...') aynı uçtan zincirlemek en hızlı ve hatasız çözüm yöntemidir.",
+          "verifyRef": "verify_trk_02_18"
+        }
+      ]
+    }
+  ],
+  "openEnded": [
+    {
+      "id": "TRK-02-OE1",
+      "title": "Isı Pompası Pilot Projesi: Veri Destekli Çıkarım, Yargı Türü ve Cümle Birleştirme",
+      "tymmCodes": [
+        "KB2.7",
+        "KB2.10",
+        "KB2.14",
+        "KB2.16",
+        "T.O",
+        "T.Y",
+        "Veri Okuryazarlığı",
+        "Görsel Okuryazarlık",
+        "Sürdürülebilirlik Okuryazarlığı"
+      ],
+      "totalPoints": 12,
+      "context": "Bir belediye, her biri eşit taban alanlı üç kamu binasında (Blok A, Blok B, Blok C) eski doğal gazlı kazanları ısı pompası sistemiyle değiştirmiştir. Aşağıdaki sütun grafiğinde her bloğun bir kış sezonundaki birim alan enerji tüketimi (kWh/m²) dönüşüm öncesi ve sonrası olarak verilmiştir. Proje taslak raporunda ise şu dört cümle yer almaktadır:\n(I) Blok C'de dış cephe yalıtım iyileştirmesiyle birlikte ısı pompası kurulduğu için enerji tüketimi belirgin biçimde düşmüştür.\n(II) Belediye, karbon salımını azaltmak amacıyla önümüzdeki yıl diğer ek binalarda da benzer sistemleri deneyecektir.\n(III) Yeni sistemlerin çalışma estetiği ve sessizliği, kent sakinleri için çağımızın en büyüleyici konfor deneyimini sunmaktadır.\n(IV) Tasarruf oranının %40'a ulaştığı bu sonuçlara bakılırsa il genelindeki bütün eski binalar ısı pompasına geçtiğinde tam %40 enerji tasarrufu sağlayacaktır.",
+      "svgSpec": {
+        "type": "groupedBarChart",
+        "title": "Isı Pompası Öncesi ve Sonrası Enerji Tüketimi",
+        "width": 350,
+        "height": 195,
+        "maxY": 160,
+        "stepY": 40,
+        "unit": "kWh / m²",
+        "categories": [
+          "Blok A",
+          "Blok B",
+          "Blok C"
+        ],
+        "series": [
+          {
+            "name": "Eski Sistem",
+            "color": "#334155",
+            "values": [
+              120,
+              100,
+              150
+            ]
+          },
+          {
+            "name": "Isı Pompası",
+            "color": "#BE123C",
+            "values": [
+              84,
+              75,
+              90
+            ]
+          }
+        ]
+      },
+      "parts": [
+        {
+          "label": "a",
+          "prompt": "Taslak rapordaki (I), (II) ve (III) numaralı cümlelerin her birinin taşıdığı anlam ilişkisini veya kanıtlanabilirlik türünü (neden-sonuç, amaç-sonuç, öznel/nesnel) gerekçesiyle yazınız.",
+          "points": 3
+        },
+        {
+          "label": "b",
+          "prompt": "Grafikteki verilere göre Blok A, Blok B ve Blok C'nin mutlak (kWh/m²) ve oransal (%) tüketim azalışlarını hesaplayınız; üç bloğun toplam tüketimindeki oransal düşüşün neden üç yüzdenin basit aritmetik ortalamasından farklı olduğunu sayısal olarak açıklayınız.",
+          "points": 3
+        },
+        {
+          "label": "c",
+          "prompt": "(IV) numaralı cümlede yapılan en az iki mantıksal hatayı veya kapsam kaymasını grafik verileriyle ve (I). cümledeki değişken yapısıyla ilişkilendirerek çürütünüz.",
+          "points": 3
+        },
+        {
+          "label": "d",
+          "prompt": "Şu iki cümleyi anlam kaybı, yeni nedensellik ekleme veya kapsam genişletme yapmadan tek bir bilimsel cümlede birleştiriniz: 'Bazı eski binalarda ısı pompası dönüşümü enerji tüketimini azaltmaktadır.' / 'Bununla birlikte dış cephe yalıtımı yenilenmedikçe beklenen verim düzeyine ulaşmak mümkün olmamaktadır.'",
+          "points": 3
+        }
+      ],
+      "rubric": [
+        {
+          "criterion": "a) Cümle ilişkileri ve nesnel-öznel tespiti",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "(I) neden-sonuç, (II) amaç-sonuç ve (III) öznel yargı olarak gerekçeleriyle eksiksiz belirlenmiştir."
+            },
+            {
+              "label": "Kısmen (Yüksek)",
+              "points": 2,
+              "descriptor": "Üç cümleden ikisi doğru sınıflandırılıp gerekçelendirilmiş veya üçü doğru ama gerekçe eksik bırakılmıştır."
+            },
+            {
+              "label": "Kısmen (Temel)",
+              "points": 1,
+              "descriptor": "Yalnızca bir cümlenin türü doğru ve anlamlı biçimde tespit edilmiştir."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Doğru sınıflandırma yapılmamış veya boş bırakılmıştır."
+            }
+          ]
+        },
+        {
+          "criterion": "b) Mutlak, oransal ve toplam düşüş hesabı",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "Üç bloğun mutlak (36, 25, 60) ve oransal (%30, %25, %40) düşüşleri ile toplam düşüş (%32,7) ve basit ortalama (%31,7) farkı ağırlık etkisiyle açıklanmıştır."
+            },
+            {
+              "label": "Kısmen (Yüksek)",
+              "points": 2,
+              "descriptor": "Üç blok değerleri doğru hesaplanmış ancak toplam oran ile basit ortalama karşılaştırmasında aritmetik veya açıklama eksiği vardır."
+            },
+            {
+              "label": "Kısmen (Temel)",
+              "points": 1,
+              "descriptor": "Yalnızca mutlak farklar doğru bulunmuş, oransal hesaplamalar eksik veya hatalı yapılmıştır."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Sayısal hesaplamalar hatalı veya boş bırakılmıştır."
+            }
+          ]
+        },
+        {
+          "criterion": "c) Kapsam kayması ve karıştırıcı değişken eleştirisi",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "Üç blok verisinden tüm eski binalara genelleme, %40'ın yalnızca Blok C değeri olması ve yalıtım iyileştirmesinin karıştırıcı değişken oluşturması gibi en az iki hata tutarlılıkla çürütülmüştür."
+            },
+            {
+              "label": "Kısmen (Yüksek)",
+              "points": 2,
+              "descriptor": "İki hata sezdirilmiş ancak biri grafik verisiyle veya (I). cümleyle yeterince somutlaştırılmamıştır."
+            },
+            {
+              "label": "Kısmen (Temel)",
+              "points": 1,
+              "descriptor": "Yalnızca tek bir mantıksal hata yüzeysel biçimde belirtilmiştir."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Geçerli hata analizi sunulmamış veya boş bırakılmıştır."
+            }
+          ]
+        },
+        {
+          "criterion": "d) Anlam bozmadan cümle birleştirme",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "'bazı' niceleyicisi, 'yalıtım yenilenmedikçe' koşulu ve karşıtlık bağı korunarak yeni nedensellik eklenmeden tek akıcı cümle kurulmuştur."
+            },
+            {
+              "label": "Kısmen (Yüksek)",
+              "points": 2,
+              "descriptor": "Tek cümlede birleştirme sağlanmış ancak küçük bir anlatım/kip pürüzü veya ikincil vurgu kaybı vardır."
+            },
+            {
+              "label": "Kısmen (Temel)",
+              "points": 1,
+              "descriptor": "Birleştirme sırasında 'bazı' sınırı silinmiş ya da koşul yapısı zayıflatılmıştır."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Anlam bozulmuş, yeni nedensellik/bilgi eklenmiş veya boş bırakılmıştır."
+            }
+          ]
+        }
+      ],
+      "sampleSolution": "a) (I) cümle gerçekleşmiş iki uygulamayı ('yalıtım ve ısı pompası kurulduğu için') düşüş sonucuna bağladığından **neden-sonuç** cümlesidir. (II) cümlede 'karbon salımını azaltmak amacıyla' henüz gerçekleşmemiş bir hedef belirtildiğinden **amaç-sonuç** ilişkisi vardır. (III) cümle 'estetik, çağımızın en büyüleyici konfor deneyimi' gibi kişisel değerlendirmeler içerdiği için **öznel** yargıdır.\nb) Mutlak ve oransal düşüşler: Blok A: 120 - 84 = 36 kWh/m² (36/120 = %30); Blok B: 100 - 75 = 25 kWh/m² (25/100 = %25); Blok C: 150 - 90 = 60 kWh/m² (60/150 = %40). Üç blok eşit taban alanlı olduğundan toplam eski tüketim 120 + 100 + 150 = 370 kWh/m², yeni toplam 84 + 75 + 90 = 249 kWh/m² ve toplam düşüş 121 kWh/m² olur. Gerçek toplam oransal düşüş 121/370 = %32,70 iken yüzdelerin basit ortalaması (30 + 25 + 40)/3 = %31,67'dir; farkın nedeni en yüksek başlangıç tüketimine sahip Blok C'nin (150 kWh/m²) toplam ağırlıkta daha büyük pay tutarak ortalamayı %40'a doğru çekmesidir.\nc) (IV) cümlede birden fazla mantıksal hata vardır: İlk olarak %40 yalnızca Blok C'de görülen üst değerdir; Blok A (%30), Blok B (%25) ve genel toplam (%32,7) %40'ın altındadır. İkinci olarak üç blokluk pilot sonuçtan 'il genelindeki bütün eski binalar tam %40 tasarruf sağlayacaktır' sonucuna atlamak açık bir kapsam kayması ve aşırı genellemedir. Üçüncü olarak (I). cümlede Blok C'de yalıtım iyileştirmesi de yapıldığı belirtildiğinden %40'lık düşüş yalnızca ısı pompasına bağlanamaz; yalıtım karıştırıcı değişkendir.\nd) Doğru birleştirme: 'Bazı eski binalarda ısı pompası dönüşümü enerji tüketimini azaltmakla birlikte dış cephe yalıtımı yenilenmedikçe beklenen verim düzeyine ulaşmak mümkün olmamaktadır.'",
+      "verifyRef": "verify_trk_02_oe1"
+    }
+  ]
+}

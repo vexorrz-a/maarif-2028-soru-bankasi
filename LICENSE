@@ -1,0 +1,46 @@
+MAARİF 2028: Hibrit TYT Sayısal + Türkçe Soru Bankası
+Copyright (c) 2026 vexorrz-a
+
+This repository uses a dual non-commercial licensing model. By using, copying,
+modifying, or distributing any part of this project, you agree to the applicable
+license below.
+
+================================================================================
+1. EDUCATIONAL CONTENT & PDFs (CC BY-NC-SA 4.0)
+================================================================================
+Applies to:
+- `content/**` (questions, passages, solutions, trap notes, rubrics, metadata)
+- Generated PDFs (`*.pdf`), HTML outputs, and SVG diagrams
+- Project documentation (`README.md`, `ARCHITECTURE.md`, `DESIGN.md`, `PLAN.md`, `LESSONS.md`, `CONTRIBUTING.md`)
+
+License: Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
+         (CC BY-NC-SA 4.0)
+Full Legal Text: see `LICENSE-CONTENT`
+
+================================================================================
+2. SOFTWARE & VERIFICATION ENGINE (PolyForm Noncommercial 1.0.0)
+================================================================================
+Applies to:
+- `src/**` (HTML/CSS rendering engine and parametric SVG generators)
+- `scripts/**` (validation, PDF build, and visual audit scripts)
+- `validators/**` (TYMM registry, verification engine, and per-theme Python solvers)
+- `schema/**` and `package.json`
+
+License: PolyForm Noncommercial License 1.0.0
+Full Legal Text: see `LICENSE-CODE`
+
+================================================================================
+TÜRKÇE ÖZET (Hukuken bağlayıcı olan metinler `LICENSE-CONTENT` ve `LICENSE-CODE` dosyalarıdır)
+================================================================================
+- ÜCRETSİZ KULLANIM VE PAYLAŞIM: Öğrenciler, öğretmenler ve okullar bu kaynağı
+  kişisel/eğitsel amaçlarla ücretsiz indirebilir, çözebilir, sınıf içinde
+  kullanabilir ve "vexorrz-a" atfıyla aynı lisans altında paylaşabilir.
+- KATKI VE GELİŞTİRME: Ticari olmayan amaçlarla hata düzeltme, yeni soru ekleme
+  ve geliştirme yapıp Pull Request göndermek serbesttir; türev çalışmalar da
+  aynı gayriticari lisansla paylaşılmalıdır.
+- TİCARİ SATIŞ KESİNLİKLE YASAKTIR: `vexorrz-a` tarafından verilmiş ayrı ve
+  yazılı bir izin olmadan bu projenin veya PDF'lerinin kopyalanması, basılıp
+  satılması, ücretli ders/uygulama/abonelik paketlerine dâhil edilmesi ya da
+  herhangi bir ticari kazanç amacıyla kullanılması yasaktır.
+
+Ticari lisans talepleri için: GitHub üzerinden `vexorrz-a` ile iletişime geçiniz.

@@ -1,0 +1,1012 @@
+{
+  "meta": {
+    "bookTitle": "MAARİF 2028 · Hibrit TYT Sayısal + Türkçe Soru Bankası",
+    "subject": "TYT Türkçe",
+    "subjectKey": "turkce",
+    "gradeLevels": [
+      9,
+      10
+    ],
+    "themeNumber": 4,
+    "themeId": "TRK-04",
+    "title": "Yardımcı Düşünce, Deneysel Çelişki ve Eleştirel Okuma",
+    "accentColor": "#BE123C",
+    "accentDark": "#881337",
+    "pastelBg": "#FFF1F2",
+    "borderColor": "#FECDD3",
+    "estimatedPages": 10
+  },
+  "pusula": {
+    "learningOutcomes": [
+      {
+        "code": "T.O.9.4 / T.O.10.6",
+        "text": "Bilimsel, istatistiksel ve deneysel metinlerde yardımcı düşünceleri, örtülü varsayımları, metin-veri çelişkilerini ve kanıt yeterliliğini eleştirel biçimde çözümleyebilme",
+        "processComponents": [
+          "Olumsuz köklü sorularda metindeki yargı kapsamı ile seçeneklerdeki kesinlik/genelleme kaymalarını ayırt eder.",
+          "Deney ve kontrol grubu verilerini metin iddialarıyla karşılaştırarak mutlak-oransal çelişkileri ve örneklem yanlılığını (hayatta kalma yanlılığı, Simpson paradoksu) saptar.",
+          "Korelasyon ile nedensellik ilişkisini karıştırıcı, aracı ve çarpıştırıcı değişken ağları üzerinden sorgular."
+        ]
+      },
+      {
+        "code": "T.Y.9.3 / T.Y.10.2",
+        "text": "Bilimsel metinlerde yazım kurallarını, noktalama işaretlerini ve cümle içi dil bilgisi işlevlerini bağlamla tutarlı biçimde denetleyebilme",
+        "processComponents": [
+          "Tırnak, noktalı virgül, iki nokta ve fiilimsi yapılarını anlam belirginliği ve TDK ölçütleriyle değerlendirir.",
+          "Bitişik/ayrı yazım tuzaklarını ve bağlaç-ek ayrımını bilimsel metin düzeltiminde uygular."
+        ]
+      }
+    ],
+    "tymmBadges": {
+      "kb": [
+        "KB2.4",
+        "KB2.7",
+        "KB2.10",
+        "KB2.14",
+        "KB2.16",
+        "KB2.17",
+        "KB2.19",
+        "KB2.20",
+        "KB3.3"
+      ],
+      "alan": [
+        "T.O",
+        "T.Y",
+        "TAB2",
+        "TAB3"
+      ],
+      "egilim": [
+        "E3.4",
+        "E3.6",
+        "E3.7",
+        "E3.9",
+        "E3.10"
+      ],
+      "sdb": [
+        "SDB1.2",
+        "SDB3.2",
+        "SDB3.3"
+      ],
+      "ede": [
+        "Dürüstlük",
+        "Sorumluluk",
+        "Adalet"
+      ],
+      "okuryazarlik": [
+        "Veri Okuryazarlığı",
+        "Bilgi Okuryazarlığı",
+        "Görsel Okuryazarlık",
+        "Dijital Okuryazarlık",
+        "Sürdürülebilirlik Okuryazarlığı"
+      ]
+    },
+    "keyFormulas": [
+      "Mutlak değişim $b - a$ ile oransal değişim $\\frac{b - a}{a}$ karıştırıldığında deneysel veri ile metin arasında en sık görülen çelişki doğar.",
+      "Korelasyon ($X$ ile $Y$'nin birlikte değişmesi) tek başına nedensellik ($X \\rightarrow Y$) kanıtı değildir; ortak neden ($Z$) ve çarpıştırıcı ($Y \\rightarrow C \\leftarrow G$) yolları denetlenmelidir.",
+      "Simpson paradoksunda alt grupların tamamında üstün görünen seçenek, örneklem ağırlıkları dengesiz olduğunda toplam ortalamada geriye düşebilir.",
+      "Bilimsel deneyde geçerlilik, bağımsız değişken dışındaki tüm kontrol değişkenlerinin deney ve kontrol gruplarında sabit tutulmasına bağlıdır."
+    ],
+    "trapNotes": [
+      "Olumsuz köklü sorularda metinde 'araştırılmaktadır' veya 'azaltabilir' gibi sınırlı verilen ifadeyi 'kesin olarak yerini almıştır' biçimine dönüştüren şık tipik kapsam kayması tuzağıdır.",
+      "Yalnızca başarıya ulaşan veya gözlenebilen örnekleri incelemek hayatta kalma yanlılığı üretir; gözden kaybolan grup sonucu tersine çevirebilir.",
+      "TDK'ye göre 'göz ardı', 'ön yargı', 'iş birliği', 'fark etmek', 'ya da', 'her şey' ayrı; 'birçok', 'hiçbir', 'birkaç' ise bitişik yazılır."
+    ]
+  },
+  "tests": [
+    {
+      "tier": 1,
+      "title": "Basamak 1 · Hızlı Süreç Girişi",
+      "subtitle": "Kapsam Kayması, Korelasyon-Nedensellik Ayrımı ve Hayatta Kalma Yanlılığı",
+      "questions": [
+        {
+          "id": "TRK-04-01",
+          "tier": 1,
+          "tymmCodes": [
+            "KB2.4",
+            "KB2.10",
+            "T.O",
+            "Bilgi Okuryazarlığı"
+          ],
+          "contextTag": "Biyomedikal & Olumsuz Kök",
+          "stem": "mRNA moleküllerinin çıplak hâlde hücreye verilmesi durumunda kandaki ribonükleaz enzimleri bu molekülleri saniyeler içinde parçalar. Lipid nanopartiküller (LNP), mRNA'yı koruyucu bir yağ kılıfı içine alarak hem enzimatik yıkımı engeller hem de hücre zarından içeri alınma (endositoz) olasılığını belirgin biçimde artırır. Bu taşıyıcı sistem, serbest moleküle kıyasla daha düşük dozlarla hedef protein üretimine imkân tanıdığından sistemik yan etki riskini de sınırlayabilmektedir. Ancak lipid tabakasının yüksek sıcaklıklarda yapısal kararlılığını yitirmesi, dağıtım sürecinde soğuk zincir zorunluluğu doğurmaktadır; bu nedenle oda sıcaklığında saklanabilecek dondurarak kurutma (liyofilizasyon) yöntemleri üzerinde laboratuvar araştırmaları sürdürülmektedir.\n\nBu parçada lipid nanopartiküllerle (LNP) ilgili aşağıdakilerden hangisine **değinilmemiştir**?",
+          "options": {
+            "A": "mRNA molekülünü kandaki parçalayıcı enzimlerin etkisinden koruduğuna",
+            "B": "Hücre içine alım oranını yükselterek daha düşük doz kullanımını mümkün kılabildiğine",
+            "C": "Dondurarak kurutma tekniği sayesinde soğuk zincir ihtiyacını küresel ölçekte tamamen ortadan kaldırdığına",
+            "D": "Sıcaklık artışı karşısında yapısal bütünlüğünü koruma konusunda sınırlılık taşıdığına",
+            "E": "Çıplak mRNA uygulamasına göre sistemik yan etki riskini azaltabilme potansiyeline sahip olduğuna"
+          },
+          "answer": "C",
+          "solution": "Parçada dondurarak kurutma (liyofilizasyon) yöntemlerinin soğuk zincir sorununu çözdüğü değil, bu konuda **laboratuvar araştırmalarının sürdürüldüğü** belirtilmiştir. C seçeneği henüz araştırma aşamasındaki bir süreci 'küresel ölçekte tamamen ortadan kaldırdığı' şeklinde kesin ve tamamlanmış bir olguya dönüştürdüğü için parçada değinilmemiş bir yargıdır. A, B, D ve E seçenekleri metindeki koruma, endositoz artışı ve düşük doz, sıcaklık hassasiyeti ve yan etki sınırlaması bilgilerini bire bir yansıtır.",
+          "trapNote": "Parçada geçen 'liyofilizasyon' ve 'soğuk zincir' sözcüklerini C şıkkında görünce doğru sanmak en sık düşülen kelimesel eşleşme tuzağıdır; yüklemdeki kesinlik düzeyine ('araştırılmaktadır' vs. 'tamamen ortadan kaldırdı') dikkat edilmelidir.",
+          "verifyRef": "verify_trk_04_01"
+        },
+        {
+          "id": "TRK-04-02",
+          "tier": 1,
+          "tymmCodes": [
+            "KB2.16",
+            "KB2.19",
+            "T.O",
+            "Veri Okuryazarlığı"
+          ],
+          "contextTag": "İstatistik & Yanılgı Tespiti",
+          "stem": "Bir kıyı ilçesinin on yıllık aylık kayıtlarını inceleyen bir araştırmacı, bölgedeki **güneş gözlüğü satış adedi** ile yakındaki milli parkta **kaybolan yürüyüşçü sayısı** arasında $r = 0{,}84$ düzeyinde güçlü bir pozitif korelasyon saptamıştır. Bu bulguyu haberleştiren bir yazar, 'Güneş gözlükleri görüş alanını daralttığı için insanların yönünü kaybetmesine yol açmaktadır; park girişinde güneş gözlüğü kullanımını kısıtlamak kayıp vakalarını belirgin biçimde düşürür.' yorumunu yapmıştır.\n\nYazarın bu çıkarımındaki temel mantıksal hata ve bu hatayı en iyi açıklayan değişken aşağıdakilerin hangisinde doğru verilmiştir?",
+          "options": {
+            "A": "Korelasyonu nedensellik sanmak; ortak neden olarak mevsimsel sıcaklık ve açık hava ziyaret yoğunluğu",
+            "B": "Ters nedensellik kurmak; kayıp vakalarının insanları daha fazla güneş gözlüğü almaya yöneltmesi",
+            "C": "Örneklem yanlılığına düşmek; yalnızca kış aylarındaki satış faturalarının incelenmiş olması",
+            "D": "Hayatta kalma yanlılığı üretmek; parkta kaybolup bulunamayanların kayıt dışı kalması",
+            "E": "Ölçüm birimi çelişkisi yapmak; aylık satış adedinin yıllık ziyaretçi yüzdesiyle toplanması"
+          },
+          "answer": "A",
+          "solution": "İki değişkenin aynı dönemde birlikte artması ($r = 0{,}84$) aralarında güçlü bir korelasyon olduğunu gösterir, ancak birinin diğerine doğrudan neden olduğunu kanıtlamaz. Yaz aylarında hava sıcaklığı ve güneşli gün sayısı arttıkça hem güneş gözlüğü satışı hem de parktaki yürüyüşçü sayısı yükselir; ziyaretçi sayısı arttıkça kaybolma vakaları da artar. Dolayısıyla yazar ortak bir karıştırıcı değişkeni (mevsimsel sıcaklık ve ziyaret yoğunluğu) göz ardı ederek korelasyonu nedensellik sanmıştır. Doğru yanıt A'dır.",
+          "trapNote": "B şıkkındaki ters nedensellik (kaybolmanın gözlük satışını artırması) bu bağlamda mantıklı değildir; C, D ve E şıkları ise veride verilmeyen yeni kusur varsayımları üretmektedir.",
+          "verifyRef": "verify_trk_04_02"
+        },
+        {
+          "id": "TRK-04-03",
+          "tier": 1,
+          "tymmCodes": [
+            "KB2.17",
+            "KB3.3",
+            "T.O",
+            "Veri Okuryazarlığı"
+          ],
+          "contextTag": "Mühendislik & Örneklem Yanlılığı",
+          "stem": "Bir lojistik firması, on bin uçuşluk deneme sürecinin ardından **üslerine sağlam dönebilen** otonom teslimat dronlarını teknik bakıma almıştır. İnceleme sonucunda kanat uçlarında yoğun mikro çatlaklar saptanırken, batarya kontrol kartı yuvalarında neredeyse hiç hasar görülmemiştir. Proje yöneticisi bu rapora dayanarak 'En kırılgan bölge kanat uçlarıdır; yalnızca kanat uçlarını güçlendirmek ve batarya kontrol kartı muhafazasına ek yatırım yapmamak yeterlidir.' kararını almıştır.\n\nAşağıdakilerden hangisi yöneticinin kararındaki **en kritik yöntemsel kusuru** doğru biçimde açıklamaktadır?",
+          "options": {
+            "A": "İnceleme süresinin on bin uçuşla sınırlandırılması nedeniyle mevsimsel rüzgâr farklarının ölçülmemesi",
+            "B": "Kanat ucu hasarının uçuş hızını artırdığı yönünde ters bir nedensellik bağı kurulması",
+            "C": "Farklı marka dronların yazılım sürümleri arasındaki enerji tüketimi farkının hesaplanmaması",
+            "D": "Bakım ekibinin mikro çatlakları çıplak göz yerine dijital sensörlerle taramaması",
+            "E": "Üsse dönemeyen (düşen) dronlar inceleme dışı bırakıldığı için hasarsız görünen bölgenin aslında ölümcül arıza noktası olabilmesi"
+          },
+          "answer": "E",
+          "solution": "İnceleme yalnızca **üslerine sağlam dönebilen** dronlar üzerinde yapılmıştır. Bu klasik bir hayatta kalma yanlılığı (survivorship bias) örneğidir. Kanat ucu çatladığı hâlde dron üsse dönebiliyorsa bu hasar hayati değildir; buna karşılık batarya kontrol kartı hasar alan dronlar havada düşüp kaybolduğu için bakım hangarına hiç ulaşamamış olabilir. Dolayısıyla hasar görünmeyen bölge tam da en kritik zayıf nokta olabilir. A-D şıkları bu örneklem eksikliğini karşılamaz; doğru yanıt E'dir.",
+          "trapNote": "Rapor verisi kendi içinde doğru görünür, ancak 'sağlam dönenler' koşulu veri kümesini sistematik biçimde eksilttiği için en tehlikeli hasar türünü görünmez kılar.",
+          "verifyRef": "verify_trk_04_03"
+        }
+      ]
+    },
+    {
+      "tier": 2,
+      "title": "Basamak 2 · Bağlam, Deney ve Veri",
+      "subtitle": "Deney-Metin Çelişkisi, Kanıt Değerlendirme, Zaman Serisi ve TDK İşlev Denetimi",
+      "questions": [
+        {
+          "id": "TRK-04-04",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.7",
+            "KB2.16",
+            "T.O",
+            "Sürdürülebilirlik Okuryazarlığı"
+          ],
+          "contextTag": "Ekoloji & Destekleyici Kanıt",
+          "stem": "Bir şehir plancısı şu hipotezi öne sürmektedir: 'Kentsel ısı adası etkisini gündüz saatlerinde azaltmada belirleyici etken, toplam ağaç sayısından ziyade ağaçların oluşturduğu yaprak alanı indeksi (LAI) ve kesintisiz gölgeleme yoğunluğudur.'\n\nAşağıdaki saha bulgularından hangisi bu hipotezi **en güçlü biçimde destekler**?",
+          "options": {
+            "A": "Farklı iklim kuşaklarındaki iki kentten yıllık yağışı daha yüksek olan kentte yaz ortalamasının daha düşük çıkması",
+            "B": "Aynı sayıda ağaca sahip iki mahalleden, geniş ve sık taçlı türlerle yüksek yaprak alanı indeksi oluşturan alanın öğle yüzey sıcaklığının seyrek taçlı alana göre $4{,}2\\,^{\\circ}\\text{C}$ daha düşük ölçülmesi",
+            "C": "Son beş yılda park bakım bütçesini iki katına çıkaran belediyenin anketlerinde kent sakinlerinin memnuniyet düzeyinin yükselmesi",
+            "D": "Ağaç sayısı bakımından diğer ilçelerden önde olan bir bölgenin gece hava sıcaklığının asfaltı yoğun bir ticaret merkezinden düşük olması",
+            "E": "Kış mevsiminde yapraklarını döken ağaçların bulunduğu iki cadde arasında güneşlenme süresinin benzer değerler vermesi"
+          },
+          "answer": "B",
+          "solution": "Hipotezi güçlü biçimde destekleyen kanıt, karşıt değişkeni (ağaç sayısı) sabit tutup yalnızca öne sürülen bağımsız değişkeni (yaprak alanı indeksi ve gölgeleme yoğunluğu) değiştiren kontrollü karşılaştırmadır. B şıkkı ağaç sayısını eşitlemiş, gündüz (öğle) sıcaklığını ölçmüş ve yüksek LAI değerinin $4{,}2\\,^{\\circ}\\text{C}$ daha düşük yüzey sıcaklığı sağladığını göstermiştir. A farklı iklim karıştırıcısını içerir, C ekonomik ve özneldir, D ağaç sayısının etkisini ve geceyi ölçer, E ise yapraksız kış dönemine aittir. Doğru yanıt B'dir.",
+          "trapNote": "D şıkkı sıcaklık düşüşü içerdiği için çekicidir, ancak hem 'ağaç sayısı' etkisini test eder hem de hipotezin vurguladığı gündüz gölgeleme mekanizması yerine gece ölçümüne dayanır.",
+          "verifyRef": "verify_trk_04_04"
+        },
+        {
+          "id": "TRK-04-05",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.7",
+            "KB2.14",
+            "KB2.19",
+            "T.O",
+            "Veri Okuryazarlığı",
+            "Görsel Okuryazarlık"
+          ],
+          "contextTag": "Kimya Deneyi & Veri-Metin Çelişkisi",
+          "stem": "Aşağıdaki sütun grafiği, aynı başlangıç derişimindeki bir kimyasal tepkimede katalizörsüz **Kontrol** grubu ile üç farklı enzim formülasyonunun (Formül X, Y ve Z) $25\\,^{\\circ}\\text{C}$ ve $55\\,^{\\circ}\\text{C}$ sıcaklıklarındaki ürün verimi (%) ölçümlerini göstermektedir.\n\nGrafikteki deneysel veriler incelendiğinde aşağıdakilerden hangisi verilerle **çelişmektedir**?",
+          "svgSpec": {
+            "type": "groupedBarChart",
+            "title": "Sıcaklığa Göre Ürün Verimi (%)",
+            "width": 370,
+            "height": 200,
+            "unit": "Verim (%)",
+            "maxY": 70,
+            "stepY": 10,
+            "categories": [
+              "Kontrol",
+              "Formül X",
+              "Formül Y",
+              "Formül Z"
+            ],
+            "series": [
+              {
+                "name": "25 °C Verim",
+                "values": [
+                  30,
+                  60,
+                  48,
+                  55
+                ],
+                "color": "#475569"
+              },
+              {
+                "name": "55 °C Verim",
+                "values": [
+                  20,
+                  42,
+                  60,
+                  44
+                ],
+                "color": "#BE123C"
+              }
+            ]
+          },
+          "options": {
+            "A": "$55\\,^{\\circ}\\text{C}$ ortamda Formül Y'nin verimi, kontrol grubunun veriminin tam $3$ katıdır.",
+            "B": "$25\\,^{\\circ}\\text{C}$ sıcaklıkta Formül X, kontrol grubuna göre verimini %100 artırmıştır.",
+            "C": "$55\\,^{\\circ}\\text{C}$ sıcaklıkta Formül Z'nin kontrol grubuna sağladığı mutlak katkı, Formül X'in sağladığı katkıdan $2$ puan fazladır.",
+            "D": "Sıcaklık $25\\,^{\\circ}\\text{C}$'den $55\\,^{\\circ}\\text{C}$'ye çıkarıldığında, verim düşüşü yaşayan gruplar arasında oransal kaybı en yüksek olan grup Formül X'tir.",
+            "E": "Sıcaklık artışı karşısında verimi yükselen tek seçenek Formül Y olup oransal artışı tam %25'tir."
+          },
+          "answer": "D",
+          "solution": "Her seçeneği kesin oranlarla kontrol edelim:\n- A: $55\\,^{\\circ}\\text{C}$'de Formül Y ($60$) / Kontrol ($20$) $= 3$ katıdır (doğru).\n- B: $25\\,^{\\circ}\\text{C}$'de Formül X ($60$), Kontrol'e ($30$) göre $+30$ puan yani $\\frac{30}{30} = \\%100$ artış sağlamıştır (doğru).\n- C: $55\\,^{\\circ}\\text{C}$'de Z'nin katkısı $44 - 20 = 24$ puan, X'in katkısı $42 - 20 = 22$ puandır; fark $2$ puandır (doğru).\n- D: Verim düşüşü yaşayan grupların **mutlak** kayıpları Kontrol $= 10$, Formül X $= 18$, Formül Z $= 11$ puandır. Ancak **oransal** kayıplar hesaplandığında Kontrol $\\frac{10}{30} = \\%33{,}3$, Formül X $\\frac{18}{60} = \\%30$ ve Formül Z $\\frac{11}{55} = \\%20$ olur. Dolayısıyla oransal kaybı en yüksek olan grup Formül X değil, **Kontrol** grubudur (yanlış, veriyle çelişir).\n- E: Yalnızca Formül Y yükselmiş ($48 \\rightarrow 60$), artışı $\\frac{12}{48} = \\frac{1}{4} = \\%25$ olmuştur (doğru).",
+          "trapNote": "Formül X'in mutlak puan kaybı ($18$ puan) diğerlerinden büyük olduğu için öğrenciler başlangıç değerine ($60$) bölmeyi unutup oransal kaybın da X'te en yüksek olduğunu zanneder; Kontrol'ün $30$'dan $20$'ye düşüşü $\\%33{,}3$'lük daha büyük bir oransal kayıptır.",
+          "verifyRef": "verify_trk_04_05"
+        },
+        {
+          "id": "TRK-04-06",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.17",
+            "KB2.19",
+            "T.O",
+            "Dijital Okuryazarlık"
+          ],
+          "contextTag": "Yapay Zekâ & Çürütücü Kanıt",
+          "stem": "Bir yapay zekâ laboratuvarının araştırma raporu şu iddiayı savunmaktadır: 'Büyük dil modellerindeki olgusal uydurma (halüsinasyon) sorunu yalnızca modelin parametre sayısı büyütüldüğünde kendi kendine sıfıra yaklaşır; dış veri tabanından bilgi çekme (RAG) veya kaynak doğrulama katmanlarına yatırım yapmak gereksizdir.'\n\nAşağıdaki deneysel bulgulardan hangisi bu iddiayı **en doğrudan biçimde çürütür**?",
+          "options": {
+            "A": "Parametre sayısı $8$ katına çıkarılan bir modelin nadir tıbbi ve tarihî sorulardaki uydurma oranı %14'ten yalnızca %12'ye inerken, çok daha küçük bir modelin dış kaynak doğrulamasıyla bu oranı %2'nin altına düşürmesi",
+            "B": "Çok büyük parametre sayısına sahip modellerin eğitim sürecinde tüketilen elektrik enerjisinin küçük modellere kıyasla katlanarak artması",
+            "C": "Aynı model ailesinin güncellenmiş sürümünde yazılım kodu üretme hızının önceki sürüme göre üç kat iyileşmesi",
+            "D": "Yaygın bilinen genel kültür sorularında büyük parametreli modelin küçük bir temel modelden daha yüksek doğruluk puanı elde etmesi",
+            "E": "Yapılan bir kullanıcı anketinde katılımcıların kısa yanıt veren arayüzleri uzun açıklamalı yanıtlara tercih ettiğini belirtmesi"
+          },
+          "answer": "A",
+          "solution": "Rapordaki iddia iki parçadan oluşur: (1) parametre artışının halüsinasyonu kendi kendine sıfıra yaklaştırması, (2) dış doğrulama katmanlarının gereksiz olması. A şıkkındaki deneysel bulgu hem $8$ kat ölçek büyütmenin yalnızca $2$ puanlık ($\\%14 \\rightarrow \\%12$) sınırlı düşüş sağladığını hem de dış kaynak doğrulaması (RAG) kullanan çok daha küçük bir modelin $\\%2$ altına inerek doğrulama katmanının belirleyici olduğunu gösterip iddianın iki ayağını da doğrudan çürütür. B maliyetten, C hızdan, E arayüz tercihinden söz eder; D ise iddiayı zayıflatmaz. Doğru yanıt A'dır.",
+          "trapNote": "B şıkkındaki yüksek enerji tüketimi önemli bir mühendislik sorunudur, ancak raporun doğruluk/halüsinasyon iddiasını çürüten bilimsel bir karşı kanıt niteliği taşımaz.",
+          "verifyRef": "verify_trk_04_06"
+        },
+        {
+          "id": "TRK-04-07",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.10",
+            "KB2.16",
+            "KB3.3",
+            "T.O",
+            "Veri Okuryazarlığı",
+            "Görsel Okuryazarlık"
+          ],
+          "contextTag": "Enerji Şebekesi & Zaman Serisi",
+          "stem": "Aşağıdaki çizgi grafiği, bir kıyı kentinde 2019-2024 yılları arasında kurulu **elektrikli araç şarj istasyonu** sayısı ile yıllık **trafo arıza kaydı** sayısının 2019 = 100 endeks değerlerini göstermektedir. 2023 başında yayımlanan bir köşe yazısı, 2019-2022 arasındaki paralel yükselişe bakarak 'Şarj istasyonları trafo arızalarının tek ve doğrudan nedenidir; yeni istasyon kurulumları durdurulursa arızalar biter.' yargısına varmıştır.\n\nGrafik verileri ve köşe yazarının çıkarımı birlikte değerlendirildiğinde aşağıdakilerden hangisine **ulaşılabilir**?",
+          "svgSpec": {
+            "type": "lineChart",
+            "title": "Şarj İstasyonu ve Trafo Arıza Endeksi (2019=100)",
+            "width": 370,
+            "height": 200,
+            "unit": "Endeks (2019=100)",
+            "minY": 90,
+            "maxY": 190,
+            "stepY": 20,
+            "categories": [
+              "2019",
+              "2020",
+              "2021",
+              "2022",
+              "2023",
+              "2024"
+            ],
+            "series": [
+              {
+                "name": "Şarj İstasyonu",
+                "values": [
+                  100,
+                  115,
+                  132,
+                  148,
+                  164,
+                  180
+                ],
+                "color": "#0F172A"
+              },
+              {
+                "name": "Trafo Arıza",
+                "values": [
+                  100,
+                  112,
+                  124,
+                  136,
+                  110,
+                  96
+                ],
+                "color": "#BE123C",
+                "dashed": true
+              }
+            ]
+          },
+          "options": {
+            "A": "2019-2022 döneminde trafo arıza endeksindeki oransal artış, şarj istasyonu endeksindeki artıştan büyüktür.",
+            "B": "2024 yılındaki trafo arıza kaydı sayısı, 2019 başlangıç düzeyinin %4 üzerinde gerçekleşmiştir.",
+            "C": "2022-2024 yılları arasında şarj istasyonu endeksinin yıllık mutlak artış hızı belirgin biçimde yavaşlamıştır.",
+            "D": "2023 yılında iki endeks arasındaki puan farkı, 2024 yılındaki puan farkından daha büyüktür.",
+            "E": "2022 sonrasında şarj istasyonu endeksi $32$ puan daha yükselirken arıza endeksinin $40$ puan düşüp $96$'ya inmesi, yazarın tekil nedensellik iddiasını geçersiz kılar."
+          },
+          "answer": "E",
+          "solution": "Grafikteki değerleri dönem dönem hesaplayalım:\n- 2019-2022: Şarj istasyonu $100 \\rightarrow 148$ ($+48$ puan, $\\%48$), trafo arıza $100 \\rightarrow 136$ ($+36$ puan, $\\%36$). Yani $36 < 48$ olduğu için A yanlıştır.\n- 2019-2024: Trafo arıza $100 \\rightarrow 96$ olduğundan başlangıcın $\\%4$ üzerinde değil, $\\%4$ **altındadır** (B yanlıştır).\n- Yıllık şarj artışı: $2021\\text{-}2022$ arası $+16$, $2022\\text{-}2023$ arası $+16$, $2023\\text{-}2024$ arası $+16$ puan olarak sabittir (C yanlıştır).\n- İki endeks farkı: 2023'te $164 - 110 = 54$, 2024'te $180 - 96 = 84$ puandır; $54 < 84$ olduğundan D yanlıştır.\n- 2022-2024 arası şarj istasyonu $+32$ puan ($148 \\rightarrow 180$) artarken trafo arıza endeksi $-40$ puan ($136 \\rightarrow 96$) düşmüştür. Bu tersine kırılma, ilk yıllardaki korelasyonun tekil ve zorunlu nedensellik olmadığını açıkça kanıtlar (E doğru).",
+          "trapNote": "İlk dört yıldaki eş yönlü grafik hareketi güçlü görünür; ancak zaman serisindeki kırılma noktası (2022 sonrası) okunmadan yapılan nedensellik yorumları, şebeke bakımı veya yük dengeleme gibi dış etkenleri göz ardı eder.",
+          "verifyRef": "verify_trk_04_07"
+        },
+        {
+          "id": "TRK-04-08",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.4",
+            "KB2.19",
+            "T.Y",
+            "Bilgi Okuryazarlığı"
+          ],
+          "contextTag": "Bilim Eleştirisi & TDK Yazım",
+          "stem": "(I) Bilimsel araştırmalarda bir deneyin farklı laboratuvarlarda aynı sonuçları vermesi, güvenilirliğin temel ölçütü kabul edilir. (II) Araştırmacılar, kendi hipotezlerine duydukları ön yargı nedeniyle beklenen eğilimle uyuşmayan aykırı ölçümleri fark etmekte zorlanır. (III) Yalnızca olumlu sonuç veren makalelerin yayımlanması, başarısız denemelerin gözardı edilmesine ve literatürde yapay bir başarı algısının oluşmasına yol açar. (IV) Bu sorunu aşmak amacıyla TÜBİTAK'ta ve yurt dışındaki çeşitli merkezlerde deney protokollerinin önceden kayıt altına alındığı bir iş birliği modeli denenmektedir. (V) Hiçbir istatistiksel yöntem, eksik ya da yanlı biçimde seçilmiş bir örneklemin doğurduğu yapısal hatayı tek başına düzeltemez; bu yüzden her şeyden önce veri toplama süreci şeffaf olmalıdır.\n\nBu parçadaki numaralanmış cümlelerin hangisinde bir **yazım yanlışı** vardır?",
+          "options": {
+            "A": "I",
+            "B": "II",
+            "C": "III",
+            "D": "IV",
+            "E": "V"
+          },
+          "answer": "C",
+          "solution": "III numaralı cümlede yer alan **gözardı** sözcüğü TDK Yazım Kılavuzu'na göre yanlış yazılmıştır; anlamını koruyarak kalıplaşan bu söz **göz ardı** biçiminde ayrı yazılmalıdır. Diğer cümlelerdeki sık karıştırılan biçimlerin tamamı doğrudur: II'de 'ön yargı' ve 'fark etmekte' ayrı; IV'te 'TÜBİTAK'ta' (son sese uygun sert ünsüz uyumu), 'yurt dışındaki' ve 'iş birliği' ayrı; V'te 'Hiçbir' bitişik, 'ya da', 'tek başına' ve 'her şeyden' ayrı yazılmıştır. Doğru yanıt C'dir.",
+          "trapNote": "TDK'de 'ön yargı', 'iş birliği', 'yurt dışı' ve 'göz ardı' ayrı yazıldığı hâlde pek çok kişi 'gözardı' biçimini bitişik yazmaya alışkındır; 'TÜBİTAK'ta' veya 'Hiçbir' doğru olduğu hâlde çeldirici olarak okunabilir.",
+          "verifyRef": "verify_trk_04_08"
+        },
+        {
+          "id": "TRK-04-09",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.7",
+            "KB2.14",
+            "T.O",
+            "Veri Okuryazarlığı"
+          ],
+          "contextTag": "Klinik Biyobelirteç & Tablo Çelişkisi",
+          "stem": "Dört tanı kiti, gerçek durumu bilinen $200$ hasta ve $200$ sağlıklı bireyden oluşan toplam $400$ kişilik bir doğrulama grubunda test edilmiştir. Tanı başarısında **duyarlılık** (doğru pozitiflerin $200$ hastaya oranı), **seçicilik** (doğru negatiflerin $200$ sağlıklı bireye oranı) ve **pozitif kestirim değeri** (doğru pozitiflerin tüm pozitif test sonuçlarına oranı) ölçütleri kullanılmaktadır.\n\nAşağıdaki tablo verilerine ve tanımlara göre hangisi **söylenemez**?",
+          "table": {
+            "headers": [
+              "Test Kiti",
+              "Doğru Pozitif (200 Hasta)",
+              "Yanlış Pozitif (200 Sağlıklı)",
+              "Ölçüm Süresi (dk)"
+            ],
+            "rows": [
+              [
+                "Kit A",
+                "180",
+                "20",
+                "15"
+              ],
+              [
+                "Kit B",
+                "190",
+                "50",
+                "10"
+              ],
+              [
+                "Kit C",
+                "160",
+                "10",
+                "30"
+              ],
+              [
+                "Kit D",
+                "170",
+                "30",
+                "20"
+              ]
+            ]
+          },
+          "options": {
+            "A": "Duyarlılığı en yüksek kit olan Kit B (%95), sağlıklı bireylere yanlış pozitif sonuç verme oranının da en yüksek olduğu (%25) kittir.",
+            "B": "Toplam doğru sınıflandırma sayısı (doğru pozitif + doğru negatif) bakımından ikinci sıradaki kit Kit B'dir.",
+            "C": "Pozitif sonuç çıktığında kişinin gerçekten hasta olma olasılığını gösteren pozitif kestirim değeri en yüksek kit Kit C'dir.",
+            "D": "Kit A ve Kit D'nin her birinde duyarlılık değeri kendi seçicilik değerine eşittir.",
+            "E": "Hasta olduğu hâlde negatif çıkan (yanlış negatif) birey sayısı en fazla Kit C'de ($40$), en az Kit B'de ($10$) görülür."
+          },
+          "answer": "B",
+          "solution": "Her kit için doğru negatif ($\\text{DN} = 200 - \\text{YP}$), toplam doğru sınıflandırma ($\\text{DP} + \\text{DN}$) ve pozitif kestirim değerini ($\\text{DP}/(\\text{DP}+\\text{YP})$) hesaplayalım:\n- **Kit A:** $\\text{DN} = 180$, toplam $= 180 + 180 = 360$; duyarlılık $= \\%90$, seçicilik $= \\%90$, $\\text{PKD} = 180/200 = \\%90$.\n- **Kit B:** $\\text{DN} = 150$, toplam $= 190 + 150 = 340$; duyarlılık $= \\%95$, yanlış pozitif oranı $= 50/200 = \\%25$, $\\text{PKD} = 190/240 \\approx \\%79{,}2$.\n- **Kit C:** $\\text{DN} = 190$, toplam $= 160 + 190 = 350$; duyarlılık $= \\%80$, seçicilik $= \\%95$, $\\text{PKD} = 160/170 \\approx \\%94{,}1$.\n- **Kit D:** $\\text{DN} = 170$, toplam $= 170 + 170 = 340$; duyarlılık $= \\%85$, seçicilik $= \\%85$, $\\text{PKD} = 170/200 = \\%85$.\nSıralama: Kit A ($360$) $>$ Kit C ($350$) $>$ Kit B $=$ Kit D ($340$). Dolayısıyla ikinci sıradaki kit Kit B değil, **Kit C**'dir. B yanlıştır.",
+          "trapNote": "Tabloda Kit B'nin doğru pozitif sayısı ($190$) en yüksek olduğu için öğrenciler yanlış pozitiflerin doğurduğu doğru negatif kaybını ($-50$) hesaba katmadan toplam başarıda da B'yi üst sıraya yerleştirir.",
+          "verifyRef": "verify_trk_04_09"
+        },
+        {
+          "id": "TRK-04-10",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.10",
+            "KB2.14",
+            "T.O",
+            "Bilgi Okuryazarlığı"
+          ],
+          "contextTag": "Astrofizik & Olumsuz Kök",
+          "stem": "Ötegezegen keşfinde yaygın kullanılan geçiş (transit) fotometrisi, bir gezegenin yıldızının önünden geçerken yarattığı mikroskobik ışık düşüşünü ölçer; ancak bu yöntem, yörünge düzlemi Dünya'dan bakış doğrultusuyla çakışan ve yıldızına yakın büyük gezegenleri yakalamaya daha yatkındır. Radyal hız (Doppler) yöntemi ise gezegenin kütle çekimiyle yıldızında oluşturduğu ileri-geri salınımı izlediğinden ağır gezegenlerin kütlesi hakkında alt sınır verir. İki yöntem aynı sistemde birlikte uygulanabildiğinde gezegenin hem yarıçapı hem kütlesi belirlenir ve ortalama yoğunluğu hesaplanarak kayalık mı yoksa gaz devi mi olduğu kestirilebilir. Atmosfer bileşimini ölçen iletim spektroskopisi ise ancak yeterince parlak yıldızların çevresinde verimli sonuç sunar.\n\nBu parçadan aşağıdaki yargılardan hangisi **çıkarılamaz**?",
+          "options": {
+            "A": "Geçiş fotometrisi, gözlem geometrisi nedeniyle evrendeki tüm ötegezegenleri eşit olasılıkla tespit edemez.",
+            "B": "Bir ötegezegenin kayalık ya da gaz ağırlıklı yapıda olduğunu kestirmek için iki yöntemin sağladığı veriler tamamlayıcıdır.",
+            "C": "Radyal hız ölçümleri, gezegenin doğrudan görüntüsüne değil yıldız üzerindeki kütle çekimsel etkisine dayanır.",
+            "D": "Radyal hız yöntemiyle keşfedilen gezegenlerin tamamında, iletim spektroskopisi sayesinde su buharı varlığı kesin olarak doğrulanmıştır.",
+            "E": "Konak yıldızın parlaklığı, bir ötegezegenin atmosfer bileşimini belirlemeye yönelik spektroskopik ölçümün verimliliğini sınırlar."
+          },
+          "answer": "D",
+          "solution": "Parçada iletim spektroskopisinin 'ancak yeterince parlak yıldızların çevresinde verimli sonuç sunduğu' belirtilmiş, ancak radyal hızla keşfedilen gezegenlerin **tamamında** kullanıldığı ya da **su buharı** tespitinin kesin olarak doğrulandığı yönünde hiçbir bilgi verilmemiştir. A (bakış doğrultusu ve boyut yanlılığı), B (yarıçap + kütle birleşimiyle yoğunluk kestirimi), C (yıldızdaki salınım) ve E (parlaklık kısıtı) doğrudan parçadan çıkarılabilir. Doğru yanıt D'dir.",
+          "trapNote": "Metindeki gerçek bilimsel bir yöntemin (iletim spektroskopisi) adını kullanıp 'tamamında' genellemesi ve metinde hiç geçmeyen 'su buharı' detayı eklemek, olumsuz köklü sorularda en etkili çeldirici kurgusudur.",
+          "verifyRef": "verify_trk_04_10"
+        }
+      ]
+    },
+    {
+      "tier": 3,
+      "title": "Basamak 3 · 2028 ÖSYM Tavan ve Zenginleştirme",
+      "subtitle": "İkili Metin Sentezi, Nedensellik Ağları (DAG), Simpson Paradoksu ve Algoritmik Adalet",
+      "questions": [
+        {
+          "id": "TRK-04-11",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.7",
+            "KB2.20",
+            "T.O",
+            "E3.6"
+          ],
+          "contextTag": "Mikrobiyoloji & İki Metin Sentezi",
+          "stem": "**Metin I:** Çoklu antibiyotik direnci geliştiren bakterilere karşı bakteriyofaj (bakteri yiyen virüs) tedavisi en kalıcı alternatif olarak görülmektedir. Geniş spektrumlu antibiyotiklerin yararlı bağırsak florasına da zarar vermesinin aksine, bakteriyofajların yalnızca hedef bakteri suşuna bağlanan dar konak özgüllüğü bu tedaviyi kusursuz bir seçenek hâline getirir. Üstelik fajlar, konak bakteriyle birlikte evrim geçirebilme kapasitesine sahiptir.\n\n**Metin II:** Bakteriyofaj tedavisi klinik açıdan umut verici olmakla birlikte sanıldığı kadar zahmetsiz değildir. Her fajın yalnızca belirli bir bakteri suşunu tanıması, hekimin tedavi öncesinde hastadaki etkeni hızla ve alt tipine kadar tanımlamasını zorunlu kılar; bu da acil vakalarda ciddi bir zaman kaybı yaratır. Ayrıca tekrarlayan dozlarda bağışıklık sistemi fajları etkisizleştiren antikorlar üretebilir ve bakteriler tekil fajlara hızla direnç geliştirebileceğinden faj kokteylleri veya antibiyotikle eş zamanlı kullanım gerekebilmektedir.\n\nBu iki metin birlikte değerlendirildiğinde aşağıdakilerden hangisi **kesinlikle söylenebilir**?",
+          "options": {
+            "A": "Metin I'de bütünüyle olumlu bir üstünlük olarak sunulan dar konak özgüllüğü, Metin II'de klinik hız ve tanı açısından sınırlayıcı bir darboğaz olarak değerlendirilmektedir.",
+            "B": "Metin II'nin yazarı, bakteriyofaj tedavisinin hiçbir enfeksiyon türünde antibiyotiklerle birlikte kullanılamayacağını savunmaktadır.",
+            "C": "İki metin de geleneksel antibiyotiklerin tıptan bütünüyle çıkarılması gerektiği konusunda tam bir görüş birliği içindedir.",
+            "D": "Metin I'de bağışıklık sisteminin antikor üretimine değinilmiş ancak bu etkinin önemsiz olduğu öne sürülmüştür.",
+            "E": "Metinler arasındaki temel karşıtlık, bakterilerin zamanla mutasyon geçirip direnç kazanıp kazanamayacağı üzerinedir."
+          },
+          "answer": "A",
+          "solution": "Metin I, dar konak özgüllüğünü yararlı florayı koruduğu için 'kusursuz bir seçenek' kılan saf bir avantaj olarak niteler. Metin II ise aynı özelliği ('yalnızca belirli bir bakteri suşunu tanıması'), tedavi öncesi alt tip tanımlama zorunluluğu ve acil vakalarda zaman kaybı doğuran bir darboğaz biçiminde ele alır. A şıkkı bu kavramsal çerçevenin dönüşümünü kesin biçimde yakalar. B ve C, Metin II'deki 'antibiyotikle eş zamanlı kullanım' ifadesiyle çelişir. D Metin I'de yoktur. E yanlıştır çünkü her iki metin de birlikte evrim/direnç dinamiğini kabul etmektedir. Doğru yanıt A'dır.",
+          "trapNote": "İki metinli sorularda bir metindeki nüansı ('zorluk yaratır') mutlak redde ('hiçbir zaman kullanılamaz') dönüştüren B ve C gibi aşırı genelleme şıkları dikkatle elenmelidir.",
+          "verifyRef": "verify_trk_04_11"
+        },
+        {
+          "id": "TRK-04-12",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.16",
+            "KB2.19",
+            "KB3.3",
+            "T.O",
+            "Veri Okuryazarlığı",
+            "Görsel Okuryazarlık"
+          ],
+          "contextTag": "Nedensellik Ağı (DAG) & Yanılgı",
+          "stem": "Aşağıdaki yönlü nedensellik ağı, **düzenli spor yapmanın** yüksek **tansiyon** riski üzerindeki etkisini inceleyen bir epidemiyoloji çalışmasının modelini göstermektedir. Okların yönü nedensel etkiyi, `+` ve `-` işaretleri ise etkinin yönünü (artırıcı/azaltıcı) belirtir. Bu modelde **Gelir Düzeyi** hem sporu hem tansiyonu etkileyen **karıştırıcı değişken**, **Uyku** sporun etkisini tansiyona taşıyan **aracı değişken** ve **Acil Yatış** iki ayrı nedenden (Tansiyon ve Genetik) etkilenen **çarpıştırıcı değişken** konumundadır.\n\nVerilen nedensellik şemasına göre aşağıdakilerden hangisi **söylenemez**?",
+          "svgSpec": {
+            "type": "dagGraph",
+            "title": "Spor ve Tansiyon Nedensellik Ağı",
+            "width": 440,
+            "height": 222,
+            "nodeRadius": 12,
+            "nodes": [
+              {
+                "id": "S",
+                "label": "Gelir Düzeyi",
+                "x": 215,
+                "y": 34,
+                "rx": 46,
+                "pill": true
+              },
+              {
+                "id": "X",
+                "label": "Spor",
+                "x": 68,
+                "y": 114,
+                "rx": 24,
+                "pill": true
+              },
+              {
+                "id": "M",
+                "label": "Uyku",
+                "x": 215,
+                "y": 114,
+                "rx": 24,
+                "pill": true
+              },
+              {
+                "id": "Y",
+                "label": "Tansiyon",
+                "x": 358,
+                "y": 114,
+                "rx": 33,
+                "pill": true
+              },
+              {
+                "id": "G",
+                "label": "Genetik",
+                "x": 195,
+                "y": 190,
+                "rx": 30,
+                "pill": true
+              },
+              {
+                "id": "C",
+                "label": "Acil Yatış",
+                "x": 358,
+                "y": 190,
+                "rx": 40,
+                "pill": true
+              }
+            ],
+            "edges": [
+              {
+                "from": "S",
+                "to": "X",
+                "weight": "+",
+                "labelT": 0.5
+              },
+              {
+                "from": "S",
+                "to": "Y",
+                "weight": "-",
+                "labelT": 0.5
+              },
+              {
+                "from": "X",
+                "to": "M",
+                "weight": "+",
+                "labelT": 0.5
+              },
+              {
+                "from": "M",
+                "to": "Y",
+                "weight": "-",
+                "labelT": 0.5
+              },
+              {
+                "from": "Y",
+                "to": "C",
+                "weight": "+",
+                "labelT": 0.5
+              },
+              {
+                "from": "G",
+                "to": "C",
+                "weight": "+",
+                "labelT": 0.5
+              }
+            ]
+          },
+          "options": {
+            "A": "Gelir Düzeyi sabit tutulmadan analiz yapılırsa, ortak neden etkisi nedeniyle Spor ile Tansiyon arasında abartılı veya yanıltıcı bir ilişki görülebilir.",
+            "B": "Uyku değişkeni istatistiksel olarak sabit tutulursa, Sporun Uyku üzerinden Tansiyona aktardığı dolaylı nedensel etki görünmez hâle gelir.",
+            "C": "Örneklem yalnızca Acil Yatış geçiren hastalardan seçilirse, modelde doğrudan bağlantısı bulunmayan Tansiyon ile Genetik arasında yapay bir ilişki doğabilir.",
+            "D": "Sporun Tansiyon üzerindeki toplam nedensel etkisini hatasız ölçmek için Gelir Düzeyi, Uyku ve Acil Yatış değişkenlerinin üçü birlikte sabit tutulmalıdır.",
+            "E": "Şemada Spordan Tansiyona giden aracısız bir ok yer almadığından, model bu etkinin bütünüyle Uyku üzerinden ilerlediğini varsayar."
+          },
+          "answer": "D",
+          "solution": "Nedensel çıkarım kurallarına göre:\n- **Gelir Düzeyi** karıştırıcı (ortak neden) olduğu için **sabit tutulmalıdır** (A doğru).\n- **Uyku** aracı değişken olduğu için sabit tutulursa Spor $\\rightarrow$ Uyku $\\rightarrow$ Tansiyon yolunu kapatır ve gerçek toplam etkiyi yok eder (B doğru).\n- **Acil Yatış** çarpıştırıcı (iki okun birleştiği nokta) olduğu için yalnızca yatış geçirenlerin seçilmesi, normalde bağımsız olan Tansiyon ile Genetik arasında yapay bir korelasyon açar (C doğru).\n- Spordan Tansiyona doğrudan ok olmadığından etki bütünüyle aracı Uyku üzerinden modellenmiştir (E doğru).\nD seçeneği üç değişkeni birlikte sabitlemeyi önererek hem aracı değişkeni (aşırı kontrol) hem de çarpıştırıcıyı (seçim yanlılığı) hatalı biçimde kontrol altına alır; bu yüzden söylenemez.",
+          "trapNote": "Öğrencilerin en sık düştüğü istatistiksel sezgi hatası 'ne kadar çok değişkeni sabit tutarsak ölçüm o kadar temiz olur' düşüncesidir. Oysa aracı ve çarpıştırıcı değişkenleri sabitlemek doğru etkiyi bulmak yerine yeni sapma yaratır.",
+          "verifyRef": "verify_trk_04_12"
+        },
+        {
+          "id": "TRK-04-13",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.10",
+            "KB2.16",
+            "T.O",
+            "Sürdürülebilirlik Okuryazarlığı"
+          ],
+          "contextTag": "Ulaşım Sistemleri & Örtülü Varsayım",
+          "stem": "Bir büyükşehir belediyesi, sabah trafiğindeki ortalama yolculuk süresini kısaltmak amacıyla ana çevre yolunu $4$ şeritten $8$ şeride çıkarmıştır. Ancak açılıştan üç yıl sonra sabah yoğunluğundaki ortalama araç hızı genişletme öncesi düzeye geri dönmüştür. Belediye başkanı basın toplantısında şu değerlendirmeyi yapmıştır: 'Yol genişletme hiçbir rahatlama sağlamadı; demek ki bu üç yılda kentteki kayıtlı otomobil sayısı iki katına çıkmış olmalı.'\n\nBelediye başkanının bu değerlendirmesindeki **örtülü varsayım** ve bu varsayımı **en güçlü zayıflatan bilgi** aşağıdakilerin hangisinde birlikte verilmiştir?",
+          "options": {
+            "A": "Örtülü varsayım: Şerit sayısının artması yakıt tüketimini azaltır. / Zayıflatan bilgi: Bölgede elektrikli araç satışlarının son üç yılda hızla yükselmesi",
+            "B": "Örtülü varsayım: Kayıtlı araç sayısı artmadıkça mevcut yol talebinin sabit kalacağı. / Zayıflatan bilgi: Kayıtlı araç sayısı yalnızca %4 artarken, önceki dönemde raylı sistemi kullanan yolcuların genişleyen yola güvenip bireysel araca geçmesiyle toplam trafik hacminin yeni kapasiteyi doldurması",
+            "C": "Örtülü varsayım: Toplu taşıma ücretlerinin özel araç maliyetinden her zaman ucuz olduğu. / Zayıflatan bilgi: Çevre yolunun asfalt bakım maliyetinin önceki döneme göre %12 yükselmesi",
+            "D": "Örtülü varsayım: Kış mevsiminde ortalama hızların yaz mevsimine göre düşük olduğu. / Zayıflatan bilgi: Yeni şeritlerin inşaatı sırasında sürücülerin ara sokakları tercih etmesi",
+            "E": "Örtülü varsayım: Kent nüfusunun son üç yılda hiç göç almadığı. / Zayıflatan bilgi: Sabah yoğunluğundaki hız ölçüm cihazlarının dört farklı kavşağa taşınması"
+          },
+          "answer": "B",
+          "solution": "Başkan, yol hızının eski düzeye dönmesini doğrudan 'kayıtlı araç sayısının iki katına çıkmasına' bağlamaktadır. Bu çıkarım, mevcut sürücü sayısı değişmezse o yolu kullanma talebinin de sabit kalacağı (yani başka ulaşım türlerinden araca kayma olmayacağı) **örtülü varsayımına** dayanır. Oysa uyarılmış talep (induced demand) etkisiyle, kayıtlı araç sayısı yalnızca %4 artsa bile daha önce raylı sistemi kullananların yeni geniş yola yönelmesi trafiği yeniden tıkayabilir. B şıkkı hem gizli kabulü hem de onu doğrudan yıkan bilgiyi eksiksiz verir. Doğru yanıt B'dir.",
+          "trapNote": "E şıkkındaki ölçüm cihazı değişikliği kısmi bir kuşku doğurabilir ancak başkanın iki kat araç artışı çıkarımının altındaki talep sabitliği varsayımını B şıkkındaki uyarılmış talep kanıtı kadar doğrudan çürütmez.",
+          "verifyRef": "verify_trk_04_13"
+        },
+        {
+          "id": "TRK-04-14",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.7",
+            "KB2.14",
+            "KB2.19",
+            "KB3.3",
+            "T.O",
+            "Veri Okuryazarlığı",
+            "Görsel Okuryazarlık"
+          ],
+          "contextTag": "Tıp & Simpson Paradoksu",
+          "stem": "Bir hastane tanıtım broşüründe, her ikisi de toplam **$200$'er hastaya** uygulanan klasik **Yöntem K** ile yeni **Yöntem Y**'nin başarı yüzdeleri aşağıdaki grafikle paylaşılmıştır. Broşürde şu öneri yer almaktadır: 'Genel başarı oranı %78 olan Yöntem Y, %66'da kalan Yöntem K'den açıkça üstündür; bu nedenle hem hafif hem de ağır tüm vakalarda Yöntem Y tercih edilmelidir.'\n\nAyrıntılı klinik kayıtlar incelendiğinde Yöntem K'nin **$40$ hafif ve $160$ ağır**, Yöntem Y'nin ise **$160$ hafif ve $40$ ağır** vakada uygulandığı görülmüştür. Buna göre broşürdeki öneriye karşı ileri sürülebilecek **en güçlü bilimsel itiraz** hangisidir?",
+          "svgSpec": {
+            "type": "groupedBarChart",
+            "title": "Vaka Şiddetine Göre Başarı Oranı (%)",
+            "width": 365,
+            "height": 200,
+            "unit": "Başarı (%)",
+            "maxY": 100,
+            "stepY": 20,
+            "categories": [
+              "Hafif Vaka",
+              "Ağır Vaka",
+              "Toplam"
+            ],
+            "series": [
+              {
+                "name": "Yöntem K",
+                "values": [
+                  90,
+                  60,
+                  66
+                ],
+                "color": "#475569"
+              },
+              {
+                "name": "Yöntem Y",
+                "values": [
+                  85,
+                  50,
+                  78
+                ],
+                "color": "#BE123C"
+              }
+            ]
+          },
+          "options": {
+            "A": "İki yöntemin toplam hasta sayıları birbirinden farklı olduğu için genel başarı yüzdeleri matematiksel olarak karşılaştırılamaz.",
+            "B": "Ağır vakalarda Yöntem Y daha yüksek başarı sağlamış olsa da hafif vakalardaki fark nedeniyle genel oran eşitlenmiştir.",
+            "C": "Yöntem K hem hafif (%90-%85) hem de ağır (%60-%50) vakalarda daha başarılıdır; Yöntem Y'nin toplamda $12$ puan önde görünmesi vaka ağırlık dağılımının dengesizliğinden kaynaklanır.",
+            "D": "Her iki gruptaki hasta sayısı $200$ gibi küçük bir örneklemle sınırlı olduğundan elde edilen tüm başarı yüzdeleri rastlantısal sayılmalıdır.",
+            "E": "Hafif ve ağır vaka başarı yüzdelerinin eşit ağırlıklı ortalaması alındığında Yöntem Y yine %67,5 ile Yöntem K'nin önünde çıkar."
+          },
+          "answer": "C",
+          "solution": "Kesin sayıları doğrulayalım (Simpson paradoksu):\n- **Yöntem K ($200$ hasta):** Hafif $\\frac{36}{40} = \\%90$, ağır $\\frac{96}{160} = \\%60$; toplam başarı $\\frac{36 + 96}{200} = \\frac{132}{200} = \\%66$.\n- **Yöntem Y ($200$ hasta):** Hafif $\\frac{136}{160} = \\%85$, ağır $\\frac{20}{40} = \\%50$; toplam başarı $\\frac{136 + 20}{200} = \\frac{156}{200} = \\%78$.\nGörüldüğü gibi Yöntem K her iki alt grupta da üstündür (hafifte $+5$, ağırda $+10$ puan). Yöntem Y'nin toplamda $12$ puan önde çıkmasının tek nedeni hastalarının %80'inin iyileşmesi kolay olan hafif vakalardan oluşmasıdır. A yanlıştır (ikisinde de $200$ hasta vardır). B yanlıştır. E'de eşit ağırlıklı ortalama Yöntem K için $\\frac{90+60}{2} = \\%75$, Yöntem Y için $\\frac{85+50}{2} = \\%67{,}5$ olur; yani K öndedir. Doğru yanıt C'dir.",
+          "trapNote": "Toplam yüzdeye (%78 vs %66) bakıp genel üstünlük ilan etmek Simpson paradoksunun en klasik tuzağıdır; toplam hasta sayılarının eşit ($200$-$200$) olması, alt grup dağılımı eşit değilse yanlılığı önlemez.",
+          "verifyRef": "verify_trk_04_14"
+        },
+        {
+          "id": "TRK-04-15",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.10",
+            "KB2.19",
+            "KB3.3",
+            "T.O",
+            "Dijital Okuryazarlık"
+          ],
+          "contextTag": "Mantık & Goodhart Yasası",
+          "stem": "İktisat ve yapay zekâ literatüründe Goodhart yasası olarak bilinen ilke şunu söyler: 'Bir ölçüt doğrudan hedef hâline getirildiğinde iyi bir ölçüt olmaktan çıkar.' Örneğin otomatik bir kompozisyon değerlendirme algoritması, metin kalitesini temsil etmesi için uzun cümle ve nadir sözcük oranını yüksek puanlıyorsa; zamanla öğrenciler anlamlı argüman kurmak yerine içi boş ama uzun cümlelerle nadir terimler biriktirmeye yönelir. Sonuçta sayısal puanlar rekor düzeye çıkarken gerçek mantıksal tutarlılık ve anlatım berraklığı geriler. Bu nedenle güvenilir sistemler, tek bir sayısal göstergeye odaklanmak yerine çok boyutlu ölçüm ile uzman denetimini bir arada kullanır.\n\nBu parçadan hareketle aşağıdaki yargılardan hangisi **kesinlikle çıkarılamaz**?",
+          "options": {
+            "A": "Bir ölçüm puanındaki hızlı yükselme, o puanın temsil etmesi beklenen gerçek niteliğin aynı yönde geliştiğini tek başına kanıtlamaz.",
+            "B": "Değerlendirme ölçütünün kuralları katı biçimde bilindiğinde bireyler veya sistemler hedef davranış yerine puanı şişiren stratejilere kayabilir.",
+            "C": "Tek boyutlu başarı göstergelerini insan uzman incelemesi ve çoklu ölçütlerle desteklemek, yapay puan optimizasyonu riskini azaltmaya dönüktür.",
+            "D": "Bir yapay zekâ ölçütünün gerçek hayattaki temsil gücü, o ölçütün ödül mekanizmasına dönüştürülmesiyle zayıflayabilir.",
+            "E": "Bir ölçme aracının nicel ve nesnel bir formülle çalışması, ölçülen niteliğin gerçek derinliğini her koşulda bozulmadan temsil ettiğini güvence altına alır."
+          },
+          "answer": "E",
+          "solution": "Parçanın merkezî tezi (Goodhart yasası), nicel ve nesnel görünse bile tek bir formülsel ölçütün doğrudan hedef hâline getirildiğinde temsil gücünü yitirdiğini göstermektir. Uzun cümle ve nadir sözcük oranı sayısal/nesnel bir formüldür; buna rağmen içerik derinliğini bozulmadan temsil etmemiştir. Dolayısıyla 'her koşulda bozulmadan temsil ettiğini güvence altına alır' yargısı metinle doğrudan çelişir ve kesinlikle çıkarılamaz. A, B, C ve D şıkları parçanın doğrudan mantıksal sonuçlarıdır. Doğru yanıt E'dir.",
+          "trapNote": "Sayısal veya 'nesnel' kelimesi öğrencide bilimsel güven çağrışımı yaratır; ancak Goodhart yasası tam da bu tür nicel vekil göstergelerin sömürülebilir olduğunu ortaya koyar.",
+          "verifyRef": "verify_trk_04_15"
+        },
+        {
+          "id": "TRK-04-16",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.16",
+            "KB2.17",
+            "T.O",
+            "TAB2",
+            "Sürdürülebilirlik Okuryazarlığı"
+          ],
+          "contextTag": "Biyoloji & Deney Tasarımı Kusuru",
+          "stem": "Bir tarım teknolojisi ekibi, mavi ağırlıklı LED ışığının topraksız tarımda yetiştirilen fesleğenin antioksidan yoğunluğunu artırıp artırmadığını test etmek istemiştir. Ekip **Düzenek 1**'de kırmızı ağırlıklı LED, $22\\,^{\\circ}\\text{C}$ sıcaklık, $\\text{pH } 5{,}8$, besin çözeltisi A ve kapalı havalandırma kullanırken; **Düzenek 2**'de mavi ağırlıklı LED, $26\\,^{\\circ}\\text{C}$ sıcaklık, $\\text{pH } 6{,}5$, besin çözeltisi B ve sürekli fan akışı kullanmıştır. Dört hafta sonra Düzenek 2'deki antioksidan yoğunluğu %35 daha yüksek çıkmış ve ekip 'Mavi ağırlıklı LED ışığı antioksidan üretimini %35 artırmıştır.' sonucunu yayımlamıştır.\n\nBu deneydeki **en temel yöntemsel kusur** ve bu kusuru gidermenin **zorunlu koşulu** aşağıdakilerin hangisinde doğru verilmiştir?",
+          "options": {
+            "A": "Işık spektrumu dışındaki sıcaklık, pH, besin çözeltisi ve hava akışı gibi değişkenlerin sabit tutulmaması; yalnızca ışık oranının değiştiği, diğer tüm koşulların özdeş olduğu kontrollü deneyin yinelenmesi",
+            "B": "Deney süresinin dört haftayla kısa tutulması; aynı iki düzeneğin sekiz hafta boyunca kesintisiz çalıştırılması",
+            "C": "Kontrol düzeneğinin tamamen karanlık bir odaya alınmaması; Düzenek 1'deki tüm LED lambaların kapatılması",
+            "D": "Düzenek 1 ve Düzenek 2'de sıcaklığın eşit artmaması; iki düzenekte de pH değerinin her hafta farklı oranlarda değiştirilmesi",
+            "E": "Antioksidan yoğunluğu yerine toplam yaprak ağırlığının ölçülmemesi; bağımlı değişkenin yalnızca ıslak kütle ile değiştirilmesi"
+          },
+          "answer": "A",
+          "solution": "Geçerli bir kontrollü deneyde bağımsız değişken (burada LED ışık spektrumu) değiştirilirken sıcaklık, pH, besin çözeltisi bileşimi ve hava akışı gibi tüm **kontrol değişkenleri** her iki düzenekte de özdeş tutulmalıdır. Verilen çalışmada aynı anda beş farklı etken değiştiğinden %35'lik farkın ışıktan mı yoksa sıcaklıktan, pH'tan, besin çözeltisinden veya fan akışından mı kaynaklandığı ayırt edilemez. Süreyi uzatmak (B) veya yeni değişken eklemek (D) bu karışıklığı çözmez; ışığı kapatmak (C) fotosentezi durdurur; bağımlı değişkeni değiştirmek (E) hipotezi terk etmek demektir. Doğru yanıt A'dır.",
+          "trapNote": "B şıkkındaki 'daha uzun süre gözlem' ifadesi bilimsel görünür; ancak başlangıçtan itibaren bozulmuş bir değişken kontrolü, süre iki katına çıksa bile doğru nedenselliği ortaya çıkaramaz.",
+          "verifyRef": "verify_trk_04_16"
+        },
+        {
+          "id": "TRK-04-17",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.4",
+            "KB2.19",
+            "T.Y",
+            "Bilgi Okuryazarlığı"
+          ],
+          "contextTag": "Kuantum Fiziği & Noktalama-Öge",
+          "stem": "\"Klasik bilgisayarlarda bitler yalnızca 0 ya da 1 durumunu taşır; kuantum bilgisayarlarda ise kübitler, ölçüm yapılıncaya kadar bu iki durumun süperpozisyonunda bulunur. Çevresel gürültünün hızla bozduğu bu kırılgan dengeyi korumak, iki temel mühendislik stratejisinin ortak amacıdır: aktif yalıtım ve hata düzeltme kodları.\"\n\nBu parçayla ilgili aşağıdaki yargılardan:\nI. İlk cümledeki noktalı virgül (`;`), içinde virgül bulunan sıralı cümleleri birbirinden ayırmak amacıyla kullanılmıştır.\nII. İkinci cümledeki 'bozduğu' sözcüğü sıfat-fiil, 'korumak' sözcüğü isim-fiildir ve 'korumak' fiilimsisinin kurduğu söz öbeği cümlenin öznesi görevindedir.\nIII. İkinci cümlede iki noktadan (`:`) sonra gelen ifade bağımsız bir yargı bildirdiğinden ilk sözcüğünün büyük harfle başlatılması TDK kurallarına göre zorunludur.\n\nhangileri **doğrudur**?",
+          "options": {
+            "A": "Yalnız I",
+            "B": "Yalnız II",
+            "C": "I ve III",
+            "D": "I ve II",
+            "E": "I, II ve III"
+          },
+          "answer": "D",
+          "solution": "- **I doğru:** İlk cümlenin ikinci yargısında virgül (`kübitler,`) yer aldığı için iki bağımsız cümle noktalı virgül (`;`) ile ayrılmıştır.\n- **II doğru:** 'boz-duğ-u' sıfat-fiildir (önündeki 'dengeyi' niteler), 'koru-mak' isim-fiildir; 'Çevresel gürültünün hızla bozduğu bu kırılgan dengeyi korumak' söz öbeği yüklem olan 'iki temel mühendislik stratejisinin ortak amacıdır' ifadesinin öznesidir.\n- **III yanlış:** İki noktadan sonra gelen 'aktif yalıtım ve hata düzeltme kodları' ifadesi yüklemi olmayan bir ad öbeği (eksiltili örnek/liste) olduğundan TDK'ye göre küçük harfle başlatılması doğrudur.\nBu nedenle I ve II doğrudur; yanıt D'dir.",
+          "trapNote": "TDK'ye göre iki noktadan sonra her zaman büyük harf gelmez: yalnızca bağımsız bir tam cümle geliyorsa büyük harf, cümle niteliğinde olmayan örnek veya kavram adları geliyorsa küçük harf kullanılır.",
+          "verifyRef": "verify_trk_04_17"
+        },
+        {
+          "id": "TRK-04-18",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.7",
+            "KB2.17",
+            "KB2.19",
+            "KB3.3",
+            "T.O",
+            "Veri Okuryazarlığı",
+            "Dijital Okuryazarlık"
+          ],
+          "contextTag": "Algoritmik Adalet & Alt Grup Denetimi",
+          "stem": "Bir kentte erken sepsis (kan zehirlenmesi) tanısı koyan **Model Alfa** yapay zekâ aracı, toplam $1000$ hastada %92 genel doğruluk oranına ulaşmıştır. Ancak bağımsız bir etik kurul, modelin **kentsel büyük hastane** ile **kırsal küçük klinik** verilerini aşağıdaki tabloda ayrı ayrı denetlemiştir (her hasta ya doğru tahmin edilmiştir ya yanlış negatif ya da yanlış pozitif sınıflandırılmıştır).\n\nTablodaki veriler ve algoritmik adalet ilkesi birlikte değerlendirildiğinde aşağıdakilerden hangisi **söylenemez**?",
+          "table": {
+            "headers": [
+              "Birim",
+              "Hasta Sayısı",
+              "Doğru Tahmin",
+              "Yanlış Negatif (Geciken Tanı)"
+            ],
+            "rows": [
+              [
+                "Kentsel Hastane",
+                "800",
+                "768",
+                "16"
+              ],
+              [
+                "Kırsal Klinik",
+                "200",
+                "152",
+                "32"
+              ],
+              [
+                "Toplam (Genel)",
+                "1000",
+                "920",
+                "48"
+              ]
+            ]
+          },
+          "options": {
+            "A": "Kırsal klinik, toplam hastaların yalnızca %20'sini oluşturmasına karşın tüm geciken tanıların (yanlış negatif) yaklaşık %66,7'sine maruz kalmıştır.",
+            "B": "Kırsal klinikteki toplam hatalı tahmin oranı (yanlış pozitif + yanlış negatif), kentsel hastanedeki toplam hatalı tahmin oranının tam $4$ katıdır.",
+            "C": "Yanlış pozitif sayıları kentsel hastane ile kırsal klinikte birbirine eşit ($16$) olmasına rağmen kırsal klinikteki yanlış pozitif oranı kentsel hastanenin $4$ katıdır.",
+            "D": "Genel doğruluğun %92 çıkması, kentsel hastanenin yüksek örneklem ağırlığının kırsal klinikteki belirgin performans düşüşünü maskelediğini gösterir.",
+            "E": "Modelin yalnızca genel doğruluk oranına bakılarak yaygınlaştırılması, kırsal hastalarda kentsel hastalara göre $8$ kat yüksek geciken tanı riski doğurur."
+          },
+          "answer": "B",
+          "solution": "Önce her birimdeki **yanlış pozitif** ($\\text{YP} = \\text{Hasta} - \\text{Doğru} - \\text{YN}$) ve **toplam hata** sayılarını hesaplayalım:\n- **Kentsel Hastane ($800$):** $\\text{YP} = 800 - 768 - 16 = 16$ ($\\%2$), $\\text{YN} = 16$ ($\\%2$), toplam hata $= 32/800 = \\%4$.\n- **Kırsal Klinik ($200$):** $\\text{YP} = 200 - 152 - 32 = 16$ ($\\%8$), $\\text{YN} = 32$ ($\\%16$), toplam hata $= 48/200 = \\%24$.\n- A: Pay $200/1000 = \\%20$, YN payı $32/48 = 2/3 \\approx \\%66{,}7$ (doğru).\n- B: Kırsal toplam hata oranı $\\%24$, kentsel $\\%4$ olduğundan oran $24 / 4 = \\mathbf{6}$ **katıdır**, $4$ katı değil (yanlış).\n- C: YP sayıları eşit ($16 = 16$); YP oranları $\\%8 / \\%2 = 4$ kat (doğru).\n- D: $800$ kişilik ağırlık kırsaldaki $\\%76$ doğruluğu genel $\\%92$'nin içine gizler (doğru).\n- E: YN oranları $\\%16 / \\%2 = 8$ kat (doğru). Doğru yanıt B'dir.",
+          "trapNote": "C şıkkındaki yanlış pozitif oranının ($4$ kat) ve örneklem oranı farkının ($800/200 = 4$ kat) yarattığı alışkanlık nedeniyle, toplam hata oranının da $4$ kat olduğu varsayılır; oysa kırsal hata $48/200 = \\%24$, kentsel hata $32/800 = \\%4$ olup oran $6$ kattır.",
+          "verifyRef": "verify_trk_04_18"
+        }
+      ]
+    }
+  ],
+  "openEnded": [
+    {
+      "id": "TRK-04-OE1",
+      "title": "Mikroplastik Filtrasyon Deneyi: Zaman Serisi Çelişkisi, Kanıt Eleştirisi ve Dil Denetimi",
+      "tymmCodes": [
+        "KB2.7",
+        "KB2.14",
+        "KB2.16",
+        "KB2.19",
+        "KB3.3",
+        "T.O",
+        "T.Y",
+        "Veri Okuryazarlığı",
+        "Görsel Okuryazarlık",
+        "Sürdürülebilirlik Okuryazarlığı"
+      ],
+      "totalPoints": 12,
+      "context": "Bir belediyenin pilot su arıtma tesisinde, **Membran A** ve **Membran B** adlı iki biyofiltre ile standart **Kontrol** eleği dört hafta boyunca mikroplastik giderim oranı (%) bakımından izlenmiştir. Aşağıdaki çizgi grafiği haftalık ölçümleri sunmaktadır.\n\nTesisin onaydan geçmemiş basın bülteninde ise şu ifadeler yer almıştır: 'Hafta 1 sonuçlarına göre Membran A açık ara en sürdürülebilir filtredir ve dört hafta sonunda Kontrol eleğine kıyasla oransal olarak daha az kayıp yaşamıştır. Ayrıca Membran B'deki artış, yalnızca kullanılan özel biyomalzemenin başarısını kanıtlamaktadır.' Bültenin editör düzeltmesi yapılmamış kapanış cümlesi şöyledir:\n\"İlk hafta sonuçları Membran A'nın üstün olduğunu gösteriyor, ancak uzun vadede performansıda hızla düşmüştür\"",
+      "svgSpec": {
+        "type": "lineChart",
+        "title": "Haftalık Mikroplastik Giderim Oranı (%)",
+        "width": 380,
+        "height": 212,
+        "unit": "Giderim (%)",
+        "minY": 30,
+        "maxY": 100,
+        "stepY": 10,
+        "categories": [
+          "Hafta 1",
+          "Hafta 2",
+          "Hafta 3",
+          "Hafta 4"
+        ],
+        "series": [
+          {
+            "name": "Membran A",
+            "values": [
+              90,
+              81,
+              60,
+              54
+            ],
+            "color": "#475569"
+          },
+          {
+            "name": "Membran B",
+            "values": [
+              75,
+              78,
+              81,
+              84
+            ],
+            "color": "#BE123C"
+          },
+          {
+            "name": "Kontrol",
+            "values": [
+              40,
+              40,
+              38,
+              38
+            ],
+            "color": "#64748B",
+            "dashed": true
+          }
+        ]
+      },
+      "parts": [
+        {
+          "label": "a",
+          "prompt": "Hafta 1'den Hafta 4'e kadar her üç hattın mutlak puan değişimini, oransal (%) değişimini ve dört haftalık ortalama giderim oranlarını hesaplayarak basın bültenindeki deneysel çelişkiyi çürütünüz.",
+          "points": 3
+        },
+        {
+          "label": "b",
+          "prompt": "Membran B'deki düzenli artışı yalnızca biyomalzemeye bağlamanın neden **korelasyon-nedensellik yanılgısı** taşıyabileceğini açıklayınız; bu iddiayı doğrulamak veya çürütmek için sabit tutulması gereken en az iki kontrol değişkeni ve toplanacak ek bir kanıt öneriniz.",
+          "points": 3
+        },
+        {
+          "label": "c",
+          "prompt": "Bültendeki tırnak içi taslak kapanış cümlesinde bulunan **3 yazım/noktalama hatasını** gerekçeleriyle tespit ediniz.",
+          "points": 3
+        },
+        {
+          "label": "d",
+          "prompt": "Taslak cümleyi hem TDK kurallarına hem de grafikteki verilere uygun biçimde yeniden yazınız.",
+          "points": 3
+        }
+      ],
+      "rubric": [
+        {
+          "criterion": "1. Sayısal Analiz ve Çelişki Tespiti (a şıkkı)",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "Membran A (-36 puan, -%40; ort. %71,25), Membran B (+9 puan, +%12; ort. %79,5) ve Kontrol (-2 puan, -%5; ort. %39) değerlerinin tümünü doğru hesaplar ve bültenin hem sürdürülebilirlik hem de oransal kayıp iddiasını çürütür."
+            },
+            {
+              "label": "Kısmi",
+              "points": 2,
+              "descriptor": "Değişim yönlerini ve çelişkiyi doğru saptar ancak oransal yüzdelerden veya ortalamalardan birini eksik ya da hatalı hesaplar."
+            },
+            {
+              "label": "Sınırlı",
+              "points": 1,
+              "descriptor": "Yalnızca Hafta 1 ve Hafta 4 arasındaki mutlak farkları kısmen belirtir, oransal çelişkiyi kuramaz."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Hatalı grafik okuması yapar veya yanıt vermez."
+            }
+          ]
+        },
+        {
+          "criterion": "2. Korelasyon-Nedensellik ve Kontrol Değişkeni (b şıkkı)",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "Dış/karıştırıcı etkenlerin elenmediğini açıklar; su akış hızı, giriş mikroplastik derişimi, sıcaklık/pH gibi en az iki kontrol değişkenini ve aynı koşullarda yinelenmiş karşılaştırmalı ek kanıtı belirtir."
+            },
+            {
+              "label": "Kısmi",
+              "points": 2,
+              "descriptor": "Nedensellik yanılgısını açıklar ancak yalnızca bir kontrol değişkeni veya belirsiz bir ek kanıt önerir."
+            },
+            {
+              "label": "Sınırlı",
+              "points": 1,
+              "descriptor": "Sadece 'başka etkenler olabilir' der, somut kontrol değişkeni veya deney önermez."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Bültenin nedensellik iddiasını sorgulamadan kabul eder veya yanıt vermez."
+            }
+          ]
+        },
+        {
+          "criterion": "3. Üç Yazım/Noktalama Hatasının Tespiti (c şıkkı)",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "1) 'performansıda' -> bağlaç 'da' ayrı yazılmalı, 2) ', ancak' -> bağlaçla ayrılan karşıt yargılar arasında ';' (veya '.') kullanılmalı, 3) cümle sonunda nokta (.) eksik hatalarının üçünü de gerekçesiyle açıklar."
+            },
+            {
+              "label": "Kısmi",
+              "points": 2,
+              "descriptor": "İki hatayı gerekçesiyle doğru tespit eder."
+            },
+            {
+              "label": "Sınırlı",
+              "points": 1,
+              "descriptor": "Yalnızca bir hatayı doğru belirler."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Hiçbir hatayı doğru belirleyemez veya yanlış düzeltme önerir."
+            }
+          ]
+        },
+        {
+          "criterion": "4. Hatasız ve Veriyle Tutarlı Yeniden Yazım (d şıkkı)",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "'performansı da', noktalı virgül (veya iki ayrı cümle), son nokta ve %40'lık düşüş/veriyle uyumlu anlatımı eksiksiz uygular."
+            },
+            {
+              "label": "Kısmi",
+              "points": 1,
+              "descriptor": "Hatalardan birini düzeltmeden bırakır veya grafik verisiyle tam uyum sağlamaz."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Düzeltme yapmaz veya yeni yazım/noktalama hatası ekler."
+            }
+          ]
+        }
+      ],
+      "sampleSolution": "a) Hafta 1'den Hafta 4'e değişimler şöyledir: Membran A, %90'dan %54'e inerek -36 puan (oransal -36/90 = -%40) kayıp yaşamış, 4 haftalık ortalaması (90+81+60+54)/4 = %71,25 olmuştur. Membran B, %75'ten %84'e çıkarak +9 puan (oransal +9/75 = +%12) artış göstermiş, ortalaması (75+78+81+84)/4 = %79,5 olmuştur. Kontrol hattı %40'tan %38'e inerek -2 puan (oransal -2/40 = -%5) değişimle %39 ortalama vermiştir. Basın bülteni yalnızca Hafta 1 verisine dayandığından yanlıdır: dört haftalık süreçte Membran B hem sürdürülebilirlik hem ortalama (%79,5 > %71,25) bakımından üstündür; ayrıca Membran A'nın oransal kaybı (-%40), Kontrol hattının oransal kaybından (-%5) 8 kat büyüktür.\nb) Zamanla artışın aynı malzemede görülmesi tek başına nedensellik kanıtlamaz; haftalar boyunca değişen dış/karıştırıcı etkenler sonucu etkilemiş olabilir. Sınama için giriş suyundaki mikroplastik derişimi, akış hızı (debi), su sıcaklığı ve pH değerleri her üç hatta sabit tutulmalı; ayrıca farklı su numuneleri ve paralel yedek filtrelerle körleme/yinelenmiş deney verisi toplanmalıdır.\nc) 1. Hata: 'performansıda' sözcüğündeki 'da' bağlaçtır; cümleden çıkarıldığında anlam bozulmadığından ayrı ('performansı da') yazılmalıdır. 2. Hata: İlk yargıda Membran A'nın üstünlüğü anlatılırken karşıt yargıya geçilmiş; bağlaçtan önce virgül yerine noktalı virgül (';') veya iki ayrı cümle için nokta ('.') kullanılmalıdır. 3. Hata: Cümle sonundaki bitiş noktası ('.') eksiktir.\nd) İlk hafta sonuçları Membran A'nın üstün olduğunu gösteriyor; ancak uzun vadede performansı da hızla düşmüş ve dört hafta sonunda %40 gerilemiştir.",
+      "verifyRef": "verify_trk_04_oe1"
+    }
+  ]
+}

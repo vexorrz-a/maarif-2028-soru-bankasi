@@ -1,0 +1,1433 @@
+{
+  "meta": {
+    "bookTitle": "MAARİF 2028 · Hibrit TYT Sayısal + Türkçe Soru Bankası",
+    "subject": "Kimya",
+    "subjectKey": "kimya",
+    "gradeLevels": [
+      10
+    ],
+    "themeNumber": 5,
+    "themeId": "KIM-05",
+    "title": "Etkileşim IV: Gaz Yasaları, İdeal Gaz Denklemi ve Difüzyon",
+    "accentColor": "#0F766E",
+    "accentDark": "#115E59",
+    "pastelBg": "#F0FDFA",
+    "borderColor": "#99F6E4",
+    "estimatedPages": 8
+  },
+  "pusula": {
+    "learningOutcomes": [
+      {
+        "code": "KİM.10.1.8",
+        "text": "Gazların temel özelliklerine ve kinetik moleküler teoriye ilişkin bilimsel gözlem ve çıkarım yapabilme",
+        "processComponents": [
+          "Gazların basınç, hacim, sıcaklık ve madde miktarı değişkenleri ile esnek çarpışma davranışlarını ilişkilendirir.",
+          "Farklı gazların mutlak sıcaklıkları ile ortalama kinetik enerjileri ve ortalama yayılma hızları arasındaki farkı ayırt eder."
+        ]
+      },
+      {
+        "code": "KİM.10.1.9",
+        "text": "Boyle, Charles, Gay-Lussac ve Avogadro yasaları üzerinden gaz değişkenleri arasındaki ilişkileri bilimsel sorgulayabilme",
+        "processComponents": [
+          "P-V izoterm ve V-t ekstrapolasyon grafiklerinden sabit basınç, hacim veya sıcaklık koşullarını yorumlar.",
+          "Sürtünmesiz pistonlu kaplarda ve sabit hacimli tanklarda gerçekleşen ardışık durum değişikliklerini çözer."
+        ]
+      },
+      {
+        "code": "KİM.10.1.10",
+        "text": "İdeal gaz denklemini tümevarımsal akıl yürütme yoluyla oluşturabilme ve yoğunluk, kısmi basınç, su üstünde gaz toplama hesaplarında kullanabilme",
+        "processComponents": [
+          "İdeal gaz denklemi ($PV = nRT$) ile yoğunluk bağıntısını ($PM_A = dRT$) birim dönüşümleriyle birlikte uygular.",
+          "Dalton kısmi basınç yasasını, mol kesrini ve su üstünde gaz toplamadaki sabit buhar basıncı koşulunu birlikte değerlendirir."
+        ]
+      },
+      {
+        "code": "KİM.10.1.11",
+        "text": "Graham difüzyon/efüzyon yasasını ve gerçek gazların ideallikten sapma nedenlerini bilimsel veri üzerinden çözümleyebilme",
+        "processComponents": [
+          "Difüzyon/efüzyon hızlarını ve boruda karşılaşma noktalarını mol kütlesi ve mutlak sıcaklıkla hesaplar.",
+          "Sıkıştırılabilirlik faktörü ($Z = PV/RT$) grafiklerinden çekim kuvveti ve öz hacim baskınlığını ayırt eder."
+        ]
+      }
+    ],
+    "tymmBadges": {
+      "kb": [
+        "KB2.4",
+        "KB2.7",
+        "KB2.10",
+        "KB2.14",
+        "KB2.16",
+        "KB2.17",
+        "KB2.18",
+        "KB2.19",
+        "KB3.2"
+      ],
+      "alan": [
+        "FBAB2",
+        "FBAB3",
+        "FBAB4",
+        "FBAB5",
+        "FBAB7",
+        "FBAB8",
+        "FBAB9",
+        "FBAB10",
+        "FBAB11",
+        "FBAB12"
+      ],
+      "egilim": [
+        "E1.3",
+        "E2.2",
+        "E3.6",
+        "E3.7",
+        "E3.8"
+      ],
+      "sdb": [
+        "SDB1.2",
+        "SDB2.2",
+        "SDB3.3"
+      ],
+      "ede": [
+        "Sorumluluk",
+        "Çalışkanlık",
+        "Dürüstlük",
+        "Sağlıklı Yaşam"
+      ],
+      "okuryazarlik": [
+        "Veri Okuryazarlığı",
+        "Görsel Okuryazarlık",
+        "Bilgi Okuryazarlığı"
+      ]
+    },
+    "keyFormulas": [
+      "$P V = n R T$ ve $P M_A = d R T$ ($T(\\text{K}) = t(^\\circ\\text{C}) + 273$, $R = 0{,}082\\text{ L}\\cdot\\text{atm}\\cdot\\text{mol}^{-1}\\cdot\\text{K}^{-1}$)",
+      "$\\frac{P_1 V_1}{n_1 T_1} = \\frac{P_2 V_2}{n_2 T_2}$ (Boyle, Charles, Gay-Lussac ve Avogadro yasalarının birleşik hâli)",
+      "$P_T = \\sum P_i$, $P_i = X_i \\cdot P_T$ ($X_i = \\frac{n_i}{n_T}$) ve su üstünde $P_T = P_{\\text{gaz}} + P_{\\text{H}_2\\text{O}}^0$",
+      "$\\frac{v_1}{v_2} = \\frac{t_2}{t_1} = \\sqrt{\\frac{M_{A,2} \\cdot T_1}{M_{A,1} \\cdot T_2}}$ ve ideallikten sapma ölçütü $Z = \\frac{PV}{nRT}$"
+    ],
+    "trapNotes": [
+      "Tüm gaz yasası ve difüzyon bağıntılarında sıcaklık mutlaka Kelvin ($T = t + 273$) ölçeğine çevrilmelidir; $^\\circ\\text{C}$ ile oran kurmak en sık yapılan hatadır.",
+      "Aynı sıcaklıktaki farklı gazların ortalama kinetik enerjileri eşittir; ancak ortalama hızları $\\sqrt{1/M_A}$ ile ters orantılıdır.",
+      "Sıvı su üzerinde gaz toplanırken sabit sıcaklıkta hacim küçültüldüğünde kuru gaz basıncı artar, fakat suyun buhar basıncı ($P_{\\text{H}_2\\text{O}}^0$) değişmez (buhar yoğuşur).",
+      "Gerçek gaz grafiğinde belirli bir yüksek basınçta $Z = 1$ noktasından geçmek gazın ideal olduğu anlamına gelmez; çekim ve öz hacim etkileri o noktada sayısal olarak birbirini dengeler."
+    ]
+  },
+  "tests": [
+    {
+      "tier": 1,
+      "title": "BASAMAK 1 · HIZLI SÜREÇ GİRİŞİ",
+      "subtitle": "Kinetik Moleküler Teori ve İdeal Gaz Denklemi Temel Uygulamaları",
+      "questions": [
+        {
+          "id": "KIM-05-01",
+          "tier": 1,
+          "tymmCodes": [
+            "KB2.4",
+            "KB2.7",
+            "FBAB3",
+            "E3.7"
+          ],
+          "contextTag": "Kinetik Teori",
+          "stem": "İdeal davranışlı üç ayrı gaz örneğinin sıcaklıkları ve mol kütleleri tabloda verilmiştir.\n\nI. $\\text{He}$ ve $\\text{CH}_4$ gaz taneciklerinin ortalama yayılma hızları eşittir.\nII. Ortalama kinetik enerjisi en yüksek olan gaz $\\text{CH}_4$'tür.\nIII. $\\text{He}$ gazının ortalama kinetik enerjisi $\\text{SO}_2$ gazınınkinden büyüktür.\nIV. $\\text{CH}_4$'ün mutlak sıcaklığı $\\text{He}$'ninkinin $4$ katı olduğundan ortalama hızı $\\text{He}$'ninkinin $2$ katıdır.\n\nKinetik moleküler teoriye göre bu yargılardan hangileri doğrudur?",
+          "table": {
+            "headers": [
+              "Gaz",
+              "Mol Kütlesi $M_A$ (g/mol)",
+              "Sıcaklık $t$ ($^\\circ\\text{C}$)"
+            ],
+            "rows": [
+              [
+                "$\\text{He}$",
+                "4",
+                "27"
+              ],
+              [
+                "$\\text{CH}_4$",
+                "16",
+                "927"
+              ],
+              [
+                "$\\text{SO}_2$",
+                "64",
+                "127"
+              ]
+            ]
+          },
+          "options": {
+            "A": "Yalnız I",
+            "B": "I ve II",
+            "C": "I ve III",
+            "D": "II ve IV",
+            "E": "I, II ve IV"
+          },
+          "answer": "B",
+          "solution": "Sıcaklıklar Kelvin ölçeğine çevrilir: $T_{\\text{He}} = 27 + 273 = 300\\text{ K}$, $T_{\\text{CH}_4} = 927 + 273 = 1200\\text{ K}$ ve $T_{\\text{SO}_2} = 127 + 273 = 400\\text{ K}$. Ortalama yayılma hızı $v \\propto \\sqrt{T/M_A}$ olduğundan $T/M_A(\\text{He}) = 300/4 = 75$, $T/M_A(\\text{CH}_4) = 1200/16 = 75$ ve $T/M_A(\\text{SO}_2) = 400/64 = 6{,}25$ bulunur. Dolayısıyla $\\text{He}$ ve $\\text{CH}_4$ taneciklerinin ortalama hızları eşittir (I doğru, IV yanlıştır). Ortalama kinetik enerji yalnızca mutlak sıcaklıkla doğru orantılıdır ($1200 > 400 > 300$), bu yüzden en yüksek $\\text{CH}_4$'tür (II doğru), $\\text{He}$ ise $\\text{SO}_2$'den düşüktür (III yanlıştır). Doğru yanıt I ve II (B) seçeneğidir.",
+          "trapNote": "Ortalama kinetik enerji mol kütlesinden bağımsızdır; hafif gaz olan $\\text{He}$'nin kinetik enerjisi daha sıcak olan ağır $\\text{SO}_2$ gazından büyük olamaz.",
+          "verifyRef": "KIM-05-01"
+        },
+        {
+          "id": "KIM-05-02",
+          "tier": 1,
+          "tymmCodes": [
+            "KB2.4",
+            "FBAB4",
+            "E3.6"
+          ],
+          "contextTag": "İdeal Gaz Denklemi",
+          "stem": "Sabit hacimli $8{,}2\\text{ L}$'lik çelik bir tüpte $27^\\circ\\text{C}$ sıcaklıkta $17{,}6\\text{ g}$ $\\text{CO}_2$, $0{,}2\\text{ mol}$ $\\text{Ar}$ ve $0{,}6\\text{ mol}$ $\\text{N}_2$ gazlarından oluşan ideal bir karışım bulunmaktadır. Buna göre tüpteki toplam gaz basıncı kaç atm'dir? ($C = 12$, $O = 16\\text{ g/mol}$, $R = 0{,}082\\text{ L}\\cdot\\text{atm}\\cdot\\text{mol}^{-1}\\cdot\\text{K}^{-1}$)",
+          "options": {
+            "A": "0,324 atm",
+            "B": "1,2 atm",
+            "C": "2,4 atm",
+            "D": "3,6 atm",
+            "E": "4,8 atm"
+          },
+          "answer": "D",
+          "solution": "$\\text{CO}_2$ gazının mol kütlesi $M_A(\\text{CO}_2) = 12 + 2 \\cdot 16 = 44\\text{ g/mol}$ olduğundan $n_{\\text{CO}_2} = \\frac{17{,}6}{44} = 0{,}4\\text{ mol}$ bulunur. Toplam mol sayısı $n_T = 0{,}4 + 0{,}2 + 0{,}6 = 1{,}2\\text{ mol}$'dür. Mutlak sıcaklık $T = 27 + 273 = 300\\text{ K}$ olarak yazılır. İdeal gaz denkleminden $P = \\frac{n_T R T}{V} = \\frac{1{,}2 \\cdot 0{,}082 \\cdot 300}{8{,}2} = \\frac{1{,}2 \\cdot 24{,}6}{8{,}2} = 1{,}2 \\cdot 3 = 3{,}6\\text{ atm}$ elde edilir. Doğru seçenek D'dir.",
+          "trapNote": "Sıcaklık $27^\\circ\\text{C}$ olarak doğrudan yazılırsa sonuç $0{,}324\\text{ atm}$ çıkar; ayrıca $\\text{CO}_2$'nin mol sayısı $0{,}4\\text{ mol}$ yerine atlanırsa $2{,}4\\text{ atm}$ hatasına düşülür.",
+          "verifyRef": "KIM-05-02"
+        }
+      ]
+    },
+    {
+      "tier": 2,
+      "title": "BASAMAK 2 · BAĞLAM, DENEY VE VERİ",
+      "subtitle": "Gaz Yasası Grafikleri, Yoğunluk Tabloları, Pistonlu Sistemler ve Difüzyon",
+      "questions": [
+        {
+          "id": "KIM-05-03",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.10",
+            "FBAB8",
+            "Görsel Okuryazarlık",
+            "E3.6"
+          ],
+          "contextTag": "Boyle İzoterm Analizi",
+          "stem": "Sabit miktardaki ($n\\text{ mol}$) ideal $\\text{Ar}$ gazının iki farklı mutlak sıcaklıkta ($T_1 = 27^\\circ\\text{C}$ ve $T_2$) elde edilen basınç-hacim ($P$-$V$) izoterm eğrileri grafikte gösterilmiştir. Kaptaki gaz $T_2$ sıcaklığındayken gazın $\\%50$'si dışarı alınıp kalan gazın hacmi $1{,}5\\text{ L}$'ye sıkıştırılırsa, son basınç ($P_{\\text{son}}$) ve $T_2$ sıcaklığı ($^\\circ\\text{C}$ cinsinden) aşağıdakilerden hangisi olur?",
+          "svgSpec": {
+            "type": "coordinatePlot",
+            "title": "Ar Gazı P-V İzoterm Grafiği",
+            "width": 330,
+            "height": 215,
+            "padL": 38,
+            "padR": 42,
+            "padT": 24,
+            "padB": 30,
+            "xMin": 0,
+            "xMax": 10,
+            "yMin": 0,
+            "yMax": 10,
+            "xStep": 2,
+            "yStep": 2,
+            "xLabel": "V (L)",
+            "yLabel": "P (atm)",
+            "polylines": [
+              {
+                "points": [
+                  [
+                    1.5,
+                    8.0
+                  ],
+                  [
+                    2.0,
+                    6.0
+                  ],
+                  [
+                    2.5,
+                    4.8
+                  ],
+                  [
+                    3.0,
+                    4.0
+                  ],
+                  [
+                    4.0,
+                    3.0
+                  ],
+                  [
+                    5.0,
+                    2.4
+                  ],
+                  [
+                    6.0,
+                    2.0
+                  ],
+                  [
+                    8.0,
+                    1.5
+                  ]
+                ],
+                "color": "#64748B",
+                "width": 2.0,
+                "dashed": true,
+                "label": "T1 (27 °C)",
+                "labelPos": [
+                  6.5,
+                  1.85
+                ],
+                "labelDx": 2,
+                "labelDy": 12
+              },
+              {
+                "points": [
+                  [
+                    2.0,
+                    9.0
+                  ],
+                  [
+                    2.5,
+                    7.2
+                  ],
+                  [
+                    3.0,
+                    6.0
+                  ],
+                  [
+                    4.0,
+                    4.5
+                  ],
+                  [
+                    5.0,
+                    3.6
+                  ],
+                  [
+                    6.0,
+                    3.0
+                  ],
+                  [
+                    7.5,
+                    2.4
+                  ],
+                  [
+                    9.0,
+                    2.0
+                  ]
+                ],
+                "color": "#0F766E",
+                "width": 2.2,
+                "label": "T2",
+                "labelPos": [
+                  7.5,
+                  2.4
+                ],
+                "labelDx": 4,
+                "labelDy": -8
+              }
+            ],
+            "points": [
+              {
+                "x": 2,
+                "y": 6,
+                "color": "#64748B",
+                "label": "(2, 6)",
+                "dx": 14,
+                "dy": -8
+              },
+              {
+                "x": 6,
+                "y": 2,
+                "color": "#64748B",
+                "label": "(6, 2)",
+                "dx": 0,
+                "dy": -10
+              },
+              {
+                "x": 3,
+                "y": 6,
+                "color": "#0F766E",
+                "label": "(3, 6)",
+                "dx": 16,
+                "dy": -7
+              },
+              {
+                "x": 6,
+                "y": 3,
+                "color": "#0F766E",
+                "label": "(6, 3)",
+                "dx": 14,
+                "dy": -9
+              }
+            ]
+          },
+          "options": {
+            "A": "6 atm ve 177 $^\\circ\\text{C}$",
+            "B": "6 atm ve 450 $^\\circ\\text{C}$",
+            "C": "12 atm ve 177 $^\\circ\\text{C}$",
+            "D": "6 atm ve 40,5 $^\\circ\\text{C}$",
+            "E": "4 atm ve 177 $^\\circ\\text{C}$"
+          },
+          "answer": "A",
+          "solution": "Grafikten $T_1$ izotermi üzerinde $(2, 6)$ ve $(6, 2)$ noktaları okunur; $P_1 V_1 = 2 \\cdot 6 = 12\\text{ L}\\cdot\\text{atm}$'dir. $T_2$ izotermi üzerinde $(3, 6)$ ve $(6, 3)$ noktaları okunur; $P_2 V_2 = 3 \\cdot 6 = 18\\text{ L}\\cdot\\text{atm}$'dir. Madde miktarı sabitken $PV \\propto T$ (mutlak sıcaklık) olduğundan $T_1 = 27 + 273 = 300\\text{ K}$ için $\\frac{T_2}{300} = \\frac{18}{12} = 1{,}5$ olur; buradan $T_2 = 450\\text{ K} = 450 - 273 = 177^\\circ\\text{C}$ bulunur. $T_2$ sıcaklığında gazın yarısı alınınca $n'RT_2 = \\frac{18}{2} = 9\\text{ L}\\cdot\\text{atm}$ kalır. Hacim $V = 1{,}5\\text{ L}$ yapılırsa $P_{\\text{son}} = \\frac{9}{1{,}5} = 6\\text{ atm}$ olur. Doğru yanıt A seçeneğidir.",
+          "trapNote": "$T_2 = 450\\text{ K}$ değerini doğrudan $^\\circ\\text{C}$ sanmak (B) veya gazın yarısının çıkarıldığını unutup $18/1{,}5 = 12\\text{ atm}$ hesaplamak (C) yaygın çeldiricilerdir.",
+          "verifyRef": "KIM-05-03"
+        },
+        {
+          "id": "KIM-05-04",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.14",
+            "FBAB7",
+            "Veri Okuryazarlığı",
+            "E3.6"
+          ],
+          "contextTag": "Yoğunluk ve Kısmi Basınç",
+          "stem": "İdeal davranışlı $X$, $Y$ ve $Z$ gazlarına ait deneysel basınç, sıcaklık ve yoğunluk ölçümleri tabloda verilmiştir. Bu üç gazdan eşit kütlelerde alınarak sabit hacimli bir kapta sabit sıcaklıkta tepkimesiz bir karışım oluşturuluyor. Karışımda $X$ gazının kısmi basıncı $0{,}4\\text{ atm}$ olarak ölçüldüğüne göre kaptaki toplam basınç kaç atm'dir? ($R = 0{,}082\\text{ L}\\cdot\\text{atm}\\cdot\\text{mol}^{-1}\\cdot\\text{K}^{-1}$)",
+          "table": {
+            "headers": [
+              "Gaz",
+              "$P$ (atm)",
+              "$t$ ($^\\circ\\text{C}$)",
+              "$d$ (g/L)"
+            ],
+            "rows": [
+              [
+                "X",
+                "1,23",
+                "27",
+                "3,2"
+              ],
+              [
+                "Y",
+                "1,64",
+                "127",
+                "1,6"
+              ],
+              [
+                "Z",
+                "2,05",
+                "227",
+                "0,8"
+              ]
+            ]
+          },
+          "options": {
+            "A": "1,2 atm",
+            "B": "1,6 atm",
+            "C": "2,8 atm",
+            "D": "3,2 atm",
+            "E": "4,2 atm"
+          },
+          "answer": "C",
+          "solution": "$P M_A = d R T$ bağıntısından her gazın mol kütlesi $M_A = \\frac{dRT}{P}$ ile hesaplanır. $X$ için $T = 300\\text{ K}$: $M_X = \\frac{3{,}2 \\cdot 0{,}082 \\cdot 300}{1{,}23} = \\frac{3{,}2 \\cdot 24{,}6}{1{,}23} = 3{,}2 \\cdot 20 = 64\\text{ g/mol}$. $Y$ için $T = 400\\text{ K}$: $M_Y = \\frac{1{,}6 \\cdot 0{,}082 \\cdot 400}{1{,}64} = 1{,}6 \\cdot 20 = 32\\text{ g/mol}$. $Z$ için $T = 500\\text{ K}$: $M_Z = \\frac{0{,}8 \\cdot 0{,}082 \\cdot 500}{2{,}05} = 0{,}8 \\cdot 20 = 16\\text{ g/mol}$. Eşit kütlelerde ($64\\text{ g}$ alınsın) $n_X = 1\\text{ mol}$, $n_Y = 2\\text{ mol}$ ve $n_Z = 4\\text{ mol}$ olur; toplam mol sayısı $n_T = 1 + 2 + 4 = 7\\text{ mol}$'dür. Sabit $V, T$'de kısmi basınç mol sayısıyla orantılıdır: $P_X = 0{,}4\\text{ atm}$ ise $P_T = 7 \\cdot 0{,}4 = 2{,}8\\text{ atm}$ bulunur. Doğru yanıt C seçeneğidir.",
+          "trapNote": "Tablodaki yoğunluk değerleri ($3{,}2; 1{,}6; 0{,}8$) doğrudan mol oranına eşit sanılırsa ya da $T$'ler Kelvin'e çevrilmezse mol kütleleri arasındaki $4:2:1$ oranı kaçar.",
+          "verifyRef": "KIM-05-04"
+        },
+        {
+          "id": "KIM-05-05",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.10",
+            "KB2.16",
+            "FBAB8",
+            "Görsel Okuryazarlık"
+          ],
+          "contextTag": "Charles Yasası ve Mutlak Sıfır",
+          "stem": "Sabit basınçlı kaplarda bulunan iki ayrı ideal gaz örneğine (I: $n_1\\text{ mol}$, basınç $P_1$; II: $n_2\\text{ mol}$, basınç $P_2$) ait hacim-sıcaklık ($V$-$t$) grafiği verilmiştir. Kesikli uzantılar teorik olarak $-273^\\circ\\text{C}$ noktasında kesiştiğine göre aşağıdaki yargılardan hangisi kesinlikle doğrudur?",
+          "svgSpec": {
+            "type": "coordinatePlot",
+            "title": "İdeal Gazlar V-t (Charles) Grafiği",
+            "width": 340,
+            "height": 215,
+            "padL": 36,
+            "padR": 44,
+            "padT": 24,
+            "padB": 30,
+            "xMin": -300,
+            "xMax": 300,
+            "yMin": 0,
+            "yMax": 7,
+            "xStep": 100,
+            "yStep": 1,
+            "xTicks": [
+              -273,
+              -100,
+              0,
+              100,
+              200,
+              273
+            ],
+            "yTicks": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "xLabel": "t (°C)",
+            "yLabel": "V (L)",
+            "polylines": [
+              {
+                "points": [
+                  [
+                    -273,
+                    0
+                  ],
+                  [
+                    0,
+                    3
+                  ]
+                ],
+                "color": "#0F766E",
+                "width": 1.8,
+                "dashed": true
+              },
+              {
+                "points": [
+                  [
+                    0,
+                    3
+                  ],
+                  [
+                    273,
+                    6
+                  ]
+                ],
+                "color": "#0F766E",
+                "width": 2.2,
+                "label": "II (n2, P2)",
+                "labelPos": [
+                  210,
+                  5.3
+                ],
+                "labelDx": -42,
+                "labelDy": -12
+              },
+              {
+                "points": [
+                  [
+                    -273,
+                    0
+                  ],
+                  [
+                    0,
+                    2
+                  ]
+                ],
+                "color": "#B45309",
+                "width": 1.8,
+                "dashed": true
+              },
+              {
+                "points": [
+                  [
+                    0,
+                    2
+                  ],
+                  [
+                    273,
+                    4
+                  ]
+                ],
+                "color": "#B45309",
+                "width": 2.2,
+                "label": "I (n1, P1)",
+                "labelPos": [
+                  210,
+                  3.55
+                ],
+                "labelDx": -10,
+                "labelDy": 15
+              }
+            ],
+            "points": [
+              {
+                "x": -273,
+                "y": 0,
+                "color": "#0F172A",
+                "hollow": true
+              },
+              {
+                "x": 0,
+                "y": 2,
+                "color": "#B45309",
+                "label": "2",
+                "dx": -10,
+                "dy": -5
+              },
+              {
+                "x": 0,
+                "y": 3,
+                "color": "#0F766E",
+                "label": "3",
+                "dx": -10,
+                "dy": -5
+              },
+              {
+                "x": 273,
+                "y": 4,
+                "color": "#B45309",
+                "label": "(273, 4)",
+                "dx": -18,
+                "dy": -10
+              },
+              {
+                "x": 273,
+                "y": 6,
+                "color": "#0F766E",
+                "label": "(273, 6)",
+                "dx": -18,
+                "dy": -10
+              }
+            ]
+          },
+          "options": {
+            "A": "$n_2 > n_1$ ise kesinlikle $P_2 > P_1$'dir.",
+            "B": "$P_1 = P_2$ ise $n_1 = 1{,}5\\,n_2$'dir.",
+            "C": "Gerçek gazlar $-273^\\circ\\text{C}$'de sıvılaşmadan $0\\text{ L}$ hacme ulaşır.",
+            "D": "$t = 136{,}5^\\circ\\text{C}$'de I numaralı gazın hacmi $4{,}0\\text{ L}$'dir.",
+            "E": "$n_1 = n_2$ ise $P_1 = 1{,}5\\,P_2$'dir ve $t = 273^\\circ\\text{C}$'de $V_{\\text{II}} - V_{\\text{I}} = 2{,}0\\text{ L}$'dir."
+          },
+          "answer": "E",
+          "solution": "İdeal gaz denkleminden $\\frac{V}{T} = \\frac{n R}{P}$ sabitidir. $t = 0^\\circ\\text{C}$ ($273\\text{ K}$) noktasında $V_{\\text{I}} = 2{,}0\\text{ L}$ ve $V_{\\text{II}} = 3{,}0\\text{ L}$ olduğundan $\\frac{n_2 / P_2}{n_1 / P_1} = \\frac{3{,}0}{2{,}0} = 1{,}5$ elde edilir. Bu eşitlikten $n_1 = n_2$ koşulunda $\\frac{P_1}{P_2} = 1{,}5 \\implies P_1 = 1{,}5\\,P_2$ olur. Ayrıca $t = 273^\\circ\\text{C}$ ($546\\text{ K}$) noktasında grafikten $V_{\\text{II}} = 6{,}0\\text{ L}$ ve $V_{\\text{I}} = 4{,}0\\text{ L}$ okunur; fark $6{,}0 - 4{,}0 = 2{,}0\\text{ L}$'dir (E doğru). A'da $n_2 = 1{,}5\\,n_1$ iken $P_2 = P_1$ olabileceğinden kesinlik yoktur. B'de oran terstir ($n_2 = 1{,}5\\,n_1$). C'de gerçek gazlar $0\\text{ K}$'e inmeden sıvılaşır. D'de $T = 409{,}5\\text{ K} = 1{,}5 \\cdot 273\\text{ K}$ olduğundan $V_{\\text{I}} = 3{,}0\\text{ L}$'dir.",
+          "trapNote": "Eğim büyük diye hem $n_2 > n_1$ hem de $P_2 > P_1$ olduğu sanılabilir; oysa eğim $n/P$ oranına bağlıdır ve basınç arttıkça hacim küçüldüğü için eğim düşer.",
+          "verifyRef": "KIM-05-05"
+        },
+        {
+          "id": "KIM-05-06",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.14",
+            "FBAB4",
+            "FBAB9",
+            "E2.2"
+          ],
+          "contextTag": "Güvenlik Valfi ve Gaz Yasaları",
+          "stem": "Sabit hacimli $10\\text{ L}$'lik bir reaksiyon tankının emniyet valfi iç basınç $6{,}0\\text{ atm}$'ye ulaştığı anda açılacak biçimde ayarlanmıştır. Başlangıçta tankta $27^\\circ\\text{C}$ sıcaklıkta $2{,}4\\text{ atm}$ basınç yapan $\\text{N}_2$ gazı bulunmaktadır. Tank önce madde miktarı değiştirilmeden $t_1$ sıcaklığına kadar ısıtılıyor; ardından aynı $t_1$ sıcaklığında tanka başlangıçtaki $\\text{N}_2$ mol sayısının $\\%50$'si kadar $\\text{He}$ gazı ekleniyor ve emniyet valfi tam bu anda açılıyor. Buna göre $t_1$ sıcaklığı kaç $^\\circ\\text{C}$'tur?",
+          "options": {
+            "A": "45 $^\\circ\\text{C}$",
+            "B": "227 $^\\circ\\text{C}$",
+            "C": "327 $^\\circ\\text{C}$",
+            "D": "477 $^\\circ\\text{C}$",
+            "E": "500 $^\\circ\\text{C}$"
+          },
+          "answer": "B",
+          "solution": "Sabit hacimli kapta $V$ sabit olduğundan birleşik gaz denkleminden $\\frac{P_0}{n_0 T_0} = \\frac{P_1}{n_1 T_1}$ yazılır. Başlangıç mutlak sıcaklığı $T_0 = 27 + 273 = 300\\text{ K}$, $P_0 = 2{,}4\\text{ atm}$ ve $n_1 = 1{,}5\\,n_0$ (%50 oranında $\\text{He}$ eklendi) olarak alınır. Son basınç $P_1 = 6{,}0\\text{ atm}$ olduğunda $T_1 = \\frac{P_1 \\cdot n_0 \\cdot T_0}{P_0 \\cdot n_1} = \\frac{6{,}0 \\cdot 300}{2{,}4 \\cdot 1{,}5} = \\frac{1800}{3{,}6} = 500\\text{ K}$ bulunur. Celsius karşılığı $t_1 = 500 - 273 = 227^\\circ\\text{C}$'tur. (Kontrol: ısıtma sonunda $2{,}4 \\cdot \\frac{500}{300} = 4{,}0\\text{ atm}$, ekleme sonunda $4{,}0 \\cdot 1{,}5 = 6{,}0\\text{ atm}$.) Doğru yanıt B seçeneğidir.",
+          "trapNote": "$500\\text{ K}$ sonucundan $273$ çıkarılmayıp E ($500^\\circ\\text{C}$) seçilebilir ya da eklenen $\\%50$ $\\text{He}$ unutularak $T_1 = 750\\text{ K} = 477^\\circ\\text{C}$ (D) işaretlenebilir.",
+          "verifyRef": "KIM-05-06"
+        },
+        {
+          "id": "KIM-05-07",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.10",
+            "KB2.17",
+            "FBAB8",
+            "Görsel Okuryazarlık"
+          ],
+          "contextTag": "Pistonlu Sistem ve Engel",
+          "stem": "Şekildeki sistemde sabit hacimli $3\\text{ L}$'lik cam balonda $3\\text{ atm}$ basınçlı $\\text{He}$ gazı, sağdaki sürtünmesiz ideal pistonlu kapta ise $P_0 = 1\\text{ atm}$ dış basınç altında $3\\text{ L}$ hacimde $\\text{CH}_4$ gazı bulunmaktadır. Sağ kabın $7\\text{ L}$ hizasında pistonun daha fazla ilerlemesini önleyen sabit bir engel vardır. Sabit sıcaklıkta $M$ musluğu açılıp sistem dengeye ulaştığında kaptaki son toplam basınç ve $\\text{CH}_4$ gazının kısmi basıncı aşağıdakilerden hangisi olur? (Bağlantı borusunun hacmi ihmal edilir.)",
+          "svgSpec": {
+            "type": "fluidDiagram",
+            "title": "Cam Balon ve Engelli Piston Sistemi",
+            "width": 360,
+            "height": 158,
+            "rects": [
+              {
+                "x": 18,
+                "y": 46,
+                "w": 78,
+                "h": 74,
+                "rx": 12,
+                "fill": "#F0FDFA",
+                "stroke": "#0F766E",
+                "strokeWidth": 1.8
+              },
+              {
+                "x": 96,
+                "y": 77,
+                "w": 54,
+                "h": 12,
+                "fill": "#F8FAFC",
+                "stroke": "#334155",
+                "strokeWidth": 1.4
+              },
+              {
+                "x": 116,
+                "y": 67,
+                "w": 14,
+                "h": 32,
+                "rx": 3,
+                "fill": "#0F766E",
+                "stroke": "#115E59",
+                "strokeWidth": 1.2,
+                "label": "M",
+                "textColor": "#FFFFFF",
+                "fontSize": 8.5
+              },
+              {
+                "x": 150,
+                "y": 46,
+                "w": 48,
+                "h": 74,
+                "fill": "#FEF3C7",
+                "opacity": 0.72,
+                "stroke": "none"
+              },
+              {
+                "x": 198,
+                "y": 46,
+                "w": 7,
+                "h": 74,
+                "fill": "#334155",
+                "stroke": "#0F172A",
+                "strokeWidth": 1.0
+              },
+              {
+                "x": 262,
+                "y": 46,
+                "w": 8,
+                "h": 12,
+                "fill": "#B91C1C",
+                "stroke": "#7F1D1D",
+                "strokeWidth": 1.0
+              },
+              {
+                "x": 262,
+                "y": 108,
+                "w": 8,
+                "h": 12,
+                "fill": "#B91C1C",
+                "stroke": "#7F1D1D",
+                "strokeWidth": 1.0
+              }
+            ],
+            "paths": [
+              {
+                "d": "M 304 46 L 150 46 L 150 120 L 304 120",
+                "stroke": "#0F172A",
+                "width": 2.0
+              },
+              {
+                "d": "M 198 83 L 240 83",
+                "stroke": "#64748B",
+                "width": 1.2,
+                "dashed": true
+              }
+            ],
+            "arrows": [
+              {
+                "x1": 334,
+                "y1": 83,
+                "x2": 302,
+                "y2": 83,
+                "color": "#0F766E",
+                "label": "P0 = 1 atm",
+                "dx": -2,
+                "dy": -16
+              }
+            ],
+            "labels": [
+              {
+                "x": 57,
+                "y": 70,
+                "text": "He(g)",
+                "size": 9.5,
+                "weight": 800,
+                "color": "#0F766E"
+              },
+              {
+                "x": 57,
+                "y": 87,
+                "text": "V1 = 3 L",
+                "size": 8.4,
+                "weight": 700,
+                "color": "#0F172A"
+              },
+              {
+                "x": 57,
+                "y": 102,
+                "text": "P1 = 3 atm",
+                "size": 8.4,
+                "weight": 700,
+                "color": "#0F172A"
+              },
+              {
+                "x": 174,
+                "y": 70,
+                "text": "CH4",
+                "size": 9.0,
+                "weight": 800,
+                "color": "#92400E"
+              },
+              {
+                "x": 174,
+                "y": 87,
+                "text": "3 L",
+                "size": 8.4,
+                "weight": 700,
+                "color": "#0F172A"
+              },
+              {
+                "x": 202,
+                "y": 32,
+                "text": "Piston",
+                "size": 8.2,
+                "weight": 700,
+                "color": "#334155"
+              },
+              {
+                "x": 266,
+                "y": 32,
+                "text": "Engel (7 L)",
+                "size": 8.2,
+                "weight": 700,
+                "color": "#B91C1C"
+              }
+            ]
+          },
+          "options": {
+            "A": "1,0 atm ve 0,25 atm",
+            "B": "1,2 atm ve 0,9 atm",
+            "C": "1,5 atm ve 0,375 atm",
+            "D": "1,2 atm ve 0,3 atm",
+            "E": "2,0 atm ve 0,5 atm"
+          },
+          "answer": "D",
+          "solution": "Sıcaklık sabitken $P \\cdot V$ çarpımı mol sayısıyla doğru orantılıdır. Başlangıçta $P_1 V_1(\\text{He}) = 3 \\cdot 3 = 9\\text{ L}\\cdot\\text{atm}$ ve $P_2 V_2(\\text{CH}_4) = 1 \\cdot 3 = 3\\text{ L}\\cdot\\text{atm}$ olup toplam $P_1 V_1 + P_2 V_2 = 12\\text{ L}\\cdot\\text{atm}$'dir. Eğer engel olmasaydı $1\\text{ atm}$ dış basınçta toplam hacim $V = \\frac{12}{1} = 12\\text{ L}$ olacak, sağ kapta $12 - 3 = 9\\text{ L}$ hacim gerekecekti. Ancak engel $7\\text{ L}$'de olduğundan piston engelde durur ve toplam hacim $V_T = 3 + 7 = 10\\text{ L}$ olur. Son toplam basınç $P_{\\text{son}} = \\frac{12}{10} = 1{,}2\\text{ atm}$'dir ($1{,}2 > 1$ olduğundan piston engelde sıkışır). $\\text{CH}_4$ gazının kısmi basıncı ise $P_{\\text{CH}_4} = \\frac{3}{10} = 0{,}3\\text{ atm}$'dir. Doğru yanıt D seçeneğidir.",
+          "trapNote": "Engelin hacim sınırını dikkate almadan $P_{\\text{son}} = 1{,}0\\text{ atm}$ seçmek (A) ya da $P_{\\text{CH}_4}$ yerine $P_{\\text{He}} = 0{,}9\\text{ atm}$ işaretlemek (B) tipik sınav tuzaklarıdır.",
+          "verifyRef": "KIM-05-07"
+        },
+        {
+          "id": "KIM-05-08",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.14",
+            "FBAB4",
+            "FBAB10",
+            "E3.7"
+          ],
+          "contextTag": "Graham Difüzyon Yasası",
+          "stem": "$125\\text{ cm}$ uzunluğundaki sabit kesitli, havası boşaltılmış cam bir borunun $A$ ucundan $27^\\circ\\text{C}$ sıcaklıkta $\\text{H}_2$ gazı, $B$ ucundan ise $327^\\circ\\text{C}$ sıcaklıkta $\\text{SO}_2$ gazı aynı anda serbest bırakılıyor. Gazların boru boyunca sıcaklıklarını koruduğu varsayılırsa, ilk olarak $A$ ucundan kaç cm uzakta karşılaşırlar? ($H = 1$, $O = 16$, $S = 32\\text{ g/mol}$)",
+          "options": {
+            "A": "25 cm",
+            "B": "62,5 cm",
+            "C": "100 cm",
+            "D": "105 cm",
+            "E": "112,5 cm"
+          },
+          "answer": "C",
+          "solution": "Mol kütleleri $M_A(\\text{H}_2) = 2\\text{ g/mol}$ ve $M_A(\\text{SO}_2) = 32 + 32 = 64\\text{ g/mol}$'dür. Mutlak sıcaklıklar $T_{\\text{H}_2} = 27 + 273 = 300\\text{ K}$ ve $T_{\\text{SO}_2} = 327 + 273 = 600\\text{ K}$ olarak bulunur. Graham difüzyon yasasına göre $\\frac{v_{\\text{H}_2}}{v_{\\text{SO}_2}} = \\sqrt{\\frac{M_A(\\text{SO}_2) \\cdot T_{\\text{H}_2}}{M_A(\\text{H}_2) \\cdot T_{\\text{SO}_2}}} = \\sqrt{\\frac{64 \\cdot 300}{2 \\cdot 600}} = \\sqrt{16} = 4$ olur. Aynı sürede alınan yollar hızlarla orantılı olduğundan $x_{\\text{H}_2} = 4\\,x_{\\text{SO}_2}$ ve $x_{\\text{H}_2} + x_{\\text{SO}_2} = 125\\text{ cm}$ yazılırsa $5\\,x_{\\text{SO}_2} = 125 \\implies x_{\\text{SO}_2} = 25\\text{ cm}$ ve $A$ ucundan uzaklık $x_{\\text{H}_2} = 4 \\cdot 25 = 100\\text{ cm}$ bulunur. Doğru yanıt C'dir.",
+          "trapNote": "$25\\text{ cm}$ sonucu $B$ ($\\text{SO}_2$) ucundan olan uzaklıktır; soru $A$ ($\\text{H}_2$) ucundan olan uzaklığı sormaktadır. Sıcaklık farkı unutulursa $\\sqrt{32}$ ile hatalı orana gidilir.",
+          "verifyRef": "KIM-05-08"
+        }
+      ]
+    },
+    {
+      "tier": 3,
+      "title": "BASAMAK 3 · 2028 ÖSYM TAVAN VE ZENGİNLEŞTİRME",
+      "subtitle": "Su Üstünde Gaz Toplama, Çok Bölmeli Sistemler, Gerçek Gazlar ve Hibrit Sentez",
+      "questions": [
+        {
+          "id": "KIM-05-09",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.16",
+            "KB2.18",
+            "FBAB9",
+            "FBAB11",
+            "E3.8"
+          ],
+          "contextTag": "Su Üstünde Gaz Toplama",
+          "stem": "$25^\\circ\\text{C}$'de sürtünmesiz pistonlu bir kapta sıvı su üzerinde $\\text{H}_2$ gazı ve dengede su buharı bulunmaktadır. Başlangıçta gaz fazının hacmi $V_1 = 6\\text{ L}$ ve toplam basıncı $P_{T,1} = 274\\text{ mmHg}$'dir. $25^\\circ\\text{C}$'de suyun denge buhar basıncı $P_{\\text{H}_2\\text{O}}^0 = 24\\text{ mmHg}$'dir. Sabit sıcaklıkta (kapta her aşamada sıvı su bulunduğu bilindiğine göre) gaz fazının hacmi $V_2 = 2\\text{ L}$'ye indirildikten sonra, kaptaki başlangıç $\\text{H}_2$ mol sayısının yarısı kadar $\\text{He}$ gazı eklenip gaz fazı hacmi $V_3 = 2{,}5\\text{ L}$'ye sabitleniyor. Son durumda kaptaki toplam basınç ($P_{T,3}$) ve buhar hâlindeki $\\text{H}_2\\text{O}$ mol sayısının ilk durumdakine oranı ($n_{\\text{H}_2\\text{O},3} / n_{\\text{H}_2\\text{O},1}$) aşağıdakilerden hangisidir?",
+          "options": {
+            "A": "924 mmHg ve $\\frac{5}{12}$",
+            "B": "957,6 mmHg ve 1",
+            "C": "924 mmHg ve 1",
+            "D": "986,4 mmHg ve 1",
+            "E": "924 mmHg ve $\\frac{12}{5}$"
+          },
+          "answer": "A",
+          "solution": "Başlangıçta kuru $\\text{H}_2$ gazının kısmi basıncı $P_{\\text{H}_2,1} = P_{T,1} - P_{\\text{H}_2\\text{O}}^0 = 274 - 24 = 250\\text{ mmHg}$'dir. Son durumda gaz fazı hacmi $V_3 = 2{,}5\\text{ L}$ olduğundan $P_{\\text{H}_2,3} = 250 \\cdot \\frac{6}{2{,}5} = 600\\text{ mmHg}$ olur. Eklenen $\\text{He}$ mol sayısı $\\text{H}_2$'ninkinin yarısı olduğundan aynı $V_3, T$ koşullarında $P_{\\text{He},3} = 0{,}5 \\cdot 600 = 300\\text{ mmHg}$'dir. Sıcaklık sabit ve kapta sıvı su bulunduğundan suyun denge buhar basıncı değişmez: $P_{\\text{H}_2\\text{O},3} = 24\\text{ mmHg}$. Toplam basınç $P_{T,3} = 600 + 300 + 24 = 924\\text{ mmHg}$ bulunur. Buhar mol sayısı $n_{\\text{H}_2\\text{O}} = \\frac{P_{\\text{H}_2\\text{O}}^0 V}{RT}$ ile hacimle doğru orantılı olduğundan $\\frac{n_{\\text{H}_2\\text{O},3}}{n_{\\text{H}_2\\text{O},1}} = \\frac{V_3}{V_1} = \\frac{2{,}5}{6} = \\frac{5}{12}$'dir (buharın $\\frac{7}{12}$'si yoğuşmuştur). Doğru yanıt A seçeneğidir.",
+          "trapNote": "Sıcaklık sabitken su buharını ideal gaz gibi sıkıştırıp $24 \\cdot (6/2{,}5) = 57{,}6\\text{ mmHg}$ almak (B) veya buhar basıncı sabit diye buhar mol sayısının da sabit kaldığını sanmak (C) klasik ÖSYM tuzaklarıdır.",
+          "verifyRef": "KIM-05-09"
+        },
+        {
+          "id": "KIM-05-10",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.14",
+            "KB2.18",
+            "FBAB9",
+            "FBAB10",
+            "E3.8"
+          ],
+          "contextTag": "Yalıtkan Pistonlu İki Bölme",
+          "stem": "Sabit hacimli $10\\text{ L}$'lik rijit bir silindir, ortasından serbestçe kayabilen sürtünmesiz ve ısıca yalıtkan bir pistonla $A$ ve $B$ bölmelerine ayrılmıştır. Başlangıçta her iki bölme de $27^\\circ\\text{C}$ sıcaklıktadır; $A$ bölmesinde $4\\text{ g}$ $\\text{He}$, $B$ bölmesinde $32\\text{ g}$ $\\text{O}_2$ gazı bulunmaktadır. Ardından $A$ bölmesinin sıcaklığı $327^\\circ\\text{C}$'ye çıkarılırken $B$ bölmesinin sıcaklığı $27^\\circ\\text{C}$'de sabit tutuluyor ve $B$ bölmesine aynı sıcaklıkta $64\\text{ g}$ daha $\\text{O}_2$ gazı ekleniyor. Yeni dengede $A$ bölmesinin hacmi ($V_A$) ve silindirdeki ortak son basınç ($P_{\\text{son}}$) aşağıdakilerden hangisidir? ($He = 4$, $O = 16\\text{ g/mol}$, $R = 0{,}082\\text{ L}\\cdot\\text{atm}\\cdot\\text{mol}^{-1}\\cdot\\text{K}^{-1}$)",
+          "options": {
+            "A": "2,5 L ve 9,84 atm",
+            "B": "4 L ve 4,92 atm",
+            "C": "5 L ve 12,3 atm",
+            "D": "6 L ve 12,3 atm",
+            "E": "4 L ve 12,3 atm"
+          },
+          "answer": "E",
+          "solution": "Başlangıçta $n_A = \\frac{4}{4} = 1\\text{ mol}$ $\\text{He}$ ve $n_B = \\frac{32}{32} = 1\\text{ mol}$ $\\text{O}_2$ vardır ($V_A = V_B = 5\\text{ L}$). İşlem sonunda $n_A = 1\\text{ mol}$, $T_A = 327 + 273 = 600\\text{ K}$; $n_B = 1 + \\frac{64}{32} = 3\\text{ mol}$, $T_B = 27 + 273 = 300\\text{ K}$ olur. Sürtünmesiz piston iki bölmenin basıncını eşitler ($P_A = P_B = P_{\\text{son}}$): $\\frac{V_A}{V_B} = \\frac{n_A T_A}{n_B T_B} = \\frac{1 \\cdot 600}{3 \\cdot 300} = \\frac{600}{900} = \\frac{2}{3}$. Toplam hacim $V_A + V_B = 10\\text{ L}$ olduğundan $V_A = \\frac{2}{5} \\cdot 10 = 4\\text{ L}$ ve $V_B = 6\\text{ L}$ bulunur. Son basınç $A$ bölmesinden $P_{\\text{son}} = \\frac{1 \\cdot 0{,}082 \\cdot 600}{4} = \\frac{49{,}2}{4} = 12{,}3\\text{ atm}$ hesaplanır ($B$'den kontrol: $\\frac{3 \\cdot 0{,}082 \\cdot 300}{6} = 12{,}3\\text{ atm}$). Doğru yanıt E seçeneğidir.",
+          "trapNote": "Sıcaklık değişimini unutup yalnızca mol oranı $1:3$'e göre $V_A = 2{,}5\\text{ L}$ almak (A) veya $V_A$ ile $V_B$'yi karıştırmak (D) yaygın hatalardır.",
+          "verifyRef": "KIM-05-10"
+        },
+        {
+          "id": "KIM-05-11",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.10",
+            "KB2.19",
+            "FBAB8",
+            "Görsel Okuryazarlık",
+            "E3.8"
+          ],
+          "contextTag": "Gerçek Gazlar ve Sapma",
+          "stem": "$1\\text{ mol}$ $\\text{H}_2$, $\\text{CH}_4$ ve $\\text{CO}_2$ gazlarının aynı sıcaklıkta ($313\\text{ K}$, her üç gazın da kritik sıcaklığının üstünde) basınç değişimine bağlı sıkıştırılabilirlik faktörü ($Z = \\frac{PV}{RT}$) grafiği verilmiştir.\n\nI. $P = 200\\text{ atm}$'de $\\text{CO}_2$ gazının gerçek hacmi, aynı $P$ ve $T$ koşullarındaki ideal gaz hacminden küçüktür.\nII. $P = 600\\text{ atm}$'de $\\text{CO}_2$ için $Z = 1$ olduğundan çekim kuvvetleri ve öz hacim etkisi sıfırlanmıştır; gaz idealdir.\nIII. $P \\to 0$ limitinde üç gazın da $Z$ değerinin $1$'e yaklaşması, etkileşim ve öz hacim payının ihmal edilebilir oluşundandır.\nIV. $P = 200\\text{ atm}$'de $\\text{H}_2$ için $Z > 1$ olması, moleküllerin öz hacminin itici etkisinin zayıf çekim kuvvetlerine baskın geldiğini gösterir.\n\nBu grafiğe göre yukarıdaki yargılardan hangileri doğrudur?",
+          "svgSpec": {
+            "type": "coordinatePlot",
+            "title": "313 K Sıcaklıkta Gerçek Gazların Z-P Grafiği",
+            "width": 345,
+            "height": 220,
+            "padL": 38,
+            "padR": 48,
+            "padT": 24,
+            "padB": 30,
+            "xMin": 0,
+            "xMax": 800,
+            "yMin": 0,
+            "yMax": 1.8,
+            "xStep": 200,
+            "yStep": 0.5,
+            "xTicks": [
+              200,
+              400,
+              600,
+              800
+            ],
+            "yTicks": [
+              0.5,
+              1.0,
+              1.5
+            ],
+            "xLabel": "P (atm)",
+            "yLabel": "Z = PV/RT",
+            "polylines": [
+              {
+                "points": [
+                  [
+                    0,
+                    1.0
+                  ],
+                  [
+                    800,
+                    1.0
+                  ]
+                ],
+                "color": "#0F172A",
+                "width": 1.4,
+                "dashed": true,
+                "label": "İdeal",
+                "labelPos": [
+                  800,
+                  1.0
+                ],
+                "labelDx": 6,
+                "labelDy": 3
+              },
+              {
+                "points": [
+                  [
+                    0,
+                    1.0
+                  ],
+                  [
+                    200,
+                    1.12
+                  ],
+                  [
+                    400,
+                    1.24
+                  ],
+                  [
+                    600,
+                    1.37
+                  ],
+                  [
+                    800,
+                    1.5
+                  ]
+                ],
+                "color": "#0284C7",
+                "width": 2.1,
+                "label": "H2",
+                "labelPos": [
+                  800,
+                  1.5
+                ],
+                "labelDx": 6,
+                "labelDy": -2
+              },
+              {
+                "points": [
+                  [
+                    0,
+                    1.0
+                  ],
+                  [
+                    150,
+                    0.86
+                  ],
+                  [
+                    300,
+                    0.9
+                  ],
+                  [
+                    460,
+                    1.0
+                  ],
+                  [
+                    600,
+                    1.16
+                  ],
+                  [
+                    800,
+                    1.4
+                  ]
+                ],
+                "color": "#0F766E",
+                "width": 2.1,
+                "label": "CH4",
+                "labelPos": [
+                  800,
+                  1.4
+                ],
+                "labelDx": 6,
+                "labelDy": 2
+              },
+              {
+                "points": [
+                  [
+                    0,
+                    1.0
+                  ],
+                  [
+                    100,
+                    0.48
+                  ],
+                  [
+                    200,
+                    0.42
+                  ],
+                  [
+                    400,
+                    0.72
+                  ],
+                  [
+                    600,
+                    1.0
+                  ],
+                  [
+                    800,
+                    1.28
+                  ]
+                ],
+                "color": "#B91C1C",
+                "width": 2.1,
+                "label": "CO2",
+                "labelPos": [
+                  800,
+                  1.28
+                ],
+                "labelDx": 6,
+                "labelDy": 4
+              }
+            ],
+            "points": [
+              {
+                "x": 200,
+                "y": 0.42,
+                "color": "#B91C1C",
+                "label": "0,42",
+                "dx": 0,
+                "dy": 12
+              },
+              {
+                "x": 600,
+                "y": 1.0,
+                "color": "#B91C1C",
+                "hollow": true
+              },
+              {
+                "x": 460,
+                "y": 1.0,
+                "color": "#0F766E",
+                "hollow": true
+              }
+            ]
+          },
+          "options": {
+            "A": "I ve III",
+            "B": "I, III ve IV",
+            "C": "I, II ve III",
+            "D": "II ve IV",
+            "E": "I, II, III ve IV"
+          },
+          "answer": "B",
+          "solution": "Sabit $T$ ve $n = 1\\text{ mol}$ için $Z = \\frac{PV_{\\text{gerçek}}}{RT} = \\frac{V_{\\text{gerçek}}}{V_{\\text{ideal}}}$ eşitliği yazılır. Grafikte $P = 200\\text{ atm}$'de $\\text{CO}_2$ için $Z = 0{,}42 < 1$ olduğundan $V_{\\text{gerçek}} < V_{\\text{ideal}}$ olur (moleküller arası çekim baskındır, I doğru). $P = 600\\text{ atm}$ noktasında $\\text{CO}_2$ eğrisi $Z = 1$ çizgisini keser; ancak bu yüksek basınçta hem çekim kuvvetleri hem de öz hacim etkisi belirgindir, yalnızca sayısal olarak birbirini götürürler. Dolayısıyla gaz ideal değildir (II yanlış). $P \\to 0$ limitinde tanecikler arası uzaklık büyüdüğü için her iki sapma etkisi de sıfıra yaklaşır ve tüm gazlar $Z \\to 1$ ideal davranışına yönelir (III doğru). $\\text{H}_2$ gazı $200\\text{ atm}$'de $Z = 1{,}12 > 1$ verir; bu sıcaklıkta zayıf London çekimleri yerine molekül öz hacminin etkisi baskındır (IV doğru). Doğru yanıt B seçeneğidir.",
+          "trapNote": "$Z = 1$ eğrisiyle kesişme noktasını gazın gerçekten ideal davranış gösterdiği an sanmak (II), gerçek gaz grafiklerindeki en güçlü kavramsal yanılgıdır.",
+          "verifyRef": "KIM-05-11"
+        },
+        {
+          "id": "KIM-05-12",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.14",
+            "KB2.18",
+            "FBAB4",
+            "FBAB11",
+            "E3.7"
+          ],
+          "contextTag": "Efüzyon Hızı ve Formül Analizi",
+          "stem": "Özdeş iki efüzyon kabında $127^\\circ\\text{C}$ sıcaklıkta ve eşit başlangıç basıncında bulunan gazlardan $0{,}9\\text{ mol}$ $\\text{O}_2$ gazının özdeş bir delikten boşluğa tamamen kaçması $36\\text{ s}$, yalnızca $\\text{C}$ ve $\\text{H}$ içeren bir $\\text{C}_n\\text{H}_{2n+2}$ bileşiğinin $0{,}5\\text{ mol}$'ünün tamamen kaçması ise $30\\text{ s}$ sürmektedir. (Ortalama efüzyon hızı, yani birim zamanda kaçan mol sayısı $r \\propto \\frac{1}{\\sqrt{M_A}}$ kabul edilecektir.) Buna göre $\\text{C}_n\\text{H}_{2n+2}$ gazının molekül formülü ve bu gazın $36\\text{ g}$'ının $127^\\circ\\text{C}$, $0{,}82\\text{ atm}$ koşullarındaki hacmi aşağıdakilerden hangisidir? ($H = 1$, $C = 12$, $O = 16\\text{ g/mol}$, $R = 0{,}082\\text{ L}\\cdot\\text{atm}\\cdot\\text{mol}^{-1}\\cdot\\text{K}^{-1}$)",
+          "options": {
+            "A": "$\\text{C}_5\\text{H}_{12}$ ve 6,35 L",
+            "B": "$\\text{C}_4\\text{H}_{10}$ ve 24,8 L",
+            "C": "$\\text{C}_3\\text{H}_8$ ve 32,7 L",
+            "D": "$\\text{C}_5\\text{H}_{12}$ ve 20 L",
+            "E": "$\\text{C}_6\\text{H}_{14}$ ve 16,7 L"
+          },
+          "answer": "D",
+          "solution": "Molar efüzyon hızları $r_{\\text{O}_2} = \\frac{0{,}9}{36} = 0{,}025\\text{ mol/s}$ ve $r_X = \\frac{0{,}5}{30} = \\frac{1}{60}\\text{ mol/s}$ olarak hesaplanır. Oranları $\\frac{r_{\\text{O}_2}}{r_X} = \\frac{0{,}025}{1/60} = 1{,}5 = \\frac{3}{2}$ bulunur. Graham yasasından $\\sqrt{\\frac{M_X}{32}} = \\frac{3}{2} \\implies \\frac{M_X}{32} = \\frac{9}{4} \\implies M_X = 72\\text{ g/mol}$ elde edilir. $12n + (2n + 2) = 14n + 2 = 72 \\implies n = 5$ olup formül $\\text{C}_5\\text{H}_{12}$'dir. $36\\text{ g}$ gaz $n = \\frac{36}{72} = 0{,}5\\text{ mol}$'dür. $T = 127 + 273 = 400\\text{ K}$ için $V = \\frac{nRT}{P} = \\frac{0{,}5 \\cdot 0{,}082 \\cdot 400}{0{,}82} = \\frac{16{,}4}{0{,}82} = 20\\text{ L}$ bulunur. Doğru yanıt D seçeneğidir.",
+          "trapNote": "Farklı mol sayılarını göz ardı edip yalnızca süre oranını ($30/36$) kullanmak veya $T = 127\\text{ K}$ yazıp $6{,}35\\text{ L}$ (A) bulmak en sık yapılan hatalardır.",
+          "verifyRef": "KIM-05-12"
+        },
+        {
+          "id": "KIM-05-13",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.14",
+            "KB2.18",
+            "FBAB9",
+            "FBAB12",
+            "E3.8"
+          ],
+          "contextTag": "Gaz Fazı Tepkimesi ve Mol Kesri",
+          "stem": "Aralarındaki musluk kapalı olan iki sabit hacimli cam balondan birincisinde ($V_1 = 2\\text{ L}$) $4{,}92\\text{ atm}$ basınçlı $\\text{NO(g)}$, ikincisinde ($V_2 = 3\\text{ L}$) $2{,}46\\text{ atm}$ basınçlı $\\text{O}_2\\text{(g)}$ gazı $27^\\circ\\text{C}$ sıcaklıkta bulunmaktadır. Musluk açıldığında gazlar $2\\text{NO(g)} + \\text{O}_2\\text{(g)} \\longrightarrow 2\\text{NO}_2\\text{(g)}$ denklemine göre tam verimle tepkimeye giriyor. Tepkime sonunda sıcaklık tekrar $27^\\circ\\text{C}$'ye getirildiğine göre kaptaki toplam basınç ($P_{\\text{son}}$) ve $\\text{NO}_2$ gazının mol kesri ($X_{\\text{NO}_2}$) kaçtır? (Bağlantı borusunun hacmi ihmal edilir, $R = 0{,}082\\text{ L}\\cdot\\text{atm}\\cdot\\text{mol}^{-1}\\cdot\\text{K}^{-1}$)",
+          "options": {
+            "A": "3,444 atm ve 0,8",
+            "B": "2,46 atm ve 0,2",
+            "C": "2,46 atm ve 0,8",
+            "D": "1,968 atm ve 1",
+            "E": "2,952 atm ve 0,6"
+          },
+          "answer": "C",
+          "solution": "$T = 27 + 273 = 300\\text{ K}$ için $RT = 0{,}082 \\cdot 300 = 24{,}6\\text{ L}\\cdot\\text{atm/mol}$'dür. Başlangıç mol sayıları: $n_{\\text{NO}} = \\frac{4{,}92 \\cdot 2}{24{,}6} = 0{,}4\\text{ mol}$ ve $n_{\\text{O}_2} = \\frac{2{,}46 \\cdot 3}{24{,}6} = 0{,}3\\text{ mol}$. $2\\text{NO} + \\text{O}_2 \\to 2\\text{NO}_2$ tepkimesinde sınırlayıcı bileşen $\\text{NO}$'dur ($0{,}4/2 = 0{,}2 < 0{,}3/1$). $0{,}4\\text{ mol}$ $\\text{NO}$ ve $0{,}2\\text{ mol}$ $\\text{O}_2$ harcanır; $0{,}4\\text{ mol}$ $\\text{NO}_2$ oluşur ve $0{,}1\\text{ mol}$ $\\text{O}_2$ artar. Toplam hacim $V_T = 2 + 3 = 5\\text{ L}$, toplam son mol sayısı $n_{\\text{son}} = 0{,}4 + 0{,}1 = 0{,}5\\text{ mol}$'dür. Son basınç $P_{\\text{son}} = \\frac{0{,}5 \\cdot 24{,}6}{5} = 2{,}46\\text{ atm}$ ve $X_{\\text{NO}_2} = \\frac{0{,}4}{0{,}5} = 0{,}8$ bulunur. Doğru yanıt C seçeneğidir.",
+          "trapNote": "Tepkime sırasında toplam gaz mol sayısının $0{,}7$'den $0{,}5$'e düştüğünü unutmak (A: $3{,}444\\text{ atm}$) veya artan $\\text{O}_2$'nin mol kesrini ($0{,}2$, B) seçmek sık yapılan hatalardır.",
+          "verifyRef": "KIM-05-13"
+        },
+        {
+          "id": "KIM-05-14",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.14",
+            "KB2.19",
+            "FBAB9",
+            "FBAB11",
+            "E3.8"
+          ],
+          "contextTag": "Karışım Analizi ve İlk Efüzyon Oranı",
+          "stem": "Sabit hacimli $4{,}1\\text{ L}$'lik bir kapta $27^\\circ\\text{C}$ sıcaklıkta yalnızca $\\text{CH}_4$ ve $\\text{SO}_2$ gazlarından oluşan ideal bir karışım bulunmaktadır. Kaptaki toplam basınç $6{,}0\\text{ atm}$ ve toplam gaz kütlesi $28\\text{ g}$'dır. Kaba açılan çok küçük bir delikten birim zamanda kaçan her gazın mol sayısı, kaptaki kısmi basıncıyla doğru ve mol kütlesinin kareköküyle ters orantılıdır. Buna göre $\\text{CH}_4$ gazının başlangıçtaki kısmi basıncı ($P_{\\text{CH}_4}$) ve ilk anda delikten kaçan $\\text{CH}_4$ ile $\\text{SO}_2$ gazlarının mol sayıları oranı ($n'_{\\text{CH}_4} / n'_{\\text{SO}_2}$) aşağıdakilerden hangisidir? ($H = 1$, $C = 12$, $O = 16$, $S = 32\\text{ g/mol}$, $R = 0{,}082\\text{ L}\\cdot\\text{atm}\\cdot\\text{mol}^{-1}\\cdot\\text{K}^{-1}$)",
+          "options": {
+            "A": "4,5 atm ve 6",
+            "B": "4,5 atm ve 3",
+            "C": "4,5 atm ve 2",
+            "D": "1,5 atm ve 6",
+            "E": "4,5 atm ve 12"
+          },
+          "answer": "A",
+          "solution": "$T = 27 + 273 = 300\\text{ K}$ için toplam mol sayısı $n_T = \\frac{P_T V}{RT} = \\frac{6{,}0 \\cdot 4{,}1}{0{,}082 \\cdot 300} = \\frac{24{,}6}{24{,}6} = 1{,}0\\text{ mol}$'dür. $M_A(\\text{CH}_4) = 16\\text{ g/mol}$ ve $M_A(\\text{SO}_2) = 64\\text{ g/mol}$ olup $n_{\\text{CH}_4} = x$ denirse $16x + 64(1 - x) = 28 \\implies 48x = 36 \\implies x = 0{,}75\\text{ mol}$ $\\text{CH}_4$ ve $0{,}25\\text{ mol}$ $\\text{SO}_2$ bulunur. Buradan $P_{\\text{CH}_4} = 0{,}75 \\cdot 6{,}0 = 4{,}5\\text{ atm}$ ve $P_{\\text{SO}_2} = 1{,}5\\text{ atm}$'dir. İlk anda delikten kaçan mol sayıları oranı $\\frac{n'_{\\text{CH}_4}}{n'_{\\text{SO}_2}} = \\frac{P_{\\text{CH}_4}}{P_{\\text{SO}_2}} \\cdot \\sqrt{\\frac{M_A(\\text{SO}_2)}{M_A(\\text{CH}_4)}} = \\frac{4{,}5}{1{,}5} \\cdot \\sqrt{\\frac{64}{16}} = 3 \\cdot 2 = 6$ olur. Doğru yanıt A seçeneğidir.",
+          "trapNote": "Yalnızca kısmi basınç oranını almak (B: 3), yalnızca Graham hız oranını almak (C: 2) ya da karekök almadan $3 \\cdot 4 = 12$ bulmak (E) en tehlikeli çeldiricilerdir.",
+          "verifyRef": "KIM-05-14"
+        }
+      ]
+    }
+  ],
+  "openEnded": [
+    {
+      "id": "KIM-05-OE1",
+      "title": "Su Üstünde Gaz Toplama, Buhar Basıncı Düzeltmesi ve Difüzyon Analizi",
+      "tymmCodes": [
+        "KB2.14",
+        "KB2.18",
+        "FBAB9",
+        "FBAB11",
+        "Görsel Okuryazarlık",
+        "E3.8"
+      ],
+      "totalPoints": 12,
+      "context": "Bir kimya laboratuvarında sabit $27^\\circ\\text{C}$ ($300\\text{ K}$) sıcaklıkta gerçekleşen bir tepkimeden üretilen $\\text{H}_2\\text{(g)}$ gazı, şekildeki düzenekte sıvı su üzerinde toplanmaktadır. Gaz fazının hacmi $V_1 = 6{,}15\\text{ L}$ ve toplam gaz basıncı manometreyle $P_{T,1} = 786\\text{ mmHg}$ olarak ölçülmüştür. $27^\\circ\\text{C}$'de suyun denge buhar basıncı $P_{\\text{H}_2\\text{O}}^0 = 26\\text{ mmHg}$ olup her aşamada kapta sıvı su bulunmaktadır. ($H = 1$, $O = 16\\text{ g/mol}$, $R = 0{,}082\\text{ L}\\cdot\\text{atm}\\cdot\\text{mol}^{-1}\\cdot\\text{K}^{-1}$, $1\\text{ atm} = 760\\text{ mmHg}$)",
+      "svgSpec": {
+        "type": "fluidDiagram",
+        "title": "Su Üstünde H2 Gazı Toplama Düzeneği",
+        "width": 350,
+        "height": 172,
+        "rects": [
+          {
+            "x": 22,
+            "y": 54,
+            "w": 52,
+            "h": 88,
+            "rx": 10,
+            "fill": "#F8FAFC",
+            "stroke": "#334155",
+            "strokeWidth": 1.6
+          },
+          {
+            "x": 23,
+            "y": 102,
+            "w": 50,
+            "h": 39,
+            "rx": 8,
+            "fill": "#CCFBF1",
+            "opacity": 0.85,
+            "stroke": "none"
+          },
+          {
+            "x": 146,
+            "y": 108,
+            "w": 174,
+            "h": 44,
+            "fill": "#BAE6FD",
+            "opacity": 0.82,
+            "stroke": "#0369A1",
+            "strokeWidth": 1.4
+          },
+          {
+            "x": 178,
+            "y": 30,
+            "w": 110,
+            "h": 78,
+            "fill": "#F0FDFA",
+            "stroke": "#0F766E",
+            "strokeWidth": 1.8
+          },
+          {
+            "x": 179,
+            "y": 24,
+            "w": 108,
+            "h": 7,
+            "fill": "#334155",
+            "stroke": "#0F172A",
+            "strokeWidth": 1.0
+          }
+        ],
+        "paths": [
+          {
+            "d": "M 48 54 L 48 22 L 130 22 L 130 132 L 198 132 L 198 112",
+            "stroke": "#0F766E",
+            "width": 2.1
+          },
+          {
+            "d": "M 178 108 L 178 136",
+            "stroke": "#0F766E",
+            "width": 1.6,
+            "dashed": true
+          },
+          {
+            "d": "M 288 108 L 288 136",
+            "stroke": "#0F766E",
+            "width": 1.6,
+            "dashed": true
+          }
+        ],
+        "arrows": [
+          {
+            "x1": 233,
+            "y1": 8,
+            "x2": 233,
+            "y2": 23,
+            "color": "#0F766E",
+            "label": "Piston",
+            "dx": 32,
+            "dy": 0
+          }
+        ],
+        "labels": [
+          {
+            "x": 48,
+            "y": 122,
+            "text": "Tepkime",
+            "size": 7.8,
+            "weight": 700,
+            "color": "#115E59"
+          },
+          {
+            "x": 48,
+            "y": 78,
+            "text": "H2(g)",
+            "size": 8.4,
+            "weight": 700,
+            "color": "#0F766E"
+          },
+          {
+            "x": 233,
+            "y": 50,
+            "text": "H2(g) + H2O(b)",
+            "size": 8.6,
+            "weight": 800,
+            "color": "#0F766E"
+          },
+          {
+            "x": 233,
+            "y": 68,
+            "text": "V1 = 6,15 L | 27 °C",
+            "size": 8.0,
+            "weight": 700,
+            "color": "#0F172A"
+          },
+          {
+            "x": 233,
+            "y": 84,
+            "text": "PT = 786 mmHg",
+            "size": 8.0,
+            "weight": 700,
+            "color": "#B91C1C"
+          },
+          {
+            "x": 233,
+            "y": 129,
+            "text": "H2O(s) | P° = 26 mmHg",
+            "size": 7.9,
+            "weight": 700,
+            "color": "#0369A1"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "label": "a",
+          "prompt": "Toplanan kuru $\\text{H}_2$ gazının kısmi basıncını ($P_{\\text{H}_2}$, atm cinsinden), mol sayısını ($n_{\\text{H}_2}$) ve kütlesini ($m_{\\text{H}_2}$, g cinsinden) hesaplayınız.",
+          "points": 3
+        },
+        {
+          "label": "b",
+          "prompt": "Sıcaklık $27^\\circ\\text{C}$'de sabit tutularak gaz fazının hacmi pistonla $V_2 = 2{,}05\\text{ L}$'ye indirilirse kaptaki son toplam basıncı (mmHg cinsinden) hesaplayınız ve buhar basıncının neden değişmediğini kısaca açıklayınız.",
+          "points": 3
+        },
+        {
+          "label": "c",
+          "prompt": "Elde edilen kuru $\\text{H}_2$ gazının tamamı $27^\\circ\\text{C}$'de $2{,}05\\text{ L}$'lik boş bir kaba aktarıldıktan sonra, aynı kaba kütlesi $\\text{H}_2$'nin kütlesinin $16$ katı olan $\\text{O}_2$ gazı ekleniyor. Yeni karışımdaki $\\text{O}_2$ mol sayısını, toplam basıncı (atm) ve $\\text{H}_2$'nin mol kesrini ($X_{\\text{H}_2}$) hesaplayınız.",
+          "points": 3
+        },
+        {
+          "label": "d",
+          "prompt": "Bu kuru $\\text{H}_2$ ve $\\text{O}_2$ gazları $150\\text{ cm}$ uzunluğundaki sabit kesitli boş bir cam borunun karşıt uçlarından $27^\\circ\\text{C}$'de aynı anda bırakılsaydı $\\text{H}_2$ ucundan kaç cm uzakta karşılaşırlardı? Ayrıca gazların daha yüksek sıcaklık ve daha düşük basınçta ideal davranışa yaklaşma nedenini kinetik teori ile açıklayınız.",
+          "points": 3
+        }
+      ],
+      "rubric": [
+        {
+          "criterion": "a) Kuru gaz basıncı, mol sayısı ve kütle hesabı",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "$P_{\\text{H}_2} = 760\\text{ mmHg} = 1\\text{ atm}$, $n_{\\text{H}_2} = 0{,}25\\text{ mol}$ ve $m_{\\text{H}_2} = 0{,}5\\text{ g}$ doğru hesaplanır."
+            },
+            {
+              "label": "Kısmi",
+              "points": 2,
+              "descriptor": "Buhar basıncı düzeltmesi yapılır, ancak mol veya kütle dönüşümünde tek işlem hatası yapılır."
+            },
+            {
+              "label": "Geliştirilmeli",
+              "points": 1,
+              "descriptor": "Yalnızca $P_{\\text{H}_2} = 786 - 26 = 760\\text{ mmHg}$ bulunur."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Buhar basıncı çıkarılmadan veya ilgisiz işlem yapılır / boş bırakılır."
+            }
+          ]
+        },
+        {
+          "criterion": "b) Hacim sıkıştırmasında son toplam basınç ve buhar dengesi açıklaması",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "$P_{\\text{H}_2,2} = 2280\\text{ mmHg}$, $P_{T,2} = 2306\\text{ mmHg}$ bulunur ve sabit sıcaklıkta buharın bir kısmının yoğuşmasıyla $P_{\\text{H}_2\\text{O}}^0$'ın sabit kaldığı açıklanır."
+            },
+            {
+              "label": "Kısmi",
+              "points": 2,
+              "descriptor": "$2306\\text{ mmHg}$ doğru bulunur, ancak yoğuşma gerekçesi eksik kalır."
+            },
+            {
+              "label": "Geliştirilmeli",
+              "points": 1,
+              "descriptor": "Hacim üçte birine indiği belirlenir, ancak buhar basıncı yanlış ölçeklenir."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Yanlış sonuç ve kavram hatası vardır / boş bırakılır."
+            }
+          ]
+        },
+        {
+          "criterion": "c) Kuru karışımın mol sayısı, toplam basıncı ve mol kesri",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "$m_{\\text{O}_2} = 8{,}0\\text{ g}$, $n_{\\text{O}_2} = 0{,}25\\text{ mol}$, $P_T = 6\\text{ atm}$ ve $X_{\\text{H}_2} = 0{,}5$ doğru bulunur."
+            },
+            {
+              "label": "Kısmi",
+              "points": 2,
+              "descriptor": "Üç büyüklükten ikisi doğru hesaplanır."
+            },
+            {
+              "label": "Geliştirilmeli",
+              "points": 1,
+              "descriptor": "Yalnızca $n_{\\text{O}_2} = 0{,}25\\text{ mol}$ bulunur."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Geçerli çözüm adımı yoktur / boş bırakılır."
+            }
+          ]
+        },
+        {
+          "criterion": "d) Graham karşılaşma noktası ve gerçek gazların idealleşme açıklaması",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "$v_{\\text{H}_2}/v_{\\text{O}_2} = 4$ oranıyla $120\\text{ cm}$ doğru bulunur ve yüksek $T$ / düşük $P$ koşullarında çekim kuvvetleri ile öz hacim etkisinin azaldığı açıklanır."
+            },
+            {
+              "label": "Kısmi",
+              "points": 2,
+              "descriptor": "$120\\text{ cm}$ doğru bulunur, ancak kinetik teori gerekçesi eksiktir."
+            },
+            {
+              "label": "Geliştirilmeli",
+              "points": 1,
+              "descriptor": "Hız oranı $4$ veya yalnızca doğru idealleşme açıklaması yazılır."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Doğru hesap veya açıklama yoktur / boş bırakılır."
+            }
+          ]
+        }
+      ],
+      "sampleSolution": "(a) Su üzerinde toplanan gazın kısmi basıncı $P_{\\text{H}_2} = 786 - 26 = 760\\text{ mmHg} = 1\\text{ atm}$'dir. İdeal gaz denkleminden $n_{\\text{H}_2} = \\frac{1 \\cdot 6{,}15}{0{,}082 \\cdot 300} = \\frac{6{,}15}{24{,}6} = 0{,}25\\text{ mol}$ ve $m_{\\text{H}_2} = 0{,}25 \\cdot 2 = 0{,}5\\text{ g}$ bulunur. (b) Hacim $6{,}15\\text{ L}$'den $2{,}05\\text{ L}$'ye (üçte birine) indirildiğinde kuru $\\text{H}_2$ basıncı Boyle yasasıyla $P_{\\text{H}_2,2} = 760 \\cdot 3 = 2280\\text{ mmHg}$ olur. Sıcaklık sabit olduğundan ve kapta sıvı su bulunduğundan su buharının bir bölümü yoğuşur ve $P_{\\text{H}_2\\text{O}}^0 = 26\\text{ mmHg}$ sabit kalır. Buna göre $P_{T,2} = 2280 + 26 = 2306\\text{ mmHg}$ olur. (c) $m_{\\text{O}_2} = 16 \\cdot 0{,}5 = 8{,}0\\text{ g}$ olduğundan $n_{\\text{O}_2} = \\frac{8{,}0}{32} = 0{,}25\\text{ mol}$ ve $n_T = 0{,}25 + 0{,}25 = 0{,}5\\text{ mol}$'dür. Toplam basınç $P_T = \\frac{0{,}5 \\cdot 0{,}082 \\cdot 300}{2{,}05} = \\frac{12{,}3}{2{,}05} = 6\\text{ atm}$ ve $X_{\\text{H}_2} = \\frac{0{,}25}{0{,}5} = 0{,}5$ bulunur. (d) Graham yasasıyla $\\frac{v_{\\text{H}_2}}{v_{\\text{O}_2}} = \\sqrt{\\frac{32}{2}} = \\sqrt{16} = 4$ elde edilir. $x_{\\text{H}_2} + x_{\\text{O}_2} = 150$ ve $x_{\\text{H}_2} = 4\\,x_{\\text{O}_2}$ eşitliğinden $x_{\\text{H}_2} = 120\\text{ cm}$ bulunur. Yüksek sıcaklıkta taneciklerin kinetik enerjisi arttığı için moleküller arası çekim kuvvetlerinin etkisi azalır; düşük basınçta ise tanecikler arası uzaklık büyüdüğü için moleküllerin öz hacmi toplam kap hacmi yanında ihmal edilebilir hâle gelir.",
+      "verifyRef": "KIM-05-OE1"
+    }
+  ]
+}

@@ -1,0 +1,1056 @@
+{
+  "meta": {
+    "bookTitle": "MAARİF 2028 · Hibrit TYT Sayısal + Türkçe Soru Bankası",
+    "subject": "TYT Türkçe",
+    "subjectKey": "turkce",
+    "gradeLevels": [
+      9,
+      10
+    ],
+    "themeNumber": 7,
+    "themeId": "TRK-07",
+    "title": "Metin İçi İşlevsel Dil Bilgisi (TYMM Sarmal Yaklaşım)",
+    "accentColor": "#BE123C",
+    "accentDark": "#881337",
+    "pastelBg": "#FFF1F2",
+    "borderColor": "#FECDD3",
+    "estimatedPages": 10
+  },
+  "pusula": {
+    "learningOutcomes": [
+      {
+        "code": "T.O.9.4 / T.D.9.2",
+        "text": "Bilimsel ve teknik metinlerde ses olayları, kök-ek işlevleri ve sözcük türlerini ezber kurallarla değil bağlam içi sözdizimsel işlevleriyle ayırt edebilme",
+        "processComponents": [
+          "Ünsüz benzeşmesi, ünsüz yumuşaması, ünlü düşmesi, ünsüz düşmesi, ünsüz türemesi ve ünlü daralmasını kök-ek çözümlemesiyle ve karar akış şemalarıyla tespit eder.",
+          "Aynı biçime sahip eklerin (-I, -dAn) ve çok işlevli sözcüklerin (yalnız, doğru, ne...ne de) cümledeki görevini bağlam ve soru testleriyle sınar."
+        ]
+      },
+      {
+        "code": "T.O.10.4 / T.Y.10.2",
+        "text": "Fiilimsiler, tamlamalar, cümlenin ögeleri, fiilde çatı, cümle türleri ve anlatım bozukluklarını metin düzeyinde sarmal olarak çözümleyip yeniden kurgulayabilme",
+        "processComponents": [
+          "Fiilimsi gruplarının ve tamlamaların cümledeki bölünmezliğini koruyarak öge ağlarını ve çatı ilişkilerini (etken-edilgen-dönüşlü, oldurgan-ettirgen) belirler.",
+          "Derlem grafiklerinden oransal değişimleri hesaplar ve çatı uyuşmazlığı, tamlama yanlışlığı veya öge eksikliği içeren bilimsel cümleleri tutarlı biçimde düzeltir."
+        ]
+      }
+    ],
+    "tymmBadges": {
+      "kb": [
+        "KB2.1",
+        "KB2.4",
+        "KB2.7",
+        "KB2.10",
+        "KB2.14",
+        "KB2.16",
+        "KB2.19",
+        "KB2.20"
+      ],
+      "alan": [
+        "T.O",
+        "T.D",
+        "T.Y"
+      ],
+      "egilim": [
+        "E1.3",
+        "E3.4",
+        "E3.6",
+        "E3.7",
+        "E3.10"
+      ],
+      "sdb": [
+        "SDB1.2",
+        "SDB2.1",
+        "SDB3.3"
+      ],
+      "ede": [
+        "Dürüstlük",
+        "Sorumluluk",
+        "Çalışkanlık"
+      ],
+      "okuryazarlik": [
+        "Bilgi Okuryazarlığı",
+        "Veri Okuryazarlığı",
+        "Görsel Okuryazarlık",
+        "Dijital Okuryazarlık"
+      ]
+    },
+    "keyFormulas": [
+      "`-I / -i / -u / -ü` ekinde iyelik ve belirtme ayrımı için **tamlayan testi** kullanılır: belirtisiz ad tamlamasının tamlananı (`madde geçişi`) **iyelik**, geçişli yüklemin `'neyi?'` sorusunu karşılayan öbeği (`hatalı ölçümü`) **belirtme** durum ekidir.",
+      "Fiilde **edilgen-dönüşlü** ayrımında `'başkası tarafından'` (sözde özne) ile `'kendi kendine'` (gerçek özne) testi; **oldurgan-ettirgen** ayrımında ise ekten önceki gövdeye `'onu'` testi (geçişsizse oldurgan, geçişliyse ettirgen) uygulanır.",
+      "Ünlü daralması yalnızca `-a / -e` geniş ünlüsüyle biten fiil kök ve gövdelerinde (`izle-yor` $\\rightarrow$ `izliyor`) gerçekleşir; ünsüzle biten fiillerde (`ölç-üyor`, `yükselt-iyor`, `azalt-ıyor`) araya giren ünlü daralma değil yardımcı ünlüdür.",
+      "Veri ve grafik sorularında mutlak fark ($b - a$) ile oransal değişim ($\\frac{b - a}{a} \\times 100$) ayrı hesaplanır; bir alt kümenin payındaki düşüş, o alt kümenin mutlak sayısının azaldığı anlamına gelmez."
+    ],
+    "trapNotes": [
+      "`-mA`, `-Iş` ve `-AcAk` ekli her sözcük fiilimsi değildir; olumsuzluk testiyle (`giriş`, `yakacak`, `görüş`) kalıcı adlar ve yüklemde kip görevi üstlenen çekimli fiiller (`düşürecek`) fiilimsiden ayrılmalıdır.",
+      "Belirtili isim tamlamasının tamlayanı ile tamlananı arasına sıfat veya sıfat-fiil grubu girmesi (`okyanusun derin akıntısı`) o öbeği zincirleme isim tamlaması yapmaz; zincirleme yapı için en az üç ismin iç içe tamlama kurması gerekir.",
+      "Aynı cümlede edilgen bir fiilimsi ile etken bir yüklemin (veya tersinin) birleştirilmesi çatı uyuşmazlığına; bir sıfat ile bir ismin ortak tamlanana bağlanması (`fiziksel ve kan testleri`) ise tamlama yanlışlığına yol açar."
+    ]
+  },
+  "tests": [
+    {
+      "tier": 1,
+      "title": "TEST 01 · BASAMAK 1: HIZLI SÜREÇ GİRİŞİ",
+      "subtitle": "Ek İşlevi, Çok İşlevli Sözcük Türü ve Fiilimsi Ayırt Etme",
+      "questions": [
+        {
+          "id": "TRK-07-01",
+          "tier": 1,
+          "tymmCodes": [
+            "KB2.4",
+            "T.O",
+            "E3.7"
+          ],
+          "contextTag": "Biyomühendislik · Ek İşlevi",
+          "stem": "Aşağıdaki bilimsel cümlelerde kalın yazılmış ve `-ı / -i / -u / -ü` eki almış sözcüklerden hangisi ek işlevi bakımından diğer dördünden **farklıdır**?",
+          "table": {
+            "headers": [
+              "No",
+              "Cümle"
+            ],
+            "rows": [
+              [
+                "I",
+                "Araştırmacılar, ilk **deneyi** düşük basınç odasında gerçekleştirdi."
+              ],
+              [
+                "II",
+                "Hücre zarı hasar görünce madde **geçişi** düzensizleşir."
+              ],
+              [
+                "III",
+                "İstatistiksel süzgeç, hatalı **ölçümü** veri tabanından çıkardı."
+              ],
+              [
+                "IV",
+                "Bilgisayar modeli, termal **kaybı** yüzde on dört oranında azalttı."
+              ],
+              [
+                "V",
+                "Denetçi, son **raporu** yöntem açısından yeniden inceledi."
+              ]
+            ]
+          },
+          "options": {
+            "A": "I",
+            "B": "II",
+            "C": "III",
+            "D": "IV",
+            "E": "V"
+          },
+          "answer": "B",
+          "solution": "I, III, IV ve V numaralı cümlelerdeki kalın sözcükler geçişli yüklemlerin (`gerçekleştirdi`, `çıkardı`, `azalttı`, `inceledi`) `'neyi?'` sorusunu yanıtlayan belirtili nesnelerdir; dolayısıyla `deneyi`, `ölçümü`, `kaybı` ve `raporu` sözcüklerindeki `-i / -ü / -ı / -u` ekleri **belirtme durum ekidir**. II numaralı cümlede ise `'madde geçişi'` öbeği bir belirtisiz isim tamlamasıdır ve cümlenin öznesi konumundadır; bu nedenle `geçişi` sözcüğündeki `-i` eki 3. tekil şahıs **iyelik ekidir**. Doğru yanıt B'dir.",
+          "trapNote": "`madde geçişi` öbeğinde tamlayan eki (`-in`) görünmediği için öğrenci `-i` ekini belirtme durumu sanabilir; yükleme `'neyi?'` değil `'ne düzensizleşir?'` sorusu sorulmalıdır.",
+          "verifyRef": "verify_trk_07.py::verify_trk_07_01"
+        },
+        {
+          "id": "TRK-07-02",
+          "tier": 1,
+          "tymmCodes": [
+            "KB2.7",
+            "T.O",
+            "E3.6"
+          ],
+          "contextTag": "Kimya ve Uzay · Sözcük Türleri",
+          "stem": "Numaralanmış aşağıdaki cümlelerde **\"yalnız\"** sözcüğünün kazandığı sözcük türleri sırasıyla aşağıdakilerin hangisinde doğru verilmiştir?\n(I) Derin uzay sondası, Güneş sisteminin sınırlarında **yalnız** bir yolculuğa çıktı.\n(II) Saha araştırmacısı, örneklem yetersizliğini **yalnız** deney sayısını artırarak giderebileceğini düşündü.\n(III) İkinci aşamada kontrol grubu aynı kaldı **yalnız** deney grubundaki katalizör derişimi iki katına çıkarıldı.\n(IV) Denekler, ses yalıtımlı odada yirmi dakika **yalnız** bırakıldığında kalp atım hızı düştü.",
+          "options": {
+            "A": "Sıfat - Zarf - Bağlaç - Edat",
+            "B": "Zarf - Edat - Bağlaç - Sıfat",
+            "C": "Sıfat - Bağlaç - Edat - Zarf",
+            "D": "Sıfat - Edat - Bağlaç - Zarf",
+            "E": "Zarf - Bağlaç - Edat - Sıfat"
+          },
+          "answer": "D",
+          "solution": "(I) cümlede `yalnız`, `bir yolculuk` ad öbeğini niteleyip `'nasıl yolculuk?'` sorusunu yanıtladığı için **sıfat**tır. (II) cümlede `'sadece / yalnızca'` anlamıyla kendinden sonraki yargıyı sınırladığı için **edat**tır. (III) cümlede iki cümleyi `'ama / fakat'` anlamıyla karşıtlık kurarak bağladığı için **bağlaç**tır. (IV) cümlede ise `bırakıldığında` fiilimsisiyle `'tek başına'` anlamıyla ilişki kurarak durumu belirttiği için **zarf**tır. Sıralama **Sıfat - Edat - Bağlaç - Zarf** olduğundan doğru yanıt D'dir.",
+          "trapNote": "`yalnız` sözcüğünün `'sadece'` anlamındaki kullanımı zarf değil edat, `'ama/fakat'` anlamındaki kullanımı ise bağlaç olarak sınıflandırılır.",
+          "verifyRef": "verify_trk_07.py::verify_trk_07_02"
+        },
+        {
+          "id": "TRK-07-03",
+          "tier": 1,
+          "tymmCodes": [
+            "KB2.10",
+            "T.O",
+            "E3.7"
+          ],
+          "contextTag": "Yarı İletken Fiziği · Fiilimsi Ayrımı",
+          "stem": "Aşağıdaki cümlelerde kalın yazılmış ve biçimce fiilimsi eklerine benzeyen ekler almış sözcüklerden hangisi **gerçekten fiilimsi (eylemsi)** görevinde kullanılmıştır?",
+          "options": {
+            "A": "Optik düzeneği test **etmeye** başlamadan önce aynaların eğimi yeniden ölçüldü.",
+            "B": "Yeni laboratuvarın **giriş** kapısı, toz parçacıklarını tutan çift bölmeli bir geçitle donatıldı.",
+            "C": "Üretilen **yakacak**, düşük kükürtlü içeriği nedeniyle baca gazındaki asit oranını azalttı.",
+            "D": "Sınavda yöneltilen sorular, mühendislik öğrencilerinin **görüş** ayrılığına düşmesine yol açtı.",
+            "E": "Veri merkezindeki ısı dağıtım sistemi, enerji faturasını belirgin biçimde **düşürecek**."
+          },
+          "answer": "A",
+          "solution": "Fiilimsi testi için sözcüğün eylem anlamını koruyup olumsuzluk eki (`-ma / -me`) alabilmesine ve yüklemde kip eki taşımamasına bakılır. A seçeneğindeki **`etmeye`** (`et-me-y-e`) sözcüğü `etmemeye` biçiminde olumsuz yapılabilir ve cümlede eylem adı olarak görev yapar; dolayısıyla **isim-fiil**dir. B'deki `giriş` (mekân adı), C'deki `yakacak` (madde adı) ve D'deki `görüş` (fikir/kanaat anlamı) olumsuz yapılamayan **kalıcı ad**lardır. E'deki `düşürecek` ise temel yüklemde gelecek zaman kip eki almış **çekimli fiil**dir. Doğru yanıt A'dır.",
+          "trapNote": "`-mA`, `-Iş` ve `-AcAk` eklerini gören öğrenci sözcüğü doğrudan fiilimsi sayabilir; kalıcı adlaşma ve yüklemdeki kip görevi mutlaka elenmelidir.",
+          "verifyRef": "verify_trk_07.py::verify_trk_07_03"
+        }
+      ]
+    },
+    {
+      "tier": 2,
+      "title": "TEST 02 · BASAMAK 2: BAĞLAM, DENEY VE VERİ",
+      "subtitle": "Ses Olayı Akış Şeması, Derlem Grafiği, Tamlama, Öge ve Çatı Ağları",
+      "questions": [
+        {
+          "id": "TRK-07-04",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.1",
+            "KB2.4",
+            "T.O",
+            "E3.6"
+          ],
+          "contextTag": "Biyokimya · Metin İçi Ses Olayları",
+          "stem": "\"Katalitik tepkime hakkında yürütülen deneyde, enzim molekülünün üç boyutlu şeklini koruyabilmesi için gözenek hacmi küçülerek ortam sıcaklığı kademeli olarak arttı. Aktif merkeze seçtiği substrat bağlandığında tepkime hızı belirgin biçimde yükseldi; ancak belirli bir eşik aşıldığında ayrılan alt birimlerin yeniden birleşmesi gecikti ve ilk varsayım ekipçe reddedildi.\"\nBu parçada aşağıdaki ses olaylarından hangisi **yoktur**?",
+          "options": {
+            "A": "Ünsüz benzeşmesi",
+            "B": "Ünsüz yumuşaması",
+            "C": "Ünlü daralması",
+            "D": "Ünlü düşmesi",
+            "E": "Ünsüz düşmesi"
+          },
+          "answer": "C",
+          "solution": "Parça kök-ek düzeyinde incelendiğinde **ünsüz benzeşmesi** (`art-dı` $\\rightarrow$ `arttı`, `seç-dik-i` $\\rightarrow$ `seçtiği`, `gecik-di` $\\rightarrow$ `gecikti`, `ekip-ce` $\\rightarrow$ `ekipçe`), **ünsüz yumuşaması** (`sıcaklık-ı` $\\rightarrow$ `sıcaklığı`, `seçtiği`, `bağlandığında`, `aşıldığında`, `reddedildi`), **ünlü düşmesi** (`şekil-i` $\\rightarrow$ `şeklini`, `hacim-i` $\\rightarrow$ `hacmi`, `ayır-ıl-an` $\\rightarrow$ `ayrılan`) ve **ünsüz düşmesi** (`küçük-l-erek` $\\rightarrow$ `küçülerek`, `yüksek-l-di` $\\rightarrow$ `yükseldi`) örnekleri açıkça bulunur. Ayrıca `hakkında` ve `reddedildi` sözcüklerinde ünsüz türemesi de vardır. Parçada `-a / -e` ile biten bir fiilin `-yor` veya `y` etkisiyle daralmasına (ünlü daralması) ilişkin hiçbir örnek yoktur. Doğru yanıt C'dir.",
+          "trapNote": "`koruyabilmesi` sözcüğündeki `u` sesi daralma değildir; `koru-` fiili zaten dar ünlüyle biter ve `y` kaynaştırma ünsüzüdür.",
+          "verifyRef": "verify_trk_07.py::verify_trk_07_04"
+        },
+        {
+          "id": "TRK-07-05",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.10",
+            "T.D",
+            "Görsel Okuryazarlık",
+            "Dijital Okuryazarlık"
+          ],
+          "contextTag": "Doğal Dil İşleme · Karar Akışı",
+          "stem": "Bir doğal dil işleme ekibinin ses olayı etiketlemek için tasarladığı yukarıdaki karar akışına aşağıdaki sözcükler tek tek veriliyor. Her sözcük, belirtilen koşulları sırayla sınayarak ulaştığı ilk çıkışta etiketlendiğine göre, hangisi diğer dördünden **farklı** bir çıkışa yönlendirilir?",
+          "svgSpec": {
+            "type": "flowchart",
+            "width": 360,
+            "height": 392,
+            "nodes": [
+              {
+                "id": "S",
+                "kind": "start",
+                "x": 100,
+                "y": 26,
+                "w": 116,
+                "h": 28,
+                "label": "Sözcüğü İncele"
+              },
+              {
+                "id": "D1",
+                "kind": "decision",
+                "x": 100,
+                "y": 86,
+                "w": 138,
+                "h": 50,
+                "label": "Benzeşme var mı?"
+              },
+              {
+                "id": "O1",
+                "kind": "process",
+                "x": 282,
+                "y": 86,
+                "w": 118,
+                "h": 34,
+                "label": "O1: Ünsüz Benzeş."
+              },
+              {
+                "id": "D2",
+                "kind": "decision",
+                "x": 100,
+                "y": 158,
+                "w": 138,
+                "h": 50,
+                "label": "Yumuşama var mı?"
+              },
+              {
+                "id": "O2",
+                "kind": "process",
+                "x": 282,
+                "y": 158,
+                "w": 118,
+                "h": 34,
+                "label": "O2: Ünsüz Yumuş."
+              },
+              {
+                "id": "D3",
+                "kind": "decision",
+                "x": 100,
+                "y": 230,
+                "w": 138,
+                "h": 50,
+                "label": "a/e -> ı/i/u/ü mü?"
+              },
+              {
+                "id": "O3",
+                "kind": "process",
+                "x": 282,
+                "y": 230,
+                "w": 118,
+                "h": 34,
+                "label": "O3: Ünlü Daralması"
+              },
+              {
+                "id": "D4",
+                "kind": "decision",
+                "x": 100,
+                "y": 302,
+                "w": 138,
+                "h": 50,
+                "label": "Ünlü düşmesi mi?"
+              },
+              {
+                "id": "O4",
+                "kind": "process",
+                "x": 282,
+                "y": 302,
+                "w": 118,
+                "h": 34,
+                "label": "O4: Ünlü Düşmesi"
+              },
+              {
+                "id": "O5",
+                "kind": "end",
+                "x": 100,
+                "y": 366,
+                "w": 132,
+                "h": 28,
+                "label": "O5: Ses Olayı Yok"
+              }
+            ],
+            "edges": [
+              {
+                "from": "S",
+                "to": "D1",
+                "fromSide": "bottom",
+                "toSide": "top"
+              },
+              {
+                "from": "D1",
+                "to": "O1",
+                "fromSide": "right",
+                "toSide": "left",
+                "label": "Evet"
+              },
+              {
+                "from": "D1",
+                "to": "D2",
+                "fromSide": "bottom",
+                "toSide": "top",
+                "label": "Hayır",
+                "labelDx": 22
+              },
+              {
+                "from": "D2",
+                "to": "O2",
+                "fromSide": "right",
+                "toSide": "left",
+                "label": "Evet"
+              },
+              {
+                "from": "D2",
+                "to": "D3",
+                "fromSide": "bottom",
+                "toSide": "top",
+                "label": "Hayır",
+                "labelDx": 22
+              },
+              {
+                "from": "D3",
+                "to": "O3",
+                "fromSide": "right",
+                "toSide": "left",
+                "label": "Evet"
+              },
+              {
+                "from": "D3",
+                "to": "D4",
+                "fromSide": "bottom",
+                "toSide": "top",
+                "label": "Hayır",
+                "labelDx": 22
+              },
+              {
+                "from": "D4",
+                "to": "O4",
+                "fromSide": "right",
+                "toSide": "left",
+                "label": "Evet"
+              },
+              {
+                "from": "D4",
+                "to": "O5",
+                "fromSide": "bottom",
+                "toSide": "top",
+                "label": "Hayır",
+                "labelDx": 22
+              }
+            ]
+          },
+          "options": {
+            "A": "gözlemliyor",
+            "B": "sınırlıyor",
+            "C": "izliyor",
+            "D": "kodlamıyor",
+            "E": "ölçüyor"
+          },
+          "answer": "E",
+          "solution": "Akış şeması sırasıyla benzeşme (O1), yumuşama (O2), ünlü daralması (O3) ve ünlü düşmesi (O4) sınaması yapar. A (`gözlemle-yor` $\\rightarrow$ `gözlemliyor`), B (`sınırla-yor` $\\rightarrow$ `sınırlıyor`), C (`izle-yor` $\\rightarrow$ `izliyor`) ve D (`kodla-ma-yor` $\\rightarrow$ `kodlamıyor`) sözcüklerinin tamamında benzeşme ve yumuşama yoktur; buna karşılık `-a / -e` ile biten gövde veya olumsuzluk eki `-yor` öncesinde daraldığından dördü de **`O3: Ünlü Daralması`** çıkışına ulaşır. E seçeneğindeki **`ölçüyor`** (`ölç-` + `ü` + `yor`) ise ünsüzle biter; araya giren `ü` yardımcı ünlüdür. Bu nedenle `D1, D2, D3, D4` kararlarının tamamında `'Hayır'` yolunu izleyerek **`O5: Ses Olayı Yok`** çıkışına ulaşır. Doğru yanıt E'dir.",
+          "trapNote": "Her `-yor` ekli fiilde ünlü daralması olduğu sanılır; daralma için ekin doğrudan `-a` veya `-e` geniş ünlüsüyle biten bir gövdeye/olumsuzluk ekine gelmesi şarttır.",
+          "verifyRef": "verify_trk_07.py::verify_trk_07_05"
+        },
+        {
+          "id": "TRK-07-06",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.14",
+            "T.O",
+            "Veri Okuryazarlığı",
+            "Görsel Okuryazarlık"
+          ],
+          "contextTag": "Bilimsel Derlem · İşlev Dağılımı",
+          "stem": "Hakemli fen bilimleri dergilerinden oluşturulan bir derlemde, makalelerin **Özet** ve **Bulgular** bölümlerindeki 1000 sözcük başına düşen dört dil bilgisi yapısının sayısı yukarıdaki grafikte verilmiştir. Buna göre aşağıdaki çıkarımlardan hangisi **yanlıştır**?",
+          "svgSpec": {
+            "type": "groupedBarChart",
+            "width": 350,
+            "height": 200,
+            "title": "Özet ve Bulgular Bölümlerinde Dil Bilgisi İşlev Dağılımı",
+            "unit": "adet / 1000 sözcük",
+            "categories": [
+              "İsim-Fiil",
+              "Sıfat-Fiil",
+              "Zarf-Fiil",
+              "Edilgen Yük."
+            ],
+            "maxY": 60,
+            "stepY": 15,
+            "series": [
+              {
+                "name": "Özet",
+                "color": "#BE123C",
+                "values": [
+                  20,
+                  36,
+                  16,
+                  28
+                ]
+              },
+              {
+                "name": "Bulgular",
+                "color": "#334155",
+                "values": [
+                  25,
+                  30,
+                  20,
+                  45
+                ]
+              }
+            ]
+          },
+          "options": {
+            "A": "Özet bölümündeki toplam fiilimsi sayısı (72), incelenen dört yapının toplamının %72'sini oluştururken Bulgular bölümünde bu oran %62,5'e gerilemiştir.",
+            "B": "Bulgular bölümünde toplam fiilimsi sayısı Özet bölümüne göre azaldığı için yazar, bu bölümde eylemsi yerine çekimli edilgen yüklemlere daha çok yönelmiştir.",
+            "C": "İsim-fiil ve zarf-fiil kullanımlarındaki mutlak artışlar farklı (+5 ve +4) olmasına rağmen her iki türdeki göreli artış oranı eşit (%25) olmuştur.",
+            "D": "Sıfat-fiil kullanımı, Özet bölümündeki toplam fiilimsilerin tam yarısını (%50) oluştururken Bulgular bölümünde bu pay %40'a inmiştir.",
+            "E": "Özet'ten Bulgular'a geçildiğinde mutlak sayısı en fazla artan kategori edilgen yüklem (+17) iken azalış gösteren tek kategori sıfat-fiildir (-6)."
+          },
+          "answer": "B",
+          "solution": "Grafik değerlerine göre **Özet** toplamı $20 + 36 + 16 + 28 = 100$ olup toplam fiilimsi sayısı $20 + 36 + 16 = 72$'dir (payı $\\frac{72}{100} = \\%72$). **Bulgular** toplamı $25 + 30 + 20 + 45 = 120$ olup toplam fiilimsi sayısı $25 + 30 + 20 = 75$'tir (payı $\\frac{75}{120} = \\frac{5}{8} = \\%62{,}5$). Dolayısıyla A doğrudur. C'de isim-fiil artışı $\\frac{25-20}{20} = \\frac{5}{20} = \\%25$ ve zarf-fiil artışı $\\frac{20-16}{16} = \\frac{4}{16} = \\%25$ olduğundan doğrudur. D'de sıfat-fiilin fiilimsi içindeki payı Özet'te $\\frac{36}{72} = \\%50$, Bulgular'da $\\frac{30}{75} = \\%40$'tır. E'de farklar sırasıyla $+5, -6, +4, +17$ olup doğrudur. B seçeneği ise toplam fiilimsi sayısının azaldığını öne sürer; oysa sayı $72$'den $75$'e **artmıştır** (azalan yalnızca yüzdelik payıdır). Doğru yanıt B'dir.",
+          "trapNote": "Oransal payın `%72`'den `%62,5`'e gerilemesi, paydadaki toplam yapı sayısının `100`'den `120`'ye büyümesinden kaynaklanır; mutlak sayı azalmamış, 3 adet artmıştır.",
+          "verifyRef": "verify_trk_07.py::verify_trk_07_06"
+        },
+        {
+          "id": "TRK-07-07",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.7",
+            "T.O",
+            "E3.7"
+          ],
+          "contextTag": "Ekoloji ve İklim · Tamlamalar",
+          "stem": "Aşağıdaki ekoloji ve iklim bilimi cümlelerinin hangisinde **zincirleme isim tamlaması** kullanılmıştır?",
+          "options": {
+            "A": "Mevsimsel rüzgârların soğuk akıntısı, yüzey sularını kutuplara doğru taşır.",
+            "B": "Araştırmacılar, geniş ormanların biyolojik çeşitliliğini uydu görüntüleriyle izledi.",
+            "C": "Kurak geçen mevsimin beklenmedik sıcaklığı, sulak alanlardaki buharlaşmayı artırdı.",
+            "D": "Bölgesel iklim modelinin çıktı verisi, yağış rejimindeki kaymaları yüksek duyarlılıkla öngördü.",
+            "E": "Bilimsel ekip, yüksek rakımlı göllerin soğuk suyunu mevsim boyunca örnekledi."
+          },
+          "answer": "D",
+          "solution": "Zincirleme isim tamlamasında en az üç isim iç içe geçerek tamlama kurar (bir isim tamlaması, başka bir isim tamlamasının tamlayanı veya tamlananı olur). D seçeneğindeki **`iklim modelinin çıktı verisi`** öbeğinde `iklim modeli` (belirtisiz isim tamlaması) tamlayan, `çıktı verisi` (belirtisiz isim tamlaması) tamlanan görevinde birleşerek **zincirleme isim tamlaması** oluşturmuştur. A (`rüzgârların [soğuk] akıntısı`), B (`[geniş] ormanların [biyolojik] çeşitliliği`), C (`[kurak geçen] mevsimin [beklenmedik] sıcaklığı`) ve E (`[yüksek rakımlı] göllerin [soğuk] suyu`) seçeneklerinde ise belirtili isim tamlamalarının arasına sıfat veya sıfat-fiil grubu girmiştir; bu durum zincirleme isim tamlaması oluşturmaz. Doğru yanıt D'dir.",
+          "trapNote": "Tamlayan ile tamlanan arasına giren sıfatları (`soğuk`, `biyolojik`, `beklenmedik`) isim sanıp tamlamayı zincirleme olarak etiketlemek en yaygın sınav yanılgısıdır.",
+          "verifyRef": "verify_trk_07.py::verify_trk_07_07"
+        },
+        {
+          "id": "TRK-07-08",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.4",
+            "T.O",
+            "E3.7"
+          ],
+          "contextTag": "Astrofizik · Cümlenin Ögeleri",
+          "stem": "\"Derin uzaydaki sönük galaksileri kızılötesi bantta tarayan yeni teleskop, elde ettiği ham görüntüleri dün gece merkezdeki araştırma birimine gönderdi.\"\nBu cümlenin ögelerinin doğru sıralanışı aşağıdakilerin hangisinde verilmiştir?",
+          "options": {
+            "A": "Özne - Belirtili Nesne - Zarf Tümleci - Dolaylı Tümleç - Yüklem",
+            "B": "Özne - Zarf Tümleci - Belirtili Nesne - Dolaylı Tümleç - Yüklem",
+            "C": "Belirtili Nesne - Özne - Zarf Tümleci - Dolaylı Tümleç - Yüklem",
+            "D": "Özne - Belirtili Nesne - Dolaylı Tümleç - Zarf Tümleci - Yüklem",
+            "E": "Özne - Belirtisiz Nesne - Zarf Tümleci - Dolaylı Tümleç - Yüklem"
+          },
+          "answer": "A",
+          "solution": "Öge çözümlemesi temel yüklemden başlar: **Yüklem** `gönderdi` fiilidir. `'Gönderen kim/ne?'` sorusuna yanıt veren `Derin uzaydaki sönük galaksileri kızılötesi bantta tarayan yeni teleskop` sıfat-fiil grubu bölünmez biçimde **Özne**dir. `'Neyi gönderdi?'` sorusunu yanıtlayan `elde ettiği ham görüntüleri` bölünmez öbeği belirtme durumu eki taşıdığı için **Belirtili Nesne**dir. `'Ne zaman gönderdi?'` sorusunun yanıtı `dün gece` **Zarf Tümleci**, `'Nereye/Kime gönderdi?'` sorusunun yanıtı `merkezdeki araştırma birimine` ise **Dolaylı Tümleç (Yer Tamlayıcısı)**dir. Sıralama **Özne - Belirtili Nesne - Zarf Tümleci - Dolaylı Tümleç - Yüklem** olduğundan doğru yanıt A'dır.",
+          "trapNote": "Öznenin içindeki `sönük galaksileri` veya `kızılötesi bantta` gibi birimleri `tarayan` sıfat-fiilinden koparıp temel yüklemin nesnesi/tümleci saymak büyük hatadır.",
+          "verifyRef": "verify_trk_07.py::verify_trk_07_08"
+        },
+        {
+          "id": "TRK-07-09",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.7",
+            "T.O",
+            "E3.6"
+          ],
+          "contextTag": "Klinik Tıp · Fiilde Çatı",
+          "stem": "Aşağıdaki cümlelerden hangisinin yüklemi, öznesine göre çatı bakımından diğer dördünden **farklıdır**?",
+          "options": {
+            "A": "Klinik çalışmaya alınan tüm kan örnekleri, soğutmalı dolaplarda **saklandı**.",
+            "B": "Deney öncesi kullanılan cam pipetler, yüksek basınçlı buharla **yıkandı**.",
+            "C": "İlk faz klinik veriler beklentiyi aşınca araştırma ekibi **sevindi**.",
+            "D": "Yeni antibiyotik adayının hücre duvarına etkisi üç farklı dozda **ölçüldü**.",
+            "E": "Yan etki bildirimleri, bağımsız etik kurul tarafından ayrıntılı biçimde **incelendi**."
+          },
+          "answer": "C",
+          "solution": "Beş yüklemin tamamı `-l / -n` çatı eki taşımaktadır; bu nedenle ayrım gerçek özne ile sözde özne testinden geçer. A (`saklandı`), B (`yıkandı`), D (`ölçüldü`) ve E (`incelendi`) cümlelerinde eylem `'başkası tarafından'` yapılmaktadır ve özneler (`kan örnekleri`, `cam pipetler`, `etkisi`, `yan etki bildirimleri`) sözde öznedir; bu dört yüklem **edilgen** çatılıdır. C seçeneğindeki **`sevindi`** yükleminde ise işi yapan ve o işten etkilenen gerçek özne **`araştırma ekibi`**dir; `'başkası tarafından sevindi'` denilemeyeceği için bu yüklem **dönüşlü** çatılıdır. Doğru yanıt C'dir.",
+          "trapNote": "`-l` veya `-n` ekini gören öğrenci tüm yüklemleri edilgen sanabilir; E'deki `etik kurul tarafından` ifadesi örtülü öznedir, fiil yine edilgendir, C'deki `sevindi` ise dönüşlüdür.",
+          "verifyRef": "verify_trk_07.py::verify_trk_07_09"
+        },
+        {
+          "id": "TRK-07-10",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.10",
+            "KB2.16",
+            "T.D",
+            "Görsel Okuryazarlık"
+          ],
+          "contextTag": "Yapay Zekâ · Öge ve Tamlama Ağı",
+          "stem": "\"Eğitilen model, gürültülü verilerden yüksek doğruluklu tahminler üreterek mühendislik ekibine hızlı çözümler sunar.\"\nCümledeki söz öbekleri **S1**: `Eğitilen model`, **S2**: `gürültülü verilerden`, **S3**: `yüksek doğruluklu tahminler üreterek`, **S4**: `mühendislik ekibine`, **S5**: `hızlı çözümler`, **S6**: `sunar` olarak kodlanıp bağımlılık ağı yukarıdaki gibi çizilmiştir (ok üzerindeki sayılar, bağlı alt birimin toplam sözcük sayısını göstermektedir). Bu ağ ve cümleyle ilgili aşağıdaki yargılardan hangisi **yanlıştır**?",
+          "svgSpec": {
+            "type": "dagGraph",
+            "width": 350,
+            "height": 212,
+            "title": "Sözdizimsel Öge ve Tamlama Bağımlılık Ağı",
+            "nodeRadius": 17,
+            "nodes": [
+              {
+                "id": "S1",
+                "x": 62,
+                "y": 38,
+                "label": "S1"
+              },
+              {
+                "id": "S2",
+                "x": 62,
+                "y": 108,
+                "label": "S2"
+              },
+              {
+                "id": "S3",
+                "x": 180,
+                "y": 108,
+                "label": "S3"
+              },
+              {
+                "id": "S4",
+                "x": 186,
+                "y": 36,
+                "label": "S4"
+              },
+              {
+                "id": "S5",
+                "x": 180,
+                "y": 176,
+                "label": "S5"
+              },
+              {
+                "id": "S6",
+                "x": 296,
+                "y": 108,
+                "label": "S6"
+              }
+            ],
+            "edges": [
+              {
+                "from": "S1",
+                "to": "S6",
+                "weight": 2,
+                "labelT": 0.34,
+                "curve": -6
+              },
+              {
+                "from": "S2",
+                "to": "S3",
+                "weight": 2,
+                "labelT": 0.5
+              },
+              {
+                "from": "S3",
+                "to": "S6",
+                "weight": 6,
+                "labelT": 0.5
+              },
+              {
+                "from": "S4",
+                "to": "S6",
+                "weight": 2,
+                "labelT": 0.5
+              },
+              {
+                "from": "S5",
+                "to": "S6",
+                "weight": 2,
+                "labelT": 0.5
+              }
+            ]
+          },
+          "options": {
+            "A": "Ağda S6 düğümüne doğrudan giren dört kenarın ağırlık toplamı 12 olup yüklemin kendisi eklendiğinde cümlenin toplam sözcük sayısı 13'tür.",
+            "B": "S2 -> S3 -> S6 yolu, 'gürültülü verilerden' biriminin temel yükleme değil zarf-fiile bağlanarak tek bir zarf tümleci grubu oluşturduğunu gösterir.",
+            "C": "S4 birimi belirtisiz isim tamlaması ('mühendislik ekibine') iken S5 birimi sıfat tamlaması ('hızlı çözümler') yapısındadır.",
+            "D": "S1 ve S3 düğümlerinde fiilimsiler (sıfat-fiil ve zarf-fiil) yer aldığından cümle, yapısına göre girişik birleşik bir fiil cümlesidir.",
+            "E": "S6 yüklemi edilgen çatılı olduğundan S1 düğümü sözde özne görevindedir ve S5 düğümü belirtili nesnedir."
+          },
+          "answer": "E",
+          "solution": "Bağımlılık ağında `S6` düğümüne gelen kenarların ağırlık toplamı $2 + 6 + 2 + 2 = 12$ olup `sunar` yüklemi (`1` sözcük) eklendiğinde toplam sözcük sayısı $13$ olur; A doğrudur. `S2 -> S3 -> S6` yolu (`2 + 4 = 6` sözcük), `gürültülü verilerden` öbeğinin `üreterek` zarf-fiiline bağlı olduğunu gösterdiğinden B doğrudur. `mühendislik ekibine` belirtisiz isim tamlaması, `hızlı çözümler` ise sıfat tamlamasıdır; C doğrudur. `Eğitilen` (sıfat-fiil) ve `üreterek` (zarf-fiil) tek yüklemli cümleyi girişik birleşik fiil cümlesi yapar; D doğrudur. E seçeneği ise üçlü hata içerir: `sunar` **etken** çatılıdır, `S1` **gerçek özne**dir ve `hızlı çözümler` belirtme durum eki (`-i`) taşımadığından belirtili değil **belirtisiz nesne**dir. Doğru yanıt E'dir.",
+          "trapNote": "`S2` biriminin `-den` eki taşıdığını gören öğrenci onu doğrudan yükleme bağlanan dolaylı tümleç sanabilir; oysa `'nereden üreterek?'` sorusu zarf-fiil grubunu genişletir.",
+          "verifyRef": "verify_trk_07.py::verify_trk_07_10"
+        }
+      ]
+    },
+    {
+      "tier": 3,
+      "title": "TEST 03 · BASAMAK 3: 2028 ÖSYM TAVAN VE ZENGİNLEŞTİRME",
+      "subtitle": "Anlatım Bozukluğu, Çok Eksenli Cümle Türleri, Çatı ve Sarmal Sentez",
+      "questions": [
+        {
+          "id": "TRK-07-11",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.16",
+            "KB2.19",
+            "T.Y",
+            "E3.7"
+          ],
+          "contextTag": "Biyomedikal · Çatı Uyuşmazlığı",
+          "stem": "Aşağıdaki cümlelerin hangisinde **çatı uyuşmazlığından** kaynaklanan bir anlatım bozukluğu vardır?",
+          "options": {
+            "A": "Klinik deney verileri toplandıktan sonra istatistiksel modelle çözümlendi.",
+            "B": "Araştırma ekibi, sensörleri kalibre ederek ölçüm hatasını belirgin biçimde azalttı.",
+            "C": "Eski batarya modülleri dikkatle sökülüp geri dönüşüm tesisinde ayrıştırıldı.",
+            "D": "Mühendisler, enerji kayıplarını inceleyince soğutma hattının yalıtımını yeniledi.",
+            "E": "Laboratuvardaki tüm optik aynalar temizlenip ölçümleri hata payı bırakmadan tamamladı."
+          },
+          "answer": "E",
+          "solution": "A (`toplandıktan` / `çözümlendi`: edilgen-edilgen), B (`kalibre ederek` / `azalttı`: etken-etken), C (`sökülüp` / `ayrıştırıldı`: edilgen-edilgen) ve D (`inceleyince` / `yeniledi`: etken-etken) seçeneklerinde yan cümledeki fiilimsi ile temel yüklem aynı çatıdadır. E seçeneğinde ise **`temizlenip`** zarf-fiili **edilgen** (`optik aynalar` sözde öznesi) olduğu hâlde temel yüklem olan **`tamamladı`** fiili **etken** kurulmuştur; bu çatı uyuşmazlığı nedeniyle özne kayması doğar. Cümle `'...temizlenip ölçümler ... tamamlandı'` veya `'...aynaları temizleyip ölçümleri ... tamamladı'` biçiminde düzeltilmelidir. Doğru yanıt E'dir.",
+          "trapNote": "`ölçümleri` nesnesi `tamamladı` fiiline yakın olduğu için cümle ilk okumada akıcı görünebilir; baştaki `temizlenip` zarf-fiiliyle çatı paralelliği mutlaka sınanmalıdır.",
+          "verifyRef": "verify_trk_07.py::verify_trk_07_11"
+        },
+        {
+          "id": "TRK-07-12",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.16",
+            "KB2.20",
+            "T.Y",
+            "E3.10"
+          ],
+          "contextTag": "İstatistik ve Etik · Anlatım Bozukluğu",
+          "stem": "Aşağıdaki cümlelerin hangisinde yer alan anlatım bozukluğu, ayraç içinde verilen gerekçeyle **örtüşmemektedir**?",
+          "options": {
+            "A": "Klinik çalışmada hem fiziksel hem de kan testleri yeniden yapıldı. (Özne-yüklem uyumsuzluğu)",
+            "B": "Ekip, yeni enerji hattını yakından izledi ve her türlü bakım desteğini sağladı. (Dolaylı tümleç eksikliği)",
+            "C": "Bilimsel sempozyumdaki hiçbir araştırmacı bu varsayımı doğrulamadı, aksine yetersiz buldu. (Özne eksikliği)",
+            "D": "Tahmin edilen sıcaklık aralığı, mutlaka yaklaşık yirmi beş derece civarında olabilir. (Anlamca çelişen sözcüklerin bir arada kullanılması)",
+            "E": "Araştırmacılar, yeni algoritmaya güvendi ve bütün testlerde destekledi. (Belirtili nesne eksikliği)"
+          },
+          "answer": "A",
+          "solution": "B'de `enerji hattını` ikinci cümleye bağlanamaz, **`[enerji hattına]`** dolaylı tümleci eksiktir. C'de olumsuz yüklemle uyumlu `hiçbir araştırmacı` öznesi, olumlu `yetersiz buldu` yüklemine bağlanamadığından **`[herkes / tümü]`** öznesi eksiktir. D'de **`mutlaka`** (kesinlik) ile **`yaklaşık / olabilir`** (olasılık) anlamca çelişmektedir. E'de `algoritmaya` dolaylı tümleci `destekledi` yüklemine uymadığından **`[algoritmayı]`** belirtili nesnesi eksiktir. A'da ise `'yapıldı'` yüklemi öznesiyle tam uyumludur; hata, **`fiziksel` (sıfat)** ile **`kan` (isim)** sözcüklerinin ortak `testleri` tamlananına bağlanmasından doğan **tamlama yanlışlığı**dır (`fiziksel testler ve kan testleri`). Doğru yanıt A'dır.",
+          "trapNote": "`hem ... hem de` yapısını gören öğrenci hatayı hemen özne-yüklem uyumuna yorabilir; oysa ortak tamlananın sıfat ve isimle uyuşması ayrı ayrı okunarak denenmelidir.",
+          "verifyRef": "verify_trk_07.py::verify_trk_07_12"
+        },
+        {
+          "id": "TRK-07-13",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.7",
+            "KB2.16",
+            "T.O",
+            "E3.7"
+          ],
+          "contextTag": "Yapay Zekâ Testi · Cümle Türleri",
+          "stem": "\"Kalibrasyon sonrasında ne ısınma ne de sinyal kaybı gözlemledik kurulan yeni düzenekte.\"\nBu cümle; yüklemin türüne, ögelerin dizilişine, anlamına ve yapısına göre sırasıyla aşağıdakilerden hangisidir?",
+          "options": {
+            "A": "Fiil - Devrik - Biçimce olumlu, anlamca olumlu - Bağlı",
+            "B": "Fiil - Devrik - Biçimce olumlu, anlamca olumsuz - Girişik birleşik",
+            "C": "Fiil - Kurallı - Biçimce olumlu, anlamca olumsuz - Girişik birleşik",
+            "D": "İsim - Devrik - Biçimce olumlu, anlamca olumsuz - Girişik birleşik",
+            "E": "Fiil - Devrik - Biçimce olumsuz, anlamca olumsuz - Basit"
+          },
+          "answer": "B",
+          "solution": "Dört eksende tek tek denetlendiğinde: (1) Yüklem **`gözlemledik`** çekimli fiili olduğundan **fiil cümlesi**dir. (2) Yüklem sonda olmayıp `kurulan yeni düzenekte` öbeği yüklemden sonra geldiği için **devrik**tir. (3) Yüklemde olumsuzluk eki bulunmadığı için **biçimce olumlu**, ancak `ne ... ne de` bağlacı `'ikisini de gözlemlemedik'` anlamı doğurduğu için **anlamca olumsuz**dur. (4) Cümlede tek yüklem vardır (`ne ... ne de` yüklemleri değil ad öbeklerini bağlar) ve `kurulan` sıfat-fiili yan cümlecik kurduğu için yapıca **girişik birleşik** cümledir. Doğru yanıt B'dir.",
+          "trapNote": "`ne ... ne de` bağlacını her gördüğünde cümleyi `'bağlı cümle'` saymak büyük bir ÖSYM tuzağıdır; bağlı cümle için bağlacın en az iki ayrı yüklemi birleştirmesi gerekir.",
+          "verifyRef": "verify_trk_07.py::verify_trk_07_13"
+        },
+        {
+          "id": "TRK-07-14",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.7",
+            "KB2.10",
+            "T.O",
+            "E3.7"
+          ],
+          "contextTag": "Biyoloji ve Laboratuvar · Oldurgan ve Ettirgen",
+          "stem": "Aşağıdaki cümlelerde kalın yazılmış ve tamamı `-t / -r` çatı eki almış yüklemlerden hangisi nesnesine göre çatı bakımından diğer dördünden **farklıdır**?",
+          "options": {
+            "A": "Kıyıdaki sığ sulara bırakılan yüzen sensörler, dalga boyunu birkaç dakikada **büyüttü**.",
+            "B": "Biyokimyacı, düşük pH düzeyinde pıhtılaşmayı önleyerek çözeltiyi hızla **soğuttu**.",
+            "C": "Başhekim, yeni protokolün güvenlik özetini nöbetçi asistanlara akşamdan **okuttu**.",
+            "D": "Isı yalıtımı güçlendirilen fırın, numunedeki kalan nemi on dakikada **uçurdu**.",
+            "E": "Hava sirkülasyonunun kesilmesi, kültür kabındaki bakteri kolonilerini erkenden **uyuttu**."
+          },
+          "answer": "C",
+          "solution": "`-r / -t / -dIr` ekleri geçişsiz bir fiili geçişli yaparsa **oldurgan**, zaten geçişli olan bir fiilin geçişlilik derecesini artırıp `'başkasına yaptırma'` anlamı katarsa **ettirgen** çatı oluşur. Ekten önceki gövdelere `'onu'` testi uygulandığında: A (`onu büyü-` ❌ $\\rightarrow$ `onu büyüt-` ✓), B (`onu soğu-` ❌ $\\rightarrow$ `onu soğut-` ✓), D (`onu uç-` ❌ $\\rightarrow$ `onu uçur-` ✓) ve E (`onu uyu-` ❌ $\\rightarrow$ `onu uyut-` ✓) fiilleri geçişsizden geçişliye dönüşen **oldurgan** fiillerdir. C seçeneğindeki **`oku-`** gövdesi ise zaten geçişlidir (`onu oku-` ✓ $\\rightarrow$ `onu okut-` ✓); dolayısıyla **`okuttu`** yüklemi **ettirgen** çatılıdır. Doğru yanıt C'dir.",
+          "trapNote": "Beş yüklemin de `'neyi?'` sorusunu yanıtlaması öğrenciyi hepsinin aynı çatıda olduğunu sanmaya iter; ayrım için mutlaka `-r / -t / -dIr` ekinden önceki gövdeye bakılmalıdır.",
+          "verifyRef": "verify_trk_07.py::verify_trk_07_14"
+        },
+        {
+          "id": "TRK-07-15",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.14",
+            "KB2.16",
+            "T.O",
+            "Veri Okuryazarlığı",
+            "Görsel Okuryazarlık"
+          ],
+          "contextTag": "Bilim Dili Analizi · Çizgi Grafiği",
+          "stem": "Dört farklı düzeydeki Türkçe fen metninde incelenen cümleler içindeki **edilgen yüklem (%)** ve **girişik birleşik cümle (%)** oranları yukarıdaki çizgi grafiğinde gösterilmiştir. Verilen sayısal örüntüler dikkate alındığında aşağıdaki yargılardan hangisi **kesinlikle doğrudur**?",
+          "svgSpec": {
+            "type": "lineChart",
+            "width": 350,
+            "height": 200,
+            "title": "Metin Düzeyine Göre Edilgenlik ve Girişik Birleşik Oranları",
+            "unit": "oran (%)",
+            "categories": [
+              "İlköğretim",
+              "Popüler Bilim",
+              "Lise Ders",
+              "Akademik"
+            ],
+            "minY": 0,
+            "maxY": 80,
+            "stepY": 20,
+            "series": [
+              {
+                "name": "Edilgen Yüklem (%)",
+                "color": "#BE123C",
+                "values": [
+                  12,
+                  24,
+                  42,
+                  60
+                ]
+              },
+              {
+                "name": "Girişik Birleşik (%)",
+                "color": "#1E3A8A",
+                "values": [
+                  20,
+                  38,
+                  50,
+                  56
+                ],
+                "dashed": true
+              }
+            ]
+          },
+          "options": {
+            "A": "Akademik düzeye doğru gidildikçe her iki yapının ardışık geçişlerdeki puan artışları sürekli azalmıştır.",
+            "B": "Edilgen yüklem oranı, dört metin türünün tamamında girişik birleşik cümle oranının altında kalmıştır.",
+            "C": "İlköğretim düzeyinden Akademik düzeye toplam puan artışı girişik birleşik cümlelerde (+48) edilgen yüklemlere (+36) göre daha fazladır.",
+            "D": "Girişik birleşik cümlelerdeki ardışık puan artışları her aşamada azalırken (+18, +12, +6) edilgen yüklem oranı toplamda 5 katına çıkmış ve yalnızca Akademik düzeyde girişik birleşik oranını geride bırakmıştır.",
+            "E": "Popüler Bilim düzeyindeki edilgen yüklem oranı, Akademik düzeydeki değerin tam yarısına (%50) eşittir."
+          },
+          "answer": "D",
+          "solution": "Ardışık farklar hesaplandığında **Edilgen Yüklem (%)** değerleri $12 \\rightarrow 24 \\rightarrow 42 \\rightarrow 60$ için sırasıyla $+12, +18, +18$ artış gösterir; dolayısıyla sürekli azaldığını söyleyen A yanlıştır. **Girişik Birleşik (%)** değerleri $20 \\rightarrow 38 \\rightarrow 50 \\rightarrow 56$ için sırasıyla $+18, +12, +6$ artış gösterir (her aşamada $6$ puan azalır). Toplam değişim Edilgen'de $60 - 12 = +48$ puan (ve $\\frac{60}{12} = 5$ kat), Girişik Birleşik'te ise $56 - 20 = +36$ puandır; bu nedenle sayıları ters veren C yanlıştır. Düzey bazında karşılaştırmada İlköğretim ($12 < 20$), Popüler Bilim ($24 < 38$) ve Lise Ders ($42 < 50$) iken yalnızca **Akademik** düzeyde $60 > 56$ olmuştur; bu nedenle B yanlış, D kesinlikle doğrudur. E'de ise $\\frac{24}{60} = \\frac{2}{5} = \\%40 \\ne \\%50$ olduğundan yanlıştır. Doğru yanıt D'dir.",
+          "trapNote": "`12`'den `24`'e iki kat artış görüldüğü için `24`'ün `60`'ın yarısı olduğu yanılgısına düşülebilir; ayrıca iki serinin toplam puan artışları (`+48` ve `+36`) çapraz okunmamalıdır.",
+          "verifyRef": "verify_trk_07.py::verify_trk_07_15"
+        },
+        {
+          "id": "TRK-07-16",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.19",
+            "KB2.20",
+            "T.O",
+            "T.D",
+            "E3.7"
+          ],
+          "contextTag": "Biyofizik ve Optik · Sarmal Sentez",
+          "stem": "\"Geliştirilen lazer düzeneğinin hakkını veren ekip, ışığı ince bir yarıktan geçirerek kırınım desenini ekranda gözlemledi.\"\nBu cümle sarmal dil bilgisi yaklaşımıyla çözümlendiğinde aşağıdaki yargılardan hangisi **yanlıştır**?",
+          "options": {
+            "A": "Cümlede hem isim-fiil hem sıfat-fiil hem de zarf-fiil olmak üzere üç farklı türde fiilimsi kullanılmıştır.",
+            "B": "'hakkını' sözcüğünde ünsüz türemesi, 'ışığı' sözcüğünde ünsüz yumuşaması, 'Geliştirilen' sözcüğünde ise ünsüz benzeşmesi gerçekleşmiştir.",
+            "C": "Cümlenin öznesi ('Geliştirilen lazer düzeneğinin hakkını veren ekip'), içinde isim tamlaması ve sıfat-fiil grubu barındıran bölünmez bir söz öbeğidir.",
+            "D": "'kırınım desenini' öbeği belirtili nesne, 'ekranda' sözcüğü dolaylı tümleçtir; 'ışığı ince bir yarıktan geçirerek' bölümü ise yükleme 'nasıl?' sorusuyla bağlanan tek bir zarf tümlecidir.",
+            "E": "Temel yüklem olan 'gözlemledi' fiili öznesine göre etken, nesnesine göre geçişlidir; 'geçirerek' fiilimsisi ise geçişsiz bir kökten oldurgan çatıyla türemiştir."
+          },
+          "answer": "A",
+          "solution": "Cümledeki fiilimsiler tarandığında **`Geliştirilen`** (sıfat-fiil), **`veren`** (sıfat-fiil) ve **`geçirerek`** (zarf-fiil) bulunur; buna karşılık **`isim-fiil` (`-mA / -mAk / -Iş`) yoktur** (`kırınım` sözcüğü fiilden isim yapım eki `-ım` ile türemiş kalıcı terimdir). Bu nedenle üç farklı türde fiilimsi bulunduğunu söyleyen A **yanlıştır**. B'de `hak-k-ı` (ünsüz türemesi), `ışık-ı` $\\rightarrow$ `ışığı` (ünsüz yumuşaması) ve `geliş-dir-il-en` $\\rightarrow$ `geliştirilen` (ünsüz benzeşmesi) doğrudur. C'de özne (`...lazer düzeneğinin hakkını veren ekip`) zincirleme ad tamlaması ve sıfat-fiil grubunu içeren bölünmez öbektir. D'deki öge bölünmesi (`kırınım desenini` = belirtili nesne, `ekranda` = dolaylı tümleç, `ışığı ince bir yarıktan geçirerek` = zarf tümleci) tam doğrudur. E'de `gözlemledi` etken-geçişli, `geç-` $\\rightarrow$ `geçir-` ise oldurgandır. Doğru yanıt A'dır.",
+          "trapNote": "`kırınım` sözcüğünü isim-fiil sanmak veya `ince bir yarıktan` ifadesini `geçirerek` zarf-fiilinden ayırıp temel yüklemin dolaylı tümleci saymak en kritik iki tuzaktır.",
+          "verifyRef": "verify_trk_07.py::verify_trk_07_16"
+        },
+        {
+          "id": "TRK-07-17",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.16",
+            "KB2.19",
+            "T.Y",
+            "E3.7"
+          ],
+          "contextTag": "Malzeme Bilimi · Bağımlı Sıralı Yapı",
+          "stem": "Aşağıdaki cümlelerin hangisinde **öge ortaklığı bulunan bağımlı sıralı** bir cümle kurulurken **herhangi bir anlatım bozukluğu oluşmamıştır**?",
+          "options": {
+            "A": "Yeni alaşımın esnekliğini test ettik, düşük sıcaklıkta kırılmadı.",
+            "B": "Araştırmacılar, yüksek basınçlı hücreyi titizlikle kapattı; sıcaklık değişimini sabaha kadar kaydetti.",
+            "C": "Numune önce etüvde kurutuldu, ardından tartı cihazında kütle ölçümünü yaptı.",
+            "D": "Dış ortam sıcaklığı hızla düştü, laboratuvardaki otomatik ısıtıcı devreye girdi.",
+            "E": "Ekip, yeni ölçüm yöntemine güvendi; kongredeki sunumda da tüm gücüyle savundu."
+          },
+          "answer": "B",
+          "solution": "A'da ikinci cümlede **`[alaşım]`** öznesi eksiktir (`esnekliğini` ikinci yükleme bağlanamaz). C'de `kurutuldu` (edilgen) ve `yaptı` (etken) arasında **çatı uyuşmazlığı** ve özne eksikliği vardır. D cümlesi dil bilgisel açıdan doğrudur ancak birinci (`Dış ortam sıcaklığı`) ve ikinci (`laboratuvardaki otomatik ısıtıcı`) cümlelerin hiçbir ortak ögesi bulunmadığı için **bağımsız sıralı**dır. E'de `yeni ölçüm yöntemine` dolaylı tümleci `savundu` fiiline uymadığından **`[yöntemi]`** belirtili nesnesi eksiktir. B seçeneğinde ise iki yüklem (`kapattı`, `kaydetti`) noktalı virgülle sıralanmıştır, ikisi de etken-geçişlidir ve **`Araştırmacılar`** öznesi her iki cümleye de sorunsuz ortak öge olarak bağlanır. Doğru yanıt B'dir.",
+          "trapNote": "Bağımlı sıralı sorularda yalnızca cümlenin hatasız olmasına bakmak yetmez (D hatasız ama bağımsızdır); ayrıca ortak öge izlenimi veren C, A ve E'deki gizli uyumsuzluklar denenmelidir.",
+          "verifyRef": "verify_trk_07.py::verify_trk_07_17"
+        },
+        {
+          "id": "TRK-07-18",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.16",
+            "KB2.20",
+            "T.O",
+            "T.D",
+            "Dürüstlük"
+          ],
+          "contextTag": "Biyoinformatik · Sarmal Öncül Denetimi",
+          "stem": "\"(I) Genetik dizileme cihazlarının ürettiği ham veriler, temizlenmeden modele aktarıldığında hatalı sonuçlar doğurur. (II) Araştırmacılardan ikisi, bu durumu fark ederek yeni bir filtreleme adımı planladı. (III) Geliştirilen algoritma, eski sürüme göre gürültüyü azaltıp işlem süresini kısaltan önemli bir yenilikti. (IV) Yine de ekibin son raporunu okuyan herkes, doğrulama eşiğinin yükseltilmesini zorunlu görüyor.\"\nBu parçayla ilgili aşağıdaki öncüllerden hangileri **doğrudur**?\nI. (I). cümlede '-dAn' eki bir zarf-fiil ekinin yapısında ('temizlenmeden') bulunurken (II). cümlede belirtili isim tamlamasının tamlayanı yerine ('Araştırmacılardan ikisi') kullanılmıştır.\nII. (III). cümle yüklemin türüne göre bir isim cümlesidir ve yükleminde ek-fiil ('yenilikti') görev almıştır.\nIII. (IV). cümledeki 'yükseltilmesini' sözcüğü hem edilgenlik eki hem isim-fiil eki almıştır; cümlenin yüklemi olan 'görüyor' sözcüğünde ise ünlü daralması vardır.\nIV. (I). ve (IV). cümlelerin yüklemleri etken-geçişli fiillerdir; (II). cümledeki 'planladı' yükleminde ise herhangi bir ses olayı yoktur.",
+          "options": {
+            "A": "I ve II",
+            "B": "II ve III",
+            "C": "I, II ve IV",
+            "D": "I, III ve IV",
+            "E": "II, III ve IV"
+          },
+          "answer": "C",
+          "solution": "Öncüller tek tek doğrulandığında: **I doğrudur** (`temizlen-meden` zarf-fiil, `Araştırmacılardan ikisi` = `araştırmacıların ikisi` tamlayan işlevli `-dAn`). **II doğrudur** (`yenilik` isim + `-di` $\\rightarrow$ `-ti` ek-fiil ve ünsüz benzeşmesi; yüklemin türü isimdir). **III yanlıştır**: `yükselt-il-me-si-n-i` sözcüğünde hem edilgenlik (`-il-`) hem isim-fiil (`-me-`) eki vardır ancak `görüyor` (`gör-` + `ü` + `yor`) fiili ünsüzle bittiğinden **ünlü daralması yoktur** (aradaki `ü` yardımcı ünlüdür). **IV doğrudur**: `doğurur` (`neyi? hatalı sonuçlar`) ve `görüyor` (`neyi? ...yükseltilmesini`) etken-geçişlidir; `plan + la + dı` sözcüğünde hiçbir ses olayı gerçekleşmemiştir. Doğru yanıt C (`I, II ve IV`) seçeneğidir.",
+          "trapNote": "III. öncülün ilk yarısının doğru olması (`yükseltilmesini` çözümlemesi) öğrencinin ikinci yarıdaki `'görüyor'` daralma hatasını gözden kaçırmasına yol açan klasik iki parçalı tuzaktır.",
+          "verifyRef": "verify_trk_07.py::verify_trk_07_18"
+        }
+      ]
+    }
+  ],
+  "openEnded": [
+    {
+      "id": "TRK-07-OE1",
+      "title": "Sarmal Metin Düzenleme: Ham Taslaktan Akademik Bilim Paragrafına",
+      "tymmCodes": [
+        "KB2.14",
+        "KB2.16",
+        "KB2.19",
+        "T.O",
+        "T.D",
+        "T.Y",
+        "Veri Okuryazarlığı",
+        "Sorumluluk"
+      ],
+      "totalPoints": 12,
+      "context": "Bir kimya mühendisliği dergisi, karbon yakalama membranlarını tanıtan **Ham Taslak** metinlerle editör tarafından düzeltilmiş **Editörlü Metin** sürümlerini her 200 sözcükte ölçülen dört dil bilgisi göstergesi açısından karşılaştırmış ve yukarıdaki grafiği oluşturmuştur.\n\nİncelenen Ham Taslak kesiti şöyledir:\n**(1)** Membran gözeneklerinin hakkını veren bu düzenekte, baca gazı süzülüp basınç farkını deney boyunca izledi.\n**(2)** Araştırma ekibi hem kimyasal hem basınç dayanımını test etti ve membrana güvenip yüksek akıda destekledi.\n**(3)** Seçilen gözenek yapısı, enerji kaybını düşürerek tesisin işleyiş hızını yükseltiyor ve çalışma şeklini sadeleştirerek bakım maliyetini azaltıyor.",
+      "svgSpec": {
+        "type": "groupedBarChart",
+        "width": 355,
+        "height": 205,
+        "title": "Ham Taslak ve Editörlü Metin Sözdizimsel Göstergeleri",
+        "unit": "adet / 200 sözcük",
+        "categories": [
+          "Edilgen Yük.",
+          "Fiilimsi",
+          "Çatı Hatası",
+          "Öge/Tam. Hat."
+        ],
+        "maxY": 20,
+        "stepY": 5,
+        "series": [
+          {
+            "name": "Ham Taslak",
+            "color": "#475569",
+            "values": [
+              8,
+              12,
+              6,
+              4
+            ]
+          },
+          {
+            "name": "Editörlü Metin",
+            "color": "#BE123C",
+            "values": [
+              12,
+              18,
+              1,
+              1
+            ]
+          }
+        ]
+      },
+      "parts": [
+        {
+          "label": "a",
+          "prompt": "Grafik verilerine dayanarak Ham Taslak'tan Editörlü Metin'e geçildiğinde (i) doğru işlevsel yapıların (edilgen yüklem + fiilimsi) toplamındaki oransal artışı, (ii) toplam yapısal hata (çatı hatası + öge/tamlama hatası) sayısındaki oransal azalışı kesir ve yüzde olarak hesaplayınız.",
+          "points": 3
+        },
+        {
+          "label": "b",
+          "prompt": "(1) numaralı cümledeki çatı uyuşmazlığını ve (2) numaralı cümledeki tamlama yanlışlığı ile öge eksikliğini ayrı ayrı adlandırınız; ardından her iki cümleyi de dil bilgisel açıdan kusursuz biçimde yeniden yazınız.",
+          "points": 3
+        },
+        {
+          "label": "c",
+          "prompt": "(3) numaralı cümleyi ortak özne dahil tüm ögelerine ayırınız ve cümlenin yapısını (bağlı/sıralı/birleşik) bağlacın göreviyle gerekçelendirerek belirtiniz.",
+          "points": 3
+        },
+        {
+          "label": "d",
+          "prompt": "Üç cümleden seçeceğiniz en az üç farklı ses olayını kök-ek çözümlemesiyle gösteriniz; ayrıca (3) numaralı cümledeki 'yükseltiyor' ve 'azaltıyor' fiillerinde ünlü daralması olup olmadığını gerekçesiyle açıklayınız.",
+          "points": 3
+        }
+      ],
+      "rubric": [
+        {
+          "criterion": "a) Grafik Verisinden Kesin Oransal Hesaplama",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "20 -> 30 (+10, 1/2 = %50 artış) ve 10 -> 2 (-8, 4/5 = %80 azalış) sonuçlarını ara toplamlarıyla eksiksiz ve doğru hesaplar."
+            },
+            {
+              "label": "İyi",
+              "points": 2,
+              "descriptor": "Her iki ara toplamı doğru bulur; ancak birinde yüzde veya kesir sadeleştirmesinde küçük işlem/ifade hatası yapar."
+            },
+            {
+              "label": "Kısmi",
+              "points": 1,
+              "descriptor": "Yalnızca tek bir metriği (işlevsel artış veya hata azalışı) doğru hesaplar ya da sadece mutlak farkları (+10, -8) yazar."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "İlgili grafik değerlerini okuyamaz, yanlış kategorileri toplar veya boş bırakır."
+            }
+          ]
+        },
+        {
+          "criterion": "b) Anlatım Bozukluğu Teşhisi ve Yeniden Yazım",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "(1)'deki çatı uyuşmazlığını, (2)'deki tamlama yanlışlığı ve belirtili nesne eksikliğini doğru adlandırır; iki cümleyi de hatasız yeniden yazar."
+            },
+            {
+              "label": "İyi",
+              "points": 2,
+              "descriptor": "Üç hatadan ikisini adlandırıp iki cümleyi doğru düzeltir ya da üç hatayı doğru adlandırıp yeniden yazımda ufak pürüz bırakır."
+            },
+            {
+              "label": "Kısmi",
+              "points": 1,
+              "descriptor": "Yalnızca bir hatayı doğru saptar ve tek cümlede kısmi düzeltme yapar."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Hata türlerini tespit edemez, anlamsız düzeltme yapar veya boş bırakır."
+            }
+          ]
+        },
+        {
+          "criterion": "c) Öge Çözümlemesi ve Cümle Yapısı Gerekçelendirmesi",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "Ortak özneyi, iki zarf tümlecini, iki belirtili nesneyi ve iki yüklemi doğru ayırır; 've' bağlacı nedeniyle bağlı cümle olduğunu gerekçelendirir."
+            },
+            {
+              "label": "İyi",
+              "points": 2,
+              "descriptor": "Ögelerin çoğunu doğru ayırır ve bağlı cümle teşhisini yazar ancak bir fiilimsi öbeğini veya tamlamayı bölme/etiketleme hatası yapar."
+            },
+            {
+              "label": "Kısmi",
+              "points": 1,
+              "descriptor": "Yalnızca yüklemleri ve ortak özneyi belirler; yapı gerekçesini eksik bırakır veya yanlışlıkla yalnızca birleşik yazar."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Öge ayrımını ve cümle yapısını bütünüyle hatalı kurar veya boş bırakır."
+            }
+          ]
+        },
+        {
+          "criterion": "d) Kök-Ek Ses Olayı Analizi ve Daralma Denetimi",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "En az üç farklı ses olayını doğru kök-ek çözümlemesiyle verir ve 'yükseltiyor/azaltıyor' fiillerinde ünlü daralması olmadığını yardımcı ünlü gerekçesiyle kanıtlar."
+            },
+            {
+              "label": "İyi",
+              "points": 2,
+              "descriptor": "En az iki farklı ses olayını doğru çözümler ve ünlü daralması olmadığını doğru gerekçelendirir."
+            },
+            {
+              "label": "Kısmi",
+              "points": 1,
+              "descriptor": "Yalnızca ses olayı örneklerini sayar (kök-ek çözümlemeden) ya da ünlü daralması sorusunu gerekçesiz yanıtlar."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Yanlış ses olayları etiketler, daralma var der veya boş bırakır."
+            }
+          ]
+        }
+      ],
+      "sampleSolution": "a) Doğru işlevsel yapılar (Edilgen Yüklem + Fiilimsi) Ham Taslak'ta $8 + 12 = 20$, Editörlü Metin'de $12 + 18 = 30$'dur; mutlak artış $+10$, oransal artış $\\frac{30 - 20}{20} = \\frac{10}{20} = \\frac{1}{2} = \\%50$'dir. Toplam yapısal hata (Çatı Hatası + Öge/Tamlama Hatası) Ham Taslak'ta $6 + 4 = 10$, Editörlü Metin'de $1 + 1 = 2$'dir; mutlak azalış $-8$, oransal azalış $\\frac{10 - 2}{10} = \\frac{8}{10} = \\frac{4}{5} = \\%80$'dir.\n\nb) (1) numaralı cümlede `süzülüp` zarf-fiili edilgen iken `izledi` yüklemi etken kurulduğundan **çatı uyuşmazlığı** vardır. Düzeltilmiş biçim: \"Membran gözeneklerinin hakkını veren bu düzenekte, baca gazı süzülüp basınç farkı deney boyunca izlendi.\" (2) numaralı cümlede `kimyasal` (sıfat) ile `basınç` (isim) sözcüklerinin ortak `dayanımını` tamlananına bağlanması **tamlama yanlışlığı**dır; ayrıca `membrana` dolaylı tümleci `destekledi` fiiline uymadığından **belirtili nesne eksikliği** vardır. Düzeltilmiş biçim: \"Araştırma ekibi hem kimyasal dayanımını hem de basınç dayanımını test etti ve membrana güvenip onu yüksek akıda destekledi.\"\n\nc) (3) numaralı cümlenin öge dizilişi şöyledir: Ortak Özne (`Seçilen gözenek yapısı`) | 1. Cümle: Zarf Tümleci (`enerji kaybını düşürerek`), Belirtili Nesne (`tesisin işleyiş hızını`), Yüklem (`yükseltiyor`) | Bağlaç (`ve`) | 2. Cümle: Zarf Tümleci (`çalışma şeklini sadeleştirerek`), Belirtili Nesne (`bakım maliyetini`), Yüklem (`azaltıyor`). `ve` bağlacı iki çekimli yüklemi birbirine bağladığı için yapıca ortak özneli **bağlı cümle**dir (ayrıca her iki yargıda fiilimsiler de yer alır).\n\nd) Üçten fazla farklı ses olayı: `hakkını` (`hak-ı-n-ı`: **ünsüz türemesi**), `düzenekte` (`düzenek-de`: **ünsüz benzeşmesi**), `şeklini` (`şekil-i-n-i`: **ünlü düşmesi**), `yükseltiyor` (`yüksek-l-t-i-yor`: **ünsüz düşmesi** `k`), `sadeleştirerek` (`sadeleş-dir-erek`: **ünsüz benzeşmesi**). `yükseltiyor` (`yükselt-` + `i` + `yor`) ve `azaltıyor` (`azalt-` + `ı` + `yor`) fiillerinde gövdeler `-t` ünsüzüyle bittiği için **ünlü daralması yoktur**; araya giren `i` ve `ı` sesleri yardımcı ünlüdür.",
+      "verifyRef": "verify_trk_07.py::verify_trk_07_oe1"
+    }
+  ]
+}

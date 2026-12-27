@@ -1,0 +1,1704 @@
+{
+  "meta": {
+    "bookTitle": "MAARİF 2028 · Hibrit TYT Sayısal + Türkçe Soru Bankası",
+    "subject": "Matematik",
+    "subjectKey": "matematik",
+    "gradeLevels": [
+      9
+    ],
+    "themeNumber": 9,
+    "themeId": "MAT-09",
+    "title": "Geometrik Şekiller I: Üçgenler, Eşlik ve Benzerlik",
+    "accentColor": "#1D4ED8",
+    "accentDark": "#1E3A8A",
+    "pastelBg": "#EFF6FF",
+    "borderColor": "#BFDBFE",
+    "estimatedPages": 10
+  },
+  "pusula": {
+    "learningOutcomes": [
+      {
+        "code": "MAT.9.4.1",
+        "text": "Üçgende iç ve dış açı özelliklerini, üçgen eşitsizliğini ve açı-kenar bağıntılarını muhakeme ederek kullanabilme",
+        "processComponents": [
+          "İkizkenar üçgen zincirlerinde dış açı kuralı ($m(\\widehat{D}) = m(\\widehat{A}) + m(\\widehat{B})$) ile sistematik açı takibi yapar.",
+          "Üçgen eşitsizliğini ($|b-c| < a < b+c$) dar/dik/geniş açılı üçgen koşullarıyla ($a^2 \\lessgtr b^2 + c^2$) birleştirerek tam sayı kenar aralıklarını belirler.",
+          "Ortak kenarlı çoklu üçgen sistemlerinde tüm kısıtların kesişim kümesini sınır kontrolleriyle kurar."
+        ]
+      },
+      {
+        "code": "MAT.9.4.2",
+        "text": "Üçgenlerde eşlik koşullarını (KKK, KAK, AKA) ve yansıma/döndürme dönüşümlerini geometrik ispat ve problemlerde çözümleyebilme",
+        "processComponents": [
+          "Ortak köşeli döndürme ve dik üçgen eşliklerini (KAK, AKA) yardımcı dikme çizimiyle ortaya çıkarır.",
+          "Kâğıt katlama ve en kısa yansıma yolu problemlerini yansıma eşliği üzerinden nicel denklemlere dönüştürür.",
+          "Eşlik koşullarının yeterliliğini (geniş açılı KKA ile dar açılı KKA belirsizliği farkı) karşıt örneklerle sınar."
+        ]
+      },
+      {
+        "code": "MAT.9.4.3",
+        "text": "Üçgenlerde benzerlik koşullarını (AA, KAK, KKK), Temel Orantı (Thales) Teoremi'ni ve benzerlik-çevre-alan ilişkilerini çıkarım yaparak kullanabilme",
+        "processComponents": [
+          "Paralel doğrularla oluşan Temel Orantı ve kelebek (kum saati) benzerliklerini çok adımlı uzunluk hesaplarında uygular.",
+          "Ortak açılı fakat paralel olmayan ters yönlü KAK benzerliklerini ($\\triangle ADE \\sim \\triangle ACB$) kenar oranlarından tespit eder.",
+          "Benzer üçgenlerde çevre, yükseklik ve açıortay oranlarının $k$, alan oranının $k^2$ olduğunu katmanlı alan parçalamalarında kullanır."
+        ]
+      },
+      {
+        "code": "MAT.9.4.4",
+        "text": "Eşlik ve benzerlik modellerini gerçek yaşam dolaylı ölçüm, optik yansıma ve mühendislik tasarım problemlerine uyarlayabilme",
+        "processComponents": [
+          "Düzlem ayna yansıması ve lazer ışını doğrultusu kullanarak doğrudan erişilemeyen yükseklikleri iki konumlu benzerlik sistemiyle hesaplar.",
+          "İç açıortay, yardımcı paralel çizimi ve dik üçgen benzerlik zinciriyle kafes kiriş ve alan paylaşımı modellerini çözer."
+        ]
+      }
+    ],
+    "tymmBadges": {
+      "kb": [
+        "KB2.4",
+        "KB2.10",
+        "KB2.14",
+        "KB2.16",
+        "KB2.18",
+        "KB3.2"
+      ],
+      "alan": [
+        "MAB1",
+        "MAB2",
+        "MAB3",
+        "MAB4"
+      ],
+      "egilim": [
+        "E1.3",
+        "E2.2",
+        "E3.6",
+        "E3.7"
+      ],
+      "sdb": [
+        "SDB1.2",
+        "SDB2.2",
+        "SDB3.3"
+      ],
+      "ede": [
+        "Estetik",
+        "Sorumluluk",
+        "Çalışkanlık"
+      ],
+      "okuryazarlik": [
+        "Görsel Okuryazarlık",
+        "Veri Okuryazarlığı"
+      ]
+    },
+    "keyFormulas": [
+      "Üçgen eşitsizliği ve açı türü: $|b-c| < a < b+c$; ayrıca $m(\\widehat{A}) > 90^\\circ \\iff a^2 > b^2 + c^2$ ve $m(\\widehat{A}) < 90^\\circ \\iff a^2 < b^2 + c^2$.",
+      "Üçgende eşlik koşulları: KKK, KAK ve AKA. Geniş açının karşısındaki kenar en uzun kenar olduğundan geniş açılı KKA da tek üçgen belirler.",
+      "Benzerlik oranı $k$ olan iki üçgende $\\frac{\\text{Çevre}_1}{\\text{Çevre}_2} = \\frac{h_1}{h_2} = k$ ve $\\frac{A_1}{A_2} = k^2$ bağıntıları geçerlidir.",
+      "Temel Orantı (Thales) ve Kelebek Benzerliği: $DE \\parallel BC$ iken $\\frac{|AD|}{|AB|} = \\frac{|AE|}{|AC|} = \\frac{|DE|}{|BC|}$; ayrıca $[BE] \\cap [CD] = \\{K\\}$ ve $MN \\parallel DE \\parallel BC$ ($K \\in MN$) ise $|MN| = \\frac{2|DE|\\cdot|BC|}{|DE|+|BC|}$.",
+      "İç açıortay ve dik üçgende AA benzerliği: $[AD]$ iç açıortay ise $\\frac{|BD|}{|DC|} = \\frac{|AB|}{|AC|}$; dik üçgende $[AH] \\perp [BC]$ ise $|AH|^2 = |BH|\\cdot|HC|$ ve $|AB|^2 = |BH|\\cdot|BC|$."
+    ],
+    "trapNotes": [
+      "Alan oranı benzerlik oranının karesine ($k^2$) eşittir; katmanlı paralel dilimlerde mutlaka tepe köşeden başlayan toplam üçgen alanlarının ($S_1$, $S_1+S_2$, $S_1+S_2+S_3$) karekökü alınmalıdır.",
+      "Üçgende dar/geniş açı kısıtında sınır değerleri ($a^2 = b^2 + c^2$ dik üçgen sınırı ve $a = b+c$ doğrusal sınır) kesin eşitsizlik nedeniyle çözüm kümesine dahil edilmez.",
+      "Ortak bir $\\widehat{A}$ açısına sahip $\\triangle ADE$ ve $\\triangle ABC$ üçgenlerinde $DE$ ile $BC$ paralel olmasa bile $\\frac{|AD|}{|AC|} = \\frac{|AE|}{|AB|}$ sağlanıyorsa ters yönlü KAK benzerliği ($\\triangle ADE \\sim \\triangle ACB$) vardır.",
+      "Çevreleri ve alanları eşit olan iki üçgenin eş olması gerekmez; benzerlik ($\\triangle ABC \\sim \\triangle DEF$) koşulu olmadan yalnızca çevre-alan eşitliği eşlik vermez."
+    ]
+  },
+  "tests": [
+    {
+      "tier": 1,
+      "title": "BASAMAK 1 · HIZLI SÜREÇ GİRİŞİ",
+      "subtitle": "Üçgende Açı Zinciri, Üçgen Eşitsizliği ve Temel Orantı-Alan İlişkisi",
+      "questions": [
+        {
+          "id": "MAT-09-01",
+          "tier": 1,
+          "tymmCodes": [
+            "KB2.4",
+            "MAB1",
+            "E3.7"
+          ],
+          "contextTag": "Üçgende Açı Zinciri",
+          "stem": "Şekildeki $ABC$ üçgeninde $D \\in [BC]$ ve $E \\in [AC]$ noktaları için $|AB| = |AD| = |DE| = |EC|$ eşitlikleri sağlanmaktadır. $m(\\widehat{BAC}) = 104^\\circ$ olduğuna göre, $m(\\widehat{BAD})$ kaç derecedir?",
+          "svgSpec": {
+            "type": "triangleGeom",
+            "title": "İkizkenar Üçgen Açı Zinciri",
+            "width": 320,
+            "height": 175,
+            "polygons": [
+              {
+                "vertices": [
+                  "A",
+                  "B",
+                  "C"
+                ],
+                "fill": "#EFF6FF",
+                "opacity": 0.45
+              },
+              {
+                "vertices": [
+                  "A",
+                  "B",
+                  "D"
+                ],
+                "fill": "#DBEAFE",
+                "opacity": 0.55
+              }
+            ],
+            "vertices": [
+              {
+                "id": "A",
+                "x": 76.2,
+                "y": 49.4,
+                "dx": -2,
+                "dy": -13
+              },
+              {
+                "id": "B",
+                "x": 28.0,
+                "y": 123.6,
+                "dx": -11,
+                "dy": 10
+              },
+              {
+                "id": "C",
+                "x": 292.0,
+                "y": 123.6,
+                "dx": 11,
+                "dy": 10
+              },
+              {
+                "id": "D",
+                "x": 124.5,
+                "y": 123.6,
+                "dx": 0,
+                "dy": 14
+              },
+              {
+                "id": "E",
+                "x": 208.2,
+                "y": 94.8,
+                "dx": 7,
+                "dy": -12
+              }
+            ],
+            "segments": [
+              {
+                "from": "A",
+                "to": "B",
+                "width": 1.8
+              },
+              {
+                "from": "B",
+                "to": "C",
+                "width": 1.8
+              },
+              {
+                "from": "A",
+                "to": "C",
+                "width": 1.8
+              },
+              {
+                "from": "A",
+                "to": "D",
+                "color": "#1D4ED8",
+                "width": 1.6
+              },
+              {
+                "from": "D",
+                "to": "E",
+                "color": "#1D4ED8",
+                "width": 1.6
+              }
+            ],
+            "angleArcs": [
+              {
+                "vertex": "A",
+                "p1": "B",
+                "p2": "D",
+                "r": 21,
+                "label": "?"
+              }
+            ]
+          },
+          "options": {
+            "A": "54",
+            "B": "57",
+            "C": "66",
+            "D": "72",
+            "E": "76"
+          },
+          "answer": "C",
+          "solution": "$m(\\widehat{C}) = x$ diyelim. $|DE| = |EC|$ olduğundan $\\triangle DEC$ ikizkenardır ve $m(\\widehat{EDC}) = x$ olur. $\\triangle DEC$'nin dış açısı olan $m(\\widehat{AED}) = x + x = 2x$ bulunur. $|AD| = |DE|$ olduğundan $\\triangle ADE$ ikizkenardır ve $m(\\widehat{DAE}) = m(\\widehat{AED}) = 2x$ olur. $\\triangle ADC$ üçgeninin dış açısı olarak $m(\\widehat{ADB}) = m(\\widehat{DAC}) + m(\\widehat{C}) = 2x + x = 3x$ elde edilir. $|AB| = |AD|$ olduğundan $m(\\widehat{B}) = m(\\widehat{ADB}) = 3x$ ve $\\triangle ABD$'de $m(\\widehat{BAD}) = 180^\\circ - 6x$ olur. Buna göre $m(\\widehat{BAC}) = m(\\widehat{BAD}) + m(\\widehat{DAE}) = (180^\\circ - 6x) + 2x = 180^\\circ - 4x = 104^\\circ \\Rightarrow 4x = 76^\\circ \\Rightarrow x = 19^\\circ$ bulunur. Sonuç olarak $m(\\widehat{BAD}) = 180^\\circ - 6(19^\\circ) = 180^\\circ - 114^\\circ = 66^\\circ$ elde edilir.",
+          "trapNote": "$\\widehat{ADB}$ dış açısını hesaplarken yalnızca $\\triangle ADE$'ye değil, tüm $\\triangle ADC$ üçgenine bakarak $2x + x = 3x$ yazılmalıdır; $4x$ yazmak sık yapılan bir hatadır.",
+          "verifyRef": "verify_mat_09_01"
+        },
+        {
+          "id": "MAT-09-02",
+          "tier": 1,
+          "tymmCodes": [
+            "KB2.10",
+            "MAB2",
+            "E3.6"
+          ],
+          "contextTag": "Üçgen Eşitsizliği ve Geniş Açı",
+          "stem": "Bir $ABC$ üçgeninde $|AB| = 8\\text{ cm}$, $|AC| = 15\\text{ cm}$ ve $m(\\widehat{BAC}) > 90^\\circ$ olduğu bilinmektedir. Buna göre $|BC|$ kenarının santimetre cinsinden alabileceği tüm tam sayı değerlerinin toplamı kaçtır?",
+          "options": {
+            "A": "100",
+            "B": "108",
+            "C": "117",
+            "D": "123",
+            "E": "135"
+          },
+          "answer": "A",
+          "solution": "$|BC| = x$ olsun. İlk olarak üçgen eşitsizliğine göre $|15 - 8| < x < 15 + 8 \\Rightarrow 7 < x < 23$ sağlanmalıdır. İkinci olarak $m(\\widehat{BAC}) > 90^\\circ$ (geniş açı) koşulu gereği karşı kenarın karesi diğer iki kenarın kareleri toplamından büyük olmalıdır: $x^2 > 8^2 + 15^2 = 64 + 225 = 289 = 17^2$. Pozitif uzunluk için $x > 17$ elde edilir. İki eşitsizliğin kesişimi $17 < x < 23$ olur. Bu aralıktaki tam sayılar $\\{18, 19, 20, 21, 22\\}$ olup toplamları $18 + 19 + 20 + 21 + 22 = 100$ bulunur.",
+          "trapNote": "$x = 17$ değeri $8-15-17$ dik üçgenini ($m(\\widehat{BAC}) = 90^\\circ$) verir; geniş açı kesin eşitsizlik ($>$) gerektirdiğinden $17$ toplama dahil edilmez.",
+          "verifyRef": "verify_mat_09_02"
+        },
+        {
+          "id": "MAT-09-03",
+          "tier": 1,
+          "tymmCodes": [
+            "KB2.14",
+            "MAB1",
+            "Görsel Okuryazarlık"
+          ],
+          "contextTag": "Temel Orantı ve Alan Oranı",
+          "stem": "Şekildeki $ABC$ üçgeninde $D \\in [AB]$, $E \\in [AC]$ ve $DE \\parallel BC$ olmak üzere $2|AD| = 3|DB|$ eşitliği verilmektedir. $A(\\triangle ADE) = 36\\text{ cm}^2$ olduğuna göre, $\\triangle ABC$ ile $\\triangle ADE$ arasında kalan taralı bölgenin alanı kaç $\\text{cm}^2$'dir?",
+          "svgSpec": {
+            "type": "triangleGeom",
+            "title": "Temel Orantı ve Alan Bölgesi",
+            "width": 310,
+            "height": 185,
+            "polygons": [
+              {
+                "vertices": [
+                  "A",
+                  "D",
+                  "E"
+                ],
+                "fill": "#EFF6FF",
+                "opacity": 0.5
+              },
+              {
+                "vertices": [
+                  "D",
+                  "B",
+                  "C",
+                  "E"
+                ],
+                "fill": "#BFDBFE",
+                "opacity": 0.65
+              }
+            ],
+            "vertices": [
+              {
+                "id": "A",
+                "x": 120.7,
+                "y": 24.0,
+                "dx": 0,
+                "dy": -12
+              },
+              {
+                "id": "B",
+                "x": 47.7,
+                "y": 157.0,
+                "dx": -12,
+                "dy": 10
+              },
+              {
+                "id": "C",
+                "x": 262.3,
+                "y": 157.0,
+                "dx": 12,
+                "dy": 10
+              },
+              {
+                "id": "D",
+                "x": 76.9,
+                "y": 103.8,
+                "dx": -13,
+                "dy": -2
+              },
+              {
+                "id": "E",
+                "x": 205.6,
+                "y": 103.8,
+                "dx": 13,
+                "dy": -2
+              }
+            ],
+            "segments": [
+              {
+                "from": "A",
+                "to": "D",
+                "label": "3k",
+                "labelOffset": 12,
+                "width": 1.8
+              },
+              {
+                "from": "D",
+                "to": "B",
+                "label": "2k",
+                "labelOffset": 12,
+                "width": 1.8
+              },
+              {
+                "from": "A",
+                "to": "E",
+                "width": 1.8
+              },
+              {
+                "from": "E",
+                "to": "C",
+                "width": 1.8
+              },
+              {
+                "from": "B",
+                "to": "C",
+                "width": 1.8
+              },
+              {
+                "from": "D",
+                "to": "E",
+                "color": "#1D4ED8",
+                "width": 1.8,
+                "label": "DE // BC",
+                "labelOffset": -10,
+                "labelColor": "#1D4ED8"
+              }
+            ]
+          },
+          "options": {
+            "A": "24",
+            "B": "48",
+            "C": "60",
+            "D": "64",
+            "E": "100"
+          },
+          "answer": "D",
+          "solution": "$2|AD| = 3|DB|$ eşitliğinden $|AD| = 3k$ ve $|DB| = 2k$ yazılabilir; böylece $|AB| = |AD| + |DB| = 5k$ olur. $DE \\parallel BC$ olduğundan yöndeş açılar eşittir ve AA benzerliğine göre $\\triangle ADE \\sim \\triangle ABC$ elde edilir. Benzerlik oranı $\\frac{|AD|}{|AB|} = \\frac{3k}{5k} = \\frac{3}{5}$ olduğundan alanlar oranı benzerlik oranının karesine eşittir: $\\frac{A(\\triangle ADE)}{A(\\triangle ABC)} = \\left(\\frac{3}{5}\\right)^2 = \\frac{9}{25}$. $A(\\triangle ADE) = 36$ yerine yazılırsa $\\frac{36}{A(\\triangle ABC)} = \\frac{9}{25} \\Rightarrow A(\\triangle ABC) = 100\\text{ cm}^2$ bulunur. Taralı bölgenin alanı $A(\\triangle ABC) - A(\\triangle ADE) = 100 - 36 = 64\\text{ cm}^2$ olur.",
+          "trapNote": "Benzerlik oranı olarak $\\frac{|AD|}{|DB|} = \\frac{3}{2}$ yerine $\\frac{|AD|}{|AB|} = \\frac{3}{5}$ alınmalı ve $100$ olan tüm üçgen alanından $36$ çıkarılmalıdır.",
+          "verifyRef": "verify_mat_09_03"
+        }
+      ]
+    },
+    {
+      "tier": 2,
+      "title": "BASAMAK 2 · BAĞLAM, DENEY VE VERİ",
+      "subtitle": "Dolaylı Ölçüm, Eşlik, Ortak Kenar Sınırları, Kelebek ve Ters Yönlü Benzerlik",
+      "questions": [
+        {
+          "id": "MAT-09-04",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.18",
+            "MAB3",
+            "Veri Okuryazarlığı"
+          ],
+          "contextTag": "Optik Yansıma ile Dolaylı Ölçüm",
+          "stem": "Bir harita mühendisi, nehrin karşı kıyısında yatay zemine dik duran bir gözlem kulesinin yüksekliğini ($H$) doğrudan ölçmeden belirlemek için kendi kıyısında yatay düzlem ayna ile iki ölçüm yapıyor. Kule tabanı, ayna konumları ($M_1$ ve $M_2$) ve mühendisin ayak izleri aynı yatay doğru üzerindedir. Aynadan yansıyan ışının gelme ve yansıma açıları eşit olduğuna ve mühendisin göz yüksekliği her iki ölçümde $1,6\\text{ m}$ olduğuna göre, tablodaki verilere göre kulenin yüksekliği $H$ kaç metredir?",
+          "table": {
+            "headers": [
+              "Ölçüm",
+              "Ayna Konumu",
+              "Önceki Konuma Göre Kayma",
+              "Gözlemcinin Aynaya Yatay Uzaklığı",
+              "Göz Yüksekliği"
+            ],
+            "rows": [
+              [
+                "1. Ölçüm",
+                "M1",
+                "Başlangıç (tabandan d m)",
+                "2,0 m",
+                "1,6 m"
+              ],
+              [
+                "2. Ölçüm",
+                "M2",
+                "Kuleden 15 m uzağa (d + 15 m)",
+                "3,2 m",
+                "1,6 m"
+              ]
+            ]
+          },
+          "options": {
+            "A": "16",
+            "B": "20",
+            "C": "24",
+            "D": "25",
+            "E": "30"
+          },
+          "answer": "B",
+          "solution": "Aynadaki gelme ve yansıma açıları eşit olduğundan, kule ile aynanın oluşturduğu dik üçgen ile gözlemci ve aynanın oluşturduğu dik üçgen AA koşulundan benzerdir. 1. ölçümde kule tabanının $M_1$ aynasına uzaklığı $d$ olsun: $\\frac{H}{d} = \\frac{1,6}{2,0} = \\frac{4}{5} \\Rightarrow d = \\frac{5}{4}H$. 2. ölçümde ayna kuleden $15\\text{ m}$ daha uzağa taşındığından kule tabanına uzaklık $d + 15$ olur: $\\frac{H}{d + 15} = \\frac{1,6}{3,2} = \\frac{1}{2} \\Rightarrow d + 15 = 2H$. İlk denklem ikinci denklemde yerine yazılırsa $\\frac{5}{4}H + 15 = 2H \\Rightarrow \\frac{3}{4}H = 15 \\Rightarrow H = 20\\text{ m}$ bulunur. Kontrol: $d = \\frac{5}{4}(20) = 25\\text{ m}$ ve $d + 15 = 40\\text{ m}$ olup $\\frac{20}{25} = \\frac{4}{5}$ ve $\\frac{20}{40} = \\frac{1}{2}$ sağlanır.",
+          "trapNote": "İki denklem çözüldüğünde bulunan $d = 25\\text{ m}$ değeri kulenin yüksekliği değil, birinci ayna konumunun kule tabanına yatay uzaklığıdır.",
+          "verifyRef": "verify_mat_09_04"
+        },
+        {
+          "id": "MAT-09-05",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.14",
+            "MAB2",
+            "Görsel Okuryazarlık"
+          ],
+          "contextTag": "Ortak Köşeli KAK Eşliği",
+          "stem": "Bir köprü maketinin üçgen destek modülünde ortak $C$ köşesine sahip ikizkenar $ABC$ ve $CDE$ üçgenleri $|AC| = |BC|$ ve $|CD| = |CE|$ olacak biçimde yerleştirilmiştir. $m(\\widehat{ACB}) = m(\\widehat{DCE}) = 56^\\circ$ ve $m(\\widehat{ACD}) = 52^\\circ$ olup $[AE]$ ile $[BD]$ gergi telleri $K$ noktasında kesişmektedir. Buna göre şekilde işaretli $m(\\widehat{BKE})$ geniş açısı kaç derecedir?",
+          "svgSpec": {
+            "type": "triangleGeom",
+            "title": "Ortak Köşeli İkizkenar Üçgenler ve KAK Eşliği",
+            "width": 320,
+            "height": 200,
+            "polygons": [
+              {
+                "vertices": [
+                  "A",
+                  "B",
+                  "C"
+                ],
+                "fill": "#EFF6FF",
+                "opacity": 0.65
+              },
+              {
+                "vertices": [
+                  "C",
+                  "D",
+                  "E"
+                ],
+                "fill": "#DBEAFE",
+                "opacity": 0.65
+              }
+            ],
+            "vertices": [
+              {
+                "id": "A",
+                "x": 110.5,
+                "y": 33.4,
+                "dx": -6,
+                "dy": -12
+              },
+              {
+                "id": "B",
+                "x": 30.0,
+                "y": 144.3,
+                "dx": -12,
+                "dy": 4
+              },
+              {
+                "id": "C",
+                "x": 174.4,
+                "y": 164.6,
+                "dx": 0,
+                "dy": 14
+              },
+              {
+                "id": "D",
+                "x": 225.6,
+                "y": 59.7,
+                "dx": 7,
+                "dy": -11
+              },
+              {
+                "id": "E",
+                "x": 290.0,
+                "y": 148.3,
+                "dx": 12,
+                "dy": 4
+              },
+              {
+                "id": "K",
+                "x": 181.4,
+                "y": 78.8,
+                "dx": 4,
+                "dy": -12
+              }
+            ],
+            "segments": [
+              {
+                "from": "C",
+                "to": "A",
+                "width": 1.8
+              },
+              {
+                "from": "C",
+                "to": "B",
+                "width": 1.8
+              },
+              {
+                "from": "A",
+                "to": "B",
+                "width": 1.5,
+                "color": "#475569"
+              },
+              {
+                "from": "C",
+                "to": "D",
+                "width": 1.8
+              },
+              {
+                "from": "C",
+                "to": "E",
+                "width": 1.8
+              },
+              {
+                "from": "D",
+                "to": "E",
+                "width": 1.5,
+                "color": "#475569"
+              },
+              {
+                "from": "A",
+                "to": "E",
+                "color": "#1D4ED8",
+                "width": 1.6,
+                "dashed": true
+              },
+              {
+                "from": "B",
+                "to": "D",
+                "color": "#1D4ED8",
+                "width": 1.6,
+                "dashed": true
+              }
+            ],
+            "angleArcs": [
+              {
+                "vertex": "C",
+                "p1": "B",
+                "p2": "A",
+                "r": 24,
+                "label": "56°"
+              },
+              {
+                "vertex": "C",
+                "p1": "A",
+                "p2": "D",
+                "r": 18,
+                "label": "52°"
+              },
+              {
+                "vertex": "C",
+                "p1": "D",
+                "p2": "E",
+                "r": 24,
+                "label": "56°"
+              },
+              {
+                "vertex": "K",
+                "p1": "B",
+                "p2": "E",
+                "r": 14,
+                "label": "?"
+              }
+            ]
+          },
+          "options": {
+            "A": "108",
+            "B": "112",
+            "C": "116",
+            "D": "120",
+            "E": "124"
+          },
+          "answer": "E",
+          "solution": "$BCD$ ve $ACE$ üçgenlerini karşılaştıralım: $|BC| = |AC|$, $|CD| = |CE|$ ve aralarındaki açılar $m(\\widehat{BCD}) = m(\\widehat{BCA}) + m(\\widehat{ACD}) = 56^\\circ + 52^\\circ = 108^\\circ$ ile $m(\\widehat{ACE}) = m(\\widehat{ACD}) + m(\\widehat{DCE}) = 52^\\circ + 56^\\circ = 108^\\circ$ olarak eşittir. Dolayısıyla KAK eşlik koşuluna göre $\\triangle BCD \\cong \\triangle ACE$ elde edilir. Eşlikten $m(\\widehat{CBD}) = m(\\widehat{CAE}) = \\alpha$ bulunur. $[BD]$ ile $[AC]$'nin kesişim noktasına $M$ diyelim. $\\triangle BMC$ ve $\\triangle AMK$ üçgenlerinde $m(\\widehat{BMC}) = m(\\widehat{AMK})$ (ters açılar) ve $m(\\widehat{CBM}) = m(\\widehat{KAM}) = \\alpha$ olduğundan üçüncü açılar da eşittir: $m(\\widehat{AKB}) = m(\\widehat{BCM}) = 56^\\circ$. $A, K, E$ doğrusal olduğundan $m(\\widehat{BKE}) = 180^\\circ - 56^\\circ = 124^\\circ$ bulunur.",
+          "trapNote": "$m(\\widehat{ACD}) = 52^\\circ$ açısının doğrudan $\\widehat{AKB}$'ye eşit olduğunu sanmak $180^\\circ - 52^\\circ = 128^\\circ$ gibi yanlış sonuçlara götürür; dönme açısı $56^\\circ$'dir.",
+          "verifyRef": "verify_mat_09_05"
+        },
+        {
+          "id": "MAT-09-06",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.10",
+            "MAB2",
+            "E3.7"
+          ],
+          "contextTag": "Çift Üçgende Ortak Kenar Sınırları",
+          "stem": "Bir peyzaj planlamasında ortak $[BC]$ yürüyüş yolu etrafında $ABC$ ve $DBC$ üçgensel yeşil alanları oluşturuluyor. Plan ölçülerine göre $|AB| = 12\\text{ m}$, $|AC| = 15\\text{ m}$, $|DB| = 10\\text{ m}$ ve $|DC| = 11\\text{ m}$'dir. Ayrıca $m(\\widehat{BAC}) < 90^\\circ$ ve $m(\\widehat{BDC}) > 90^\\circ$ koşulları sağlanmaktadır. Buna göre ortak $|BC|$ kenarının metre cinsinden alabileceği kaç farklı tam sayı değeri vardır?",
+          "options": {
+            "A": "3",
+            "B": "4",
+            "C": "5",
+            "D": "6",
+            "E": "7"
+          },
+          "answer": "C",
+          "solution": "$|BC| = x$ olsun. İlk olarak $\\triangle ABC$ üçgeni için üçgen eşitsizliği $|15 - 12| < x < 15 + 12 \\Rightarrow 3 < x < 27$ ve $m(\\widehat{BAC}) < 90^\\circ$ dar açı koşulu $x^2 < 12^2 + 15^2 = 144 + 225 = 369$ verir. $19^2 = 361 < 369 < 400 = 20^2$ olduğundan $x \\le 19$ olmalıdır. İkinci olarak $\\triangle DBC$ üçgeni için üçgen eşitsizliği $|11 - 10| < x < 11 + 10 \\Rightarrow 1 < x < 21$ ve $m(\\widehat{BDC}) > 90^\\circ$ geniş açı koşulu $x^2 > 10^2 + 11^2 = 100 + 121 = 221$ verir. $14^2 = 196 < 221 < 225 = 15^2$ olduğundan $x \\ge 15$ olmalıdır. Tüm koşulların kesişimi $15 \\le x \\le 19$ olup $x \\in \\{15, 16, 17, 18, 19\\}$ şeklinde $5$ farklı tam sayı değeri vardır.",
+          "trapNote": "$\\triangle DBC$'deki üçgen eşitsizliğinden $x < 21$ ($x \\le 20$) elde edilse de $\\triangle ABC$'deki dar açı koşulu ($x^2 < 369$) $x = 20$ değerini eler.",
+          "verifyRef": "verify_mat_09_06"
+        },
+        {
+          "id": "MAT-09-07",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.14",
+            "MAB1",
+            "Görsel Okuryazarlık"
+          ],
+          "contextTag": "Kelebek Benzerliği ve Paralel Kiriş",
+          "stem": "Bir lazer tarama düzeneğinin geometrik kesiti olan şekildeki $ABC$ üçgeninde $D \\in [AB]$, $E \\in [AC]$, $M \\in [DB]$, $N \\in [EC]$ ve $DE \\parallel MN \\parallel BC$'dir. $[BE]$ ile $[CD]$ doğru parçalarının kesişim noktası olan $K$ noktası $[MN]$ üzerindedir. $|DE| = 12\\text{ cm}$ ve $|BC| = 20\\text{ cm}$ olduğuna göre, $|MN| = x$ kaç cm'dir?",
+          "svgSpec": {
+            "type": "triangleGeom",
+            "title": "Kelebek Benzerliği ve Paralel Kiriş",
+            "width": 320,
+            "height": 195,
+            "polygons": [
+              {
+                "vertices": [
+                  "D",
+                  "K",
+                  "E"
+                ],
+                "fill": "#DBEAFE",
+                "opacity": 0.65
+              },
+              {
+                "vertices": [
+                  "B",
+                  "K",
+                  "C"
+                ],
+                "fill": "#EFF6FF",
+                "opacity": 0.7
+              }
+            ],
+            "vertices": [
+              {
+                "id": "A",
+                "x": 131.8,
+                "y": 24.0,
+                "dx": 0,
+                "dy": -12
+              },
+              {
+                "id": "B",
+                "x": 66.0,
+                "y": 165.0,
+                "dx": -12,
+                "dy": 10
+              },
+              {
+                "id": "C",
+                "x": 254.0,
+                "y": 165.0,
+                "dx": 12,
+                "dy": 10
+              },
+              {
+                "id": "D",
+                "x": 92.3,
+                "y": 108.6,
+                "dx": -13,
+                "dy": -3
+              },
+              {
+                "id": "E",
+                "x": 205.1,
+                "y": 108.6,
+                "dx": 13,
+                "dy": -3
+              },
+              {
+                "id": "M",
+                "x": 82.5,
+                "y": 129.8,
+                "dx": -14,
+                "dy": 2
+              },
+              {
+                "id": "N",
+                "x": 223.5,
+                "y": 129.8,
+                "dx": 14,
+                "dy": 2
+              },
+              {
+                "id": "K",
+                "x": 152.9,
+                "y": 129.8,
+                "dx": 0,
+                "dy": -12
+              }
+            ],
+            "segments": [
+              {
+                "from": "A",
+                "to": "B",
+                "width": 1.8
+              },
+              {
+                "from": "A",
+                "to": "C",
+                "width": 1.8
+              },
+              {
+                "from": "B",
+                "to": "C",
+                "label": "20 cm",
+                "labelOffset": 14,
+                "width": 1.8
+              },
+              {
+                "from": "D",
+                "to": "E",
+                "label": "12 cm",
+                "labelOffset": -10,
+                "color": "#1E3A8A",
+                "width": 1.7,
+                "labelColor": "#1E3A8A"
+              },
+              {
+                "from": "M",
+                "to": "N",
+                "label": "MN = x",
+                "labelT": 0.5,
+                "labelOffset": 14,
+                "color": "#1D4ED8",
+                "width": 1.9,
+                "labelColor": "#1D4ED8"
+              },
+              {
+                "from": "B",
+                "to": "E",
+                "color": "#64748B",
+                "width": 1.3,
+                "dashed": true
+              },
+              {
+                "from": "C",
+                "to": "D",
+                "color": "#64748B",
+                "width": 1.3,
+                "dashed": true
+              }
+            ]
+          },
+          "options": {
+            "A": "15",
+            "B": "15,5",
+            "C": "16",
+            "D": "17,5",
+            "E": "18"
+          },
+          "answer": "A",
+          "solution": "$DE \\parallel BC$ olduğundan iç ters açılar eşittir ve kelebek (AA) benzerliğiyle $\\triangle DKE \\sim \\triangle CKB$ elde edilir. Buradan $\\frac{|DK|}{|KC|} = \\frac{|EK|}{|KB|} = \\frac{|DE|}{|BC|} = \\frac{12}{20} = \\frac{3}{5}$ bulunur. $|DK| = 3t$ ve $|KC| = 5t$ dersek $|DC| = 8t$ olur. $\\triangle DBC$ üçgeninde $MK \\parallel BC$ olduğundan Temel Orantı Teoremi uygulanır: $\\frac{|MK|}{|BC|} = \\frac{|DK|}{|DC|} = \\frac{3t}{8t} = \\frac{3}{8} \\Rightarrow |MK| = 20 \\cdot \\frac{3}{8} = \\frac{15}{2} = 7,5\\text{ cm}$. Benzer biçimde $\\triangle EBC$ üçgeninde $KN \\parallel BC$ olduğundan $\\frac{|KN|}{|BC|} = \\frac{|EK|}{|EB|} = \\frac{3}{8} \\Rightarrow |KN| = \\frac{15}{2} = 7,5\\text{ cm}$ olur. Sonuç olarak $|MN| = |MK| + |KN| = 7,5 + 7,5 = 15\\text{ cm}$ bulunur.",
+          "trapNote": "$K$ kesişim noktasından geçen paralelin uzunluğu aritmetik ortalama ($\\frac{12+20}{2} = 16$) değil, harmonik ortalama ($\\frac{2 \\cdot 12 \\cdot 20}{12 + 20} = 15$) verir.",
+          "verifyRef": "verify_mat_09_07"
+        },
+        {
+          "id": "MAT-09-08",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.10",
+            "MAB3",
+            "Veri Okuryazarlığı"
+          ],
+          "contextTag": "Ölçekli Üçgen Makas Analizi",
+          "stem": "Bir mühendislik atölyesinde aynı geometrik oranlara sahip üç benzer üçgen çatı makası ($T_1 \\sim T_2 \\sim T_3$) üretilmiş ve ölçüm değerleri aşağıdaki tabloya kaydedilmiştir. Tablodaki verilere göre $T_2$ üçgeninin alanı ($A_2$) ile $T_3$ üçgeninin çevresinin ($P_3$) sayısal toplamı ($A_2 + P_3$) kaçtır?",
+          "table": {
+            "headers": [
+              "Makas Modeli",
+              "En Uzun Kenar (cm)",
+              "Çevre (cm)",
+              "Alan (cm²)"
+            ],
+            "rows": [
+              [
+                "T1",
+                "25",
+                "60",
+                "150"
+              ],
+              [
+                "T2",
+                "30",
+                "P2",
+                "A2"
+              ],
+              [
+                "T3",
+                "c3",
+                "P3",
+                "294"
+              ]
+            ]
+          },
+          "options": {
+            "A": "251",
+            "B": "264",
+            "C": "288",
+            "D": "300",
+            "E": "324"
+          },
+          "answer": "D",
+          "solution": "$T_1 \\sim T_2$ benzerliğinde karşılıklı en uzun kenarların oranı benzerlik oranını verir: $k_2 = \\frac{30}{25} = \\frac{6}{5}$. Alanlar oranı benzerlik oranının karesine eşit olduğundan $A_2 = 150 \\cdot k_2^2 = 150 \\cdot \\frac{36}{25} = 6 \\cdot 36 = 216\\text{ cm}^2$ bulunur. $T_1 \\sim T_3$ benzerliğinde alanlar oranı $k_3^2 = \\frac{294}{150} = \\frac{49}{25}$ olarak sadeleşir; pozitif benzerlik oranı $k_3 = \\sqrt{\\frac{49}{25}} = \\frac{7}{5}$ elde edilir. Çevreler oranı doğrudan benzerlik oranına eşit olduğundan $P_3 = 60 \\cdot \\frac{7}{5} = 84\\text{ cm}$ bulunur. Böylece $A_2 + P_3 = 216 + 84 = 300$ elde edilir.",
+          "trapNote": "$A_2$ hesaplanırken benzerlik oranının karesini almayı unutmak $150 \\cdot \\frac{6}{5} = 180$ değerine ve yanlış $180 + 84 = 264$ toplamına sürükler.",
+          "verifyRef": "verify_mat_09_08"
+        },
+        {
+          "id": "MAT-09-09",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.14",
+            "MAB2",
+            "Görsel Okuryazarlık"
+          ],
+          "contextTag": "Ortak Açılı Ters Yönlü Benzerlik",
+          "stem": "Şekildeki üçgensel tarım arazisi $ABC$ üzerinde $[AB]$ kenarındaki $D$ vanası ile $[AC]$ kenarındaki $E$ vanası düz bir boru hattıyla birleştirilmiştir. $|AD| = 6\\text{ m}$, $|DB| = 9\\text{ m}$, $|AE| = 5\\text{ m}$, $|EC| = 13\\text{ m}$ ve $|BC| = 21\\text{ m}$ ölçüldüğüne göre, $D - B - C - E - D$ kapalı güzergâhının toplam uzunluğu kaç metredir?",
+          "svgSpec": {
+            "type": "triangleGeom",
+            "title": "Ortak Açılı Ters Yönlü KAK Benzerliği",
+            "width": 315,
+            "height": 190,
+            "polygons": [
+              {
+                "vertices": [
+                  "A",
+                  "D",
+                  "E"
+                ],
+                "fill": "#DBEAFE",
+                "opacity": 0.65
+              },
+              {
+                "vertices": [
+                  "D",
+                  "B",
+                  "C",
+                  "E"
+                ],
+                "fill": "#EFF6FF",
+                "opacity": 0.55
+              }
+            ],
+            "vertices": [
+              {
+                "id": "A",
+                "x": 132.1,
+                "y": 24.0,
+                "dx": 0,
+                "dy": -12
+              },
+              {
+                "id": "B",
+                "x": 44.1,
+                "y": 160.0,
+                "dx": -12,
+                "dy": 10
+              },
+              {
+                "id": "C",
+                "x": 270.9,
+                "y": 160.0,
+                "dx": 12,
+                "dy": 10
+              },
+              {
+                "id": "D",
+                "x": 96.9,
+                "y": 78.4,
+                "dx": -13,
+                "dy": -3
+              },
+              {
+                "id": "E",
+                "x": 170.6,
+                "y": 61.8,
+                "dx": 13,
+                "dy": -3
+              }
+            ],
+            "segments": [
+              {
+                "from": "A",
+                "to": "D",
+                "label": "6",
+                "labelOffset": 11,
+                "width": 1.8
+              },
+              {
+                "from": "D",
+                "to": "B",
+                "label": "9",
+                "labelOffset": 11,
+                "width": 1.8
+              },
+              {
+                "from": "A",
+                "to": "E",
+                "label": "5",
+                "labelOffset": -11,
+                "width": 1.8
+              },
+              {
+                "from": "E",
+                "to": "C",
+                "label": "13",
+                "labelOffset": -12,
+                "width": 1.8
+              },
+              {
+                "from": "B",
+                "to": "C",
+                "label": "21",
+                "labelOffset": 13,
+                "width": 1.8
+              },
+              {
+                "from": "D",
+                "to": "E",
+                "color": "#1D4ED8",
+                "width": 1.8
+              }
+            ],
+            "angleArcs": [
+              {
+                "vertex": "A",
+                "p1": "B",
+                "p2": "C",
+                "r": 18
+              }
+            ]
+          },
+          "options": {
+            "A": "50",
+            "B": "51,4",
+            "C": "52",
+            "D": "54",
+            "E": "56"
+          },
+          "answer": "A",
+          "solution": "Önce kenar uzunluklarını toplayalım: $|AB| = 6 + 9 = 15\\text{ m}$ ve $|AC| = 5 + 13 = 18\\text{ m}$. $\\frac{|AD|}{|AB|} = \\frac{6}{15} = \\frac{2}{5} \\neq \\frac{5}{18} = \\frac{|AE|}{|AC|}$ olduğundan $DE$ ile $BC$ paralel değildir. Ancak ortak $\\widehat{A}$ açısının kollarını ters sırayla oranladığımızda: $\\frac{|AD|}{|AC|} = \\frac{6}{18} = \\frac{1}{3}$ ve $\\frac{|AE|}{|AB|} = \\frac{5}{15} = \\frac{1}{3}$ eşitliği görülür. Ortak $\\widehat{A}$ açısı ve orantılı kollar nedeniyle KAK benzerlik koşulundan $\\triangle ADE \\sim \\triangle ACB$ (benzerlik oranı $k = \\frac{1}{3}$) elde edilir. Buradan $\\frac{|DE|}{|BC|} = \\frac{1}{3} \\Rightarrow |DE| = \\frac{21}{3} = 7\\text{ m}$ bulunur. $D - B - C - E - D$ güzergâhının toplam uzunluğu $|DB| + |BC| + |CE| + |ED| = 9 + 21 + 13 + 7 = 50\\text{ m}$ olur.",
+          "trapNote": "$DE$ ile $BC$'yi paralel varsayıp Thales oranıyla $|DE| = \\frac{6}{15} \\cdot 21 = 8,4\\text{ m}$ hesaplamak $51,4\\text{ m}$ çeldiricisine düşürür.",
+          "verifyRef": "verify_mat_09_09"
+        },
+        {
+          "id": "MAT-09-10",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.16",
+            "MAB1",
+            "E3.7"
+          ],
+          "contextTag": "İç Açıortay ve Benzerlik",
+          "stem": "Bir $ABC$ üçgeninde $[AD]$ iç açıortay ($D \\in [BC]$) olmak üzere $|AB| = 12\\text{ cm}$, $|AC| = 18\\text{ cm}$ ve $|BC| = 25\\text{ cm}$ veriliyor. $[AC]$ kenarı üzerinde $DE \\parallel AB$ olacak biçimde bir $E$ noktası işaretlendiğine göre, $CDE$ üçgeninin çevresi kaç cm'dir?",
+          "options": {
+            "A": "22",
+            "B": "25",
+            "C": "27",
+            "D": "30",
+            "E": "33"
+          },
+          "answer": "E",
+          "solution": "$[AD]$ iç açıortay olduğundan iç açıortay teoremine göre $\\frac{|BD|}{|DC|} = \\frac{|AB|}{|AC|} = \\frac{12}{18} = \\frac{2}{3}$ sağlanır. $|BD| = 2k$ ve $|DC| = 3k$ yazılırsa $|BC| = 5k = 25 \\Rightarrow k = 5$ bulunur; dolayısıyla $|BD| = 10\\text{ cm}$ ve $|DC| = 15\\text{ cm}$ olur. $DE \\parallel AB$ olduğundan AA benzerliğine göre $\\triangle CDE \\sim \\triangle CBA$ elde edilir. Benzerlik oranı $\\frac{|CD|}{|CB|} = \\frac{15}{25} = \\frac{3}{5}$ olup $\\text{Çevre}(\\triangle ABC) = 12 + 18 + 25 = 55\\text{ cm}$'dir. Benzer üçgenlerin çevreleri oranı benzerlik oranına eşit olduğundan $\\text{Çevre}(\\triangle CDE) = \\frac{3}{5} \\cdot 55 = 33\\text{ cm}$ bulunur. (Doğrulama: $|DE| = 12 \\cdot \\frac{3}{5} = 7,2$, $|CE| = 18 \\cdot \\frac{3}{5} = 10,8$ ve $15 + 7,2 + 10,8 = 33\\text{ cm}$.)",
+          "trapNote": "Açıortay oranında $|BD| : |DC| = 2 : 3$ yerine ters oranı kullanmak veya benzerlik oranını $\\frac{2}{5}$ almak $22\\text{ cm}$ çeldiricisini üretir.",
+          "verifyRef": "verify_mat_09_10"
+        }
+      ]
+    },
+    {
+      "tier": 3,
+      "title": "BASAMAK 3 · 2028 ÖSYM TAVAN VE ZENGİNLEŞTİRME",
+      "subtitle": "Yardımcı Çizimle Eşlik, Katlama, Tam Sayı Sayma, Katmanlı Alan ve Kesinlik",
+      "questions": [
+        {
+          "id": "MAT-09-11",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.16",
+            "MAB2",
+            "Görsel Okuryazarlık"
+          ],
+          "contextTag": "Dik Üçgen Eşliği ve Yardımcı Dikme",
+          "stem": "Şekilde $ABC$ ve $ACD$ birer dik üçgendir; $m(\\widehat{ABC}) = m(\\widehat{ACD}) = 90^\\circ$ ve $|AC| = |CD|$ eşitliği verilmektedir. $B, C, K$ noktaları ile $A, D, K$ noktaları kendi aralarında doğrusaldır. $|AB| = 12\\text{ cm}$ ve $|BC| = 4\\text{ cm}$ olduğuna göre, $|CK| = x$ kaç cm'dir?",
+          "svgSpec": {
+            "type": "triangleGeom",
+            "title": "Dik Üçgen Eşliği ve Doğrusal Kesişim",
+            "width": 325,
+            "height": 180,
+            "polygons": [
+              {
+                "vertices": [
+                  "A",
+                  "B",
+                  "C"
+                ],
+                "fill": "#DBEAFE",
+                "opacity": 0.6
+              },
+              {
+                "vertices": [
+                  "A",
+                  "C",
+                  "D"
+                ],
+                "fill": "#EFF6FF",
+                "opacity": 0.55
+              }
+            ],
+            "vertices": [
+              {
+                "id": "A",
+                "x": 39.5,
+                "y": 24.0,
+                "dx": -10,
+                "dy": -10
+              },
+              {
+                "id": "B",
+                "x": 39.5,
+                "y": 150.0,
+                "dx": -11,
+                "dy": 11
+              },
+              {
+                "id": "C",
+                "x": 81.5,
+                "y": 150.0,
+                "dx": 0,
+                "dy": 14
+              },
+              {
+                "id": "D",
+                "x": 207.5,
+                "y": 108.0,
+                "dx": 7,
+                "dy": -12
+              },
+              {
+                "id": "K",
+                "x": 291.5,
+                "y": 150.0,
+                "dx": 11,
+                "dy": 11
+              }
+            ],
+            "rightAngles": [
+              {
+                "vertex": "B",
+                "p1": "A",
+                "p2": "C",
+                "size": 10
+              },
+              {
+                "vertex": "C",
+                "p1": "A",
+                "p2": "D",
+                "size": 10
+              }
+            ],
+            "segments": [
+              {
+                "from": "A",
+                "to": "B",
+                "label": "12",
+                "labelOffset": 13,
+                "width": 1.8
+              },
+              {
+                "from": "B",
+                "to": "C",
+                "label": "4",
+                "labelOffset": 13,
+                "width": 1.8
+              },
+              {
+                "from": "C",
+                "to": "K",
+                "label": "x",
+                "labelOffset": 13,
+                "color": "#1D4ED8",
+                "width": 1.8,
+                "labelColor": "#1D4ED8"
+              },
+              {
+                "from": "A",
+                "to": "C",
+                "width": 1.7,
+                "color": "#1E3A8A"
+              },
+              {
+                "from": "C",
+                "to": "D",
+                "width": 1.7,
+                "color": "#1E3A8A"
+              },
+              {
+                "from": "A",
+                "to": "K",
+                "width": 1.6,
+                "color": "#0F172A"
+              }
+            ]
+          },
+          "options": {
+            "A": "12",
+            "B": "16",
+            "C": "20",
+            "D": "24",
+            "E": "28"
+          },
+          "answer": "C",
+          "solution": "$D$ noktasından $BK$ doğrusuna $[DE] \\perp BK$ ($E \\in [CK]$) yardımcı dikmesini indirelim. $m(\\widehat{ACB}) = \\alpha$ ve $m(\\widehat{BAC}) = \\beta$ dersek $\\alpha + \\beta = 90^\\circ$ olur. $B, C, E$ doğrusal ve $m(\\widehat{ACD}) = 90^\\circ$ olduğundan $m(\\widehat{DCE}) = 180^\\circ - 90^\\circ - \\alpha = \\beta$ ve dik $\\triangle DEC$'de $m(\\widehat{CDE}) = \\alpha$ bulunur. $\\triangle ABC$ ile $\\triangle CED$ üçgenlerinin tüm açıları eşit ve hipotenüsleri $|AC| = |CD|$ olduğundan AKA eşliğine göre $\\triangle ABC \\cong \\triangle CED$ elde edilir. Bu eşlikten $|CE| = |AB| = 12\\text{ cm}$ ve $|DE| = |BC| = 4\\text{ cm}$ bulunur; böylece $|BE| = 4 + 12 = 16\\text{ cm}$ olur. $[DE] \\perp BK$ ve $[AB] \\perp BK$ olduğundan $DE \\parallel AB$ olup $\\triangle KDE \\sim \\triangle KBA$ (Thales) yazılır: $\\frac{|KE|}{|KB|} = \\frac{|DE|}{|AB|} = \\frac{4}{12} = \\frac{1}{3}$. $|KE| = t$ dersek $|KB| = 3t$ ve $|BE| = 2t = 16 \\Rightarrow t = 8\\text{ cm}$ olur. Sonuç olarak $|CK| = |CE| + |EK| = 12 + 8 = 20\\text{ cm}$ bulunur.",
+          "trapNote": "Yardımcı dikme $[DE]$ çizildikten sonra $|BE| = 16$ veya $|BK| = 24$ değerlerini doğrudan $|CK|$ sanmak yaygındır; $|CK| = |CE| + |EK| = 12 + 8 = 20$ alınmalıdır.",
+          "verifyRef": "verify_mat_09_11"
+        },
+        {
+          "id": "MAT-09-12",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.18",
+            "MAB2",
+            "E3.6"
+          ],
+          "contextTag": "Üçgen Katlama ve Yansıma Eşliği",
+          "stem": "$m(\\widehat{B}) = 90^\\circ$, $|AB| = 24\\text{ cm}$ ve $|BC| = 32\\text{ cm}$ olan $ABC$ dik üçgeni biçimindeki bir karton, $C$ köşesi tam olarak $A$ köşesiyle çakışacak biçimde $D \\in [BC]$ ve $E \\in [AC]$ noktalarını birleştiren $[DE]$ doğru parçası boyunca katlanıyor. Katlama sonucunda üst üste gelen çift katlı üçgensel bölgenin alanı ile tek katlı kalan $ABD$ üçgensel bölgesinin alanı arasındaki fark kaç $\\text{cm}^2$'dir?",
+          "options": {
+            "A": "48",
+            "B": "66",
+            "C": "84",
+            "D": "96",
+            "E": "150"
+          },
+          "answer": "B",
+          "solution": "Dik $\\triangle ABC$'de $|AC| = \\sqrt{24^2 + 32^2} = \\sqrt{576 + 1024} = 40\\text{ cm}$ ve toplam alan $A(\\triangle ABC) = \\frac{24 \\cdot 32}{2} = 384\\text{ cm}^2$'dir. $C$ köşesi $A$ köşesiyle çakışacak biçimde katlandığında yansıma eşliği ($\\triangle CDE \\cong \\triangle ADE$) gereği $[DE]$, $[AC]$ hipotenüsünün kenar orta dikmesidir; yani $DE \\perp AC$, $|AE| = |EC| = 20\\text{ cm}$ ve $|AD| = |CD|$ olur. Ortak $\\widehat{C}$ açısı ve dik açılar nedeniyle $\\triangle CED \\sim \\triangle CBA$ (AA) yazılır: $\\frac{|DE|}{24} = \\frac{|CD|}{40} = \\frac{20}{32} = \\frac{5}{8}$. Buradan $|DE| = 15\\text{ cm}$ ve $|CD| = 25\\text{ cm}$ elde edilir; dolayısıyla $|BD| = 32 - 25 = 7\\text{ cm}$ olur (kontrol: $7^2 + 24^2 = 625 = 25^2 = |AD|^2$). Çift katlı bölge $\\triangle ADE \\cong \\triangle CDE$ olup alanı $\\frac{20 \\cdot 15}{2} = 150\\text{ cm}^2$, tek katlı bölge $\\triangle ABD$ olup alanı $\\frac{24 \\cdot 7}{2} = 84\\text{ cm}^2$'dir ($84 + 2 \\cdot 150 = 384$). İki alan arasındaki fark $150 - 84 = 66\\text{ cm}^2$ bulunur.",
+          "trapNote": "Katlama çizgisinin $[BC]$ kenarını ortaladığını ($|BD| = 16$) varsaymak ciddi bir yanılgıdır; katlama çizgisi $[BC]$'yi değil $[AC]$ hipotenüsünü dik ortalar.",
+          "verifyRef": "verify_mat_09_12"
+        },
+        {
+          "id": "MAT-09-13",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.10",
+            "MAB2",
+            "KB3.2"
+          ],
+          "contextTag": "Tam Sayı Kenarlı Dar Açılı Üçgen Sayma",
+          "stem": "Kenar uzunlukları santimetre cinsinden birer tam sayı ve çevresi $24\\text{ cm}$ olan, birbirine eş olmayan kaç farklı **dar açılı** üçgen çizilebilir?",
+          "options": {
+            "A": "4",
+            "B": "5",
+            "C": "6",
+            "D": "7",
+            "E": "8"
+          },
+          "answer": "C",
+          "solution": "Kenar uzunlukları $a \\le b \\le c$ olmak üzere $a + b + c = 24$ ve üçgen eşitsizliği $a + b > c \\iff 24 - c > c \\iff c < 12$, yani $c \\le 11$ sağlanmalıdır. Ayrıca $3c \\ge 24 \\Rightarrow c \\ge 8$ olduğundan $c \\in \\{8, 9, 10, 11\\}$ değerlerini sistematik inceleyelim. Dar açılı üçgen koşulu, en uzun kenar $c$ için $a^2 + b^2 > c^2$ olmasıdır: $c = 8$ için $(8, 8, 8)$: $64 + 64 = 128 > 64$ (dar). $c = 9$ için $(6, 9, 9)$: $36 + 81 = 117 > 81$ (dar) ve $(7, 8, 9)$: $49 + 64 = 113 > 81$ (dar). $c = 10$ için $(4, 10, 10)$: $16 + 100 = 116 > 100$ (dar), $(5, 9, 10)$: $25 + 81 = 106 > 100$ (dar), $(6, 8, 10)$: $36 + 64 = 100$ (dik, elenir), $(7, 7, 10)$: $49 + 49 = 98 < 100$ (geniş, elenir). $c = 11$ için $(2, 11, 11)$: $4 + 121 = 125 > 121$ (dar); $(3, 10, 11)$ ($109 < 121$), $(4, 9, 11)$ ($97 < 121$), $(5, 8, 11)$ ($89 < 121$) ve $(6, 7, 11)$ ($85 < 121$) geniş açılı olduğundan elenir. Toplamda $6$ farklı dar açılı üçgen çizilebilir.",
+          "trapNote": "$(7, 7, 10)$ üçgeninin $49 + 49 = 98 < 100$ nedeniyle geniş açılı olduğunu gözden kaçırmak veya ince ikizkenar $(2, 11, 11)$ üçgeninin dar açılı olduğunu unutmak en yaygın iki hatadır.",
+          "verifyRef": "verify_mat_09_13"
+        },
+        {
+          "id": "MAT-09-14",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.14",
+            "MAB2",
+            "Görsel Okuryazarlık"
+          ],
+          "contextTag": "Katmanlı Paralel Alan Parçalama",
+          "stem": "Şekildeki $ABC$ üçgeninde $D, F \\in [AB]$, $E, G \\in [AC]$ ve $DE \\parallel FG \\parallel BC$ olmak üzere üçgen üç bölgeye ayrılmıştır. Bölgelerin alanları yukarıdan aşağıya doğru $S_1 = 81\\text{ cm}^2$, $S_2 = 144\\text{ cm}^2$ ve $S_3 = 351\\text{ cm}^2$'dir. $|BC| + |DE| = 66\\text{ cm}$ olduğuna göre, ortadaki $|FG|$ doğru parçasının uzunluğu kaç cm'dir?",
+          "svgSpec": {
+            "type": "triangleGeom",
+            "title": "Üç Katmanlı Paralel Alan Bölgeleri",
+            "width": 320,
+            "height": 185,
+            "polygons": [
+              {
+                "vertices": [
+                  "A",
+                  "D",
+                  "E"
+                ],
+                "fill": "#DBEAFE",
+                "opacity": 0.75
+              },
+              {
+                "vertices": [
+                  "D",
+                  "F",
+                  "G",
+                  "E"
+                ],
+                "fill": "#EFF6FF",
+                "opacity": 0.85
+              },
+              {
+                "vertices": [
+                  "F",
+                  "B",
+                  "C",
+                  "G"
+                ],
+                "fill": "#BFDBFE",
+                "opacity": 0.55
+              }
+            ],
+            "vertices": [
+              {
+                "id": "A",
+                "x": 128.0,
+                "y": 26.5,
+                "dx": 0,
+                "dy": -12
+              },
+              {
+                "id": "B",
+                "x": 32.0,
+                "y": 154.5,
+                "dx": -12,
+                "dy": 10
+              },
+              {
+                "id": "C",
+                "x": 288.0,
+                "y": 154.5,
+                "dx": 12,
+                "dy": 10
+              },
+              {
+                "id": "D",
+                "x": 92.0,
+                "y": 74.5,
+                "dx": -13,
+                "dy": -2
+              },
+              {
+                "id": "E",
+                "x": 188.0,
+                "y": 74.5,
+                "dx": 13,
+                "dy": -2
+              },
+              {
+                "id": "F",
+                "x": 68.0,
+                "y": 106.5,
+                "dx": -13,
+                "dy": -1
+              },
+              {
+                "id": "G",
+                "x": 228.0,
+                "y": 106.5,
+                "dx": 13,
+                "dy": -1
+              }
+            ],
+            "segments": [
+              {
+                "from": "A",
+                "to": "B",
+                "width": 1.8
+              },
+              {
+                "from": "A",
+                "to": "C",
+                "width": 1.8
+              },
+              {
+                "from": "B",
+                "to": "C",
+                "width": 1.8,
+                "label": "S3 = 351",
+                "labelOffset": -16,
+                "labelColor": "#1E3A8A"
+              },
+              {
+                "from": "D",
+                "to": "E",
+                "color": "#1D4ED8",
+                "width": 1.7,
+                "label": "S1 = 81",
+                "labelOffset": -16,
+                "labelColor": "#1E3A8A"
+              },
+              {
+                "from": "F",
+                "to": "G",
+                "color": "#1D4ED8",
+                "width": 1.8,
+                "label": "S2 = 144",
+                "labelOffset": -14,
+                "labelColor": "#1E3A8A"
+              }
+            ]
+          },
+          "options": {
+            "A": "24",
+            "B": "27",
+            "C": "28",
+            "D": "30",
+            "E": "33"
+          },
+          "answer": "D",
+          "solution": "$DE \\parallel FG \\parallel BC$ olduğundan $\\triangle ADE \\sim \\triangle AFG \\sim \\triangle ABC$ benzerliği vardır. Benzer üçgenlerin alanları oranı benzerlik oranının karesi olduğundan, $A$ tepesinden başlayan kümülatif üçgen alanları hesaplanmalıdır: $A(\\triangle ADE) = 81 = 9^2$, $A(\\triangle AFG) = 81 + 144 = 225 = 15^2$ ve $A(\\triangle ABC) = 81 + 144 + 351 = 576 = 24^2$. Alanların karekökü karşılıklı tabanların oranını verir: $|DE| : |FG| : |BC| = \\sqrt{81} : \\sqrt{225} : \\sqrt{576} = 9 : 15 : 24 = 3 : 5 : 8$. $|DE| = 3t$, $|FG| = 5t$ ve $|BC| = 8t$ yazılırsa $|BC| + |DE| = 8t + 3t = 11t = 66 \\Rightarrow t = 6\\text{ cm}$ bulunur. Buradan $|FG| = 5t = 5 \\cdot 6 = 30\\text{ cm}$ elde edilir.",
+          "trapNote": "$S_2 = 144 = 12^2$ tam karesine aldanıp $|FG|$ için $\\sqrt{144} = 12$ almak $24\\text{ cm}$ çeldiricisini, $|BC|$ ile $|DE|$'nin ortalamasını almak ise $33\\text{ cm}$ çeldiricisini üretir.",
+          "verifyRef": "verify_mat_09_14"
+        },
+        {
+          "id": "MAT-09-15",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.16",
+            "MAB2",
+            "E3.7"
+          ],
+          "contextTag": "Dik Üçgen Benzerlik Zinciri",
+          "stem": "$ABC$ dik üçgeninde $m(\\widehat{BAC}) = 90^\\circ$ ve $[AH] \\perp [BC]$ ($H \\in [BC]$) olmak üzere $|BH| = 10\\text{ cm}$ ve $|HC| = 40\\text{ cm}$ veriliyor. $H$ noktasından $[AB]$ kenarına indirilen dikmenin ayağı $D$ ($[HD] \\perp [AB]$) ve $[AC]$ kenarına indirilen dikmenin ayağı $E$ ($[HE] \\perp [AC]$) olduğuna göre, $ADE$ üçgeninin alanı kaç $\\text{cm}^2$'dir?",
+          "options": {
+            "A": "50",
+            "B": "60",
+            "C": "64",
+            "D": "72",
+            "E": "80"
+          },
+          "answer": "E",
+          "solution": "Dik $\\triangle ABC$'de $[AH] \\perp [BC]$ olduğundan AA benzerliğiyle $\\triangle BHA \\sim \\triangle AHC$ yazılır: $\\frac{|AH|}{|BH|} = \\frac{|HC|}{|AH|} \\Rightarrow |AH|^2 = 10 \\cdot 40 = 400 \\Rightarrow |AH| = 20\\text{ cm}$ ve $|BC| = 10 + 40 = 50\\text{ cm}$ bulunur. Dik $\\triangle BHA$'da $|AB| = \\sqrt{10^2 + 20^2} = 10\\sqrt{5}\\text{ cm}$, dik $\\triangle AHC$'de $|AC| = \\sqrt{20^2 + 40^2} = 20\\sqrt{5}\\text{ cm}$ olur. Şimdi $\\triangle BHA$ içinde $[HD] \\perp [AB]$ olduğundan $\\triangle HDA \\sim \\triangle BHA$ (AA) gereği $|AD| = \\frac{|AH|^2}{|AB|} = \\frac{400}{10\\sqrt{5}} = 8\\sqrt{5}\\text{ cm}$ elde edilir. Benzer şekilde $\\triangle AHC$ içinde $[HE] \\perp [AC]$ olduğundan $\\triangle HEA \\sim \\triangle AHC$ (AA) gereği $|AE| = \\frac{|AH|^2}{|AC|} = \\frac{400}{20\\sqrt{5}} = 4\\sqrt{5}\\text{ cm}$ bulunur. $m(\\widehat{DAE}) = 90^\\circ$ olduğundan $A(\\triangle ADE) = \\frac{|AD| \\cdot |AE|}{2} = \\frac{(8\\sqrt{5})(4\\sqrt{5})}{2} = \\frac{160}{2} = 80\\text{ cm}^2$ olur. (İkinci yol: $\\triangle ADE \\sim \\triangle ACB$ olup $k = \\frac{|AH|}{|BC|} = \\frac{20}{50} = \\frac{2}{5}$ ve $A(\\triangle ABC) = \\frac{50 \\cdot 20}{2} = 500$ olduğundan $A(\\triangle ADE) = \\frac{4}{25} \\cdot 500 = 80\\text{ cm}^2$.)",
+          "trapNote": "$\\triangle ADE$ ile $\\triangle ABC$ arasındaki benzerlik oranını $\\frac{|BH|}{|BC|} = \\frac{1}{5}$ ya da $\\frac{|AH|}{|HC|} = \\frac{1}{2}$ olarak almak yerine $\\frac{|DE|}{|BC|} = \\frac{|AH|}{|BC|} = \\frac{2}{5}$ alınmalıdır.",
+          "verifyRef": "verify_mat_09_15"
+        },
+        {
+          "id": "MAT-09-16",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.16",
+            "KB3.2",
+            "MAB4"
+          ],
+          "contextTag": "Eşlik ve Benzerlikte Kesinlik Analizi",
+          "stem": "$ABC$ ve $DEF$ birer üçgen olmak üzere aşağıdaki koşullardan hangileri, bu iki üçgenin **her zaman eş** ($\\triangle ABC \\cong \\triangle DEF$) olmasını kesinlikle garanti eder?\nI. $|AB| = |DE|$, $|BC| = |EF|$ ve $m(\\widehat{BAC}) = m(\\widehat{EDF}) = 110^\\circ$\nII. $\\text{Çevre}(\\triangle ABC) = \\text{Çevre}(\\triangle DEF)$ ve $A(\\triangle ABC) = A(\\triangle DEF)$\nIII. $\\triangle ABC \\sim \\triangle DEF$ ve $A(\\triangle ABC) = A(\\triangle DEF)$",
+          "options": {
+            "A": "Yalnız I",
+            "B": "Yalnız III",
+            "C": "I ve II",
+            "D": "I ve III",
+            "E": "I, II ve III"
+          },
+          "answer": "D",
+          "solution": "I. İki kenar ve aralarında olmayan bir açı (KKA) dar açıda belirsizlik doğurabilse de, burada verilen açı $110^\\circ > 90^\\circ$ (geniş açı) olduğundan karşısındaki kenar ($|BC| = |EF|$) üçgenin kesinlikle en uzun kenarıdır. $A$ ile $D$ köşeleri ve $[AB]$ ile $[DE]$ kenarları çakıştırıldığında $C \\neq F$ olsaydı, $\\triangle BCF$ ikizkenar olur ve $\\triangle ABF$'deki dar $\\widehat{AFB}$ açısının bütünleri geniş olacağından $\\triangle BCF$'de iki geniş taban açısı oluşur ki bu imkânsızdır. Dolayısıyla I her zaman eşlik verir (Doğru). II. Çevreleri ve alanları eşit olup eş olmayan üçgenler vardır; örneğin $(29, 29, 40)$ ve $(37, 37, 24)$ ikizkenar üçgenlerinin ikisinin de çevresi $98$ ve alanları sırasıyla $\\frac{40 \\cdot 21}{2} = 420$ ile $\\frac{24 \\cdot 35}{2} = 420$'dir, ancak eş değillerdir (Yanlış). III. $\\triangle ABC \\sim \\triangle DEF$ benzerlik oranı $k > 0$ iken alanlar oranı $k^2 = \\frac{A(\\triangle ABC)}{A(\\triangle DEF)} = 1 \\Rightarrow k = 1$ olur; tüm karşılıklı kenarlar eşit olacağından KKK gereği $\\triangle ABC \\cong \\triangle DEF$ kesinlikle sağlanır (Doğru). Yanıt I ve III'tür.",
+          "trapNote": "\\\"KKA hiçbir zaman eşlik vermez\\\" genellemesi yalnızca dar açılar için geçerlidir; $90^\\circ$ ve üzerindeki açılarda KKA tek bir üçgen belirler.",
+          "verifyRef": "verify_mat_09_16"
+        },
+        {
+          "id": "MAT-09-17",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.16",
+            "MAB2",
+            "E3.6"
+          ],
+          "contextTag": "Yardımcı Paralel ile Alan Sentezi",
+          "stem": "Bir $ABC$ üçgeninde $D \\in [AB]$ ve $E \\in [BC]$ noktaları $\\frac{|AD|}{|DB|} = \\frac{3}{1}$ ve $\\frac{|BE|}{|EC|} = \\frac{2}{3}$ olacak biçimde seçiliyor. $[AE]$ ile $[CD]$ doğru parçaları $K$ noktasında kesişmektedir. $A(\\triangle ABC) = 120\\text{ cm}^2$ olduğuna göre, $EKC$ üçgeninin alanı kaç $\\text{cm}^2$'dir?",
+          "options": {
+            "A": "9",
+            "B": "12",
+            "C": "15",
+            "D": "18",
+            "E": "24"
+          },
+          "answer": "B",
+          "solution": "$|AD| = 3a$, $|DB| = a$ ($|AB| = 4a$) ve $|BE| = 2b$, $|EC| = 3b$ ($|BC| = 5b$) diyelim. $D$ noktasından $[BC]$ kenarına paralel çizilip $[AE]$'yi kestiği nokta $P$ olsun ($DP \\parallel BC$). $\\triangle ABE$ üçgeninde Temel Orantı Teoremi ile $\\frac{|DP|}{|BE|} = \\frac{|AD|}{|AB|} = \\frac{3}{4} \\Rightarrow |DP| = \\frac{3}{4}(2b) = \\frac{3}{2}b$ ve $\\frac{|AP|}{|PE|} = \\frac{|AD|}{|DB|} = \\frac{3}{1}$ elde edilir. Şimdi $DP \\parallel EC$ olduğundan kelebek (AA) benzerliğiyle $\\triangle DKP \\sim \\triangle CKE$ yazılır: $\\frac{|PK|}{|KE|} = \\frac{|DP|}{|EC|} = \\frac{\\frac{3}{2}b}{3b} = \\frac{1}{2}$. $|PK| = m$ ve $|KE| = 2m$ dersek $|PE| = 3m$, buradan $|AP| = 3|PE| = 9m$ ve toplam $|AE| = 9m + 3m = 12m$ bulunur. Öyleyse $\\frac{|KE|}{|AE|} = \\frac{2m}{12m} = \\frac{1}{6}$'dır. Yükseklikleri ortak taban paylaşımından $A(\\triangle AEC) = \\frac{|EC|}{|BC|} \\cdot A(\\triangle ABC) = \\frac{3}{5} \\cdot 120 = 72\\text{ cm}^2$ ve $A(\\triangle EKC) = \\frac{|KE|}{|AE|} \\cdot A(\\triangle AEC) = \\frac{1}{6} \\cdot 72 = 12\\text{ cm}^2$ elde edilir.",
+          "trapNote": "Kelebek benzerliğinden çıkan $\\frac{|PK|}{|KE|} = \\frac{1}{2}$ oranını doğrudan $\\frac{|AK|}{|KE|}$ oranı sanmak $|AP| = 9m$ parçasını atlamaya ve hatalı $A(\\triangle EKC) = 24$ veya $48$ sonucuna götürür.",
+          "verifyRef": "verify_mat_09_17"
+        },
+        {
+          "id": "MAT-09-18",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.18",
+            "MAB3",
+            "E3.7"
+          ],
+          "contextTag": "En Kısa Yansıma Yolu ve Thales Sentezi",
+          "stem": "Düz ve doğrusal bir optik ray hattı ($d$ doğrusu) önünde, $d$'nin aynı tarafında bulunan $A$ lazer kaynağı ile $B$ dedektörünün $d$'ye dik uzaklıkları sırasıyla $|AA'| = 9\\text{ m}$ ve $|BB'| = 15\\text{ m}$'dir ($A', B' \\in d$). Dikme ayakları arasındaki uzaklık $|A'B'| = 32\\text{ m}$'dir. Lazer ışını $A$'dan çıkıp $d$ üzerindeki bir $P$ aynasından yansıyarak $B$'ye en kısa yoldan ulaşıyor. $[A'B']$ üzerinde $A'$ noktasından $20\\text{ m}$ uzaklıktaki $C$ noktasına $d$'ye dik bir optik kapı direği yerleştirildiğinde, yansıyan ışın direğin tepe noktasına tam teğet geçmektedir. Buna göre optik kapı direğinin yüksekliği kaç metredir?",
+          "options": {
+            "A": "6",
+            "B": "7,5",
+            "C": "8",
+            "D": "9",
+            "E": "12"
+          },
+          "answer": "A",
+          "solution": "$A$ noktasının $d$ doğrusuna göre simetriği $A''$ olsun ($|A'A''| = 9\\text{ m}$). Yansıma eşliği ($\\triangle AA'P \\cong \\triangle A''A'P$) gereği $|AP| = |A''P|$ olup $|AP| + |PB| = |A''P| + |PB|$ toplamının en küçük olması $A'', P, B$ noktalarının doğrusal olmasıyla sağlanır (en kısa yol $\\sqrt{32^2 + (9+15)^2} = \\sqrt{1024 + 576} = 40\\text{ m}$). Ters açılar ve dik açılar nedeniyle $\\triangle A''A'P \\sim \\triangle BB'P$ (AA) benzerliği vardır: $\\frac{|A'P|}{|PB'|} = \\frac{|A'A''|}{|BB'|} = \\frac{9}{15} = \\frac{3}{5}$. $|A'P| + |PB'| = 32\\text{ m}$ olduğundan $|A'P| = 12\\text{ m}$ ve $|PB'| = 20\\text{ m}$ bulunur. $C$ noktası $A'$'den $20\\text{ m}$ uzaklıkta olduğundan $P$ ile $B'$ arasındadır ve $|PC| = 20 - 12 = 8\\text{ m}$ olur. Direk $d$'ye dik olduğundan $[BB']$'ye paraleldir; $\\triangle PBB'$ üçgeninde Temel Orantı Teoremi'nden $\\frac{h}{|BB'|} = \\frac{|PC|}{|PB'|} \\Rightarrow \\frac{h}{15} = \\frac{8}{20} = \\frac{2}{5} \\Rightarrow h = 6\\text{ m}$ elde edilir.",
+          "trapNote": "Thales oranında ışının yansıma noktası $P$'den itibaren $|PC| = 8\\text{ m}$ mesafesini almak yerine $|CB'| = 12\\text{ m}$ almak $h = 9\\text{ m}$ çeldiricisini, yansımayı göz ardı etmek ise $12\\text{ m}$ çeldiricisini üretir.",
+          "verifyRef": "verify_mat_09_18"
+        }
+      ]
+    }
+  ],
+  "openEnded": [
+    {
+      "id": "MAT-09-OE1",
+      "title": "Üçgen Çatı Makası Tasarımında Açı-Kenar, Benzerlik ve Kesişim Analizi",
+      "tymmCodes": [
+        "KB2.14",
+        "KB2.18",
+        "MAB2",
+        "MAB3",
+        "Görsel Okuryazarlık"
+      ],
+      "totalPoints": 12,
+      "context": "Bir inşaat mühendisliği ekibi, yatay $BC$ zemini üzerine kurulacak büyük bir üçgen kafes çatı makası ($\\triangle ABC$) tasarlamaktadır. Tasarımda ana yan kirişler $|AB| = 15\\text{ m}$ ve $|AC| = 20\\text{ m}$ uzunluğunda seçilmiştir. Nihai statik modelde (şekilde görüldüğü gibi) $m(\\widehat{BAC}) = 90^\\circ$ alınmakta, $A$ tepe noktasından tabana $[AH] \\perp [BC]$ dik destek kolonu, $[AB]$ üzerindeki $|AD| = 6\\text{ m}$ noktasından tabana paralel $[DE] \\parallel [BC]$ yatay gergi kirişi ve $M$ noktasında kesişen $[BE]$ ile $[CD]$ çapraz telleri eklenmektedir.",
+      "svgSpec": {
+        "type": "triangleGeom",
+        "title": "Üçgen Çatı Makası Mühendislik Modeli",
+        "width": 330,
+        "height": 195,
+        "polygons": [
+          {
+            "vertices": [
+              "A",
+              "D",
+              "E"
+            ],
+            "fill": "#DBEAFE",
+            "opacity": 0.65
+          },
+          {
+            "vertices": [
+              "D",
+              "B",
+              "C",
+              "E"
+            ],
+            "fill": "#EFF6FF",
+            "opacity": 0.5
+          }
+        ],
+        "vertices": [
+          {
+            "id": "A",
+            "x": 127.8,
+            "y": 30.7,
+            "dx": 0,
+            "dy": -13
+          },
+          {
+            "id": "B",
+            "x": 32.0,
+            "y": 158.3,
+            "dx": -12,
+            "dy": 10
+          },
+          {
+            "id": "C",
+            "x": 298.0,
+            "y": 158.3,
+            "dx": 12,
+            "dy": 10
+          },
+          {
+            "id": "H",
+            "x": 127.8,
+            "y": 158.3,
+            "dx": 0,
+            "dy": 14
+          },
+          {
+            "id": "D",
+            "x": 89.5,
+            "y": 81.7,
+            "dx": -13,
+            "dy": -4
+          },
+          {
+            "id": "E",
+            "x": 195.9,
+            "y": 81.7,
+            "dx": 13,
+            "dy": -4
+          },
+          {
+            "id": "M",
+            "x": 149.0,
+            "y": 103.6,
+            "dx": 12,
+            "dy": 4
+          }
+        ],
+        "rightAngles": [
+          {
+            "vertex": "A",
+            "p1": "B",
+            "p2": "C",
+            "size": 10
+          },
+          {
+            "vertex": "H",
+            "p1": "A",
+            "p2": "C",
+            "size": 10
+          }
+        ],
+        "segments": [
+          {
+            "from": "A",
+            "to": "D",
+            "label": "6 m",
+            "labelOffset": 14,
+            "width": 1.8
+          },
+          {
+            "from": "D",
+            "to": "B",
+            "label": "9 m",
+            "labelOffset": 14,
+            "width": 1.8
+          },
+          {
+            "from": "A",
+            "to": "C",
+            "label": "20 m",
+            "labelT": 0.62,
+            "labelOffset": -13,
+            "width": 1.8
+          },
+          {
+            "from": "B",
+            "to": "C",
+            "label": "25 m",
+            "labelT": 0.68,
+            "labelOffset": 14,
+            "width": 1.8
+          },
+          {
+            "from": "A",
+            "to": "H",
+            "color": "#475569",
+            "width": 1.4,
+            "dashed": true
+          },
+          {
+            "from": "D",
+            "to": "E",
+            "color": "#1D4ED8",
+            "width": 1.8
+          },
+          {
+            "from": "B",
+            "to": "E",
+            "color": "#1E3A8A",
+            "width": 1.3,
+            "dashed": true
+          },
+          {
+            "from": "C",
+            "to": "D",
+            "color": "#1E3A8A",
+            "width": 1.3,
+            "dashed": true
+          }
+        ]
+      },
+      "parts": [
+        {
+          "label": "a",
+          "prompt": "Ön tasarım aşamasında $|AB| = 15\\text{ m}$ ve $|AC| = 20\\text{ m}$ sabit tutularak $m(\\widehat{BAC}) > 90^\\circ$ (geniş açılı) bir alternatif değerlendiriliyor. Bu durumda $|BC|$ taban kirişinin metre cinsinden alabileceği en küçük ve en büyük tam sayı değerlerini ve toplam kaç farklı tam sayı değeri alabileceğini gerekçesiyle bulunuz.",
+          "points": 3
+        },
+        {
+          "label": "b",
+          "prompt": "Nihai modelde $m(\\widehat{BAC}) = 90^\\circ$ ve $|BC| = 25\\text{ m}$ alındığında, $[AH] \\perp [BC]$ ($H \\in [BC]$) destek kolonu için $\\triangle BHA \\sim \\triangle BAC$ ve $\\triangle AHC \\sim \\triangle BAC$ benzerliklerini (AA) kullanarak $|BH|$, $|HC|$ ve $|AH|$ uzunluklarını hesaplayınız.",
+          "points": 3
+        },
+        {
+          "label": "c",
+          "prompt": "$|AD| = 6\\text{ m}$ ve $DE \\parallel BC$ ($E \\in [AC]$) olmak üzere, Temel Orantı Teoremi ve benzerlik-alan bağıntısını kullanarak $|DE|$ uzunluğunu, $A(\\triangle ADE)$ alanını ve $DE$ ile $BC$ arasında kalan alt bölgenin alanını bulunuz.",
+          "points": 3
+        },
+        {
+          "label": "d",
+          "prompt": "$[BE]$ ve $[CD]$ çapraz gergi tellerinin kesişim noktası $M$ olmak üzere, kelebek benzerliği ($\\triangle DME \\sim \\triangle CMB$) yardımıyla $\\frac{|DM|}{|MC|}$ oranını ve $M$ noktasının $[BC]$ tabanına olan dik uzaklığını ($h_M$) hesaplayınız.",
+          "points": 3
+        }
+      ],
+      "rubric": [
+        {
+          "criterion": "1. Üçgen Eşitsizliği ve Geniş Açı Sınır Analizi (a şıkkı)",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "$5 < |BC| < 35$ ile $|BC|^2 > 15^2 + 20^2 = 625 \\Rightarrow |BC| > 25$ eşitsizliklerini birleştirir; en küçük $26\\text{ m}$, en büyük $34\\text{ m}$ ve toplam $9$ tam sayı değeri olduğunu eksiksiz gösterir."
+            },
+            {
+              "label": "Kısmi",
+              "points": 1,
+              "descriptor": "Üçgen eşitsizliğini veya geniş açı koşulundan yalnızca birini doğru yazar ya da sınır değerlerinden ($25$ veya $35$) birini yanlışlıkla dahil eder."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Üçgen eşitsizliği ve açı-kenar ilişkisini kuramaz."
+            }
+          ]
+        },
+        {
+          "criterion": "2. Dik Üçgende AA Benzerliği ile İzdüşüm ve Yükseklik (b şıkkı)",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "AA benzerliklerini gerekçelendirerek $|BH| = 9\\text{ m}$, $|HC| = 16\\text{ m}$ ve $|AH| = 12\\text{ m}$ değerlerinin tamamını doğru hesaplar."
+            },
+            {
+              "label": "Kısmi",
+              "points": 2,
+              "descriptor": "Benzerlik oranlarını doğru kurar ancak $|BH|, |HC|, |AH|$ uzunluklarından birinde işlem hatası yapar."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Dik üçgen benzerlik bağıntılarını kuramaz."
+            }
+          ]
+        },
+        {
+          "criterion": "3. Temel Orantı ve Benzerlik-Alan İlişkisi (c şıkkı)",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "$k = \\frac{6}{15} = \\frac{2}{5}$ oranıyla $|DE| = 10\\text{ m}$, $A(\\triangle ABC) = 150\\text{ m}^2$, $A(\\triangle ADE) = 24\\text{ m}^2$ ve alt bölge alanını $126\\text{ m}^2$ olarak tam hesaplar."
+            },
+            {
+              "label": "Kısmi",
+              "points": 1,
+              "descriptor": "$|DE| = 10\\text{ m}$ değerini doğru bulur ancak alan oranında $k^2$ yerine $k$ kullanır veya çıkarma adımını eksik bırakır."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Benzerlik oranını ve alan hesabını doğru kuramaz."
+            }
+          ]
+        },
+        {
+          "criterion": "4. Kelebek Benzerliği ve Kesişim Yüksekliği (d şıkkı)",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "$\\frac{|DM|}{|MC|} = \\frac{2}{5}$ oranını, $DE$ ile $BC$ arası dik mesafeyi $\\frac{36}{5} = 7,2\\text{ m}$ ve $h_M = \\frac{5}{7} \\cdot \\frac{36}{5} = \\frac{36}{7}\\text{ m}$ değerini hatasız hesaplar."
+            },
+            {
+              "label": "Kısmi",
+              "points": 1,
+              "descriptor": "Kelebek benzerliğinden $\\frac{|DM|}{|MC|} = \\frac{2}{5}$ oranını doğru bulur ancak $h_M$ yüksekliğini hesaplarken toplam $12\\text{ m}$ yerine $7,2\\text{ m}$ bandını ayırt edemez."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Kelebek benzerliğini ve yükseklik orantısını kuramaz."
+            }
+          ]
+        }
+      ],
+      "sampleSolution": "a) $|BC| = x$ olsun. Üçgen eşitsizliğinden $|20 - 15| < x < 20 + 15 \\Rightarrow 5 < x < 35$ elde edilir. $m(\\widehat{BAC}) > 90^\\circ$ geniş açı koşulu gereği $x^2 > 15^2 + 20^2 = 225 + 400 = 625 = 25^2 \\Rightarrow x > 25$ olmalıdır. İki koşulun kesişimi $25 < x < 35$ olup tam sayı değerleri $\\{26, 27, 28, 29, 30, 31, 32, 33, 34\\}$ kümesidir. Dolayısıyla en küçük değer $26\\text{ m}$, en büyük değer $34\\text{ m}$ ve toplam $34 - 26 + 1 = 9$ farklı tam sayı değeri vardır.\nb) Dik $\\triangle ABC$'de $m(\\widehat{B}) + m(\\widehat{C}) = 90^\\circ$ ve $[AH] \\perp [BC]$ olduğundan $m(\\widehat{BAH}) = m(\\widehat{C})$ ve $m(\\widehat{CAH}) = m(\\widehat{B})$ olur. Böylece AA benzerliğinden $\\triangle BHA \\sim \\triangle BAC$ ve $\\triangle AHC \\sim \\triangle BAC$ elde edilir. $\\frac{|BH|}{|AB|} = \\frac{|AB|}{|BC|} \\Rightarrow |BH| = \\frac{15^2}{25} = \\frac{225}{25} = 9\\text{ m}$ ve $|HC| = 25 - 9 = 16\\text{ m}$ (veya $\\frac{20^2}{25} = 16\\text{ m}$) bulunur. Ayrıca $\\triangle BHA \\sim \\triangle AHC$ benzerliğinden $\\frac{|AH|}{|BH|} = \\frac{|HC|}{|AH|} \\Rightarrow |AH|^2 = 9 \\cdot 16 = 144 \\Rightarrow |AH| = 12\\text{ m}$ elde edilir.\nc) $DE \\parallel BC$ olduğundan $\\triangle ADE \\sim \\triangle ABC$ (AA) olup benzerlik oranı $k = \\frac{|AD|}{|AB|} = \\frac{6}{15} = \\frac{2}{5}$'tir. Temel Orantı Teoremi ile $|DE| = \\frac{2}{5} \\cdot |BC| = \\frac{2}{5} \\cdot 25 = 10\\text{ m}$ bulunur. Büyük üçgenin alanı $A(\\triangle ABC) = \\frac{15 \\cdot 20}{2} = 150\\text{ m}^2$ olup alanlar oranı $k^2 = \\frac{4}{25}$ olduğundan $A(\\triangle ADE) = \\frac{4}{25} \\cdot 150 = 24\\text{ m}^2$ olur. $DE$ ile $BC$ arasında kalan alt bölgenin alanı $150 - 24 = 126\\text{ m}^2$ bulunur.\nd) $DE \\parallel BC$ olduğundan iç ters açılar eşittir ve kelebek (AA) benzerliğiyle $\\triangle DME \\sim \\triangle CMB$ yazılır. Buradan $\\frac{|DM|}{|MC|} = \\frac{|DE|}{|BC|} = \\frac{10}{25} = \\frac{2}{5}$ elde edilir. $\\triangle ADE$'nin $[DE]$ kenarına ait yüksekliği $h_1 = k \\cdot |AH| = \\frac{2}{5} \\cdot 12 = \\frac{24}{5} = 4,8\\text{ m}$ olduğundan, $DE$ ile $BC$ paralelleri arasındaki dik mesafe $12 - \\frac{24}{5} = \\frac{36}{5} = 7,2\\text{ m}$'dir. Benzer $\\triangle DME$ ve $\\triangle CMB$ üçgenlerinin karşılıklı yükseklikleri de $2 : 5$ oranında olup toplamları $\\frac{36}{5}\\text{ m}$ olduğundan, $M$'nin $[BC]$ tabanına dik uzaklığı $h_M = \\frac{5}{2 + 5} \\cdot \\frac{36}{5} = \\frac{36}{7}\\text{ m}$ olarak bulunur.",
+      "verifyRef": "verify_mat_09_oe1"
+    }
+  ]
+}

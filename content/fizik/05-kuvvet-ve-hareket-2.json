@@ -1,0 +1,1488 @@
+{
+  "meta": {
+    "bookTitle": "MAARİF 2028 · Hibrit TYT Sayısal + Türkçe Soru Bankası",
+    "subject": "Fizik",
+    "subjectKey": "fizik",
+    "gradeLevels": [
+      10
+    ],
+    "themeNumber": 5,
+    "themeId": "FIZ-05",
+    "title": "Kuvvet ve Hareket II: 1 Boyutta Sabit İvmeli Hareket",
+    "accentColor": "#0369A1",
+    "accentDark": "#0C4A6E",
+    "pastelBg": "#F0F9FF",
+    "borderColor": "#BAE6FD",
+    "estimatedPages": 7
+  },
+  "pusula": {
+    "learningOutcomes": [
+      {
+        "code": "FİZ.10.1.1",
+        "text": "Bir boyutta sabit hızlı ve sabit ivmeli hareketi konum, hız, ivme ve zaman değişkenleri arasındaki matematiksel modellerle çözümleyebilme",
+        "processComponents": [
+          "Sabit hızlı ve sabit ivmeli hareket denklemlerini başlangıç koşulları ($x_0, v_0$) ve yön işaretlerine dikkat ederek kurar.",
+          "Çok etaplı frenleme, hızlanma ve karşılaşma problemlerinde fiziksel olarak geçerli zaman/hız köklerini sınır koşullarıyla ayırır."
+        ]
+      },
+      {
+        "code": "FİZ.10.1.2",
+        "text": "Konum-zaman ($x$-$t$), hız-zaman ($v$-$t$) ve ivme-zaman ($a$-$t$) grafikleri arasında dönüşüm yapabilme; eğim ve alan yorumlarıyla hareketi çözümleyebilme",
+        "processComponents": [
+          "Hız-zaman grafiğinin eğiminden ivmeyi, zaman ekseniyle arasındaki işaretli alandan yer değiştirmeyi ve alan mutlak toplamından alınan yolu hesaplar.",
+          "İvme-zaman grafiğinin alanından hız değişimini ($\\Delta v$) elde ederken başlangıç hızını ($v_0$) ve yön değiştirme anlarını hesaba katar."
+        ]
+      },
+      {
+        "code": "FİZ.10.1.3",
+        "text": "Düşey doğrultuda sabit ivmeli serbest düşme hareketini çözümleyebilme ve hava direncinin harekete etkisini nitel olarak yorumlayabilme",
+        "processComponents": [
+          "Sürtünmesiz ortamda serbest bırakılan veya düşey atılan cisimlerin hareket sürelerini, yüksekliklerini ve hızlarını $g$ sabit ivmesiyle belirler.",
+          "Hava direnci etkisindeki düşüşte hız arttıkça ivmenin azaldığını, limit hızda net kuvvetin sıfırlanıp hava direncinin ağırlığa eşitlendiğini açıklar."
+        ]
+      },
+      {
+        "code": "FİZ.10.1.4",
+        "text": "Newton'ın hareket yasalarını ve statik/kinetik sürtünme kuvvetini bir boyutlu hareket sistemlerine uygulayabilme",
+        "processComponents": [
+          "İvme-uygulanan kuvvet ($a$-$F$) grafiğinin eğiminden kütleyi, yatay eksen kesiminden kinetik sürtünme kuvvetini belirler.",
+          "Birbirine bağlı veya temas hâlindeki cisimlerde hareket yönüne göre sürtünme yönünü güncelleyerek etki-tepki ve ip gerilme kuvvetlerini hesaplar."
+        ]
+      }
+    ],
+    "tymmBadges": {
+      "kb": [
+        "KB2.4",
+        "KB2.10",
+        "KB2.14",
+        "KB2.16",
+        "KB2.17",
+        "KB3.2"
+      ],
+      "alan": [
+        "FBAB2",
+        "FBAB4",
+        "FBAB8",
+        "FBAB9",
+        "FBAB10",
+        "FBAB11",
+        "FBAB12"
+      ],
+      "egilim": [
+        "E1.3",
+        "E3.6",
+        "E3.7"
+      ],
+      "sdb": [
+        "SDB1.2",
+        "SDB3.3"
+      ],
+      "ede": [
+        "Sorumluluk",
+        "Dürüstlük",
+        "Çalışkanlık"
+      ],
+      "okuryazarlik": [
+        "Bilgi Okuryazarlığı",
+        "Görsel Okuryazarlık",
+        "Veri Okuryazarlığı"
+      ]
+    },
+    "keyFormulas": [
+      "$v = v_0 + at, \\quad \\Delta x = v_0 t + \\frac{1}{2}at^2 = \\frac{v_0 + v}{2}t, \\quad v^2 = v_0^2 + 2a\\Delta x$",
+      "$v\\text{-}t$ grafiğinde eğim $= a = \\frac{\\Delta v}{\\Delta t}$, işaretli alan $= \\Delta x$ ve alanların mutlak toplamı $= \\text{alınan yol}$",
+      "$a\\text{-}t$ grafiğinde alan $= \\Delta v = v_{\\text{son}} - v_0$ (sıfırdan farklı $v_0$ mutlaka eklenmelidir)",
+      "Düşey hareket ($g = 10\\text{ m/s}^2$, sürtünmesiz): $v = v_0 - gt$, $y = v_0 t - \\frac{1}{2}gt^2$; limit hızda $F_{\\text{hava}} = mg$ ve $a = 0$",
+      "Newton'ın 2. yasası ve sürtünme: $\\vec{F}_{\\text{net}} = m\\vec{a}$, $0 \\le f_s \\le \\mu_s N$ ve hareket hâlinde $f_k = \\mu_k N$"
+    ],
+    "trapNotes": [
+      "$v\\text{-}t$ grafiğinde zaman ekseninin altındaki alan negatiftir; yer değiştirme bulunurken çıkarılır, alınan yol bulunurken mutlak değeri eklenir.",
+      "$a\\text{-}t$ grafiğinde $a = 0$ olması cismin durduğunu değil sabit hızla gittiğini; $a < 0$ olması da mutlaka geri gittiğini göstermez.",
+      "Durgun bir cisme etki eden statik sürtünme kuvveti her zaman $\\mu_s N$ değildir; harekete geçme sınırına kadar uygulanan kuvvete eşittir ($f_s = F$).",
+      "Limit hıza ulaşan bir cismin net kuvveti ve ivmesi sıfır olur; hava direnci kuvveti sıfır değil cismin ağırlığına eşittir ve cisim sabit hızla alçalır."
+    ]
+  },
+  "tests": [
+    {
+      "tier": 1,
+      "title": "Basamak 1 · Hızlı Süreç Girişi",
+      "subtitle": "Frenleme denklemi kontrolü ve hava direncinde limit hızın nitel yorumu",
+      "questions": [
+        {
+          "id": "FIZ-05-01",
+          "tier": 1,
+          "tymmCodes": [
+            "FBAB8",
+            "KB2.10",
+            "Veri Okuryazarlığı"
+          ],
+          "contextTag": "Raylı Ulaşım · Sabit İvmeli Frenleme",
+          "stem": "Doğrusal bir rayda $24\\text{ m/s}$ sabit hızla ilerleyen bir test tramvayı, $t = 0$ anında fren yaparak $4\\text{ m/s}^2$ büyüklüğünde sabit ivmeyle yavaşlıyor ve duruyor. Buna göre tramvay, frenlemenin ilk $2\\text{ s}$'si geçtikten sonra tamamen durana kadar kaç metre yol alır?",
+          "options": {
+            "A": "$24$",
+            "B": "$32$",
+            "C": "$40$",
+            "D": "$48$",
+            "E": "$72$"
+          },
+          "answer": "B",
+          "solution": "Tramvayın ilk hızı $v_0 = 24\\text{ m/s}$ ve yavaşlama ivmesi $a = -4\\text{ m/s}^2$'dir. Önce toplam durma süresi $v = v_0 + at \\implies 0 = 24 - 4t_{\\text{dur}} \\implies t_{\\text{dur}} = 6\\text{ s}$ bulunur. Toplam durma mesafesi $\\Delta x_{\\text{top}} = 24(6) - \\frac{1}{2}(4)(6^2) = 144 - 72 = 72\\text{ m}$'dir. İlk $2\\text{ s}$'de alınan yol $\\Delta x_2 = 24(2) - \\frac{1}{2}(4)(2^2) = 48 - 8 = 40\\text{ m}$ olur. Dolayısıyla ilk $2\\text{ s}$'den sonra durana kadar alınan yol $72 - 40 = 32\\text{ m}$'dir. Sağlama: $t = 2\\text{ s}$ anında hız $v(2) = 24 - 4(2) = 16\\text{ m/s}$ olduğundan $0^2 = 16^2 - 2(4)\\Delta x_{\\text{kalan}} \\implies \\Delta x_{\\text{kalan}} = 256/8 = 32\\text{ m}$ elde edilir.",
+          "trapNote": "Toplam durma mesafesini ($72\\text{ m}$) veya yalnızca ilk $2\\text{ s}$'deki yolu ($40\\text{ m}$) işaretlemek, soru kökündeki 'ilk $2\\text{ s}$ geçtikten sonra' koşulunu kaçırmaktır.",
+          "verifyRef": "verify_fiz_05.py::verify_fiz_05_01"
+        },
+        {
+          "id": "FIZ-05-02",
+          "tier": 1,
+          "tymmCodes": [
+            "FBAB2",
+            "KB2.4",
+            "Bilgi Okuryazarlığı"
+          ],
+          "contextTag": "Atmosfer Deneyi · Hava Direnci ve Limit Hız",
+          "stem": "Yerden yeterince yüksekten ilk hızsız bırakılan bir deney kapsülü, hava ortamında düşerken hızının büyüklüğü arttıkça artan bir hava direnci kuvvetine maruz kalıyor. Kapsülün limit hıza ulaşıp bir süre daha alçaldığı (paraşüt açılmadan önceki) süreçle ilgili; I. Limit hıza ulaşana kadar kapsülün hızı artarken ivmesinin büyüklüğü sürekli azalır. II. Limit hıza ulaşıldığı andan itibaren hava direnci kuvvetinin büyüklüğü, kapsülün ağırlığının büyüklüğüne eşit olur. III. Kapsül limit hıza ulaştığında net kuvvet sıfır olduğundan hızı da sıfıra iner. yargılarından hangileri doğrudur?",
+          "options": {
+            "A": "Yalnız I",
+            "B": "Yalnız II",
+            "C": "I ve II",
+            "D": "I ve III",
+            "E": "I, II ve III"
+          },
+          "answer": "C",
+          "solution": "Kapsül aşağı yönde hızlanırken düşey aşağı ağırlığı $G = mg$ sabit, yukarı yönlü hava direnci kuvveti $F_d(v)$ ise hız arttıkça büyür. Net kuvvet $F_{\\text{net}} = mg - F_d(v)$ olduğundan I. yargı doğrudur: limit hıza ulaşana kadar $F_{\\text{net}}$ ve dolayısıyla ivme $a = F_{\\text{net}}/m$ sürekli azalır; ancak $F_{\\text{net}} > 0$ kaldığı sürece hız artmaya devam eder. II. yargı doğrudur: limit hıza ulaşıldığında $F_d = mg$ olur ve net kuvvet sıfırlanır. III. yargı yanlıştır: net kuvvetin sıfır olması cismin duracağını değil, mevcut limit hızla sabit hızlı hareketini sürdüreceğini (Newton'ın 1. yasası) gösterir.",
+          "trapNote": "Net kuvvetin sıfır olmasını hızın sıfır olmasıyla karıştırmak veya limit hızda hava direncinin sıfırlandığını düşünmek en yaygın kavram yanılgılarıdır.",
+          "verifyRef": "verify_fiz_05.py::verify_fiz_05_02"
+        }
+      ]
+    },
+    {
+      "tier": 2,
+      "title": "Basamak 2 · Bağlam, Deney ve Veri",
+      "subtitle": "Grafik dönüşümleri, fotosel ölçüm tabloları, sürtünme dinamiği ve düşey hareket",
+      "questions": [
+        {
+          "id": "FIZ-05-03",
+          "tier": 2,
+          "tymmCodes": [
+            "FBAB9",
+            "KB2.14",
+            "Görsel Okuryazarlık"
+          ],
+          "contextTag": "Deneysel Kayıt · Hız-Zaman Grafiği Analizi",
+          "stem": "Doğrusal bir rayda hareket eden test aracının $0$-$12\\text{ s}$ zaman aralığındaki hız-zaman ($v$-$t$) grafiği şekilde verilmiştir. Buna göre bu zaman aralığında aracın ortalama sürati ile ortalama hızının büyüklüğü arasındaki fark kaç $\\text{m/s}$'dir?",
+          "svgSpec": {
+            "type": "coordinatePlot",
+            "title": "Test Aracı Hız-Zaman Grafiği",
+            "width": 350,
+            "height": 215,
+            "padL": 42,
+            "padR": 42,
+            "padT": 26,
+            "padB": 30,
+            "xMin": 0,
+            "xMax": 12,
+            "yMin": -16,
+            "yMax": 16,
+            "xStep": 2,
+            "yStep": 4,
+            "xTicks": [
+              3,
+              6,
+              8,
+              10,
+              12
+            ],
+            "yTicks": [
+              -12,
+              12
+            ],
+            "xLabel": "t (s)",
+            "yLabel": "v (m/s)",
+            "shadedPolygons": [
+              {
+                "points": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    3,
+                    12
+                  ],
+                  [
+                    6,
+                    12
+                  ],
+                  [
+                    8,
+                    0
+                  ]
+                ],
+                "fill": "#BAE6FD",
+                "opacity": 0.45,
+                "stroke": "none"
+              },
+              {
+                "points": [
+                  [
+                    8,
+                    0
+                  ],
+                  [
+                    10,
+                    -12
+                  ],
+                  [
+                    12,
+                    0
+                  ]
+                ],
+                "fill": "#FECDD3",
+                "opacity": 0.55,
+                "stroke": "none"
+              }
+            ],
+            "lines": [
+              {
+                "x1": 3,
+                "y1": 0,
+                "x2": 3,
+                "y2": 12,
+                "color": "#64748B",
+                "width": 1,
+                "dashed": true
+              },
+              {
+                "x1": 6,
+                "y1": 0,
+                "x2": 6,
+                "y2": 12,
+                "color": "#64748B",
+                "width": 1,
+                "dashed": true
+              },
+              {
+                "x1": 10,
+                "y1": 0,
+                "x2": 10,
+                "y2": -12,
+                "color": "#64748B",
+                "width": 1,
+                "dashed": true
+              },
+              {
+                "x1": 0,
+                "y1": 12,
+                "x2": 3,
+                "y2": 12,
+                "color": "#64748B",
+                "width": 1,
+                "dashed": true
+              },
+              {
+                "x1": 0,
+                "y1": -12,
+                "x2": 10,
+                "y2": -12,
+                "color": "#64748B",
+                "width": 1,
+                "dashed": true
+              }
+            ],
+            "polylines": [
+              {
+                "points": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    3,
+                    12
+                  ],
+                  [
+                    6,
+                    12
+                  ],
+                  [
+                    8,
+                    0
+                  ],
+                  [
+                    10,
+                    -12
+                  ],
+                  [
+                    12,
+                    0
+                  ]
+                ],
+                "color": "#0369A1",
+                "width": 2.3
+              }
+            ],
+            "points": [
+              {
+                "x": 0,
+                "y": 0,
+                "color": "#0369A1"
+              },
+              {
+                "x": 3,
+                "y": 12,
+                "color": "#0369A1"
+              },
+              {
+                "x": 6,
+                "y": 12,
+                "color": "#0369A1"
+              },
+              {
+                "x": 8,
+                "y": 0,
+                "color": "#BE123C"
+              },
+              {
+                "x": 10,
+                "y": -12,
+                "color": "#BE123C"
+              },
+              {
+                "x": 12,
+                "y": 0,
+                "color": "#BE123C"
+              }
+            ]
+          },
+          "options": {
+            "A": "$0$",
+            "B": "$2$",
+            "C": "$3{,}5$",
+            "D": "$4$",
+            "E": "$7{,}5$"
+          },
+          "answer": "D",
+          "solution": "Hız-zaman grafiği ile zaman ekseni arasındaki işaretli alanlar yer değiştirmeyi verir: $[0,3]\\text{ s}$ aralığında $\\frac{1}{2}(3)(12) = +18\\text{ m}$, $[3,6]\\text{ s}$ aralığında $3 \\cdot 12 = +36\\text{ m}$, $[6,8]\\text{ s}$ aralığında $\\frac{1}{2}(2)(12) = +12\\text{ m}$ olmak üzere pozitif yer değiştirme $+66\\text{ m}$'dir. Araç $t = 8\\text{ s}$ anında yön değiştirir ve $[8,10]\\text{ s}$ ile $[10,12]\\text{ s}$ aralıklarında toplam $\\frac{1}{2}(4)(-12) = -24\\text{ m}$ yer değiştirir. Net yer değiştirme $\\Delta x = 66 - 24 = +42\\text{ m}$, toplam alınan yol ise $d = 66 + 24 = 90\\text{ m}$'dir. Ortalama hızın büyüklüğü $|\\vec{v}_{\\text{ort}}| = 42/12 = 3{,}5\\text{ m/s}$, ortalama sürat $S_{\\text{ort}} = 90/12 = 7{,}5\\text{ m/s}$ bulunur. İkisi arasındaki fark $7{,}5 - 3{,}5 = 4\\text{ m/s}$'dir.",
+          "trapNote": "Zaman ekseninin altındaki $-24\\text{ m}$ alanını yalnızca çıkarmak ya da yalnızca eklemek ortalama sürat ile ortalama hızı karıştırmaya ve farkı $0$ bulmaya yol açar.",
+          "verifyRef": "verify_fiz_05.py::verify_fiz_05_03"
+        },
+        {
+          "id": "FIZ-05-04",
+          "tier": 2,
+          "tymmCodes": [
+            "FBAB4",
+            "FBAB10",
+            "KB2.14",
+            "Veri Okuryazarlığı"
+          ],
+          "contextTag": "Laboratuvar · Fotosel Zamanlama Deneyi",
+          "stem": "Sürtünmesiz yatay bir hava rayında sabit net kuvvet etkisinde hareket eden bir deney arabasının konumu, fotoseller yardımıyla belirlenen anlarda ölçülerek aşağıdaki tabloya kaydedilmiştir. $t = 0$ anında gözlem başlatılmadığına göre, arabanın $t = 0$ anındaki hızı ($v_0$) ve sabit ivmesinin büyüklüğü ($a$) sırasıyla aşağıdakilerden hangisidir?",
+          "table": {
+            "headers": [
+              "Zaman $t$ ($\\text{s}$)",
+              "$2$",
+              "$4$",
+              "$6$",
+              "$8$"
+            ],
+            "rows": [
+              [
+                "Konum $x$ ($\\text{m}$)",
+                "$18$",
+                "$36$",
+                "$62$",
+                "$96$"
+              ]
+            ]
+          },
+          "options": {
+            "A": "$3\\text{ m/s};\\; 2\\text{ m/s}^2$",
+            "B": "$2\\text{ m/s};\\; 4\\text{ m/s}^2$",
+            "C": "$5\\text{ m/s};\\; 2\\text{ m/s}^2$",
+            "D": "$7\\text{ m/s};\\; 2\\text{ m/s}^2$",
+            "E": "$9\\text{ m/s};\\; 4\\text{ m/s}^2$"
+          },
+          "answer": "A",
+          "solution": "Eşit $\\Delta t = 2\\text{ s}$ aralıklarındaki ardışık yer değiştirmeler: $\\Delta x_{2\\text{-}4} = 36 - 18 = 18\\text{ m}$, $\\Delta x_{4\\text{-}6} = 62 - 36 = 26\\text{ m}$ ve $\\Delta x_{6\\text{-}8} = 96 - 62 = 34\\text{ m}$'dir. Ardışık farkların sabiti $\\Delta(\\Delta x) = 26 - 18 = 34 - 26 = 8\\text{ m}$ olup sabit ivmeli harekette $\\Delta(\\Delta x) = a(\\Delta t)^2$ bağıntısı sağlanır: $8 = a \\cdot 2^2 \\implies a = 2\\text{ m/s}^2$ bulunur. Sabit ivmeli harekette $[2,4]\\text{ s}$ aralığının ortalama hızı, orta an olan $t = 3\\text{ s}$ anındaki anlık hıza eşittir: $v(3) = 18/2 = 9\\text{ m/s}$. Buradan $v(3) = v_0 + a(3) \\implies 9 = v_0 + 2(3) \\implies v_0 = 3\\text{ m/s}$ elde edilir. Sağlama: $x_0 = 18 - 3(2) - \\frac{1}{2}(2)(4) = 8\\text{ m}$ için $x(t) = 8 + 3t + t^2$ tüm tablo değerlerini ($18, 36, 62, 96$) verir.",
+          "trapNote": "İkinci farkı $(\\Delta t)^2 = 4$ yerine $\\Delta t = 2$'ye bölmek ivmeyi $4\\text{ m/s}^2$ buldurur; ayrıca $v(2) = 7\\text{ m/s}$ değerini $v_0$ sanmak sık yapılan bir hatadır.",
+          "verifyRef": "verify_fiz_05.py::verify_fiz_05_04"
+        },
+        {
+          "id": "FIZ-05-05",
+          "tier": 2,
+          "tymmCodes": [
+            "FBAB9",
+            "FBAB11",
+            "KB2.16",
+            "Görsel Okuryazarlık"
+          ],
+          "contextTag": "Sürtünme Deneyi · Kuvvet-İvme Grafiği",
+          "stem": "Aynı yatay sürtünmeli yüzeyde bulunan K ve L cisimlerine ayrı ayrı yatay $F$ kuvveti uygulandığında elde edilen ivme-kuvvet ($a$-$F$) grafiği şekildeki gibidir. K ve L cisimleri esnemeyen ve kütlesi önemsiz bir ip ile birbirine bağlanıp K cisminden yatay $F = 30\\text{ N}$ büyüklüğünde kuvvetle çekildiğine göre, sistemin ivmesinin büyüklüğü ($a$) ve ipteki gerilme kuvvetinin büyüklüğü ($T$) sırasıyla aşağıdakilerden hangisidir? (Statik ve kinetik sürtünme katsayıları eşit kabul edilecektir.)",
+          "svgSpec": {
+            "type": "coordinatePlot",
+            "title": "K ve L Cisimleri a-F Grafiği",
+            "width": 350,
+            "height": 220,
+            "padL": 44,
+            "padR": 38,
+            "padT": 26,
+            "padB": 30,
+            "xMin": 0,
+            "xMax": 24,
+            "yMin": -4,
+            "yMax": 8,
+            "xStep": 4,
+            "yStep": 2,
+            "xTicks": [
+              4,
+              8,
+              12,
+              16,
+              20,
+              24
+            ],
+            "yTicks": [
+              -2,
+              2,
+              4,
+              6,
+              8
+            ],
+            "xLabel": "F (N)",
+            "yLabel": "a (m/s²)",
+            "lines": [
+              {
+                "x1": 0,
+                "y1": -2,
+                "x2": 4,
+                "y2": 0,
+                "color": "#0369A1",
+                "width": 1.4,
+                "dashed": true
+              },
+              {
+                "x1": 4,
+                "y1": 0,
+                "x2": 20,
+                "y2": 8,
+                "color": "#0369A1",
+                "width": 2.3,
+                "label": "K",
+                "labelT": 0.92,
+                "labelDx": 10,
+                "labelDy": -2
+              },
+              {
+                "x1": 0,
+                "y1": -2,
+                "x2": 8,
+                "y2": 0,
+                "color": "#B45309",
+                "width": 1.4,
+                "dashed": true
+              },
+              {
+                "x1": 8,
+                "y1": 0,
+                "x2": 24,
+                "y2": 4,
+                "color": "#B45309",
+                "width": 2.3,
+                "label": "L",
+                "labelT": 0.92,
+                "labelDx": 6,
+                "labelDy": -10
+              },
+              {
+                "x1": 16,
+                "y1": 0,
+                "x2": 16,
+                "y2": 6,
+                "color": "#94A3B8",
+                "width": 0.9,
+                "dashed": true
+              },
+              {
+                "x1": 0,
+                "y1": 6,
+                "x2": 16,
+                "y2": 6,
+                "color": "#94A3B8",
+                "width": 0.9,
+                "dashed": true
+              },
+              {
+                "x1": 0,
+                "y1": 2,
+                "x2": 16,
+                "y2": 2,
+                "color": "#94A3B8",
+                "width": 0.9,
+                "dashed": true
+              }
+            ],
+            "points": [
+              {
+                "x": 0,
+                "y": -2,
+                "color": "#475569",
+                "hollow": true
+              },
+              {
+                "x": 4,
+                "y": 0,
+                "color": "#0369A1"
+              },
+              {
+                "x": 8,
+                "y": 0,
+                "color": "#B45309"
+              },
+              {
+                "x": 16,
+                "y": 6,
+                "color": "#0369A1"
+              },
+              {
+                "x": 16,
+                "y": 2,
+                "color": "#B45309"
+              }
+            ]
+          },
+          "options": {
+            "A": "$3\\text{ m/s}^2;\\; 10\\text{ N}$",
+            "B": "$3\\text{ m/s}^2;\\; 12\\text{ N}$",
+            "C": "$5\\text{ m/s}^2;\\; 10\\text{ N}$",
+            "D": "$5\\text{ m/s}^2;\\; 20\\text{ N}$",
+            "E": "$3\\text{ m/s}^2;\\; 20\\text{ N}$"
+          },
+          "answer": "E",
+          "solution": "$a$-$F$ grafiğinin $F$ eksenini kestiği değer sürtünme kuvvetini, eğimi ise $1/m$ değerini verir. K için $f_{k,\\text{K}} = 4\\text{ N}$ ve eğim $= \\frac{6 - 0}{16 - 4} = \\frac{1}{2}\\text{ kg}^{-1} \\implies m_{\\text{K}} = 2\\text{ kg}$ bulunur. L için $f_{k,\\text{L}} = 8\\text{ N}$ ve eğim $= \\frac{2 - 0}{16 - 8} = \\frac{1}{4}\\text{ kg}^{-1} \\implies m_{\\text{L}} = 4\\text{ kg}$ olur. İki doğrunun uzantısının düşey ekseni aynı $-2\\text{ m/s}^2$ noktasında kesmesi aynı yüzey koşulunu ($-\\mu_k g = -2\\text{ m/s}^2$) doğrular. Sistem K'den $F = 30\\text{ N}$ ile çekildiğinde toplam kütle $m_T = 2 + 4 = 6\\text{ kg}$ ve toplam sürtünme $f_T = 4 + 8 = 12\\text{ N}$ olur. İvme $a = \\frac{30 - 12}{6} = 3\\text{ m/s}^2$'dir. Arkadaki L cismi için $T - f_{k,\\text{L}} = m_{\\text{L}} a \\implies T - 8 = 4 \\cdot 3 \\implies T = 20\\text{ N}$ bulunur. Sağlama (K cismi): $30 - 4 - 20 = 6 = 2 \\cdot 3\\text{ N}$.",
+          "trapNote": "Kuvvet L'den çekiliyormuş gibi $T = f_{k,\\text{K}} + m_{\\text{K}}a = 10\\text{ N}$ hesaplamak veya L'nin sürtünmesini unutup $T = m_{\\text{L}}a = 12\\text{ N}$ yazmak sık yapılan hatalardır.",
+          "verifyRef": "verify_fiz_05.py::verify_fiz_05_05"
+        },
+        {
+          "id": "FIZ-05-06",
+          "tier": 2,
+          "tymmCodes": [
+            "FBAB8",
+            "KB2.10",
+            "KB3.2"
+          ],
+          "contextTag": "Kule Testi · Düşey Serbest Düşme ve İlk Hızlı Atış",
+          "stem": "Hava direncinin önemsenmediği bir deney kulesinin tepesinden ilk hızsız bırakılan K sensörü, hareketinin son $1\\text{ s}$'sinde toplam yüksekliğin $\\frac{11}{36}$'sını alarak yere çarpıyor. Aynı yükseklikten, K bırakıldıktan $2\\text{ s}$ sonra düşey aşağı doğru $v_L$ ilk hızıyla atılan L sensörü, K ile aynı anda yere çarptığına göre $v_L$ kaç $\\text{m/s}$'dir? ($g = 10\\text{ m/s}^2$)",
+          "options": {
+            "A": "$20$",
+            "B": "$25$",
+            "C": "$30$",
+            "D": "$40$",
+            "E": "$45$"
+          },
+          "answer": "B",
+          "solution": "K sensörünün toplam düşüş süresi $t$ ($t > 1\\text{ s}$) olsun. Toplam yükseklik $H = \\frac{1}{2}gt^2$ ve son $1\\text{ s}$'de alınan yol $\\frac{1}{2}g\\left[t^2 - (t-1)^2\\right]$'dir. Oranlanırsa $\\frac{2t - 1}{t^2} = \\frac{11}{36} \\implies 11t^2 - 72t + 36 = 0 \\implies (11t - 6)(t - 6) = 0$ bulunur. Fiziksel olarak $t > 1$ gerektiğinden $t = 6/11\\text{ s}$ kökü elenir ve $t = 6\\text{ s}$ alınır. Kule yüksekliği $H = \\frac{1}{2}(10)(6^2) = 180\\text{ m}$'dir. L sensörü $2\\text{ s}$ geç bırakıldığı için havada $t_L = 6 - 2 = 4\\text{ s}$ kalır. $H = v_L t_L + \\frac{1}{2}gt_L^2$ denkleminde $180 = 4v_L + \\frac{1}{2}(10)(4^2) = 4v_L + 80 \\implies 4v_L = 100 \\implies v_L = 25\\text{ m/s}$ elde edilir.",
+          "trapNote": "L'ye yalnızca K'nın $t = 2\\text{ s}$ anındaki hızını ($20\\text{ m/s}$) vermek K'nın o ana kadar aldığı $20\\text{ m}$ yolu hesaba katmamaktır; ivme terimini unutmak ise $180/4 = 45\\text{ m/s}$ sonucuna götürür.",
+          "verifyRef": "verify_fiz_05.py::verify_fiz_05_06"
+        },
+        {
+          "id": "FIZ-05-07",
+          "tier": 2,
+          "tymmCodes": [
+            "FBAB2",
+            "FBAB10",
+            "KB2.14",
+            "Veri Okuryazarlığı"
+          ],
+          "contextTag": "Malzeme Testi · Statik ve Kinetik Sürtünme",
+          "stem": "Yatay bir zemin üzerinde bulunan $m = 5\\text{ kg}$ kütleli bir test sandığıyla ilgili ardışık beş deney yapılıyor ve ölçümler tabloya kaydediliyor. ($g = 10\\text{ m/s}^2$, Deneme 1-3'te sandık başlangıçta durgundur.) Tablodaki veriler ve Newton'ın hareket yasaları dikkate alındığında aşağıdaki ifadelerden hangisi yanlıştır?",
+          "table": {
+            "headers": [
+              "Deneme",
+              "Uygulanan $F$ ($\\text{N}$)",
+              "Başlangıç Durumu",
+              "Gözlem"
+            ],
+            "rows": [
+              [
+                "1",
+                "$12$",
+                "Durgun",
+                "Harekete geçmiyor"
+              ],
+              [
+                "2",
+                "$20$",
+                "Durgun",
+                "Harekete geçmiyor"
+              ],
+              [
+                "3",
+                "$25$",
+                "Durgun",
+                "Harekete geçme sınırında"
+              ],
+              [
+                "4",
+                "$28$",
+                "Hareket hâlinde",
+                "$a = 1{,}6\\text{ m/s}^2$"
+              ],
+              [
+                "5",
+                "$20$",
+                "Hareket hâlinde",
+                "Kuvvet azaltıldı"
+              ]
+            ]
+          },
+          "options": {
+            "A": "Deneme 1 ve Deneme 2'de sandığa etki eden sürtünme kuvvetlerinin büyüklükleri sırasıyla $12\\text{ N}$ ve $20\\text{ N}$'dur.",
+            "B": "Sandık ile zemin arasındaki kinetik sürtünme katsayısı $\\mu_k = 0{,}40$'tır.",
+            "C": "Sandık ile zemin arasındaki statik sürtünme katsayısı $\\mu_s = 0{,}50$'dir.",
+            "D": "Deneme 5'te uygulanan kuvvet $20\\text{ N}$'a indirildiğinde sandık anında durur.",
+            "E": "Sandık hareket hâlindeyken uygulanan kuvvet $15\\text{ N}$'a düşürülürse hareket yönüne ters $1\\text{ m/s}^2$ büyüklüğünde ivmeyle yavaşlar."
+          },
+          "answer": "D",
+          "solution": "Normal kuvvet $N = mg = 5 \\cdot 10 = 50\\text{ N}$'dur. Deneme 1 ve 2'de sandık durgun olduğundan statik sürtünme kuvveti uygulanan kuvvete eşittir ($f_1 = 12\\text{ N}$, $f_2 = 20\\text{ N}$; A doğru). Deneme 3 harekete geçme sınırı olduğundan $f_{s,\\max} = 25\\text{ N} \\implies \\mu_s = 25/50 = 0{,}50$ (C doğru). Deneme 4'te $F - f_k = ma \\implies 28 - f_k = 5(1{,}6) = 8 \\implies f_k = 20\\text{ N} \\implies \\mu_k = 20/50 = 0{,}40$ bulunur (B doğru). E seçeneğinde hareket hâlindeyken $F = 15\\text{ N}$ olursa $F_{\\text{net}} = 15 - 20 = -5\\text{ N} \\implies a = -1\\text{ m/s}^2$ ile yavaşlar (E doğru). D seçeneği yanlıştır: Deneme 5'te sandık zaten hareket hâlindedir; $F = 20\\text{ N}$ ve $f_k = 20\\text{ N}$ birbirini dengeler ($F_{\\text{net}} = 0$), dolayısıyla sandık anında durmaz, mevcut hızıyla sabit hızlı hareket eder.",
+          "trapNote": "Statik sürtünmenin sınır değerini ($25\\text{ N}$) her durgun denemede geçerli sanmak veya net kuvvetin sıfır olduğu hareketli durumda cismin anında duracağını düşünmek temel yanılgıdır.",
+          "verifyRef": "verify_fiz_05.py::verify_fiz_05_07"
+        }
+      ]
+    },
+    {
+      "tier": 3,
+      "title": "Basamak 3 · 2028 ÖSYM Tavan ve Zenginleştirme",
+      "subtitle": "Çok adımlı grafik dönüşümleri, gizli kök eleme, iki araçlı takip ve dinamik sentez",
+      "questions": [
+        {
+          "id": "FIZ-05-08",
+          "tier": 3,
+          "tymmCodes": [
+            "FBAB9",
+            "KB2.14",
+            "KB2.16",
+            "Görsel Okuryazarlık"
+          ],
+          "contextTag": "Sentez · İvme-Zaman Grafiğinden Hareket Analizi",
+          "stem": "Doğrusal bir yolda $t = 0$ anında $v_0 = -6\\text{ m/s}$ ilk hızla harekete başlayan bir aracın $0$-$10\\text{ s}$ aralığındaki ivme-zaman ($a$-$t$) grafiği şekilde verilmiştir. Buna göre araç $0$-$10\\text{ s}$ zaman aralığında toplam kaç metre yol almıştır?",
+          "svgSpec": {
+            "type": "coordinatePlot",
+            "title": "İvme-Zaman Grafiği (v0 = -6 m/s)",
+            "width": 350,
+            "height": 215,
+            "padL": 42,
+            "padR": 42,
+            "padT": 26,
+            "padB": 30,
+            "xMin": 0,
+            "xMax": 10,
+            "yMin": -6,
+            "yMax": 8,
+            "xStep": 2,
+            "yStep": 2,
+            "xTicks": [
+              2,
+              5,
+              8,
+              10
+            ],
+            "yTicks": [
+              -4,
+              3,
+              6
+            ],
+            "xLabel": "t (s)",
+            "yLabel": "a (m/s²)",
+            "shadedPolygons": [
+              {
+                "points": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    6
+                  ],
+                  [
+                    2,
+                    6
+                  ],
+                  [
+                    2,
+                    0
+                  ]
+                ],
+                "fill": "#BAE6FD",
+                "opacity": 0.55,
+                "stroke": "none"
+              },
+              {
+                "points": [
+                  [
+                    5,
+                    0
+                  ],
+                  [
+                    5,
+                    -4
+                  ],
+                  [
+                    8,
+                    -4
+                  ],
+                  [
+                    8,
+                    0
+                  ]
+                ],
+                "fill": "#FECDD3",
+                "opacity": 0.6,
+                "stroke": "none"
+              },
+              {
+                "points": [
+                  [
+                    8,
+                    0
+                  ],
+                  [
+                    8,
+                    3
+                  ],
+                  [
+                    10,
+                    3
+                  ],
+                  [
+                    10,
+                    0
+                  ]
+                ],
+                "fill": "#BAE6FD",
+                "opacity": 0.55,
+                "stroke": "none"
+              }
+            ],
+            "lines": [
+              {
+                "x1": 2,
+                "y1": 0,
+                "x2": 2,
+                "y2": 6,
+                "color": "#0369A1",
+                "width": 1.2,
+                "dashed": true
+              },
+              {
+                "x1": 5,
+                "y1": 0,
+                "x2": 5,
+                "y2": -4,
+                "color": "#BE123C",
+                "width": 1.2,
+                "dashed": true
+              },
+              {
+                "x1": 8,
+                "y1": -4,
+                "x2": 8,
+                "y2": 3,
+                "color": "#64748B",
+                "width": 1.2,
+                "dashed": true
+              },
+              {
+                "x1": 10,
+                "y1": 0,
+                "x2": 10,
+                "y2": 3,
+                "color": "#0369A1",
+                "width": 1.2,
+                "dashed": true
+              },
+              {
+                "x1": 0,
+                "y1": 6,
+                "x2": 2,
+                "y2": 6,
+                "color": "#0369A1",
+                "width": 2.4
+              },
+              {
+                "x1": 2,
+                "y1": 0,
+                "x2": 5,
+                "y2": 0,
+                "color": "#0369A1",
+                "width": 2.4
+              },
+              {
+                "x1": 5,
+                "y1": -4,
+                "x2": 8,
+                "y2": -4,
+                "color": "#BE123C",
+                "width": 2.4
+              },
+              {
+                "x1": 8,
+                "y1": 3,
+                "x2": 10,
+                "y2": 3,
+                "color": "#0369A1",
+                "width": 2.4
+              }
+            ],
+            "annotations": [
+              {
+                "x": 1,
+                "y": 3,
+                "text": "+12",
+                "color": "#0C4A6E"
+              },
+              {
+                "x": 6.5,
+                "y": -2,
+                "text": "-12",
+                "color": "#9F1239"
+              },
+              {
+                "x": 9,
+                "y": 1.5,
+                "text": "+6",
+                "color": "#0C4A6E"
+              }
+            ]
+          },
+          "options": {
+            "A": "$12$",
+            "B": "$24$",
+            "C": "$30$",
+            "D": "$33$",
+            "E": "$39$"
+          },
+          "answer": "E",
+          "solution": "$a$-$t$ grafiğinin alanı hız değişimini ($\\Delta v$) verir. $v_0 = -6\\text{ m/s}$ değerinden başlanarak kritik hızlar bulunur: $v(2) = -6 + 12 = +6\\text{ m/s}$, $v(5) = +6\\text{ m/s}$ ($a = 0$), $v(8) = 6 - 12 = -6\\text{ m/s}$ ve $v(10) = -6 + 6 = 0\\text{ m/s}$'dir. Hızın sıfırdan geçip işaret değiştirdiği iki ara an vardır: $[0,2]\\text{ s}$ aralığında $v = -6 + 6t = 0 \\implies t = 1\\text{ s}$; $[5,8]\\text{ s}$ aralığında $v = 6 - 4(t-5) = 0 \\implies t = 6{,}5\\text{ s}$. Alınan yol her alt aralıktaki $|v$-$t|$ üçgen/dikdörtgen alanlarının toplamıdır: $[0,1]$ için $|-3| = 3\\text{ m}$, $[1,2]$ için $+3\\text{ m}$, $[2,5]$ için $3 \\cdot 6 = 18\\text{ m}$, $[5,6{,}5]$ için $\\frac{1}{2}(1{,}5)(6) = 4{,}5\\text{ m}$, $[6{,}5,8]$ için $|-4{,}5| = 4{,}5\\text{ m}$ ve $[8,10]$ için $|-6| = 6\\text{ m}$. Toplam alınan yol $3 + 3 + 18 + 4{,}5 + 4{,}5 + 6 = 39\\text{ m}$'dir (net yer değiştirme ise yalnızca $+12\\text{ m}$'dir).",
+          "trapNote": "$[0,2]\\text{ s}$ ve $[5,8]\\text{ s}$ aralıklarında net yer değiştirmenin sıfır çıkması, o aralıklarda yol alınmadığı anlamına gelmez; yön değiştirme anları ($t=1\\text{ s}$ ve $t=6{,}5\\text{ s}$) bölünmezse $24\\text{ m}$ bulunur.",
+          "verifyRef": "verify_fiz_05.py::verify_fiz_05_08"
+        },
+        {
+          "id": "FIZ-05-09",
+          "tier": 3,
+          "tymmCodes": [
+            "FBAB11",
+            "KB2.16",
+            "KB3.2"
+          ],
+          "contextTag": "Dinamik Sentez · Çift Yönlü Temas Kuvveti",
+          "stem": "Alt yüzeyleri farklı malzemelerden üretilmiş $m_{\\text{K}} = 2\\text{ kg}$ ve $m_{\\text{L}} = 4\\text{ kg}$ kütleli K ve L blokları, yatay bir zeminde birbirine temas hâlinde durmaktadır. Bloklar sabit $F = 36\\text{ N}$ büyüklüğündeki yatay kuvvetle K tarafından itildiğinde aralarındaki etki-tepki kuvvetinin büyüklüğü $N_1$, aynı $F = 36\\text{ N}$ kuvvetiyle L tarafından itildiğinde ise $N_2$ oluyor. Her iki durumda da bloklar birlikte hareket ettiğine, $\\frac{N_1}{N_2} = \\frac{5}{4}$ olduğuna ve K ile zemin arasındaki kinetik sürtünme katsayısı $\\mu_{\\text{K}} = 0{,}5$ olduğuna göre, L ile zemin arasındaki kinetik sürtünme katsayısı ($\\mu_{\\text{L}}$) kaçtır? ($g = 10\\text{ m/s}^2$)",
+          "options": {
+            "A": "$0{,}10$",
+            "B": "$0{,}15$",
+            "C": "$0{,}20$",
+            "D": "$0{,}25$",
+            "E": "$0{,}30$"
+          },
+          "answer": "C",
+          "solution": "Her iki durumda toplam kütle $m_T = 2 + 4 = 6\\text{ kg}$ ve toplam sürtünme $f_T = f_{\\text{K}} + f_{\\text{L}}$ aynı olduğundan sistemin ivmesi $a = \\frac{F - f_{\\text{K}} - f_{\\text{L}}}{m_{\\text{K}} + m_{\\text{L}}}$ eşittir. K'den itilirken L için $N_1 - f_{\\text{L}} = m_{\\text{L}} a \\implies N_1 = f_{\\text{L}} + m_{\\text{L}} a$; L'den itilirken K için $N_2 - f_{\\text{K}} = m_{\\text{K}} a \\implies N_2 = f_{\\text{K}} + m_{\\text{K}} a$ yazılır. Bu iki denklem taraf tarafa toplanırsa $N_1 + N_2 = (f_{\\text{K}} + f_{\\text{L}}) + (m_{\\text{K}} + m_{\\text{L}})a = F = 36\\text{ N}$ özdeşliği elde edilir. $\\frac{N_1}{N_2} = \\frac{5}{4}$ ve $N_1 + N_2 = 36\\text{ N}$ olduğundan $N_1 = 20\\text{ N}$ ve $N_2 = 16\\text{ N}$ bulunur. $f_{\\text{K}} = 0{,}5 \\cdot 2 \\cdot 10 = 10\\text{ N}$ olduğundan $N_2 - f_{\\text{K}} = m_{\\text{K}} a \\implies 16 - 10 = 2a \\implies a = 3\\text{ m/s}^2$ çıkar. Ardından $N_1 - f_{\\text{L}} = m_{\\text{L}} a \\implies 20 - f_{\\text{L}} = 4 \\cdot 3 \\implies f_{\\text{L}} = 8\\text{ N}$ bulunur. Sonuç olarak $\\mu_{\\text{L}} = \\frac{8}{4 \\cdot 10} = 0{,}20$'dir.",
+          "trapNote": "Sürtünme katsayıları farklı olduğu hâlde $N_1/N_2$ oranını kütlelerin oranı $m_{\\text{L}}/m_{\\text{K}}$ gibi almak veya $N_1 + N_2 = F$ özdeşliğini fark edemeden tek denklemde kalmak çözümü kilitler.",
+          "verifyRef": "verify_fiz_05.py::verify_fiz_05_09"
+        },
+        {
+          "id": "FIZ-05-10",
+          "tier": 3,
+          "tymmCodes": [
+            "FBAB9",
+            "KB2.14",
+            "KB2.17",
+            "Görsel Okuryazarlık"
+          ],
+          "contextTag": "Otonom Sürüş · İki Araçlı Takip ve Geçiş",
+          "stem": "Aynı doğrusal otoyolda aynı yönde hareket eden K ve L otonom araçlarının $0$-$12\\text{ s}$ aralığındaki hız-zaman ($v$-$t$) grafiği şekilde verilmiştir. $t = 0$ anında L aracı K aracından $20\\text{ m}$ önde olduğuna göre, K aracının L aracını ilk kez yakaladığı an ($t_y$) ve $0$-$12\\text{ s}$ aralığında iki araç arasındaki en büyük uzaklık ($d_{\\max}$) sırasıyla aşağıdakilerden hangisidir?",
+          "svgSpec": {
+            "type": "coordinatePlot",
+            "title": "K ve L Araçları Hız-Zaman Grafiği",
+            "width": 350,
+            "height": 215,
+            "padL": 42,
+            "padR": 42,
+            "padT": 26,
+            "padB": 30,
+            "xMin": 0,
+            "xMax": 12,
+            "yMin": 0,
+            "yMax": 28,
+            "xStep": 2,
+            "yStep": 4,
+            "xTicks": [
+              2,
+              4,
+              8,
+              10,
+              12
+            ],
+            "yTicks": [
+              8,
+              16,
+              24
+            ],
+            "xLabel": "t (s)",
+            "yLabel": "v (m/s)",
+            "shadedPolygons": [
+              {
+                "points": [
+                  [
+                    0,
+                    16
+                  ],
+                  [
+                    0,
+                    8
+                  ],
+                  [
+                    2,
+                    16
+                  ]
+                ],
+                "fill": "#FECDD3",
+                "opacity": 0.45,
+                "stroke": "none"
+              },
+              {
+                "points": [
+                  [
+                    2,
+                    16
+                  ],
+                  [
+                    4,
+                    24
+                  ],
+                  [
+                    8,
+                    24
+                  ],
+                  [
+                    10,
+                    16
+                  ]
+                ],
+                "fill": "#BAE6FD",
+                "opacity": 0.45,
+                "stroke": "none"
+              },
+              {
+                "points": [
+                  [
+                    10,
+                    16
+                  ],
+                  [
+                    12,
+                    8
+                  ],
+                  [
+                    12,
+                    16
+                  ]
+                ],
+                "fill": "#FECDD3",
+                "opacity": 0.45,
+                "stroke": "none"
+              }
+            ],
+            "lines": [
+              {
+                "x1": 0,
+                "y1": 16,
+                "x2": 12,
+                "y2": 16,
+                "color": "#B45309",
+                "width": 2.1,
+                "dashed": true,
+                "label": "L",
+                "labelT": 0.94,
+                "labelDx": 0,
+                "labelDy": -9
+              },
+              {
+                "x1": 2,
+                "y1": 0,
+                "x2": 2,
+                "y2": 16,
+                "color": "#94A3B8",
+                "width": 0.9,
+                "dashed": true
+              },
+              {
+                "x1": 4,
+                "y1": 0,
+                "x2": 4,
+                "y2": 24,
+                "color": "#94A3B8",
+                "width": 0.9,
+                "dashed": true
+              },
+              {
+                "x1": 8,
+                "y1": 0,
+                "x2": 8,
+                "y2": 24,
+                "color": "#94A3B8",
+                "width": 0.9,
+                "dashed": true
+              },
+              {
+                "x1": 10,
+                "y1": 0,
+                "x2": 10,
+                "y2": 16,
+                "color": "#94A3B8",
+                "width": 0.9,
+                "dashed": true
+              }
+            ],
+            "polylines": [
+              {
+                "points": [
+                  [
+                    0,
+                    8
+                  ],
+                  [
+                    4,
+                    24
+                  ],
+                  [
+                    8,
+                    24
+                  ],
+                  [
+                    12,
+                    8
+                  ]
+                ],
+                "color": "#0369A1",
+                "width": 2.3,
+                "label": "K",
+                "labelPos": [
+                  6,
+                  24
+                ],
+                "labelDx": 0,
+                "labelDy": -8
+              }
+            ],
+            "points": [
+              {
+                "x": 0,
+                "y": 8,
+                "color": "#0369A1"
+              },
+              {
+                "x": 2,
+                "y": 16,
+                "color": "#0F172A"
+              },
+              {
+                "x": 4,
+                "y": 24,
+                "color": "#0369A1"
+              },
+              {
+                "x": 8,
+                "y": 24,
+                "color": "#0369A1"
+              },
+              {
+                "x": 10,
+                "y": 16,
+                "color": "#0F172A"
+              },
+              {
+                "x": 12,
+                "y": 8,
+                "color": "#0369A1"
+              }
+            ]
+          },
+          "options": {
+            "A": "$4{,}0\\text{ s};\\; 20\\text{ m}$",
+            "B": "$6{,}0\\text{ s};\\; 28\\text{ m}$",
+            "C": "$6{,}5\\text{ s};\\; 20\\text{ m}$",
+            "D": "$6{,}5\\text{ s};\\; 28\\text{ m}$",
+            "E": "$6{,}5\\text{ s};\\; 40\\text{ m}$"
+          },
+          "answer": "D",
+          "solution": "Başlangıçta konum farkı $x_K(0) - x_L(0) = -20\\text{ m}$'dir. İki eğri arasındaki alan $\\Delta x_K - \\Delta x_L$ göreli yer değiştirmesini verir. $[0,2]\\text{ s}$ aralığında $v_K < v_L$ olduğundan fark büyür: üçgen alanı $\\frac{1}{2}(2)(8) = 8\\text{ m}$ olup $t = 2\\text{ s}$ anında $x_K - x_L = -20 - 8 = -28\\text{ m}$ olur (L en fazla $28\\text{ m}$ öndedir). $[2,4]\\text{ s}$ aralığında K, L'den $+\\frac{1}{2}(2)(8) = +8\\text{ m}$ fazla yol alarak $t = 4\\text{ s}$ anında tekrar $20\\text{ m}$ geriye gelir. $[4,8]\\text{ s}$ aralığında $v_K - v_L = 8\\text{ m/s}$ sabit olduğundan K'nın $20\\text{ m}$'lik farkı kapatması için geçen süre $\\frac{20}{8} = 2{,}5\\text{ s}$'dir; yani yakalama anı $t_y = 4 + 2{,}5 = 6{,}5\\text{ s}$'dir. $t = 10\\text{ s}$ anında K'nın L'ye göre en büyük ileri konumu $-20 + 8 + 32 + 8 = +20\\text{ m}$ olup $t = 12\\text{ s}$ anında $+12\\text{ m}$'dir. Dolayısıyla en büyük uzaklık $d_{\\max} = \\max(28, 20) = 28\\text{ m}$'dir.",
+          "trapNote": "K başlangıçta daha yavaş olduğu için $t = 2\\text{ s}$'ye kadar aranın açıldığını ($20 \\to 28\\text{ m}$) unutmak veya $t = 10\\text{ s}$'deki göreli alan toplamını ($40\\text{ m}$) doğrudan uzaklık sanmak tipik tuzaklardır.",
+          "verifyRef": "verify_fiz_05.py::verify_fiz_05_10"
+        },
+        {
+          "id": "FIZ-05-11",
+          "tier": 3,
+          "tymmCodes": [
+            "FBAB8",
+            "KB2.10",
+            "KB2.16"
+          ],
+          "contextTag": "Düşey Kinematik · Çift Yönlü Karşılaşma",
+          "stem": "Hava direncinin önemsenmediği ortamda, yerden $H = 120\\text{ m}$ yükseklikteki bir insansız hava aracından K sensörü ilk hızsız bırakıldığı anda, yerden aynı düşey doğrultuda L sensörü $v_L = 30\\text{ m/s}$ ilk hızla düşey yukarı fırlatılıyor. Buna göre K ve L sensörleri aynı yatay hizadan geçtikleri anda yerden yükseklikleri ve L sensörünün hızı (büyüklüğü ve yönü) aşağıdakilerden hangisidir? ($g = 10\\text{ m/s}^2$)",
+          "options": {
+            "A": "$40\\text{ m};\\; 10\\text{ m/s}\\text{ (aşağı)}$",
+            "B": "$40\\text{ m};\\; 10\\text{ m/s}\\text{ (yukarı)}$",
+            "C": "$45\\text{ m};\\; 0$",
+            "D": "$45\\text{ m};\\; 10\\text{ m/s}\\text{ (yukarı)}$",
+            "E": "$80\\text{ m};\\; 10\\text{ m/s}\\text{ (aşağı)}$"
+          },
+          "answer": "A",
+          "solution": "Yukarı yön pozitif seçilirse $y_K(t) = 120 - \\frac{1}{2}(10)t^2 = 120 - 5t^2$ ve $y_L(t) = 30t - 5t^2$ olur. Karşılaşma anında $y_K(t) = y_L(t) \\implies 120 - 5t^2 = 30t - 5t^2 \\implies 30t = 120 \\implies t = 4\\text{ s}$ bulunur. Bu anda K'nın yere çarpmamış olduğu ($t_K = \\sqrt{24} \\approx 4{,}9\\text{ s} > 4\\text{ s}$) ve L'nin de yere düşmemiş olduğu ($t_L = 6\\text{ s} > 4\\text{ s}$) doğrulanır. Karşılaşma yüksekliği $y = 120 - 5(4^2) = 120 - 80 = 40\\text{ m}$'dir (sağlama: $30(4) - 5(16) = 40\\text{ m}$). L sensörünün bu andaki hızı $v_L(4) = 30 - 10(4) = -10\\text{ m/s}$ olur; eksi işareti L'nin tepe noktası olan $45\\text{ m}$'yi $t = 3\\text{ s}$'de geçip aşağı yönde inmeye başladığını gösterir.",
+          "trapNote": "K'nın düştüğü mesafeyi ($80\\text{ m}$) yerden yükseklik sanmak veya karşılaşma anında L'nin hâlâ yukarı çıktığını varsaymak ($t = 4\\text{ s} > t_{\\text{tepe}} = 3\\text{ s}$) yanlış seçeneğe götürür.",
+          "verifyRef": "verify_fiz_05.py::verify_fiz_05_11"
+        },
+        {
+          "id": "FIZ-05-12",
+          "tier": 3,
+          "tymmCodes": [
+            "FBAB8",
+            "KB2.10",
+            "KB3.2"
+          ],
+          "contextTag": "Optimizasyon · Çok Etaplı Metro Seyir Profili",
+          "stem": "Aralarındaki uzaklık $504\\text{ m}$ olan doğrusal iki istasyon arasındaki otonom metro kapsülü, ilk istasyondan durgun hâlden $a_1 = 2\\text{ m/s}^2$ sabit ivmeyle hızlanıp $v_{\\max}$ hızına ulaşıyor. Bir süre bu hızla sabit hızlı ilerledikten sonra $a_3 = 4\\text{ m/s}^2$ büyüklüğünde sabit ivmeyle yavaşlayarak ikinci istasyonda tam olarak duruyor. Toplam yolculuk süresi $30\\text{ s}$ olduğuna göre, kapsülün ulaştığı en büyük hız ($v_{\\max}$) kaç $\\text{m/s}$'dir?",
+          "options": {
+            "A": "$16{,}8$",
+            "B": "$24$",
+            "C": "$30$",
+            "D": "$33{,}6$",
+            "E": "$56$"
+          },
+          "answer": "B",
+          "solution": "Aracın hız-zaman grafiği yüksekliği $v$, alt tabanı $T = 30\\text{ s}$ olan bir yamuktur. Hızlanma süresi $t_1 = \\frac{v}{a_1} = \\frac{v}{2}$, yavaşlama süresi $t_3 = \\frac{v}{a_3} = \\frac{v}{4}$ olduğundan sabit hızlı süre (üst taban) $t_2 = 30 - \\frac{3v}{4}$ olur. Fiziksel koşul gereği $t_2 \\ge 0 \\implies v \\le 40\\text{ m/s}$ olmalıdır. Yamuğun alanı toplam uzaklığı verir: $504 = \\frac{30 + (30 - 3v/4)}{2} \\cdot v = 30v - \\frac{3}{8}v^2$. Her terim $8/3$ ile çarpılıp düzenlenirse $v^2 - 80v + 1344 = 0 \\implies (v - 24)(v - 56) = 0$ bulunur. $v = 56\\text{ m/s}$ kökü $t_2 = -12\\text{ s} < 0$ verdiğinden fiziksel olarak geçersizdir; dolayısıyla $v_{\\max} = 24\\text{ m/s}$'dir. Sağlama: $t_1 = 12\\text{ s}$, $t_2 = 12\\text{ s}$, $t_3 = 6\\text{ s}$ ($T = 30\\text{ s}$) ve $x = 144 + 288 + 72 = 504\\text{ m}$.",
+          "trapNote": "İkinci dereceden denklemden gelen $56\\text{ m/s}$ kökünü süre kısıtı ($t_2 \\ge 0$) ile denetlemeden işaretlemek veya ortalama hızı ($504/30 = 16{,}8\\text{ m/s}$) en büyük hız sanmak en kritik hatalardır.",
+          "verifyRef": "verify_fiz_05.py::verify_fiz_05_12"
+        }
+      ]
+    }
+  ],
+  "openEnded": [
+    {
+      "id": "FIZ-05-OE1",
+      "title": "Otonom Raylı Taşıma Aracının Hız-Zaman Profili ve Dinamik Güvenlik Analizi",
+      "tymmCodes": [
+        "FBAB4",
+        "FBAB9",
+        "FBAB11",
+        "KB2.14",
+        "KB2.16",
+        "KB3.2"
+      ],
+      "totalPoints": 12,
+      "context": "Bir maden sahasındaki doğrusal yatay rayda hareket eden $m = 400\\text{ kg}$ kütleli otonom taşıma aracı, $t = 0$ anında $x(0) = 0$ konumundan durgun hâlden harekete geçiyor. Tekerlekler ile ray arasındaki kinetik sürtünme katsayısı sabit ve $\\mu_k = 0{,}25$ olup sürtünme kuvveti ($g = 10\\text{ m/s}^2$, dolayısıyla $f_k = \\mu_k m g = 1000\\text{ N}$) her zaman hareket yönüne ters etki ediyor. Aracın $0$-$14\\text{ s}$ zaman aralığındaki hız-zaman ($v$-$t$) grafiği şekilde verilmiştir.",
+      "svgSpec": {
+        "type": "coordinatePlot",
+        "title": "Otonom Raylı Araç Hız-Zaman Grafiği",
+        "width": 360,
+        "height": 215,
+        "padL": 44,
+        "padR": 44,
+        "padT": 26,
+        "padB": 30,
+        "xMin": 0,
+        "xMax": 14,
+        "yMin": -8,
+        "yMax": 16,
+        "xStep": 2,
+        "yStep": 4,
+        "xTicks": [
+          4,
+          8,
+          11,
+          14
+        ],
+        "yTicks": [
+          -6,
+          12
+        ],
+        "xLabel": "t (s)",
+        "yLabel": "v (m/s)",
+        "shadedPolygons": [
+          {
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                4,
+                12
+              ],
+              [
+                8,
+                12
+              ],
+              [
+                11,
+                0
+              ]
+            ],
+            "fill": "#BAE6FD",
+            "opacity": 0.45,
+            "stroke": "none"
+          },
+          {
+            "points": [
+              [
+                11,
+                0
+              ],
+              [
+                14,
+                -6
+              ],
+              [
+                14,
+                0
+              ]
+            ],
+            "fill": "#FECDD3",
+            "opacity": 0.55,
+            "stroke": "none"
+          }
+        ],
+        "lines": [
+          {
+            "x1": 4,
+            "y1": 0,
+            "x2": 4,
+            "y2": 12,
+            "color": "#64748B",
+            "width": 1,
+            "dashed": true
+          },
+          {
+            "x1": 8,
+            "y1": 0,
+            "x2": 8,
+            "y2": 12,
+            "color": "#64748B",
+            "width": 1,
+            "dashed": true
+          },
+          {
+            "x1": 14,
+            "y1": 0,
+            "x2": 14,
+            "y2": -6,
+            "color": "#64748B",
+            "width": 1,
+            "dashed": true
+          },
+          {
+            "x1": 0,
+            "y1": 12,
+            "x2": 4,
+            "y2": 12,
+            "color": "#64748B",
+            "width": 1,
+            "dashed": true
+          },
+          {
+            "x1": 0,
+            "y1": -6,
+            "x2": 14,
+            "y2": -6,
+            "color": "#64748B",
+            "width": 1,
+            "dashed": true
+          }
+        ],
+        "polylines": [
+          {
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                4,
+                12
+              ],
+              [
+                8,
+                12
+              ],
+              [
+                11,
+                0
+              ],
+              [
+                14,
+                -6
+              ]
+            ],
+            "color": "#0369A1",
+            "width": 2.3
+          }
+        ],
+        "points": [
+          {
+            "x": 0,
+            "y": 0,
+            "color": "#0369A1"
+          },
+          {
+            "x": 4,
+            "y": 12,
+            "color": "#0369A1"
+          },
+          {
+            "x": 8,
+            "y": 12,
+            "color": "#0369A1"
+          },
+          {
+            "x": 11,
+            "y": 0,
+            "color": "#BE123C"
+          },
+          {
+            "x": 14,
+            "y": -6,
+            "color": "#BE123C"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "label": "a",
+          "prompt": "$[0,4]\\text{ s}$, $[4,8]\\text{ s}$, $[8,11]\\text{ s}$ ve $[11,14]\\text{ s}$ aralıklarındaki ivme değerlerini işaretleriyle birlikte hesaplayınız ve aracın yön değiştirdiği anı belirtiniz.",
+          "points": 3
+        },
+        {
+          "label": "b",
+          "prompt": "$0$-$14\\text{ s}$ aralığında aracın net yer değiştirmesini ($\\Delta x$), $t = 14\\text{ s}$ anındaki konumunu ve toplam aldığı yolu ($d$) hesaplayınız.",
+          "points": 3
+        },
+        {
+          "label": "c",
+          "prompt": "Kinetik sürtünme kuvvetinin ($f_k = 1000\\text{ N}$) her zaman harekete ters yönde olduğunu dikkate alarak, aracın motor/fren sisteminin $[0,4]\\text{ s}$, $[8,11]\\text{ s}$ ve $[11,14]\\text{ s}$ aralıklarında uyguladığı yatay kuvvetlerin ($F_1, F_3, F_4$) büyüklük ve yönlerini bulunuz.",
+          "points": 3
+        },
+        {
+          "label": "d",
+          "prompt": "Araç $t = 8\\text{ s}$ anında ($v = 12\\text{ m/s}$) iken motor ve fren sistemi arızalanıp devreden çıkarsa ($F_{\\text{motor}} = 0$) ve araç yalnızca kinetik sürtünmeyle yavaşlarsa; ivmesinin büyüklüğünü, kaç saniyede duracağını ve $x = 105\\text{ m}$ konumundaki güvenlik bariyerine çarpıp çarpmayacağını (aradaki mesafeyle) gösteriniz.",
+          "points": 3
+        }
+      ],
+      "rubric": [
+        {
+          "criterion": "İvme hesabı ve yön değiştirme anı (a)",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "Dört ivme değeri ($+3, 0, -4, -2\\text{ m/s}^2$) işaretleriyle ve yön değiştirme anı ($t = 11\\text{ s}$) eksiksiz bulunur."
+            },
+            {
+              "label": "Kısmi",
+              "points": 2,
+              "descriptor": "İvmelerin en az üçü doğru bulunur veya yön değiştirme anı eksik bırakılır."
+            },
+            {
+              "label": "Sınırlı",
+              "points": 1,
+              "descriptor": "Eğim = ivme ilişkisi kurulur ancak birden fazla işaret/değer hatası vardır."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Doğru eğim hesabı veya yön değiştirme tespiti yoktur."
+            }
+          ]
+        },
+        {
+          "criterion": "Yer değiştirme, konum ve alınan yol ayrımı (b)",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "Bölgesel alanlar ($+24, +48, +18, -9\\text{ m}$) ile $\\Delta x = +81\\text{ m}$, $x(14) = 81\\text{ m}$ ve $d = 99\\text{ m}$ doğru hesaplanır."
+            },
+            {
+              "label": "Kısmi",
+              "points": 2,
+              "descriptor": "Pozitif ve negatif alanlar doğru bulunur fakat $\\Delta x$ veya $d$ değerinden biri hatalıdır."
+            },
+            {
+              "label": "Sınırlı",
+              "points": 1,
+              "descriptor": "Yalnızca tek bir bölgenin alanı doğru hesaplanır."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Geçerli alan/yer değiştirme hesabı sunulmaz."
+            }
+          ]
+        },
+        {
+          "criterion": "Newton'ın 2. yasası ve sürtünme yönü güncellemesi (c)",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "Üç kuvvet de ($F_1 = +2200\\text{ N}$, $F_3 = -600\\text{ N}$, $F_4 = -1800\\text{ N}$) sürtünme yönü doğru güncellenerek bulunur."
+            },
+            {
+              "label": "Kısmi",
+              "points": 2,
+              "descriptor": "İki aralık doğru hesaplanır; özellikle $[11,14]\\text{ s}$ aralığında sürtünme yönü unutulur."
+            },
+            {
+              "label": "Sınırlı",
+              "points": 1,
+              "descriptor": "Yalnızca $F_1 = +2200\\text{ N}$ doğru bulunur veya yalnızca net kuvvetler ($m \\cdot a$) yazılır."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Dinamik denklem kurulmaz."
+            }
+          ]
+        },
+        {
+          "criterion": "Arıza senaryosunda durma ve güvenlik analizi (d)",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "$a_f = 2{,}5\\text{ m/s}^2$, durma süresi $4{,}8\\text{ s}$, fren yolu $28{,}8\\text{ m}$, durma konumu $100{,}8\\text{ m}$ ve $4{,}2\\text{ m}$ güvenlik payı doğru gösterilir."
+            },
+            {
+              "label": "Kısmi",
+              "points": 2,
+              "descriptor": "İvme ve durma mesafesi ($28{,}8\\text{ m}$) doğru bulunur ancak $x(8)=72\\text{ m}$ ile toplanıp bariyer kararı verilmez."
+            },
+            {
+              "label": "Sınırlı",
+              "points": 1,
+              "descriptor": "Yalnızca sürtünme ivmesi ($2{,}5\\text{ m/s}^2$) doğru hesaplanır."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Frenleme ve güvenlik değerlendirmesi yapılmaz."
+            }
+          ]
+        }
+      ],
+      "sampleSolution": "a) $v$-$t$ grafiğinin eğimi ivmeyi verir: $a_1 = \\frac{12 - 0}{4 - 0} = +3\\text{ m/s}^2$, $a_2 = \\frac{12 - 12}{8 - 4} = 0$, $a_3 = \\frac{0 - 12}{11 - 8} = -4\\text{ m/s}^2$ ve $a_4 = \\frac{-6 - 0}{14 - 11} = -2\\text{ m/s}^2$. Hızın $+$'dan $-$'ye geçtiği an olan $t = 11\\text{ s}$ aracın yön değiştirdiği andır. b) Alt aralık alanları: $[0,4]\\text{ s}$ için $\\frac{1}{2}(4)(12) = +24\\text{ m}$, $[4,8]\\text{ s}$ için $4 \\cdot 12 = +48\\text{ m}$, $[8,11]\\text{ s}$ için $\\frac{1}{2}(3)(12) = +18\\text{ m}$ ve $[11,14]\\text{ s}$ için $\\frac{1}{2}(3)(-6) = -9\\text{ m}$'dir. Buradan net yer değiştirme $\\Delta x = 24 + 48 + 18 - 9 = +81\\text{ m}$, son konum $x(14) = 0 + 81 = 81\\text{ m}$ ve toplam alınan yol $d = 24 + 48 + 18 + 9 = 99\\text{ m}$ bulunur. c) $f_k = 0{,}25 \\cdot 400 \\cdot 10 = 1000\\text{ N}$ her zaman hız yönüne zıttır. $[0,4]\\text{ s}$ (hız $+$): $F_1 - 1000 = 400(+3) = +1200 \\implies F_1 = +2200\\text{ N}$ ($+x$ yönü). $[8,11]\\text{ s}$ (hız $+$): $F_3 - 1000 = 400(-4) = -1600 \\implies F_3 = -600\\text{ N}$ ($-x$ yönü). $[11,14]\\text{ s}$ (hız $-$, sürtünme $+x$ yönünde!): $F_4 + 1000 = 400(-2) = -800 \\implies F_4 = -1800\\text{ N}$ ($-x$ yönü). d) Yalnızca sürtünme etkisinde ivmenin büyüklüğü $a_f = 1000/400 = 2{,}5\\text{ m/s}^2$ ($-2{,}5\\text{ m/s}^2$) olur. Durma süresi $\\Delta t = 12/2{,}5 = 4{,}8\\text{ s}$ ($t = 12{,}8\\text{ s}$ anında durur). Fren mesafesi $\\Delta x_{\\text{fren}} = \\frac{12^2}{2 \\cdot 2{,}5} = \\frac{144}{5} = 28{,}8\\text{ m}$'dir. $t = 8\\text{ s}$ anındaki konum $x(8) = 24 + 48 = 72\\text{ m}$ olduğundan durma konumu $x_{\\text{dur}} = 72 + 28{,}8 = 100{,}8\\text{ m}$'dir. $100{,}8\\text{ m} < 105\\text{ m}$ olduğu için araç bariyere çarpmaz ve $105 - 100{,}8 = 4{,}2\\text{ m}$ önce durur.",
+      "verifyRef": "verify_fiz_05.py::verify_fiz_05_oe1"
+    }
+  ]
+}

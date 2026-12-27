@@ -1,0 +1,877 @@
+{
+  "meta": {
+    "bookTitle": "MAARİF 2028 · Hibrit TYT Sayısal + Türkçe Soru Bankası",
+    "subject": "TYT Türkçe",
+    "subjectKey": "turkce",
+    "gradeLevels": [
+      9,
+      10
+    ],
+    "themeNumber": 3,
+    "themeId": "TRK-03",
+    "title": "Bilimsel Paragraf: Ana Düşünce, Amaç ve Örtük Varsayım",
+    "accentColor": "#BE123C",
+    "accentDark": "#881337",
+    "pastelBg": "#FFF1F2",
+    "borderColor": "#FECDD3",
+    "estimatedPages": 10
+  },
+  "pusula": {
+    "learningOutcomes": [
+      {
+        "code": "T.O.9.4 / T.O.10.5",
+        "text": "Bilim, teknoloji, tıp ve yapay zekâ konulu bilgilendirici ve tartışmacı metinlerde ana düşünceyi, en uygun başlığı ve yazılma amacını belirleyebilme",
+        "processComponents": [
+          "Metnin örnek ve veri yığınından sıyrılarak tüm paragrafı kapsayan merkezi yargıyı ayırır.",
+          "Yazarın terim seçimi, düzeltme kalıpları ve tonundan hareketle metnin iletişim amacını ve en isabetli başlığını saptar."
+        ]
+      },
+      {
+        "code": "T.O.9.6 / T.O.10.7",
+        "text": "Bilimsel metin ve grafiklerdeki açık yargıların yaslandığı örtük öncülleri, taban oranı hatalarını ve soru-cevap uyumunu denetleyebilme",
+        "processComponents": [
+          "Bir sonucun geçerli olması için söylenmeden doğru kabul edilmesi gereken zorunlu varsayımı (örtük öncül) çıkarır.",
+          "Paragrafın hangi soruya yanıt verdiğini veya hangi soruyu cevapsız bıraktığını kanıt düzeyi ve kapsayıcılık açısından sınar."
+        ]
+      }
+    ],
+    "tymmBadges": {
+      "kb": [
+        "KB2.4",
+        "KB2.7",
+        "KB2.8",
+        "KB2.10",
+        "KB2.14",
+        "KB2.16",
+        "KB2.19",
+        "KB2.20",
+        "KB3.3"
+      ],
+      "alan": [
+        "T.O",
+        "T.Y"
+      ],
+      "egilim": [
+        "E3.4",
+        "E3.6",
+        "E3.9",
+        "E3.10"
+      ],
+      "sdb": [
+        "SDB1.2",
+        "SDB3.3"
+      ],
+      "ede": [
+        "Dürüstlük",
+        "Sorumluluk",
+        "Sağlıklı Yaşam"
+      ],
+      "okuryazarlik": [
+        "Bilgi Okuryazarlığı",
+        "Veri Okuryazarlığı",
+        "Görsel Okuryazarlık",
+        "Dijital Okuryazarlık",
+        "Sürdürülebilirlik Okuryazarlığı"
+      ]
+    },
+    "keyFormulas": [
+      "Örtük varsayım testi: Seçeneğin olumsuzunu metne eklediğinde yazarın ana sonucu çöküyorsa o seçenek zorunlu örtük öncüldür.",
+      "Başlık denklemi: İdeal başlık = Ana konu + Metnin odak noktası (kapsayıcı olmalı, tek bir örneğe daralmamalı).",
+      "Taban oranı kuralı: Kaza/hata payı $p$ iken göreli riski kıyaslamak için maruziyet payı $s$ gerekir; $p/s < (1-p)/(1-s) \\iff s > p$.",
+      "Mutlak kayıp ($a - b$) ile oransal kayıp ($\\frac{a-b}{a}$) farklıdır; eşit puan kayıpları farklı başlangıç tabanlarında farklı yüzdeler üretir."
+    ],
+    "trapNotes": [
+      "Sayısal verili bilimsel paragrafta `tümü / yalnızca / kesinlikle / hiçbir zaman` gibi uç ifadeler, çoğu zaman grafik veya metindeki tek bir istisnayla çöker.",
+      "Metinde doğru bir bilgi olarak geçen yan ayrıntıyı (örneğin yalnızca bir deneyin adını) ana düşünce veya başlık sanmak en yaygın kapsayıcılık tuzağıdır.",
+      "Örtük varsayım sorularında 'metne eklenen ilginç bilgi' ile 'olmazsa çıkarımın çökeceği zorunlu öncül' birbirinden mutlaka ayrılmalıdır.",
+      "Soru-cevap eşleştirmede, soru kökündeki zaman/neden/yöntem odağı paragrafta doğrudan yanıtlanmıyorsa aynı anahtar sözcükler geçse bile o şık elenir."
+    ]
+  },
+  "tests": [
+    {
+      "tier": 1,
+      "title": "BASAMAK 1 · HIZLI SÜREÇ GİRİŞİ",
+      "subtitle": "Ana Düşünce, Başlık ve Yazılma Amacında Temel Bilimsel Metin Analizi",
+      "questions": [
+        {
+          "id": "TRK-03-01",
+          "tier": 1,
+          "tymmCodes": [
+            "KB2.14",
+            "T.O",
+            "Sağlıklı Yaşam",
+            "Bilgi Okuryazarlığı"
+          ],
+          "contextTag": "Tıp & Antibiyotik Direnci",
+          "stem": "Antibiyotik kullanımı bakteriler üzerinde güçlü bir seçilim baskısı oluşturur. Yaygın sanının aksine, ilaç çoğu zaman yeni bir direnç mutasyonunu doğrudan 'yaratmaz'; bunun yerine bakteri topluluğunda hâlihazırda düşük oranda bulunan dirençli bireyleri hayatta bırakıp duyarlı olanları ortadan kaldırır. Böylece rekabetten kurtulan dirençli suşlar hızla baskın hâle gelir. Bu nedenle gereksiz reçeteleme ya da tedavinin erken kesilmesi, enfeksiyonla mücadeleyi kısa sürede zorlaştırır.\nBu parçada asıl vurgulanmak istenen düşünce aşağıdakilerden hangisidir?",
+          "options": {
+            "A": "Antibiyotikler, bakterilerin genetik yapısını doğrudan değiştirerek her defasında yeni direnç mutasyonları üretir.",
+            "B": "Günümüzde dirençli suşlara karşı etkili olabilecek herhangi bir yeni ilaç sınıfı geliştirmek imkânsızdır.",
+            "C": "Antibiyotiklerin yanlış veya gereksiz kullanımı, ortamda zaten var olan dirençli bakterilerin seçilip baskınlaşmasına yol açar.",
+            "D": "Bakteriler hayatta kalmak için ilacı bilinçli biçimde tanır ve ortak karar alarak savunma geliştirir.",
+            "E": "Antibiyotik direncinin tek kaynağı, hastaların önerilen günlük dozun üzerinde ilaç almasıdır."
+          },
+          "answer": "C",
+          "solution": "Parça, ilacın mutasyonu doğrudan 'yaratmadığını', popülasyonda düşük oranda zaten bulunan dirençli bireyleri seçilim baskısıyla öne çıkardığını ve yanlış/gereksiz kullanımın bu baskınlaşmayı hızlandırdığını açıklamaktadır. Bu yargıyı eksiksiz ve abartısız veren seçenek C'dir. A metinle doğrudan çelişir; B ve E metinde yer almayan uç genellemeler içerir; D ise doğal seçilimi 'bilinçli karar' gibi hatalı biçimde amaçsal anlatır.",
+          "trapNote": "Parçanın 'yaygın sanının aksine' kalıbıyla reddettiği 'ilaç mutasyon yaratır' yargısı A şıkkında tuzak olarak verilmiştir.",
+          "verifyRef": "verify_trk_03_01"
+        },
+        {
+          "id": "TRK-03-02",
+          "tier": 1,
+          "tymmCodes": [
+            "KB2.4",
+            "KB2.14",
+            "T.O",
+            "Dijital Okuryazarlık"
+          ],
+          "contextTag": "Yapay Zekâ & Kısayol Öğrenmesi",
+          "stem": "Derin öğrenme modelleri, radyoloji görüntülerinde insan gözünün zor seçtiği mikroskobik dokuları yakalamada yüksek doğruluk oranlarına ulaşabilmektedir. Ancak aynı modellerin, görüntü köşesindeki cihaz etiketini ya da çekim yapılan servisin arka plan izini hastalığın gerçek belirtisi sanıp ezberlediği vakalar da belgelenmiştir. Literatürde 'kısayol öğrenmesi' adı verilen bu olgu nedeniyle, yüksek test doğruluğu tek başına modelin biyolojik nedeni kavradığını kanıtlamaz.\nBu parçaya getirilebilecek en uygun başlık aşağıdakilerden hangisidir?",
+          "options": {
+            "A": "Yapay Zekâda Kısayol Öğrenmesi ve Doğruluk Yanılsaması",
+            "B": "Radyoloji Görüntüleme Cihazlarının Tarihsel Evrimi",
+            "C": "İnsan Gözünün Derin Öğrenme Modellerine Mutlak Üstünlüğü",
+            "D": "Tıbbi Veri Etiketlemede Maliyet ve Zaman Sorunları",
+            "E": "Derin Öğrenmenin Biyolojik Nedenleri Eksiksiz Kanıtlaması"
+          },
+          "answer": "A",
+          "solution": "İdeal başlık, metnin ana konusunu (tıbbi yapay zekâ / derin öğrenme) ve odak noktasını (kısayol öğrenmesi nedeniyle yüksek doğruluğun tek başına gerçek kavrayış sayılmaması) birlikte kucaklamalıdır. A seçeneği bu iki ekseni tam olarak birleştirir. B konu dışıdır; C ve E metnin yargısıyla açıkça çelişir; D ise metinde hiç değinilmeyen maliyet ve zaman boyutuna odaklanır.",
+          "trapNote": "Olumlu başlayan ilk cümledeki yüksek doğruluk vurgusu, 'ancak' sonrasında kurulan asıl odak noktasını gölgelememelidir.",
+          "verifyRef": "verify_trk_03_02"
+        },
+        {
+          "id": "TRK-03-03",
+          "tier": 1,
+          "tymmCodes": [
+            "KB2.14",
+            "KB2.8",
+            "T.O",
+            "Bilgi Okuryazarlığı"
+          ],
+          "contextTag": "Mühendislik & Elektrokimya",
+          "stem": "Kış aylarında sıkça tekrarlanan 'soğuk hava telefon pilinin depolama kapasitesini kalıcı olarak siler' sözü gerçeği yansıtmaz. Düşük sıcaklıkta gerçekleşen temel değişim, elektrolit içindeki iyon hareketliliğinin yavaşlaması ve pilin iç direncinin geçici olarak yükselmesidir. Bu direnç artışı ani voltaj düşüşüne yol açtığı için cihaz kendini koruma amacıyla erken kapatır; pil oda sıcaklığına döndüğünde iyon akışı normale döner ve kullanılabilir kapasite büyük ölçüde geri kazanılır.\nBu parçanın yazılma amacı aşağıdakilerden hangisidir?",
+          "options": {
+            "A": "Lityum-iyon batarya üreticilerini tüketici güvenliğini ihmal etmekle eleştirmek",
+            "B": "Soğuk havalarda pil ömrünü uzatmak için pratik şarj kuralları sıralamak",
+            "C": "Katı hâl bataryalarının klasik pillere göre üstün yönlerini karşılaştırmak",
+            "D": "Kış mevsiminde akıllı telefonların dış ortamda kullanımını sınırlandırmayı önermek",
+            "E": "Yaygın bir teknik yanılgıyı elektrokimyasal işleyişle düzelterek açıklamak"
+          },
+          "answer": "E",
+          "solution": "Yazar ilk cümlede günlük dilde yaygın olan yanlış bir yargıyı ('kapasiteyi kalıcı olarak siler') ortaya koyar; ardından elektrolit, iyon hareketliliği, iç direnç ve ani voltaj düşüşü üzerinden olgunun gerçek nedenini ve geçiciliğini açıklar. Dolayısıyla yazılma amacı E şıkkıdır. A'da eleştiri hedefi yoktur; B'de kural listesi, C'de katı hâl batarya kıyası, D'de kullanım yasağı önerisi yer almaz.",
+          "trapNote": "Pratik tüketici konusu işlendiğinde metni 'öneri/tavsiye yazısı' sanmak sık düşülen bir amaç hatasıdır.",
+          "verifyRef": "verify_trk_03_03"
+        }
+      ]
+    },
+    {
+      "tier": 2,
+      "title": "BASAMAK 2 · BAĞLAM, DENEY VE VERİ",
+      "subtitle": "Grafik, Tablo, Örtük Varsayım ve Soru-Cevap Odaklı Bilimsel Analiz",
+      "questions": [
+        {
+          "id": "TRK-03-04",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.10",
+            "KB2.16",
+            "T.O",
+            "E3.9",
+            "Sağlıklı Yaşam"
+          ],
+          "contextTag": "Klinik Tarama & Örtük Öncül",
+          "stem": "Bir biyoteknoloji ekibi, erken evre karaciğer hasarını kanda saptayabilen yeni bir biyobelirteç geliştirmiştir. Makalenin sonuç bölümünde şu sav yer almaktadır: 'Bu biyobelirteç yıllık rutin kan testlerine eklendiğinde, ülkedeki karaciğer kaynaklı ölüm oranları beş yıl içinde belirgin biçimde düşecektir.'\nAraştırma ekibinin bu öngörüye ulaşabilmesi için aşağıdakilerden hangisini örtük olarak varsayması zorunludur?",
+          "options": {
+            "A": "Yeni belirteç testinin diğer tüm kan tahlillerinden daha düşük maliyetle uygulanabileceğini",
+            "B": "Erken evrede yakalanan karaciğer hasarı için ölüm riskini azaltan etkili ve erişilebilir bir müdahalenin bulunduğunu",
+            "C": "Karaciğer hasarının yalnızca kalıtsal mutasyonlardan kaynaklandığını ve çevresel etkenlere bağlı olmadığını",
+            "D": "Testin sağlıklı bireylerde sıfır yanlış pozitif sonuç verdiğini ve ek doğrulama gerektirmediğini",
+            "E": "Önümüzdeki beş yıl boyunca alternatif bir görüntüleme cihazının geliştirilmeyeceğini"
+          },
+          "answer": "B",
+          "solution": "Örtük varsayım testi uygulanır: Erken teşhis tek başına ölümü azaltmaz; ancak erken saptanan vakalarda etkili ve erişilebilir bir tedavi/müdahale varsa tarama ölüm oranını düşürebilir. B seçeneğinin olumsuzunu ('etkili bir tedavi yoktur') metne eklersek yazarın öngörüsü tamamen çöker. A maliyet açısından pratiktir ancak öngörünün mantıksal şartı değildir; C bilim dışıdır; D aşırı mutlak bir koşuldur (doğrulama testleriyle yanlış pozitif yönetilebilir); E ise öngörüyle ilgisizdir.",
+          "trapNote": "Ölçüm başarısını (teşhis) doğrudan nihai sonuca (ölüm azalışı) bağlayan cümlelerde gizli köprü her zaman 'etkili müdahale' öncülüdür.",
+          "verifyRef": "verify_trk_03_04"
+        },
+        {
+          "id": "TRK-03-05",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.7",
+            "KB2.10",
+            "T.O",
+            "Veri Okuryazarlığı",
+            "Görsel Okuryazarlık",
+            "Dijital Okuryazarlık"
+          ],
+          "contextTag": "Yapay Zekâ & Dış Merkez Doğrulama",
+          "stem": "Dört farklı tıbbi yapay zekâ modelinin geliştirildikleri merkezin iç test verisi ile bağımsız bir dış merkez verisindeki hipotez destek oranları (%) grafikte verilmiştir. Araştırma raporunun ana bulgusu bağlamında aşağıdaki yargılardan hangisi kesinlikle doğrudur?",
+          "svgSpec": {
+            "type": "groupedBarChart",
+            "width": 340,
+            "height": 190,
+            "title": "Hipotez Destek Oranı (%)",
+            "unit": "Destek (%)",
+            "maxY": 100,
+            "stepY": 20,
+            "categories": [
+              "Model A",
+              "Model B",
+              "Model C",
+              "Model D"
+            ],
+            "series": [
+              {
+                "name": "İç Test",
+                "color": "#FDA4AF",
+                "values": [
+                  88,
+                  76,
+                  82,
+                  64
+                ]
+              },
+              {
+                "name": "Dış Merkez",
+                "color": "#BE123C",
+                "values": [
+                  66,
+                  72,
+                  41,
+                  60
+                ]
+              }
+            ]
+          },
+          "options": {
+            "A": "Dört modelin dış merkez ortalaması (%62,5), iç test ortalamasından (%77,5) 15 puan düşüktür.",
+            "B": "İç testten dış merkeze geçerken mutlak puan kaybı en düşük olan tek model Model D'dir.",
+            "C": "İç testte en yüksek destek oranına ulaşan Model A, bağımsız dış merkezde de liderliğini korumuştur.",
+            "D": "Oransal kaybı en büyük olan Model C iç test başarısının tam %50'sini yitirirken, dış merkezde en yüksek orana Model B ulaşmıştır.",
+            "E": "Model B ile Model D'nin mutlak puan kayıpları eşit olduğu için göreli (oransal) kayıp yüzdeleri de birbirine eşittir."
+          },
+          "answer": "D",
+          "solution": "İç test değerleri [88, 76, 82, 64] ve dış merkez değerleri [66, 72, 41, 60] üzerinden exact oranlar incelenir: Model A'nın kaybı 22 puan ($22/88 = 1/4 = \\%25$), Model B'nin kaybı 4 puan ($4/76 = 1/19 \\approx \\%5,26$), Model C'nin kaybı 41 puan ($41/82 = 1/2 = \\%50$) ve Model D'nin kaybı 4 puan ($4/64 = 1/16 = \\%6,25$). En büyük oransal kayıp Model C'de tam %50'dir ve dış merkez lideri 72 ile Model B'dir (D doğru). A yanlıştır: dış merkez ortalaması $(66+72+41+60)/4 = 239/4 = 59,75$ ve fark $77,5 - 59,75 = 17,75$ puandır. B yanlıştır: hem B hem D 4 puan kaybetmiştir. C yanlıştır: dışta A=66 < B=72. E yanlıştır: $4/76 \\neq 4/64$.",
+          "trapNote": "E şıkkı, eşit mutlak farkı (4 puan) eşit yüzde kayıp sanma hatasını hedefler; taban değerler (76 ve 64) farklıysa yüzdeler de farklıdır.",
+          "verifyRef": "verify_trk_03_05"
+        },
+        {
+          "id": "TRK-03-06",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.14",
+            "KB2.20",
+            "T.O",
+            "Dijital Okuryazarlık"
+          ],
+          "contextTag": "Kuantum Bilişim & Soru-Cevap",
+          "stem": "Kuantum bilgisayarların klasik şifreleme protokollerini kısa sürede kıracağı beklentisi sıkça dile getirilir; ancak kübitlerin dış ortamla en küçük etkileşimde eşevresini yitirmesi (dekoherans) hâlâ aşılmayı bekleyen en büyük mühendislik engelidir. Bugünkü düzende tek bir mantıksal kübitteki hataları düzeltmek için yüzlerce hatta binlerce fiziksel kübit gerekmektedir. Bu yüzden uzmanlar, tüm şifrelerin bir gecede çökeceği keskin bir kırılmadan çok, kademeli biçimde kuantum-dirençli algoritmalara geçilen uzun bir dönüşüm öngörmektedir.\nBu parça aşağıdaki sorulardan hangisine karşılık olarak yazılmış olabilir?",
+          "options": {
+            "A": "Kuantum bilgisayarların klasik şifrelemeyi yakın zamanda tamamen geçersiz kılacağı iddiası mühendislik açısından ne kadar gerçekçidir?",
+            "B": "Kuantum mekaniğinde süperpozisyon ve eşevresizlik kavramlarını ilk kez hangi araştırmacı hangi yılda tanımlamıştır?",
+            "C": "Kuantum-dirençli şifreleme algoritmalarındaki kafes tabanlı matematiksel adımlar yazılımda nasıl uygulanır?",
+            "D": "Klasik süper bilgisayarların elektrik tüketimi neden kuantum soğutma sistemlerinden daha düşüktür?",
+            "E": "Ülkeler veri güvenliği yasalarını kuantum çağına uyarlamak için hangi uluslararası takvime uymalıdır?"
+          },
+          "answer": "A",
+          "solution": "Parça, ilk cümlede 'kısa sürede kıracağı beklentisi' iddiasını açıp dekoherans, hata düzeltme maliyeti ve 'kademeli dönüşüm' öngörüsüyle bu iddianın ne ölçüde gerçekçi olduğunu değerlendirmektedir. Dolayısıyla doğrudan A sorusuna yanıt verir. B'deki kişi/yıl bilgisi, C'deki algoritma kodlama adımları, D'deki enerji tüketimi karşılaştırması ve E'deki yasal takvim metinde hiç işlenmemiştir.",
+          "trapNote": "Paragrafta 'kuantum-dirençli' ve 'eşevresizlik' terimleri geçse de bunların tarihçesi (B) veya kodlama yöntemi (C) anlatılmamaktadır.",
+          "verifyRef": "verify_trk_03_06"
+        },
+        {
+          "id": "TRK-03-07",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.10",
+            "KB2.16",
+            "T.O",
+            "E3.6",
+            "Veri Okuryazarlığı"
+          ],
+          "contextTag": "Sağlık Verisi & Nedensellik Varsayımı",
+          "stem": "Bir yazılım şirketi, çalışanların taktığı akıllı saatlerden elde edilen kayıtlara dayanarak gece altı saatten az uyunan günlerde hata kayıtlarının ortalama %32 arttığını saptadı. Raporun öneri bölümünde şöyle denildi: 'Tüm çalışanlara zorunlu erken yatma ve uyku koçluğu programı uygulandığında yazılım hataları yaklaşık üçte bir oranında azalacaktır.'\nRapordaki önerinin geçerli olabilmesi için kabul edilmesi gereken örtük varsayım aşağıdakilerden hangisidir?",
+          "options": {
+            "A": "Akıllı saatlerin uyku evrelerini laboratuvar polisomnografi cihazlarından daha duyarlı biçimde ölçtüğü",
+            "B": "Yazılım hatalarının istisnasız olarak yalnızca gece geç saatlerde yazılan kod bloklarında ortaya çıktığı",
+            "C": "Uyku süresindeki azalma ile hata artışı arasındaki bağın başka bir ortak stres etkeninden değil doğrudan uyku eksikliğinden kaynaklandığı",
+            "D": "Şirketteki tüm ekiplerin aynı programlama dilini ve sürüm kontrol sistemini kullandığı",
+            "E": "Bir önceki yıl boyunca şirkette kaydedilen toplam yazılım hata sayısının sıfıra yakın olduğu"
+          },
+          "answer": "C",
+          "solution": "Gözlemlenen %32 (yaklaşık $1/3$) artış yalnızca bir birlikteliktir (korelasyon). Önerinin ('uyku programıyla hataları üçte bir azaltma') işleyebilmesi için örneğin sıkışık teslim tarihlerinin hem uykusuzluğa hem dikkatsiz koda yol açtığı üçüncü bir değişken (karıştırıcı) ihtimalinin dışlanması ve ilişkinin doğrudan nedensel olması şarttır (C). A, D ve E çıkarımın zorunlu koşulu değildir; B ise metinde bulunmayan aşırı bir kısıtlama getirir.",
+          "trapNote": "Yüksek yüzdeli korelasyon (%32 gibi sayısal kesinlik) öğrenciyi nedenselliğin zaten kanıtlandığını sanmaya iter.",
+          "verifyRef": "verify_trk_03_07"
+        },
+        {
+          "id": "TRK-03-08",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.7",
+            "KB2.10",
+            "KB2.14",
+            "T.O",
+            "Veri Okuryazarlığı",
+            "Görsel Okuryazarlık",
+            "Sürdürülebilirlik Okuryazarlığı"
+          ],
+          "contextTag": "Malzeme Bilimi & Eğilim Grafiği",
+          "stem": "Deniz suyu tuzdan arındırma sisteminde denenen Polimer ve Grafen membranların 12 saatlik kesintisiz çalışmadaki su geçirgenlik debisi ($\\text{L}/(\\text{m}^2\\cdot\\text{sa})$) grafikte verilmiştir. Deney raporunun 'Kısa süreli pik performans değil, uzun dönemli tıkanma direnci sürdürülebilirliği belirler.' ana düşüncesini en güçlü destekleyen çıkarım aşağıdakilerden hangisidir?",
+          "svgSpec": {
+            "type": "lineChart",
+            "width": 340,
+            "height": 220,
+            "title": "Membran Su Geçirgenlik Eğilimi",
+            "unit": "L/(m²·sa)",
+            "minY": 0,
+            "maxY": 100,
+            "stepY": 25,
+            "categories": [
+              "0. sa",
+              "4. sa",
+              "8. sa",
+              "12. sa"
+            ],
+            "series": [
+              {
+                "name": "Polimer",
+                "color": "#0F766E",
+                "values": [
+                  80,
+                  36,
+                  20,
+                  16
+                ]
+              },
+              {
+                "name": "Grafen",
+                "color": "#BE123C",
+                "values": [
+                  60,
+                  58,
+                  56,
+                  54
+                ]
+              }
+            ]
+          },
+          "options": {
+            "A": "Polimer membran 12 saat boyunca her ölçüm saatinde Grafen membrandan daha yüksek debi üretmiştir.",
+            "B": "Her iki membranın da başlangıçtan 12. saate kadar yaşadığı debi kaybı oransal olarak birbirine eşittir.",
+            "C": "Polimer membranın en keskin debi düşüşü 8. ile 12. saatler arasındaki son ölçüm aralığında gerçekleşmiştir.",
+            "D": "12. saatin sonunda Grafen membranın su geçirgenlik debisi başlangıç değerinin yarısının altına inmiştir.",
+            "E": "Başlangıçta daha düşük debiyle başlayan Grafen membran, oransal olarak yalnızca %10 kayıp yaşayıp 0. ile 4. saatler arasında Polimer'in önüne geçmiştir."
+          },
+          "answer": "E",
+          "solution": "Grafik değerleri Polimer için [80, 36, 20, 16], Grafen için [60, 58, 56, 54] şeklindedir. Polimer toplam 64 birim yani $64/80 = 4/5 = \\%80$ kayıp yaşarken Grafen yalnızca 6 birim yani $6/60 = 1/10 = \\%10$ kayıp yaşamıştır (8 kat daha düşük oransal kayıp). 0. saatte $80 > 60$ iken 4. saatte $36 < 58$ olduğundan Grafen 0. ile 4. saatler arasında öne geçmiştir (E doğru). A ve B yanlıştır; C yanlıştır çünkü Polimer'in düşüşleri sırasıyla 44, 16 ve 4 olup en sert düşüş 0-4 saat aralığındadır; D yanlıştır çünkü Grafen 54 olup başlangıç değerinin yarısı olan 30'un çok üzerindedir.",
+          "trapNote": "Grafikte 0. saatteki yüksek başlangıç noktasını (80) üstünlük ölçütü almak, ilk dört saatteki sert düşüşü ve kesişimi gözden kaçırır.",
+          "verifyRef": "verify_trk_03_08"
+        },
+        {
+          "id": "TRK-03-09",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.14",
+            "KB2.8",
+            "T.O",
+            "Sürdürülebilirlik Okuryazarlığı"
+          ],
+          "contextTag": "Ekoloji & Amaç Analizi",
+          "stem": "1960'larda birçok ekoloji kitabında orman yangınları istisnasız biçimde 'ekosistemin mutlak yıkımı' olarak tanımlanırdı. Ancak Akdeniz ve Kuzey Amerika çam ormanlarındaki uzun süreli saha gözlemleri, kızılçam ve sekoya gibi türlerin kozalak açıp tohum saçabilmesi için belirli aralıklarla gerçekleşen düşük şiddetli yüzey yangınlarına ihtiyaç duyduğunu gösterdi. Bununla birlikte bu bulgu, insan kaynaklı ve yüksek şiddetli yangınların zararsız olduğu anlamına gelmez; tam tersine, uzun süre engellenen küçük yangınların biriktirdiği kuru yakıt yükü, ileride kontrol edilemeyen taç yangınlarına zemin hazırlayabilmektedir.\nBu parçanın yazarının temel amacı aşağıdakilerden hangisidir?",
+          "options": {
+            "A": "Kuzey Amerika ve Akdeniz'deki bütün ağaç türlerinin yangınla çoğaldığını göstermek",
+            "B": "Yangınların ekosistemdeki ikili rolünü ayırt ederek tek yönlü ve mutlaklaştırıcı bir doğa yargısını düzeltmek",
+            "C": "Kontrollü yakma uygulamalarının her bölgede tamamen yasaklanması gerektiğini savunmak",
+            "D": "İnsan kaynaklı yangınların doğal yüzey yangınlarından daha verimli olduğunu kanıtlamak",
+            "E": "1960'lı yıllarda yazılmış tüm ekoloji kaynaklarının bilimsel değerini yitirdiğini öne sürmek"
+          },
+          "answer": "B",
+          "solution": "Yazar önce tek yönlü eski kabulü ('mutlak yıkım') aktarır, sonra düşük şiddetli doğal yangınların ekolojik işlevini belirtir ve 'bununla birlikte' bağlacıyla yüksek şiddetli insan kaynaklı yangınların yıkıcılığını ayırır. Bu dengeli düzeltme doğrudan B şıkkında verilmiştir. A, C ve E 'bütün/her/tüm' sözcükleriyle aşırı genelleme yapar; D ise metnin açıkça reddettiği hatalı bir karşıtlık kurar.",
+          "trapNote": "'Bununla birlikte' dönüşünden önceki kısmı tek başına amaç sanan okuyucu, metni yalnızca 'yangın yararlıdır' savunusu gibi yanlış okur.",
+          "verifyRef": "verify_trk_03_09"
+        },
+        {
+          "id": "TRK-03-10",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.10",
+            "KB2.19",
+            "KB3.3",
+            "T.O",
+            "Veri Okuryazarlığı",
+            "Dijital Okuryazarlık",
+            "Dürüstlük"
+          ],
+          "contextTag": "Biyomedikal YZ & Alt Grup Analizi",
+          "stem": "Bir biyomedikal yapay zekâ modelinin iki farklı yaş grubunda yapılan klinik doğrulama sonuçları tabloda verilmiştir (her grupta 200 gerçek hasta ve 200 sağlıklı birey; toplam 800 kişi). Makale yazarı, 'Genel doğruluk oranı %86,5 olduğundan model tüm hasta kesimlerinde güvenle kullanılabilir.' sonucuna varmıştır. Bu sonuca karşı çıkan bir hakemin tablodan üreteceği en güçlü itiraz ve saptadığı örtük varsayım aşağıdakilerden hangisidir?",
+          "table": {
+            "headers": [
+              "Yaş Grubu",
+              "Doğru Pozitif",
+              "Yanlış Negatif",
+              "Doğru Negatif",
+              "Yanlış Pozitif"
+            ],
+            "rows": [
+              [
+                "18-45 Yaş",
+                "184",
+                "16",
+                "176",
+                "24"
+              ],
+              [
+                "65+ Yaş",
+                "140",
+                "60",
+                "192",
+                "8"
+              ]
+            ]
+          },
+          "options": {
+            "A": "Modelin her iki yaş grubunda da yanlış pozitif sayısı yanlış negatif sayısından yüksektir.",
+            "B": "65+ yaş grubunun genel doğruluğu %83 iken 18-45 yaş grubunun genel doğruluğu %85 düzeyindedir.",
+            "C": "Sağlıklı bireyleri doğru ayırt etme oranı (özgüllük), 18-45 yaş grubunda 65+ yaş grubundan daha yüksektir.",
+            "D": "Yazar başarının alt gruplarda homojen dağıldığını varsaymıştır; oysa 65+ yaş grubunda hastalıkların %30'u kaçırılmaktadır ve bu oran 18-45 yaşın 3,75 katıdır.",
+            "E": "Tüm 800 kişilik örneklemdeki toplam yanlış negatif sayısı, toplam yanlış pozitif sayısının yarısından azdır."
+          },
+          "answer": "D",
+          "solution": "Tabloya göre genel doğruluk $(184+176+140+192)/800 = 692/800 = \\%86,5$ olsa da alt gruplar çok farklıdır. Yanlış negatif (hastalığı kaçırma) oranı 18-45 yaş grubunda $16/200 = \\%8$, 65+ yaş grubunda ise $60/200 = \\%30$'dur. Oranlar kıyaslandığında $30/8 = 15/4 = 3,75$ kat fark ortaya çıkar (D doğru). A yanlıştır: 65+ yaşta YP=8 < YN=60. B yanlıştır: 18-45 genel doğruluğu $(184+176)/400 = 360/400 = \\%90$. C yanlıştır: özgüllük 18-45'te $176/200 = \\%88$, 65+'ta $192/200 = \\%96$. E yanlıştır: toplam YN=76 > toplam YP=32.",
+          "trapNote": "Toplam doğruluk ortalaması (%86,5) yüksek çıktığında, alt gruplardaki ciddi adalet ve güvenlik açıklarını (Simpson benzeri maskeleme) gizler.",
+          "verifyRef": "verify_trk_03_10"
+        }
+      ]
+    },
+    {
+      "tier": 3,
+      "title": "BASAMAK 3 · 2028 ÖSYM TAVAN VE ZENGİNLEŞTİRME",
+      "subtitle": "Çift Metin Sentezi, Taban Oranı, Yanlışlanabilirlik ve Çok Katmanlı Varsayım Denetimi",
+      "questions": [
+        {
+          "id": "TRK-03-11",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.7",
+            "KB2.20",
+            "KB3.3",
+            "T.O",
+            "Dijital Okuryazarlık"
+          ],
+          "contextTag": "Çift Metin · Nörobilim & LLM",
+          "stem": "**Metin I:** İnsan beyni, dili yalnızca ardışık sözcük olasılıklarını ezberleyerek değil; algısal deneyim, bedenlenmiş hareket ve nedensel dünya modelleriyle bütünleştirerek işler. Bu nedenle beş yaşındaki bir çocuk, az sayıda örnek görmüş olsa bile daha önce hiç karşılaşmadığı fiziksel bir nesnenin hangi yöne düşeceğini güvenilir biçimde öngörebilir.\n**Metin II:** Milyarlarca cümle üzerinde eğitilen büyük dil modelleri, istatistiksel bağlam ilişkilerini yakalamada olağanüstü başarı gösterir. Ancak doğrudan fiziksel etkileşim deneyimine sahip olmadıkları için alışılmış kalıbı hafifçe değiştirilmiş nedensel fizik sorularında beklenmedik mantık hataları üretebilir.\nBu iki metin birlikte değerlendirildiğinde ulaşılabilecek en kapsamlı ana düşünce aşağıdakilerden hangisidir?",
+          "options": {
+            "A": "İstatistiksel dil ilişkilerini öğrenmek güçlü bir dilsel akıcılık sağlasa da güvenilir nedensel akıl yürütme, dünyayla etkileşime dayalı temsilleri gerektirir.",
+            "B": "Büyük dil modelleri, fizik alanındaki temel soruların hiçbirine doğru yanıt üretemeyecek biçimde tasarlanmıştır.",
+            "C": "Çocukların fiziksel dünyayı anlama süreci bütünüyle metin içi sözcük olasılıklarının hesaplanmasına dayanır.",
+            "D": "Eğitim veri kümesi yeterince büyütüldüğünde bedenlenmiş fiziksel deneyime duyulan gereksinim tümüyle ortadan kalkar.",
+            "E": "İnsan beyni, istatistiksel bağlam ilişkilerini çözümleme ve örüntü tanıma yeteneğinden bütünüyle yoksundur."
+          },
+          "answer": "A",
+          "solution": "Metin I insanın dil işleyişini 'yalnızca olasılık değil, bedenlenmiş ve nedensel dünya modeli' olarak tanımlar; Metin II ise büyük dil modellerinin istatistiksel güçlerine karşın fiziksel etkileşim yoksunluğu nedeniyle kırılgan kaldığını belirtir. İki metnin kesişiminden doğan ortak sentez A'dır. B, C ve D metinlerin açık yargılarıyla çelişir; E ise Metin I'deki 'yalnızca ... değil' yapısını 'hiç yok' gibi yanlış çevirir.",
+          "trapNote": "'Yalnızca X değil, aynı zamanda Y' yapısını 'X hiç yoktur' biçiminde okumak çift metin sentezinin klasik tuzağıdır.",
+          "verifyRef": "verify_trk_03_11"
+        },
+        {
+          "id": "TRK-03-12",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.10",
+            "KB2.19",
+            "KB3.3",
+            "T.O",
+            "E3.9",
+            "Sağlıklı Yaşam"
+          ],
+          "contextTag": "Klinik Araştırma & Karıştırıcı Değişken",
+          "stem": "Bir hastane yönetimi, son on yılın kayıtlarını inceleyerek düzenli vitamin takviyesi kullanan yetişkinlerin hastaneye yatış oranının kullanmayanlara göre %28 daha düşük olduğunu açıkladı. Yönetim bu bulguya dayanarak sağlıklı yetişkinlere ücretsiz vitamin dağıtımı programı başlattı ve duyuruda 'Vitamin takviyesi hastane yatışlarını doğrudan azaltmaktadır.' başlığını kullandı.\nYönetimin kararındaki örtük varsayımı en doğrudan çürüterek sonucu zayıflatan bilimsel eleştiri aşağıdakilerden hangisidir?",
+          "options": {
+            "A": "On yıllık gözlem süresinin, bireylerin kullandıkları vitamin markalarını değiştirmeleri için çok uzun olması",
+            "B": "Ücretsiz vitamin dağıtımının hastane eczanesindeki personel ve depolama iş yükünü artırma olasılığı",
+            "C": "Düzenli takviye kullananların zaten daha dengeli beslenme, düzenli egzersiz ve erken tarama gibi koruyucu alışkanlıklara sahip olduğunun hesaba katılmaması",
+            "D": "Hastaneye yatış kayıtlarının yalnızca acil cerrahi müdahale gerektiren travma vakalarından oluştuğunun bilinmemesi",
+            "E": "Vitamin takviyelerinin yalnızca çocukluk çağında emildiği ve yetişkin metabolizmasında hiçbir işe yaramadığı iddiası"
+          },
+          "answer": "C",
+          "solution": "Yönetim, gözlemsel farkı (%28 düşük yatış) doğrudan vitamin kullanımına bağlayarak grupların diğer tüm yaşam alışkanlıkları bakımından özdeş olduğunu varsaymaktadır. Oysa sağlıklı yaşam eğilimi ('sağlıklı kullanıcı etkisi') hem takviye alma hem de düşük yatış olasılığını birlikte artıran güçlü bir karıştırıcı değişkendir (C). A ve B nedensellik varsayımına dokunmaz; D metinde desteği olmayan yeni bir olgu uydurur; E bilimsel olarak yanlıştır.",
+          "trapNote": "Lojistik veya maliyet itirazları (B) uygulamayı zorlaştırabilir ancak yazarın kurduğu nedensel iddiayı bilimsel olarak çürütmez.",
+          "verifyRef": "verify_trk_03_12"
+        },
+        {
+          "id": "TRK-03-13",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.10",
+            "KB2.16",
+            "KB2.19",
+            "T.O",
+            "Veri Okuryazarlığı",
+            "Dijital Okuryazarlık"
+          ],
+          "contextTag": "Otonom Sürüş & Taban Oranı",
+          "stem": "Bir otonom sürüş firması, yıllık güvenlik raporunda şu yargıya yer vermiştir: 'Geçen yıl kent içi trafik kazalarının %82'si insan sürücüler tarafından, yalnızca %18'i ise otonom araçlar tarafından gerçekleştirilmiştir. Bu veriler, otonom sürüş sistemlerinin insan sürücülerden belirgin biçimde daha güvenli olduğunu kanıtlamaktadır.'\nFirmanın bu çıkarımının matematiksel olarak geçerli olabilmesi için zorunlu olarak dayandığı ancak raporda kanıtlamadığı örtük öncül aşağıdakilerden hangisidir?",
+          "options": {
+            "A": "Kent içindeki trafik ışıklarının tamamının yapay zekâ destekli sensörlerle eş zamanlı yönetildiği",
+            "B": "Otonom araçların toplam sürüş mesafesindeki payının kaza payları olan %18'in gerisinde kalmadığı, aksine daha yüksek olduğu",
+            "C": "İnsan sürücülerin karıştığı tüm kazaların otoyollarda, otonom araç kazalarının ise yalnızca park alanlarında yaşandığı",
+            "D": "Otonom araçların tamamının elektrikli motor kullandığı ve egzoz emisyonu üretmediği",
+            "E": "Kaza istatistiklerinde yalnızca maddi hasarlı vakaların raporlandığı ve yaralanmalı kazaların silindiği"
+          },
+          "answer": "B",
+          "solution": "Kaza payı ($p = 0,18$) ile göreli güvenlik kıyaslanamaz; birim kilometre başına kaza oranı için toplam sürüş mesafesi payı ($s$) gereklidir. Otonom araçların kilometre başına kaza oranının insandan düşük olması için $0,18/s < 0,82/(1-s) \\iff s > 0,18$ (%18) koşulu şarttır. Örneğin otonom araçlar toplam yolun yalnızca %5'ini almışsa kilometre başına kaza riskleri insanın $(0,18/0,05) / (0,82/0,95) \\approx 4,17$ katı olur (B doğru). A, D ve E göreli kaza oranını belirleyen taban oranı koşulunu kurmaz; C ise karşılaştırılabilirliği zaten bozar.",
+          "trapNote": "Payda verisi (alınan toplam km) verilmeden sadece paya (%18 vs %82) bakmak istatistikteki en tehlikeli 'taban oranı ihmali' hatasıdır.",
+          "verifyRef": "verify_trk_03_13"
+        },
+        {
+          "id": "TRK-03-14",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.14",
+            "KB3.3",
+            "T.O",
+            "Bilgi Okuryazarlığı",
+            "Dürüstlük"
+          ],
+          "contextTag": "Bilim İletişimi & Başlık Etiği",
+          "stem": "Bazı popüler bilim bültenleri, yalnızca farelerde veya kültür ortamındaki izole tümör hücrelerinde olumlu sinyal veren ön çalışmaları 'Kansere Kesin Çare Bulundu!' manşetiyle duyurmaktadır. Oysa asıl araştırma makalesi; doz toksisitesi, bağışıklık tepkisi ve insan fizyolojisine aktarım basamaklarının henüz sınanmadığını açıkça vurgular. Bilimsel ihtiyat ifadelerini ('gösterebilir', 'ilişkili bulunmuştur', 'ön bulgu') silerek sunulan bu abartılı başlıklar, hem kamuoyunda gerçekçi olmayan beklentiler yaratmakta hem de takip eden olumsuz klinik sonuçlar açıklandığında bilime duyulan toplumsal güveni aşındırmaktadır.\nAşağıdakilerden hangisi bu parçanın yazarının görüşüyle birebir örtüşür?",
+          "options": {
+            "A": "Fareler üzerinde yapılan öncü laboratuvar çalışmaları tıp bilimi açısından hiçbir değer taşımaz.",
+            "B": "Bilimsel makalelerde ihtiyatlı dil kullanılması, elde edilen bulguları anlamsız ve belirsiz hâle getirir.",
+            "C": "Popüler bilim yayınları, üçüncü faz klinik deneyler tamamlanmadan hiçbir araştırma haberine yer vermemelidir.",
+            "D": "Ön bulguları kesin sonuç gibi sunan abartılı başlıklar, kanıt düzeyini gizleyerek uzun vadede bilime duyulan güvene zarar verir.",
+            "E": "Kamuoyunda güven kaybını önlemek adına başarısız klinik deney sonuçları yayımlanmamalıdır."
+          },
+          "answer": "D",
+          "solution": "Yazar, laboratuvar bulgularını değil bilimsel ihtiyat dilini yok eden sansasyonel başlıklandırmayı ve bunun toplumsal güveni aşındırmasını eleştirmektedir. D seçeneği metnin neden-sonuç zincirini birebir özetler. A öncü araştırmanın değerini haksız yere sıfırlar; B ve E metnin savunduğu ilkelere tamamen terstir; C ise yazarın istemediği aşırı bir yayın yasağı getirir.",
+          "trapNote": "Metin ön çalışmaların 'duyurulmasına' değil, kanıt düzeyi gizlenerek 'kesin çare' biçiminde sunulmasına karşı çıkmaktadır.",
+          "verifyRef": "verify_trk_03_14"
+        },
+        {
+          "id": "TRK-03-15",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.7",
+            "KB2.10",
+            "KB3.3",
+            "T.O",
+            "Veri Okuryazarlığı",
+            "Görsel Okuryazarlık",
+            "Dürüstlük"
+          ],
+          "contextTag": "Hakem Denetimi & Klinik Grafik",
+          "stem": "Dört araştırma grubunun yeni bir antiviral ilaca yönelik hipotez destek oranlarının (%) ön baskı raporu ve hakemli dergi yayını sonrasındaki değişimi grafikte verilmiştir. Bir bilim editörü, hakem denetiminin abartılı ilk iddiaları nasıl dengelediğini göstermek amacıyla bu grafiği öne çıkarmıştır. Grafik ve editörün yayın amacı birlikte değerlendirildiğinde aşağıdakilerden hangisi söylenemez?",
+          "svgSpec": {
+            "type": "groupedBarChart",
+            "width": 340,
+            "height": 190,
+            "title": "Ön Baskı ve Hakemli Destek Oranı",
+            "unit": "Destek (%)",
+            "maxY": 100,
+            "stepY": 20,
+            "categories": [
+              "Deney I",
+              "Deney II",
+              "Deney III",
+              "Deney IV"
+            ],
+            "series": [
+              {
+                "name": "Ön Baskı",
+                "color": "#FDA4AF",
+                "values": [
+                  90,
+                  84,
+                  72,
+                  60
+                ]
+              },
+              {
+                "name": "Hakemli",
+                "color": "#BE123C",
+                "values": [
+                  60,
+                  42,
+                  66,
+                  54
+                ]
+              }
+            ]
+          },
+          "options": {
+            "A": "Dört deneyin hakemli destek oranı ortalaması (%55,5), ön baskı ortalamasından (%76,5) 21 puan düşüktür.",
+            "B": "Ön baskı aşamasında en yüksek oranı bildiren Deney I, hakem denetimi sonrasında liderliği Deney III'e bırakmıştır.",
+            "C": "Mutlak puan kaybı en büyük olan çalışma, aynı zamanda oransal olarak en büyük kaybı yaşayan Deney II'dir (%50).",
+            "D": "Deney III ve Deney IV eşit mutlak düşüş (6 puan) yaşamasına karşın oransal kayıp Deney III'te daha küçüktür.",
+            "E": "Dört çalışmanın tamamında hakem değerlendirmesi, destek oranını ön baskıya göre en az %25 azaltmıştır."
+          },
+          "answer": "E",
+          "solution": "Veriler Ön Baskı [90, 84, 72, 60] ve Hakemli [60, 42, 66, 54] biçimindedir. Oransal kayıplar sırasıyla: Deney I: $30/90 = 1/3 \\approx \\%33,3$; Deney II: $42/84 = 1/2 = \\%50$; Deney III: $6/72 = 1/12 \\approx \\%8,3$; Deney IV: $6/60 = 1/10 = \\%10$. Deney III ve Deney IV %25 eşiğinin çok altında kaldığından E yanlıştır. A doğrudur: ortalamalar $306/4 = 76,5$ ve $222/4 = 55,5$ olup fark 21 puandır. B doğrudur: Deney I 90'dan 60'a düşerken Deney III 66 ile en yüksek hakemli değerdir. C doğrudur: 42 puan ve %50 ikisi de maksimumdur. D doğrudur: $6/72 < 6/60$.",
+          "trapNote": "E şıkkındaki 'tamamında ... en az %25' uç genellemesi, ortalamadaki düşüşü ($21/76,5 \\approx \\%27,5$) tüm deneylere yayma tuzağıdır.",
+          "verifyRef": "verify_trk_03_15"
+        },
+        {
+          "id": "TRK-03-16",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.10",
+            "KB2.19",
+            "KB3.3",
+            "T.O",
+            "E3.9"
+          ],
+          "contextTag": "Bilim Felsefesi & Yanlışlanabilirlik",
+          "stem": "Bir yapay zekâ kuramcısı şu eleştiriyi yöneltmektedir: 'Ne zaman bir dil modeli yeni bir mantık testinde başarısız olsa savunucuları derhâl sorunun eğitim kümesine yeterince benzemediğini öne sürüyor; başarı geldiğinde ise aynı testi genel zekânın kesin kanıtı ilan ediyor. Oysa bir iddia, kendisini çürütebilecek somut gözlem koşulunu önceden tanımlamıyorsa bilimsel bir açıklama olmaktan çıkar ve kendini doğrulayan kapalı bir söyleme dönüşür.'\nKuramcının bu eleştirisi aşağıdakilerden hangisini bilimsel geçerliliğin örtük ölçütü olarak kabul etmektedir?",
+          "options": {
+            "A": "Bir iddianın hangi deneysel gözlemle yanlışlanabileceğinin önceden ve açık biçimde belirlenmiş olması",
+            "B": "Yeni geliştirilen her dil modelinin tüm mantık testlerinde istisnasız tam puan alması",
+            "C": "Başarısızlık hâlinde modelin değerlendirildiği test veri kümesinin sürekli daraltılması",
+            "D": "Bilimsel kuramların yalnızca alandaki tüm uzmanların oy birliğiyle kabul edilmesi",
+            "E": "Yapay zekâ sistemlerinin başarısının yalnız ticari kullanıcı memnuniyetiyle sınanması"
+          },
+          "answer": "A",
+          "solution": "Metindeki anahtar ölçüt, bir iddianın 'kendisini çürütebilecek somut gözlem koşulunu önceden tanımlaması', yani bilim felsefesindeki yanlışlanabilirlik ilkesidir (A). B imkânsız ve gereksiz bir mükemmellik koşuludur; C kuramcının tam olarak eleştirdiği kaçış manevrasıdır; D ve E ise metindeki metodolojik ölçüt yerine sosyal mutabakat veya ticari başarıyı koyar.",
+          "trapNote": "'Hiç hata yapmama' (B) ile 'hata koşulunu önceden tanımlama' (A) arasındaki fark bilim felsefesinin temel ayrımıdır.",
+          "verifyRef": "verify_trk_03_16"
+        },
+        {
+          "id": "TRK-03-17",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.4",
+            "KB2.14",
+            "T.O",
+            "Sağlıklı Yaşam",
+            "Bilgi Okuryazarlığı"
+          ],
+          "contextTag": "Çevre Tıbbı & Çoklu Soru Denetimi",
+          "stem": "Mikroplastiklerin insan kanında tespit edilmesi önemli bir bilimsel dönüm noktasıdır; ancak kanda yabancı parçacık bulunması tek başına hastalık nedeni olduğunu ispatlamaz. Araştırmacılar, parçacıkların dokularda birikip kronik iltihap tetikleyip tetiklemediğini anlamak amacıyla uzun yıllara yayılan kohort çalışmaları yürütmektedir. Öte yandan mevcut laboratuvar tekniklerinin 1 mikrometreden küçük nanoplastikleri güvenilir biçimde saymakta yetersiz kalması, gerçek maruziyet düzeyinin olduğundan düşük ölçülmesine yol açabilmektedir. Bu nedenle erken panik yerine ölçüm hassasiyetini artırmak ve biyolojik etkileri doz-yanıt eğrisiyle sınamak gerekmektedir.\nBu parçada aşağıdaki sorulardan hangisinin cevabı yoktur?",
+          "options": {
+            "A": "Kanda mikroplastik saptanmasının neden tek başına hastalık kanıtı sayılmadığına",
+            "B": "Mikroplastiklerin insan kanına geçtikten sonra hangi organlarda kaç yıl içinde parçalanıp atıldığına",
+            "C": "Mevcut ölçüm yöntemlerinin gerçek maruziyet düzeyini neden eksik gösterebildiğine",
+            "D": "Bilim insanlarının kronik etkiyi araştırırken hangi çalışma ve sınama araçlarını kullandığına",
+            "E": "Kamuoyunda erken panik oluşturmak yerine öncelikli olarak hangi metodolojik adımların atılması gerektiğine"
+          },
+          "answer": "B",
+          "solution": "Parça; A'yı (kanda varlık tek başına nedensellik ispatlamaz), C'yi (1 mikrometreden küçük nanoplastiklerin güvenilir sayılamaması), D'yi (uzun yıllara yayılan kohort çalışmaları ve doz-yanıt eğrisi) ve E'yi (ölçüm hassasiyetini artırmak ve doz-yanıt sınaması) doğrudan yanıtlar. Buna karşın parçacıkların hangi organlarda kaç yıl içinde parçalanıp vücuttan atıldığına dair hiçbir süre veya organ verisi yoktur (B).",
+          "trapNote": "'Dokularda birikip' ve 'uzun yıllara yayılan' ifadeleri metinde geçse de bu ifadeler çözünme organını veya atılım süresini vermez.",
+          "verifyRef": "verify_trk_03_17"
+        },
+        {
+          "id": "TRK-03-18",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.10",
+            "KB2.19",
+            "KB2.20",
+            "KB3.3",
+            "T.O",
+            "Dijital Okuryazarlık"
+          ],
+          "contextTag": "Panel Tartışması & Ortak Örtük Varsayım",
+          "stem": "Bir bilim panelinde yapay zekânın gelecekteki araştırma rolü üzerine iki konuşmacı karşıt görüşler savunmuştur:\n**1. Konuşmacı:** 'Yapay zekâ, milyonlarca moleküler bileşimi saatler içinde tarayarak ilaç keşfini hızlandıracak ve insan araştırmacıların yerini bütünüyle alacaktır.'\n**2. Konuşmacı:** 'Yapay zekâ yalnızca mevcut insan bilgisini yeniden birleştirebilir; bu nedenle hiçbir zaman kökten yeni bir bilimsel soru üretemeyecek ve insanın yerini alamayacaktır.'\nBirbirine zıt sonuçlara varan bu iki görüşün ortak olarak göz ardı ettiği örtük varsayım aşağıdakilerden hangisidir?",
+          "options": {
+            "A": "Her iki konuşmacı da yapay zekânın moleküler tarama hızının yetersiz kaldığını kabul etmektedir.",
+            "B": "İki konuşmacı da yapay zekânın insandan bağımsız olarak yeni kuramlar ortaya atacağı konusunda hemfikirdir.",
+            "C": "Bilimsel keşfin yalnızca yapay zekâ ya da yalnızca insan tarafından yürütülen tek aktörlü bir yarış olduğu varsayılarak hibrit iş birliği dışlanmıştır.",
+            "D": "Her iki görüş de deneysel verilerin bilimsel keşif sürecinde artık işlevsizleştiğini öne sürmektedir.",
+            "E": "İki konuşmacı da bilimsel verimliliğin hız veya kapsam ölçütüyle değerlendirilmesini açıkça reddetmektedir."
+          },
+          "answer": "C",
+          "solution": "Birinci konuşmacı insanı tamamen devreden çıkarıp yalnız yapay zekâyı, ikinci konuşmacı ise yapay zekâyı sıradan bir yeniden birleştiriciye indirgeyip yalnız insanı merkeze koymaktadır. Her iki kutup da 'ya tamamen yapay zekâ ya tamamen insan' ikiliğine yaslanarak insan-yapay zekâ ortaklığı (hibrit keşif) seçeneğini örtük olarak dışlamıştır (C). A, B, D ve E iki konuşmacıdan en az birinin açık savıyla doğrudan çelişir.",
+          "trapNote": "Zıt sonuçlara varan iki tartışmacının da aynı gizli çerçeveye (yanlış ikilem / false dichotomy) sıkışabildiğini fark etmek üst düzey eleştirel okuma becerisidir.",
+          "verifyRef": "verify_trk_03_18"
+        }
+      ]
+    }
+  ],
+  "openEnded": [
+    {
+      "id": "TRK-03-OE1",
+      "title": "Yapay Zekâ Destekli Erken Tanı Araştırmasında Eğilim, Amaç ve Örtük Varsayım Denetimi",
+      "tymmCodes": [
+        "KB2.7",
+        "KB2.10",
+        "KB2.19",
+        "KB3.3",
+        "T.O",
+        "T.Y",
+        "Veri Okuryazarlığı",
+        "Görsel Okuryazarlık",
+        "Dürüstlük"
+      ],
+      "totalPoints": 12,
+      "context": "Bir tıp dergisine gönderilen taslak çalışmada, 2021-2025 yılları arasında iki ayrı hastanede (Merkez A: yüksek bütçeli eğitim hastanesi; Merkez B: kırsal ilçe hastanesi) kullanılan bir yapay zekâ erken tanı aracının doğru tanı oranları (%) çizgi grafiğinde sunulmuştur. Taslak yazar, makalenin özetinde şu ifadeyi kullanmıştır: 'Yapay zekâ modeli her yıl olgunlaşarak tüm hastanelerde standart hâle getirilmeye hazır olduğunu kanıtlamıştır; 2025 yılındaki iyileşme, donanım koşullarının değil doğrudan yazılım güncellemesinin başarısıdır.'",
+      "svgSpec": {
+        "type": "lineChart",
+        "width": 340,
+        "height": 196,
+        "title": "Erken Tanı Başarı Eğilimi",
+        "unit": "Tanı (%)",
+        "minY": 40,
+        "maxY": 100,
+        "stepY": 15,
+        "categories": [
+          "2021",
+          "2022",
+          "2023",
+          "2024",
+          "2025"
+        ],
+        "series": [
+          {
+            "name": "Merkez A",
+            "color": "#0F766E",
+            "values": [
+              70,
+              76,
+              82,
+              86,
+              90
+            ]
+          },
+          {
+            "name": "Merkez B",
+            "color": "#BE123C",
+            "values": [
+              50,
+              52,
+              54,
+              58,
+              60
+            ]
+          }
+        ]
+      },
+      "parts": [
+        {
+          "label": "a",
+          "prompt": "Grafikteki 2021 ve 2025 verilerini kullanarak Merkez A ve Merkez B'nin mutlak puan artışlarını, oransal büyüme yüzdelerini (bir ondalık basamağa yuvarlayarak) ve iki merkez arasındaki başarı makasının değişimini hesaplayınız.",
+          "points": 3
+        },
+        {
+          "label": "b",
+          "prompt": "Yazarın 'tüm hastanelerde standart hâle getirilmeye hazır olduğunu kanıtlamıştır' yargısı ile grafik arasındaki temel çelişkiyi açıklayınız ve makaleye tarafsız, veriyle uyumlu bir başlık öneriniz.",
+          "points": 3
+        },
+        {
+          "label": "c",
+          "prompt": "Yazarın 'iyileşme, donanım koşullarının değil doğrudan yazılım güncellemesinin başarısıdır' savının geçerli olabilmesi için söylenmeden doğru kabul ettiği en az iki örtük varsayımı (kontrol edilmemiş karıştırıcı etkeni) yazınız.",
+          "points": 3
+        },
+        {
+          "label": "d",
+          "prompt": "Çalışmanın hakem kurulundan geçebilmesi için yanıtlanması gereken bir kontrol deneyi sorusu tasarlayınız ve özet cümlesinin bilimsel amaçla nasıl yeniden çerçevelenmesi gerektiğini açıklayınız.",
+          "points": 3
+        }
+      ],
+      "rubric": [
+        {
+          "criterion": "Sayısal Eğilim ve Makas Analizi",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam Başarı",
+              "points": 3,
+              "descriptor": "Merkez A (+20 puan, %28,6), Merkez B (+10 puan, %20) ve makas artışı (20'den 30 puana, +10 puan / %50 genişleme) eksiksiz hesaplanmıştır."
+            },
+            {
+              "label": "Kısmi Başarı",
+              "points": 2,
+              "descriptor": "Mutlak puan artışları ve makas değişimi doğrudur; ancak oransal büyüme yüzdelerinden biri eksik veya hatalıdır."
+            },
+            {
+              "label": "Temel Düzey",
+              "points": 1,
+              "descriptor": "Yalnızca başlangıç-bitiş değerleri okunmuş ya da tek merkezin mutlak artışı doğru verilmiştir."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Hesaplama yapılmamış veya grafik verileri yanlış okunmuştur."
+            }
+          ]
+        },
+        {
+          "criterion": "Ana Düşünce Çelişkisi ve Tarafsız Başlık",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam Başarı",
+              "points": 3,
+              "descriptor": "Merkez B'nin %60 düzeyinde kalması ve makasın açılması üzerinden genelleme çelişkisi açıkça kurulmuş, kapsayıcı ve ihtiyatlı bir başlık önerilmiştir."
+            },
+            {
+              "label": "Kısmi Başarı",
+              "points": 2,
+              "descriptor": "Çelişki doğru saptanmış ancak önerilen başlık abartılı veya tek merkeze daraltılmış kalmıştır."
+            },
+            {
+              "label": "Temel Düzey",
+              "points": 1,
+              "descriptor": "Çelişki genel ifadelerle sezdirilmiş fakat somut veriyle (60, 90 veya makas) desteklenmemiştir."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Yazarın iddiası sorgulanmadan yinelenmiş veya ilgisiz bir başlık yazılmıştır."
+            }
+          ]
+        },
+        {
+          "criterion": "Örtük Varsayım ve Karıştırıcı Değişken Tespiti",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam Başarı",
+              "points": 3,
+              "descriptor": "Donanım/cihaz sabitliği, hekim eğitimi, hasta profili veya veri kalitesi gibi en az iki somut örtük varsayım doğru ve gerekçeli açıklanmıştır."
+            },
+            {
+              "label": "Kısmi Başarı",
+              "points": 2,
+              "descriptor": "Yalnızca bir geçerli örtük varsayım açıkça belirtilmiş veya ikinci madde zayıf kalmıştır."
+            },
+            {
+              "label": "Temel Düzey",
+              "points": 1,
+              "descriptor": "Değişken kontrolüne genel değinilmiş ancak metindeki nedensellik boşluğu somutlaştırılmamıştır."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Geçerli hiçbir örtük varsayım ortaya konmamıştır."
+            }
+          ]
+        },
+        {
+          "criterion": "Kontrol Deneyi Sorusu ve Bilimsel Amaç Çerçevesi",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam Başarı",
+              "points": 3,
+              "descriptor": "Yazılım etkisini donanımdan yalıtan net bir kontrol sorusu ve ihtiyatlı/kanıt düzeyine uygun bir bilimsel amaç cümlesi yazılmıştır."
+            },
+            {
+              "label": "Kısmi Başarı",
+              "points": 2,
+              "descriptor": "Uygun bir kontrol sorusu ya da ihtiyatlı amaçtan biri güçlü, diğeri eksik veya yüzeyseldir."
+            },
+            {
+              "label": "Temel Düzey",
+              "points": 1,
+              "descriptor": "Yalnızca 'daha çok veri toplanmalı' gibi genel öneride bulunulmuş, deney düzeneği kurulmamıştır."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Kontrol deneyi sorusu veya bilimsel amaç yeniden yazımı verilmemiştir."
+            }
+          ]
+        }
+      ],
+      "sampleSolution": "a) Grafik değerleri Merkez A için [70, 76, 82, 86, 90] ve Merkez B için [50, 52, 54, 58, 60] biçimindedir. Merkez A'nın mutlak artışı $90 - 70 = 20$ puan, oransal büyümesi $20/70 = 2/7 \\approx \\%28,6$'dır. Merkez B'nin mutlak artışı $60 - 50 = 10$ puan, oransal büyümesi $10/50 = 1/5 = \\%20$'dir. İki merkez arasındaki başarı makası 2021'de $70 - 50 = 20$ puan iken 2025'te $90 - 60 = 30$ puana çıkmıştır; yani makas 10 puan (+%50) genişlemiştir.\nb) Yazarın 'tüm hastanelerde standart hâle getirilmeye hazır' yargısı verilerle çelişir; çünkü kırsal Merkez B 2025'te hâlâ %60 düzeyindedir ve eşitsizlik azalmak yerine 20 puandan 30 puana büyümüştür. Tarafsız ve veriyle uyumlu başlık örneği: 'Yapay Zekâ Destekli Erken Tanı Performansında Merkezler Arası Gelişim Farkı (2021-2025)'.\nc) 'Doğrudan yazılım başarısı' yargısı en az iki örtük varsayıma dayanır: (1) Beş yıl boyunca iki hastanede görüntüleme cihazlarının çözünürlüğü, donanım altyapısı ve hekim eğitim düzeyi sabit kalmıştır. (2) İki merkeze başvuran hasta profili, hastalık evre dağılımı ve veri etiketleme kalitesi zamanla değişmemiştir.\nd) Kontrol sorusu: 'Aynı donanım ve aynı hasta görüntüsü kümesinde 2021 ve 2025 yazılım sürümleri karşılaştırıldığında Merkez A ve Merkez B'de doğru tanı artışı kaç puandır?' Bilimsel amaç çerçevesi: Kesinlik bildiren 'kanıtlamıştır' dili yerine 'Model yüksek kaynaklı merkezde belirgin, kırsal merkezde sınırlı artış göstermiştir; yaygın kullanım öncesinde donanım ve veri kalitesi farklarının etkisi kontrol edilmelidir.' biçiminde ihtiyatlı ve eleştirel bir amaç kurulmalıdır.",
+      "verifyRef": "verify_trk_03_oe1"
+    }
+  ]
+}

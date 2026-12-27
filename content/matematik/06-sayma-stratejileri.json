@@ -1,0 +1,1034 @@
+{
+  "meta": {
+    "bookTitle": "MAARİF 2028 · Hibrit TYT Sayısal + Türkçe Soru Bankası",
+    "subject": "Matematik",
+    "subjectKey": "matematik",
+    "gradeLevels": [
+      10
+    ],
+    "themeNumber": 6,
+    "themeId": "MAT-06",
+    "title": "Sayma Stratejileri: Permütasyon, Kombinasyon ve Binom",
+    "accentColor": "#1D4ED8",
+    "accentDark": "#1E3A8A",
+    "pastelBg": "#EFF6FF",
+    "borderColor": "#BFDBFE",
+    "estimatedPages": 10
+  },
+  "pusula": {
+    "learningOutcomes": [
+      {
+        "code": "MAT.10.6.1",
+        "text": "Toplama ve çarpma yoluyla sayma ilkelerini, faktöriyel kavramını ve yönlü ağ/karar yapılarını çok adımlı sayma problemlerinde kullanabilme",
+        "processComponents": [
+          "Basamaklı sayı ve karar dallanması problemlerinde kesişen kısıtları ayrık durumlara bölerek sayar.",
+          "Faktöriyel toplamlarında ortak çarpan parantezi, teleskopik indirgeme ve asal çarpan kuvveti (Legendre) analizini uygular.",
+          "Yönlü çevrimsiz ağlarda (DAG) paralel hat sayılarını düğüm bazlı toplama ve çarpma ilkeleriyle hesaplar."
+        ]
+      },
+      {
+        "code": "MAT.10.6.2",
+        "text": "Koşullu, tekrarlı ve bağıl sıra kısıtlı permütasyon problemlerini sistemli stratejilerle çözümleyebilme",
+        "processComponents": [
+          "Yan yana olma koşulunu blok yöntemiyle, yan yana olmama koşulunu boşluk (ara yerleştirme) veya tümleyen stratejisiyle çözer.",
+          "Özdeş nesnelerin sıralanmasında ve en kısa ızgara yollarında tekrarlı permütasyonu içerme-dışlama ilkesiyle birleştirir.",
+          "Bağıl sıra ve çift bitişiklik yasağı içeren sıralama problemlerinde simetri ve kesişim düzeltmesini uygular."
+        ]
+      },
+      {
+        "code": "MAT.10.6.3",
+        "text": "Kombinasyon, seçme stratejileri ve özdeş nesne dağıtımı (ayraç yöntemi) ile çok kısıtlı sayma problemlerini modelleyebilme",
+        "processComponents": [
+          "Doğru-nokta-üçgen kurulumları ile çok birimli komite seçimlerinde doğrudan sayma ve tümleyen yaklaşımlarını karşılaştırır.",
+          "Sıkı ve zayıf eşitsizlik içeren artan eşlemeleri indeks kaydırma veya durum bölme yoluyla kombinasyona indirger.",
+          "Alt ve üst sınır kısıtlı özdeş nesne dağıtımlarını ayraç yöntemi ve içerme-dışlama ilkesiyle çözümler."
+        ]
+      },
+      {
+        "code": "MAT.10.6.4",
+        "text": "Pascal üçgeni özdeşliklerini ve Binom açılımı terimlerini cebirsel ve kombinatoryal yaklaşımlarla analiz edebilme",
+        "processComponents": [
+          "Genel terim $T_{r+1} = \\binom{n}{r} a^{n-r} b^r$ yardımıyla sabit terim, katsayı oranı ve bilinmeyen parametreleri bulur.",
+          "İki binom çarpımında ortak kuvvet eşleştirmesi ve cebirsel sadeleştirme stratejisiyle istenen terimin katsayısını belirler.",
+          "Pascal özdeşliği, hokey sopası toplamı ve çift/tek indisli satır toplamlarını algoritmik sayma problemleriyle ilişkilendirir."
+        ]
+      }
+    ],
+    "tymmBadges": {
+      "kb": [
+        "KB2.4",
+        "KB2.10",
+        "KB2.14",
+        "KB2.16",
+        "KB2.18",
+        "KB3.2"
+      ],
+      "alan": [
+        "MAB1",
+        "MAB2",
+        "MAB3",
+        "MAB4"
+      ],
+      "egilim": [
+        "E1.3",
+        "E2.2",
+        "E3.6",
+        "E3.7"
+      ],
+      "sdb": [
+        "SDB1.2",
+        "SDB2.2",
+        "SDB3.3"
+      ],
+      "ede": [
+        "Çalışkanlık",
+        "Sorumluluk",
+        "Tasarruf"
+      ],
+      "okuryazarlik": [
+        "Bilgi Okuryazarlığı",
+        "Dijital Okuryazarlık",
+        "Veri Okuryazarlığı",
+        "Görsel Okuryazarlık"
+      ]
+    },
+    "keyFormulas": [
+      "$P(n, r) = \\frac{n!}{(n-r)!}$, $\\binom{n}{r} = \\frac{n!}{r!(n-r)!}$ ve tekrarlı permütasyon: $\\frac{n!}{n_1! n_2! \\cdots n_k!}$.",
+      "Pascal ve Hokey Sopası özdeşlikleri: $\\binom{n}{r} + \\binom{n}{r+1} = \\binom{n+1}{r+1}$ ve $\\sum_{k=r}^{n} \\binom{k}{r} = \\binom{n+1}{r+1}$.",
+      "Ayraç yöntemi: $n$ özdeş nesnenin $k$ farklı kutuya (boş kutu olabilir) dağıtım sayısı $\\binom{n+k-1}{k-1}$ olur.",
+      "Binom genel terimi: $(a + b)^n$ açılımında baştan $(r+1)$'inci terim $T_{r+1} = \\binom{n}{r} a^{n-r} b^r$ biçimindedir.",
+      "Legendre ve teleskopik faktöriyel: $v_p(m!) = \\sum_{j \\ge 1} \\lfloor m / p^j \\rfloor$ ve $\\sum_{k=1}^{n} k \\cdot k! = (n+1)! - 1$."
+    ],
+    "trapNotes": [
+      "Çift sayı ve büyüklük eşiği birlikte verildiğinde binler basamağı ile birler basamağının kesişen rakamlarını (örneğin 4 ve 6) ayrı durumlara bölmeden çarpmak yanlış sonuç verir.",
+      "Faktöriyel toplamlarında (örneğin $48! + 49! + 50!$) en küçük faktöriyel parantezine alındığında oluşan çarpanın yeni asal kuvvetler (özellikle $5^k$) üretebileceğini gözden kaçırmayın.",
+      "Özdeş nesneler boşluklara yerleştirilirken permütasyon $P(m, r)$ değil kombinasyon $\\binom{m}{r}$ kullanılır; özdeş nesne bloklarının iç sıralaması $1$'dir.",
+      "Üst sınırlı ayraç problemlerinde ve çift bitişiklik yasağında tekli ihlalleri çıkardıktan sonra ikili kesişimleri içerme-dışlama ilkesiyle geri eklemeyi unutmayın."
+    ]
+  },
+  "tests": [
+    {
+      "tier": 1,
+      "title": "BASAMAK 1 · HIZLI SÜREÇ GİRİŞİ",
+      "subtitle": "Kısıtlı Basamak Sayma, Faktöriyel Çarpan Kuvveti ve Pascal Denklemi",
+      "questions": [
+        {
+          "id": "MAT-06-01",
+          "tier": 1,
+          "tymmCodes": [
+            "KB2.4",
+            "MAB1",
+            "E3.7"
+          ],
+          "contextTag": "Çarpma Yoluyla Sayma",
+          "stem": "$A = \\{0, 1, 2, 3, 4, 5, 6\\}$ kümesinin elemanları kullanılarak rakamları birbirinden farklı, $3000$'den büyük kaç farklı dört basamaklı çift doğal sayı yazılabilir?",
+          "options": {
+            "A": "240",
+            "B": "260",
+            "C": "280",
+            "D": "300",
+            "E": "320"
+          },
+          "answer": "C",
+          "solution": "Dört basamaklı sayının $3000$'den büyük olması için binler basamağı $\\{3, 4, 5, 6\\}$ kümesinden, çift olması için birler basamağı $\\{0, 2, 4, 6\\}$ kümesinden seçilmelidir. İki kümenin kesişimi $\\{4, 6\\}$ olduğundan birler basamağına göre üç ayrık durum incelenir:\n1. Durum (birler basamağı $0$): Binler basamağı için $4$ seçenek ($3,4,5,6$), kalan $5$ rakamdan yüzler ve onlar basamakları için sırasıyla $5$ ve $4$ seçenek vardır: $4 \\cdot 5 \\cdot 4 \\cdot 1 = 80$.\n2. Durum (birler basamağı $2$): Binler basamağı için yine $4$ seçenek ($3,4,5,6$), yüzler ve onlar için $5 \\cdot 4$ seçenek vardır: $4 \\cdot 5 \\cdot 4 \\cdot 1 = 80$.\n3. Durum (birler basamağı $4$ veya $6$, yani $2$ seçenek): Seçilen rakam binler basamağında kullanılamayacağından binler basamağı için $3$ seçenek, yüzler ve onlar için $5 \\cdot 4$ seçenek kalır: $3 \\cdot 5 \\cdot 4 \\cdot 2 = 120$.\nToplam sayı adedi $80 + 80 + 120 = 280$ olur.",
+          "trapNote": "Birler basamağına $\\{0, 2, 4, 6\\}$ için doğrudan $4$ yazıp binler basamağıyla kesişen $4$ ve $6$ rakamlarını ayırmamak $240$ veya $320$ sonucuna götürür.",
+          "verifyRef": "verify_mat_06_01"
+        },
+        {
+          "id": "MAT-06-02",
+          "tier": 1,
+          "tymmCodes": [
+            "KB2.4",
+            "KB2.14",
+            "MAB2"
+          ],
+          "contextTag": "Faktöriyel & Sondan Sıfır",
+          "stem": "$N = 48! + 49! + 50!$ sayısının onluk gösteriminde sondan kaç basamağı sıfırdır?",
+          "options": {
+            "A": "10",
+            "B": "12",
+            "C": "13",
+            "D": "14",
+            "E": "15"
+          },
+          "answer": "D",
+          "solution": "Toplamı en küçük faktöriyel olan $48!$ ortak çarpan parantezine alalım:\n$N = 48!(1 + 49 + 49 \\cdot 50) = 48!(50 + 49 \\cdot 50) = 48! \\cdot 50 \\cdot 50 = 48! \\cdot 50^2$.\nBurada $50^2 = (2 \\cdot 5^2)^2 = 2^2 \\cdot 5^4$ olduğundan ekstra $4$ adet $5$ çarpanı gelir.\n$48!$ içindeki $5$ asal çarpanının kuvveti Legendre kuralıyla:\n$v_5(48!) = \\lfloor 48/5 \\rfloor + \\lfloor 48/25 \\rfloor = 9 + 1 = 10$.\nBuna göre $N$ sayısındaki toplam $5$ çarpanı sayısı $10 + 4 = 14$ olur. $48!$ içindeki $2$ çarpanı sayısı $24+12+6+3+1=46$ (ve $N$'de $48 \\ge 14$) olduğundan $10$'un en büyük kuvveti $14$'tür; yani sondan $14$ basamak sıfırdır.",
+          "trapNote": "Yalnızca $48!$'e bakıp $10$ bulmak ya da $50^2$'den $2$ yerine $4$ adet $5$ çarpanı geldiğini atlayıp $12$ işaretlemek en yaygın faktöriyel hatasıdır.",
+          "verifyRef": "verify_mat_06_02"
+        },
+        {
+          "id": "MAT-06-03",
+          "tier": 1,
+          "tymmCodes": [
+            "KB2.14",
+            "MAB1",
+            "E3.6"
+          ],
+          "contextTag": "Pascal Özdeşliği & Kombinasyon",
+          "stem": "$n \\ge 5$ bir tam sayı olmak üzere,\n$$\\binom{n}{3} + 2\\binom{n}{4} + \\binom{n}{5} = \\binom{n+2}{2n - 19}$$\neşitliğini sağlayan tüm $n$ tam sayılarının toplamı kaçtır?",
+          "options": {
+            "A": "12",
+            "B": "16",
+            "C": "24",
+            "D": "26",
+            "E": "28"
+          },
+          "answer": "E",
+          "solution": "Sol tarafta ortadaki terimi ayırarak Pascal özdeşliğini iki kez uygulayalım:\n$\\left(\\binom{n}{3} + \\binom{n}{4}\\right) + \\left(\\binom{n}{4} + \\binom{n}{5}\\right) = \\binom{n+1}{4} + \\binom{n+1}{5} = \\binom{n+2}{5}$.\nBöylece denklem $\\binom{n+2}{5} = \\binom{n+2}{2n-19}$ biçimine indirgenir. Kombinasyon simetrisinden iki durum doğar:\n1. Durum: $2n - 19 = 5 \\Rightarrow 2n = 24 \\Rightarrow n = 12$ ($0 \\le 5 \\le 14$ sağlandığından geçerlidir).\n2. Durum: $5 + (2n - 19) = n + 2 \\Rightarrow 2n - 14 = n + 2 \\Rightarrow n = 16$ (kontrol: $2n-19 = 13$, $n+2 = 18$ ve $5 + 13 = 18$ sağlandığından geçerlidir).\nGeçerli değerlerin toplamı $12 + 16 = 28$ bulunur.",
+          "trapNote": "$\\binom{m}{a} = \\binom{m}{b}$ denkleminde yalnız $a = b$ eşitliğini çözüp $a + b = m$ simetri kökünü unutmak $12$ veya $16$ tek köküne düşürür.",
+          "verifyRef": "verify_mat_06_03"
+        }
+      ]
+    },
+    {
+      "tier": 2,
+      "title": "BASAMAK 2 · BAĞLAM, DENEY VE VERİ",
+      "subtitle": "Yönlü Ağlar, Akış Şeması Sayımı, Veri Grafikleri, Kısıtlı Permütasyon ve Binom",
+      "questions": [
+        {
+          "id": "MAT-06-04",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.4",
+            "KB2.16",
+            "MAB1",
+            "E3.7"
+          ],
+          "contextTag": "Laboratuvar Protokolü · Kısıtlı Permütasyon",
+          "stem": "Bir kimya analiz laboratuvarında birbirinden farklı $3$ asit şişesi, $2$ baz şişesi ve $3$ tampon şişesi tek sıra hâlinde $8$ bölmeli bir rafa dizilecektir. Güvenlik protokolüne göre tüm baz şişeleri yan yana durmalı, ancak hiçbir iki asit şişesi birbiriyle yan yana gelmemelidir. Bu protokole uygun kaç farklı diziliş yapılabilir?",
+          "options": {
+            "A": "1440",
+            "B": "2880",
+            "C": "3600",
+            "D": "4320",
+            "E": "5760"
+          },
+          "answer": "B",
+          "solution": "Önce $2$ farklı baz şişesi tek bir blok gibi düşünülür; blok içindeki yer değiştirme $2! = 2$ farklı biçimde olur. Asit dışındaki öğeler (1 baz bloğu ve 3 farklı tampon şişesi olmak üzere toplam $4$ nesne) kendi aralarında $4! = 24$ farklı biçimde sıralanır. Bu $4$ nesnenin sağında, solunda ve aralarında toplam $4 + 1 = 5$ boşluk oluşur. Hiçbir iki asit şişesi yan yana gelmeyeceğinden, $3$ farklı asit şişesi bu $5$ boşluğa $P(5, 3) = 5 \\cdot 4 \\cdot 3 = 60$ farklı biçimde yerleştirilir. Çarpma ilkesiyle toplam diziliş sayısı $2! \\cdot 4! \\cdot P(5, 3) = 2 \\cdot 24 \\cdot 60 = 2880$ olur.",
+          "trapNote": "Baz şişelerinin farklı olduğunu unutup $2!$ iç sıralamasını atlamak $1440$ sonucunu verir; üç asidin birlikte olduğu durumları çıkarmak ise ikili yan yana durumları dışlamaz.",
+          "verifyRef": "verify_mat_06_04"
+        },
+        {
+          "id": "MAT-06-05",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.4",
+            "KB2.10",
+            "MAB2",
+            "Görsel Okuryazarlık"
+          ],
+          "contextTag": "Fiber İletişim Ağı · Yönlü Rota Sayma",
+          "stem": "Aşağıdaki tek yönlü fiber iletişim ağında her ok üzerindeki sayı, bağlı iki düğüm arasındaki farklı aktarım hattı sayısını göstermektedir. Buna göre $A$ düğümünden $F$ düğümüne giden bir veri paketi, $D$ düğümünden geçmek koşuluyla kaç farklı rota izleyebilir?",
+          "svgSpec": {
+            "type": "dagGraph",
+            "title": "Tek Yönlü Fiber İletişim Ağı",
+            "width": 340,
+            "height": 195,
+            "nodeRadius": 16,
+            "nodes": [
+              {
+                "id": "A",
+                "label": "A",
+                "x": 36,
+                "y": 98
+              },
+              {
+                "id": "B",
+                "label": "B",
+                "x": 120,
+                "y": 42
+              },
+              {
+                "id": "C",
+                "label": "C",
+                "x": 120,
+                "y": 154
+              },
+              {
+                "id": "D",
+                "label": "D",
+                "x": 216,
+                "y": 42
+              },
+              {
+                "id": "E",
+                "label": "E",
+                "x": 216,
+                "y": 154
+              },
+              {
+                "id": "F",
+                "label": "F",
+                "x": 304,
+                "y": 98
+              }
+            ],
+            "edges": [
+              {
+                "from": "A",
+                "to": "B",
+                "weight": 3
+              },
+              {
+                "from": "A",
+                "to": "C",
+                "weight": 2
+              },
+              {
+                "from": "B",
+                "to": "C",
+                "weight": 2
+              },
+              {
+                "from": "B",
+                "to": "D",
+                "weight": 4
+              },
+              {
+                "from": "B",
+                "to": "E",
+                "weight": 1,
+                "labelT": 0.3
+              },
+              {
+                "from": "C",
+                "to": "D",
+                "weight": 2,
+                "labelT": 0.3
+              },
+              {
+                "from": "C",
+                "to": "E",
+                "weight": 3
+              },
+              {
+                "from": "D",
+                "to": "E",
+                "weight": 2
+              },
+              {
+                "from": "D",
+                "to": "F",
+                "weight": 3
+              },
+              {
+                "from": "E",
+                "to": "F",
+                "weight": 2
+              }
+            ]
+          },
+          "options": {
+            "A": "84",
+            "B": "112",
+            "C": "168",
+            "D": "196",
+            "E": "250"
+          },
+          "answer": "D",
+          "solution": "$D$ düğümünden geçen rotalar, $(A \\to D)$ rota sayısı ile $(D \\to F)$ rota sayısının çarpımıdır. Önce $A$'dan diğer düğümlere giden yolları topolojik sırayla hesaplayalım:\n- $A \\to B$: $3$ rota.\n- $A \\to C$: doğrudan $2$ ve $A \\to B \\to C$ üzerinden $3 \\cdot 2 = 6$, toplam $2 + 6 = 8$ rota.\n- $A \\to D$: $B$ üzerinden $3 \\cdot 4 = 12$ ve $C$ üzerinden $8 \\cdot 2 = 16$, toplam $12 + 16 = 28$ rota.\nŞimdi $D$'den $F$'ye giden yolları hesaplayalım:\n- Doğrudan $D \\to F$: $3$ rota.\n- $D \\to E \\to F$ üzerinden: $2 \\cdot 2 = 4$ rota.\nToplam $D \\to F$ rota sayısı $3 + 4 = 7$ olur. Çarpma ilkesiyle $D$'den geçen toplam rota sayısı $28 \\cdot 7 = 196$ olarak bulunur (tüm ağdaki toplam rota sayısı $250$'dir).",
+          "trapNote": "Düşey geçiş hatları olan $B \\to C$ (2 hat) veya $D \\to E$ (2 hat) bağlantılarını atlamak sırasıyla $112$ veya $84$ hatalı sonuçlarına yol açar.",
+          "verifyRef": "verify_mat_06_05"
+        },
+        {
+          "id": "MAT-06-06",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.14",
+            "MAB1",
+            "E3.7"
+          ],
+          "contextTag": "Tekrarlı & Kısıtlı Permütasyon",
+          "stem": "`ELEKTRİK` kelimesinin tüm harflerinin yerleri değiştirilerek oluşturulabilecek $8$ harfli anlamlı ya da anlamsız sözcüklerin kaç tanesinde `E` harfleri yan yana, `K` harfleri ise birbirinden ayrı (yan yana değil) bulunur?",
+          "options": {
+            "A": "1800",
+            "B": "2160",
+            "C": "2520",
+            "D": "3600",
+            "E": "4320"
+          },
+          "answer": "A",
+          "solution": "`ELEKTRİK` kelimesinde $2$ adet `E`, $2$ adet `K` ve birer adet `L, T, R, İ` olmak üzere $8$ harf vardır.\n1. Yöntem (Boşluk): Özdeş iki `E` harfini tek bir `[EE]` bloğu yapalım (harfler özdeş olduğu için iç sıralama $1$'dir). `K` dışındaki $5$ farklı öğe (`[EE], L, T, R, İ`) kendi aralarında $5! = 120$ biçimde dizilir. Bu $5$ öğenin oluşturduğu $6$ boşluğa özdeş $2$ adet `K` harfi $\\binom{6}{2} = 15$ farklı biçimde yerleştirilir. Sonuç: $120 \\cdot 15 = 1800$.\n2. Yöntem (Tümleyen): `[EE]` bloklu tüm dizilişler $\\frac{7!}{2!} = 2520$'dir (özdeş `K` harfleri için $2!$'e bölünür). Hem `[EE]` hem `[KK]` bloklu dizilişler $6! = 720$'dir. Fark: $2520 - 720 = 1800$ bulunur.",
+          "trapNote": "Özdeş `K` harflerini $6$ boşluğa $\\binom{6}{2} = 15$ yerine $P(6,2) = 30$ ile yerleştirmek veya `[EE]` bloğu için fazladan $2!$ çarpmak sonucu $3600$'e katlar.",
+          "verifyRef": "verify_mat_06_06"
+        },
+        {
+          "id": "MAT-06-07",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.4",
+            "KB2.16",
+            "MAB4",
+            "Dijital Okuryazarlık"
+          ],
+          "contextTag": "Algoritma Destekli Sayma · Akış Şeması",
+          "stem": "Bir dijital güvenlik modülü, girdi olarak $100$ ile $999$ arasındaki bir $\\overline{abc}$ üç basamaklı doğal sayısını alıp aşağıdaki akış şemasına göre `ONAY` veya `RED` çıktısı üretmektedir. Bu modüle tüm üç basamaklı doğal sayılar tek tek girildiğinde kaç farklı sayı için `ONAY` çıktısı üretilir?",
+          "svgSpec": {
+            "type": "flowchart",
+            "width": 380,
+            "height": 290,
+            "nodes": [
+              {
+                "id": "S",
+                "kind": "start",
+                "label": "Başla: abc",
+                "x": 190,
+                "y": 24,
+                "w": 116,
+                "h": 28
+              },
+              {
+                "id": "D1",
+                "kind": "decision",
+                "label": "c mod 2 == 0?",
+                "x": 190,
+                "y": 88,
+                "w": 134,
+                "h": 48
+              },
+              {
+                "id": "D2",
+                "kind": "decision",
+                "label": "a > b > c?",
+                "x": 100,
+                "y": 172,
+                "w": 104,
+                "h": 46
+              },
+              {
+                "id": "D3",
+                "kind": "decision",
+                "label": "a < b < c?",
+                "x": 280,
+                "y": 172,
+                "w": 104,
+                "h": 46
+              },
+              {
+                "id": "R1",
+                "kind": "end",
+                "label": "RED",
+                "x": 38,
+                "y": 258,
+                "w": 58,
+                "h": 28
+              },
+              {
+                "id": "OK",
+                "kind": "end",
+                "label": "ONAY",
+                "x": 190,
+                "y": 258,
+                "w": 78,
+                "h": 28
+              },
+              {
+                "id": "R2",
+                "kind": "end",
+                "label": "RED",
+                "x": 342,
+                "y": 258,
+                "w": 58,
+                "h": 28
+              }
+            ],
+            "edges": [
+              {
+                "from": "S",
+                "to": "D1",
+                "fromSide": "bottom",
+                "toSide": "top"
+              },
+              {
+                "from": "D1",
+                "to": "D2",
+                "fromSide": "left",
+                "toSide": "top",
+                "route": "step-down",
+                "label": "Evet",
+                "labelDx": -10,
+                "labelDy": -8
+              },
+              {
+                "from": "D1",
+                "to": "D3",
+                "fromSide": "right",
+                "toSide": "top",
+                "route": "step-down",
+                "label": "Hayır",
+                "labelDx": 10,
+                "labelDy": -8
+              },
+              {
+                "from": "D2",
+                "to": "R1",
+                "fromSide": "left",
+                "toSide": "top",
+                "route": "step-down",
+                "label": "Hayır",
+                "labelDx": -10,
+                "labelDy": -6
+              },
+              {
+                "from": "D2",
+                "to": "OK",
+                "fromSide": "bottom",
+                "toSide": "left",
+                "label": "Evet",
+                "labelDx": 6,
+                "labelDy": -2
+              },
+              {
+                "from": "D3",
+                "to": "OK",
+                "fromSide": "bottom",
+                "toSide": "right",
+                "label": "Evet",
+                "labelDx": -6,
+                "labelDy": -2
+              },
+              {
+                "from": "D3",
+                "to": "R2",
+                "fromSide": "right",
+                "toSide": "top",
+                "route": "step-down",
+                "label": "Hayır",
+                "labelDx": 10,
+                "labelDy": -6
+              }
+            ]
+          },
+          "options": {
+            "A": "84",
+            "B": "100",
+            "C": "120",
+            "D": "136",
+            "E": "140"
+          },
+          "answer": "C",
+          "solution": "Akış şeması iki ayrık onay dalına sahiptir ($c$ çift ya da $c$ tek):\n1. Dal ($c$ çift ve $a > b > c$): $c \\in \\{0, 2, 4, 6, 8\\}$ için $a$ ve $b$ rakamları $\\{c+1, \\dots, 9\\}$ kümesinden ($9 - c$ rakam arasından) seçildiğinde tek bir $a > b$ sırası oluşur:\n$c=0 \\Rightarrow \\binom{9}{2} = 36$, $c=2 \\Rightarrow \\binom{7}{2} = 21$, $c=4 \\Rightarrow \\binom{5}{2} = 10$, $c=6 \\Rightarrow \\binom{3}{2} = 3$, $c=8 \\Rightarrow 0$. Birinci dal toplamı: $36 + 21 + 10 + 3 = 70$.\n2. Dal ($c$ tek ve $1 \\le a < b < c$): Üç basamaklı sayı olduğundan $a \\ge 1$ zorunludur! $a$ ve $b$ rakamları $\\{1, \\dots, c-1\\}$ kümesinden ($c - 1$ rakamdan) seçilir:\n$c=1 \\Rightarrow 0$, $c=3 \\Rightarrow \\binom{2}{2} = 1$, $c=5 \\Rightarrow \\binom{4}{2} = 6$, $c=7 \\Rightarrow \\binom{6}{2} = 15$, $c=9 \\Rightarrow \\binom{8}{2} = 28$. İkinci dal toplamı: $1 + 6 + 15 + 28 = 50$.\nToplam `ONAY` alan sayı adedi $70 + 50 = 120$ olur.",
+          "trapNote": "İkinci dalda ($a < b < c$) yüzler basamağı $a$'nın $0$ olamayacağını unutmak $70 + 70 = 140$ sonucunu, ilk dalda $c = 0$'ı dışlamak ise $84$ sonucunu üretir.",
+          "verifyRef": "verify_mat_06_07"
+        },
+        {
+          "id": "MAT-06-08",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.14",
+            "KB2.18",
+            "MAB2",
+            "MAB3"
+          ],
+          "contextTag": "Paralel Doğrular & Üçgen Sayımı",
+          "stem": "Bir düzlemde birbirine paralel $d_1, d_2, d_3$ doğruları üzerinde sırasıyla $4$, $5$ ve $3$ nokta işaretlenmiştir. Farklı doğrulardan seçilen herhangi üç noktanın doğrusal olmadığı bilindiğine göre, köşeleri bu $12$ noktadan seçilen ve en az iki köşesi aynı doğru üzerinde bulunan kaç farklı üçgen çizilebilir?",
+          "options": {
+            "A": "145",
+            "B": "160",
+            "C": "175",
+            "D": "190",
+            "E": "205"
+          },
+          "answer": "A",
+          "solution": "Bir üçgenin üç köşesi aynı doğru üzerinde olamayacağından, 'en az iki köşesi aynı doğru üzerinde' koşulu tam $2$ köşenin bir doğrudan ve $1$ köşenin diğer iki doğrudan seçilmesi anlamına gelir.\n1. Yöntem (Doğrudan toplama):\n- $d_1$'den $2$, diğerlerinden $1$ nokta: $\\binom{4}{2} \\cdot (5 + 3) = 6 \\cdot 8 = 48$.\n- $d_2$'den $2$, diğerlerinden $1$ nokta: $\\binom{5}{2} \\cdot (4 + 3) = 10 \\cdot 7 = 70$.\n- $d_3$'ten $2$, diğerlerinden $1$ nokta: $\\binom{3}{2} \\cdot (4 + 5) = 3 \\cdot 9 = 27$.\nToplam: $48 + 70 + 27 = 145$.\n2. Yöntem (Tümleyen): Toplam üçgen sayısı $\\binom{12}{3} - \\binom{4}{3} - \\binom{5}{3} - \\binom{3}{3} = 220 - 4 - 10 - 1 = 205$'tir. Her doğrudan $1$ köşe seçilen $4 \\cdot 5 \\cdot 3 = 60$ üçgen çıkarılırsa $205 - 60 = 145$ elde edilir.",
+          "trapNote": "$\\binom{12}{3} = 220$ içinden $60$'ı çıkarıp aynı doğru üzerindeki doğrusal üçlüleri ($4+10+1=15$) çıkarmayı unutmak $160$ yanıtına götürür.",
+          "verifyRef": "verify_mat_06_08"
+        },
+        {
+          "id": "MAT-06-09",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.10",
+            "KB2.16",
+            "MAB2",
+            "Veri Okuryazarlığı"
+          ],
+          "contextTag": "Veri Grafiği · Koşullu Komite Seçimi",
+          "stem": "Aşağıdaki sütun grafiğinde bir teknoparkın üç Ar-Ge birimindeki kıdemli ve uzman mühendis sayıları verilmiştir. Her birimden en az bir mühendis seçilmek koşuluyla $4$ kişilik bir değerlendirme komisyonu kurulacaktır. Komisyonda en az $1$ kıdemli mühendis bulunması gerektiğine göre bu komisyon kaç farklı biçimde oluşturulabilir?",
+          "svgSpec": {
+            "type": "groupedBarChart",
+            "title": "Ar-Ge Birimlerindeki Mühendis Sayıları",
+            "width": 330,
+            "height": 185,
+            "categories": [
+              "Yazılım",
+              "Donanım",
+              "Veri"
+            ],
+            "maxY": 4,
+            "stepY": 1,
+            "unit": "Kişi",
+            "series": [
+              {
+                "name": "Kıdemli",
+                "color": "#1D4ED8",
+                "values": [
+                  3,
+                  2,
+                  2
+                ]
+              },
+              {
+                "name": "Uzman",
+                "color": "#60A5FA",
+                "values": [
+                  2,
+                  3,
+                  2
+                ]
+              }
+            ]
+          },
+          "options": {
+            "A": "515",
+            "B": "526",
+            "C": "538",
+            "D": "550",
+            "E": "966"
+          },
+          "answer": "B",
+          "solution": "Grafikten birim mevcudu okunur: Yazılım $3 + 2 = 5$, Donanım $2 + 3 = 5$, Veri $2 + 2 = 4$ mühendis (uzman sayıları sırasıyla $2, 3, 2$). Her birimden en az $1$ kişi olacak biçimde $4$ kişi seçmek için birim dağılımları $(2, 1, 1)$ permütasyonları olmalıdır:\n1) Kıdemli kısıtı olmadan her birimden en az $1$ kişilik komisyon sayısı:\n$\\binom{5}{2} \\cdot 5 \\cdot 4 + 5 \\cdot \\binom{5}{2} \\cdot 4 + 5 \\cdot 5 \\cdot \\binom{4}{2} = 200 + 200 + 150 = 550$.\n2) İstenmeyen durum (tümü uzman, yani $0$ kıdemli ve her birimden en az $1$ kişi):\n$\\binom{2}{2} \\cdot 3 \\cdot 2 + 2 \\cdot \\binom{3}{2} \\cdot 2 + 2 \\cdot 3 \\cdot \\binom{2}{2} = 6 + 12 + 6 = 24$.\nTümleyen ilkesiyle geçerli komisyon sayısı $550 - 24 = 526$ olarak bulunur.",
+          "trapNote": "Tümleyen adımda her birimden en az bir uzman koşulunu unutup $\\binom{7}{4} = 35$ çıkarmak $515$ sonucuna, birim koşulunu tamamen atlamak ise $966$ sonucuna götürür.",
+          "verifyRef": "verify_mat_06_09"
+        },
+        {
+          "id": "MAT-06-10",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.4",
+            "KB2.14",
+            "MAB1",
+            "E3.6"
+          ],
+          "contextTag": "Binom Açılımı & Katsayı Oranı",
+          "stem": "$a$ sıfırdan farklı bir gerçek sayı olmak üzere,\n$$\\left(2x^2 - \\frac{a}{x^3}\\right)^{10}$$\nifadesinin $x$'in azalan kuvvetlerine göre açılımında sabit terim ($x^0$'lı terim), $x^5$'li terimin katsayısının $-\\frac{7}{2}$ katına eşittir. Buna göre $a$ kaçtır?",
+          "options": {
+            "A": "-4",
+            "B": "-2",
+            "C": "2",
+            "D": "4",
+            "E": "8"
+          },
+          "answer": "D",
+          "solution": "Açılımın genel terimi:\n$T_{r+1} = \\binom{10}{r} (2x^2)^{10-r} (-a x^{-3})^r = \\binom{10}{r} 2^{10-r} (-a)^r x^{20 - 5r}$.\n- Sabit terim için $20 - 5r = 0 \\Rightarrow r = 4$ olur. Katsayısı: $A = \\binom{10}{4} 2^6 (-a)^4 = 210 \\cdot 64 a^4$.\n- $x^5$'li terim için $20 - 5r = 5 \\Rightarrow r = 3$ olur. Katsayısı: $B = \\binom{10}{3} 2^7 (-a)^3 = -120 \\cdot 128 a^3$.\nVerilen orana göre:\n$\\frac{A}{B} = \\frac{210 \\cdot 64 a^4}{-120 \\cdot 128 a^3} = -\\frac{7}{4} \\cdot \\frac{1}{2} a = -\\frac{7}{8} a = -\\frac{7}{2} \\Rightarrow a = 4$ bulunur.",
+          "trapNote": "$(-a)^3 = -a^3$ işaretini gözden kaçırmak $a = -4$ yanıtına, $2^6 / 2^7 = 1/2$ kuvvet farkını atlamak ise $a = 2$ veya $a = 8$ hatalarına neden olur.",
+          "verifyRef": "verify_mat_06_10"
+        }
+      ]
+    },
+    {
+      "tier": 3,
+      "title": "BASAMAK 3 · 2028 ÖSYM TAVAN VE ZENGİNLEŞTİRME",
+      "subtitle": "Teleskopik Faktöriyel, İçerme-Dışlama, Artan Eşlemeler, İleri Binom ve Algoritmik Sayma",
+      "questions": [
+        {
+          "id": "MAT-06-11",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.14",
+            "KB2.18",
+            "KB3.2",
+            "MAB2"
+          ],
+          "contextTag": "Teleskopik Faktöriyel & Asal Kuvvet Farkı",
+          "stem": "Bir $n$ pozitif tam sayısı için\n$$1 \\cdot 1! + 2 \\cdot 2! + 3 \\cdot 3! + \\dots + n \\cdot n! + 1 = 3^a \\cdot 5^b \\cdot k$$\neşitliği veriliyor. Burada $k$ sayısı $3$ ve $5$ ile aralarında asal bir tam sayıdır. $a - b = 4$ olduğuna göre $n$'in alabileceği tüm farklı pozitif tam sayı değerlerinin toplamı kaçtır?",
+          "options": {
+            "A": "43",
+            "B": "49",
+            "C": "68",
+            "D": "71",
+            "E": "74"
+          },
+          "answer": "C",
+          "solution": "Her $j \\ge 1$ için $j \\cdot j! = (j+1)! - j!$ özdeşliği kullanılırsa sol taraf teleskopik olarak sadeleşir:\n$(2! - 1!) + (3! - 2!) + \\dots + ((n+1)! - n!) + 1 = (n+1)! - 1 + 1 = (n+1)!$.\n$m = n + 1$ dersek $a = v_3(m!)$ ve $b = v_5(m!)$ olur. $f(m) = v_3(m!) - v_5(m!) = 4$ denklemini inceleyelim ($5$'in katlarında $f(m)$ düşüş yapabilir!):\n- $m = 18, 19$: $v_3 = 8, v_5 = 3 \\Rightarrow f = 5$.\n- $m = 20$: $v_3 = 8, v_5 = 4 \\Rightarrow f(20) = 4$ (uygun, $n = 19$).\n- $m = 21, 22, 23$: $v_3 = 9, v_5 = 4 \\Rightarrow f = 5$; $m = 24$: $v_3 = 10, v_5 = 4 \\Rightarrow f = 6$.\n- $m = 25$: $25 = 5^2$ olduğundan $v_5$ iki artar; $v_3 = 10, v_5 = 6 \\Rightarrow f(25) = 4$ (uygun, $n = 24$).\n- $m = 26$: $v_3 = 10, v_5 = 6 \\Rightarrow f(26) = 4$ (uygun, $n = 25$).\n- $m = 27$: $27 = 3^3$ ile $v_3 = 13, v_5 = 6 \\Rightarrow f(27) = 7$ olur ve tüm $m \\ge 27$ için $f(m) \\ge 7 > 4$ kalır.\nO hâlde $m \\in \\{20, 25, 26\\} \\Rightarrow n \\in \\{19, 24, 25\\}$ ve toplam $19 + 24 + 25 = 68$ bulunur.",
+          "trapNote": "$v_3(m!) - v_5(m!)$ farkının artan olduğunu sanıp $m=25, 26$'daki $5^2$ düşüşünü kaçırmak ya da $n = m - 1$ dönüşümünü unutup $20+25+26 = 71$ yazmak sık yapılan hatalardır.",
+          "verifyRef": "verify_mat_06_11"
+        },
+        {
+          "id": "MAT-06-12",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.14",
+            "KB2.16",
+            "MAB2",
+            "MAB3"
+          ],
+          "contextTag": "Kısıtlı Izgara Yolları · İçerme-Dışlama",
+          "stem": "Bir otonom depo robotu, birim adımlı koordinat ızgarasında $(0, 0)$ noktasından yalnızca $1$ birim sağa ($+x$) veya $1$ birim yukarı ($+y$) hareket ederek $(6, 5)$ teslimat noktasına ulaşacaktır. Bakım nedeniyle $(2, 2)$ ve $(4, 3)$ kavşakları geçişe kapatılmıştır. Buna göre robot $(0, 0)$'dan $(6, 5)$'e kapalı kavşakların hiçbirinden geçmeden kaç farklı en kısa yolla ulaşabilir?",
+          "options": {
+            "A": "150",
+            "B": "180",
+            "C": "210",
+            "D": "252",
+            "E": "462"
+          },
+          "answer": "A",
+          "solution": "$(0,0)$'dan $(6,5)$'e her en kısa yol $6$ sağ ve $5$ yukarı olmak üzere $11$ adımdan oluşur. $P = (2, 2)$ ve $Q = (4, 3)$ kavşakları için içerme-dışlama ilkesini uygulayalım:\n- Kısıtsız tüm yollar: $\\binom{11}{5} = 462$.\n- $P(2,2)$'den geçen yollar: $\\binom{2+2}{2} \\cdot \\binom{4+3}{3} = 6 \\cdot 35 = 210$.\n- $Q(4,3)$'ten geçen yollar: $\\binom{4+3}{3} \\cdot \\binom{2+2}{2} = 35 \\cdot 6 = 210$.\n- Hem $P(2,2)$ hem $Q(4,3)$'ten geçen yollar ($P$'den $Q$'ya $+2$ sağ, $+1$ yukarı): $\\binom{4}{2} \\cdot \\binom{3}{1} \\cdot \\binom{4}{2} = 6 \\cdot 3 \\cdot 6 = 108$.\nGeçerli en kısa yol sayısı $462 - 210 - 210 + 108 = 150$ olarak bulunur.",
+          "trapNote": "Hem $(2,2)$ hem $(4,3)$'ten geçen $108$ yolu iki kez çıkarıp geri eklememek $42$ sonucuna, yalnızca tek kavşağı çıkarmak ise $252$ sonucuna götürür.",
+          "verifyRef": "verify_mat_06_12"
+        },
+        {
+          "id": "MAT-06-13",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.16",
+            "KB2.18",
+            "KB3.2",
+            "MAB1"
+          ],
+          "contextTag": "Bağıl Sıra & Çift Bitişiklik Yasağı",
+          "stem": "Bir işlemcide $G_1, G_2, G_3, G_4, G_5, G_6$ adlı $6$ farklı görev art arda çalıştırılacaktır. Çizelgeleme kurallarına göre:\n- $G_1$ görevi $G_2$'den önce, $G_3$ görevi $G_4$'ten önce çalıştırılmalıdır.\n- Önbellek çakışmasını önlemek için $G_1$ ile $G_2$ art arda gelmemeli, aynı biçimde $G_3$ ile $G_4$ de art arda gelmemelidir.\nBuna göre bu $6$ görev kaç farklı sırada çalıştırılabilir?",
+          "options": {
+            "A": "60",
+            "B": "84",
+            "C": "96",
+            "D": "120",
+            "E": "144"
+          },
+          "answer": "B",
+          "solution": "Evrensel kümemiz $U$, $G_1$'in $G_2$'den önce ve $G_3$'ün $G_4$'ten önce olduğu tüm sıralamalar olsun. İki bağıl sıra koşulu birbirinden bağımsız biçimde yarıya böler:\n$|U| = \\frac{6!}{2 \\cdot 2} = \\frac{720}{4} = 180$.\nİstenmeyen durumları içerme-dışlama ile çıkaralım:\n- $E_1$ ($G_1$ ve $G_2$ art arda): $G_1$ önce olmak zorunda olduğundan tek blok `[G1 G2]` oluşur ($2!$ ile çarpılmaz!). Kalan $5$ öğede $G_3$'ün $G_4$'ten önce gelmesi: $|E_1| = \\frac{5!}{2} = 60$.\n- $E_2$ ($G_3$ ve $G_4$ art arda, tek blok `[G3 G4]`): Simetriden $|E_2| = \\frac{5!}{2} = 60$.\n- $E_1 \\cap E_2$ (her iki blok birlikte): `[G1 G2], [G3 G4], G5, G6` olmak üzere $4$ öğenin sıralaması $|E_1 \\cap E_2| = 4! = 24$.\nGeçerli çizelge sayısı $180 - 60 - 60 + 24 = 84$ olur.",
+          "trapNote": "Bağıl sıra koşulu nedeniyle `[G1 G2]` bloğunun iç sıralamasının $1$ olduğunu unutup $2!$ ile çarpmak veya kesişimdeki $24$'ü geri eklemeyip $60$ bulmak kritik tuzaklardır.",
+          "verifyRef": "verify_mat_06_13"
+        },
+        {
+          "id": "MAT-06-14",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.14",
+            "KB2.18",
+            "MAB2",
+            "E3.7"
+          ],
+          "contextTag": "Karma Eşitsizlikli Artan Fonksiyonlar",
+          "stem": "$A = \\{1, 2, 3, 4, 5\\}$ ve $B = \\{1, 2, 3, 4, 5, 6, 7, 8\\}$ kümeleri veriliyor. Buna göre,\n$$f(1) \\le f(2) < f(3) \\le f(4) < f(5)$$\nkoşulunu sağlayan kaç farklı $f: A \\to B$ fonksiyonu tanımlanabilir?",
+          "options": {
+            "A": "126",
+            "B": "182",
+            "C": "196",
+            "D": "210",
+            "E": "252"
+          },
+          "answer": "E",
+          "solution": "1. Yöntem (Durum bölme): İki zayıf eşitsizlikteki ($f(1) \\le f(2)$ ve $f(3) \\le f(4)$) eşitlik durumlarına göre $4$ ayrık durum vardır:\n- İkisi de kesin küçük ($<$ ve $<$): $B$'den $5$ farklı eleman seçimi $\\binom{8}{5} = 56$.\n- Yalnız $f(1) = f(2)$: $4$ farklı değer seçimi $\\binom{8}{4} = 70$.\n- Yalnız $f(3) = f(4)$: $4$ farklı değer seçimi $\\binom{8}{4} = 70$.\n- İkisi de eşit ($f(1)=f(2)$ ve $f(3)=f(4)$): $3$ farklı değer seçimi $\\binom{8}{3} = 56$.\nToplam: $56 + 70 + 70 + 56 = 252$.\n2. Yöntem (Kaydırma eşlemesi): $g(1)=f(1)$, $g(2)=f(2)+1$, $g(3)=f(3)+1$, $g(4)=f(4)+2$, $g(5)=f(5)+2$ dönüşümü $1 \\le g(1) < g(2) < g(3) < g(4) < g(5) \\le 10$ koşuluyla bire bir eşleşir; dolayısıyla yanıt doğrudan $\\binom{10}{5} = 252$ olur.",
+          "trapNote": "İki eşitliğin aynı anda gerçekleştiği $\\binom{8}{3} = 56$ durumunu atlamak $196$ sonucuna, tek kaydırma yaparak $\\binom{9}{5}$ almak ise $126$ sonucuna düşürür.",
+          "verifyRef": "verify_mat_06_14"
+        },
+        {
+          "id": "MAT-06-15",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.14",
+            "KB2.16",
+            "KB3.2",
+            "MAB2"
+          ],
+          "contextTag": "Çift Sınırlı Özdeş Nesne Dağıtımı · Ayraç Yöntemi",
+          "stem": "Bir kuantum optik deneyinde $17$ adet özdeş foton darbesi $K, L, M, N$ adlı dört farklı detektöre dağıtılacaktır. Kalibrasyon aralığı gereği her detektör en az $1$, en fazla $6$ foton darbesi alabilmektedir. Buna göre bu dağıtım kaç farklı biçimde yapılabilir?",
+          "options": {
+            "A": "80",
+            "B": "88",
+            "C": "96",
+            "D": "104",
+            "E": "120"
+          },
+          "answer": "D",
+          "solution": "$x_1 + x_2 + x_3 + x_4 = 17$ ve $1 \\le x_i \\le 6$ koşulunda $y_i = x_i - 1$ dönüşümü yapalım: $y_1 + y_2 + y_3 + y_4 = 13$ ve $0 \\le y_i \\le 5$ olur.\n1. Yöntem (İçerme-dışlama): Üst sınır ihlali $y_i \\ge 6$ olmasıdır.\n- Üst sınırsız çözümler: $\\binom{13 + 4 - 1}{3} = \\binom{16}{3} = 560$.\n- En az bir $y_i \\ge 6$ ($\\binom{4}{1} = 4$ seçim, kalan toplam $13 - 6 = 7$): $4 \\cdot \\binom{7 + 3}{3} = 4 \\cdot \\binom{10}{3} = 4 \\cdot 120 = 480$.\n- En az iki $y_i \\ge 6$ ($\\binom{4}{2} = 6$ seçim, kalan toplam $13 - 12 = 1$): $6 \\cdot \\binom{1 + 3}{3} = 6 \\cdot \\binom{4}{3} = 24$.\n- Üç değişken $\\ge 6$ toplamı $18 > 13$ olduğundan imkânsızdır ($0$).\nGeçerli dağıtım sayısı $560 - 480 + 24 = 104$ olur. (Kontrol: $u_i = 6 - x_i$ ile $\\sum u_i = 7$, $0 \\le u_i \\le 5$ yazılırsa $\\binom{10}{3} - 4\\binom{4}{3} = 120 - 16 = 104$ elde edilir.)",
+          "trapNote": "İki detektörün aynı anda sınırı aştığı $+24$ kesişimini geri eklememek $80$ yanıtına, $u_i = 6 - x_i$ dönüşümünde $u_i \\le 5$ sınırını unutmak ise $120$ yanıtına yol açar.",
+          "verifyRef": "verify_mat_06_15"
+        },
+        {
+          "id": "MAT-06-16",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.14",
+            "KB2.18",
+            "MAB1",
+            "MAB2"
+          ],
+          "contextTag": "İki Binom Çarpımı · Cebirsel Sentez",
+          "stem": "$$\\left(x^2 - \\frac{1}{x}\\right)^6 \\cdot \\left(x + \\frac{1}{x^2}\\right)^9$$\nifadesinin açılımındaki sabit terim ($x^0$'lı terim) kaçtır?",
+          "options": {
+            "A": "-75",
+            "B": "-60",
+            "C": "-45",
+            "D": "-15",
+            "E": "45"
+          },
+          "answer": "C",
+          "solution": "İki tabanın çarpımındaki cebirsel sadeleşmeye dikkat edelim:\n$\\left(x^2 - \\frac{1}{x}\\right)\\left(x + \\frac{1}{x^2}\\right) = x^3 + 1 - 1 - \\frac{1}{x^3} = x^3 - \\frac{1}{x^3}$.\nBu özdeşlikle verilen çarpım şu biçime dönüşür:\n$\\left(x^3 - \\frac{1}{x^3}\\right)^6 \\cdot \\left(x + \\frac{1}{x^2}\\right)^3 = \\left(x^3 - \\frac{1}{x^3}\\right)^6 \\cdot \\left(x^3 + 3 + \\frac{3}{x^3} + \\frac{1}{x^6}\\right)$.\nİlk çarpanın genel terimi $\\binom{6}{r}(x^3)^{6-r}(-x^{-3})^r = \\binom{6}{r}(-1)^r x^{18-6r}$ olduğundan yalnızca $6$'nın katı kuvvetleri ($18, 12, 6, 0, -6, -12, -18$) üretir. Sabit terim ($x^0$) yalnızca iki eşleşmeden gelir:\n1) $3 \\cdot [x^0]$ ($18 - 6r = 0 \\Rightarrow r = 3$): $3 \\cdot \\binom{6}{3}(-1)^3 = 3 \\cdot (-20) = -60$.\n2) $x^{-6} \\cdot [x^6]$ ($18 - 6r = 6 \\Rightarrow r = 2$): $1 \\cdot \\binom{6}{2}(-1)^2 = +15$.\nToplam sabit terim $-60 + 15 = -45$ olarak bulunur.",
+          "trapNote": "Yalnızca $3 \\cdot [x^0] = -60$ katkısını alıp $x^{-6} \\cdot x^6$ eşleşmesinden gelen $+15$'i unutmak $-60$'a, işaret hatası yapmak ise $-75$ veya $+45$'e götürür.",
+          "verifyRef": "verify_mat_06_16"
+        },
+        {
+          "id": "MAT-06-17",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.14",
+            "KB2.18",
+            "MAB2",
+            "E3.6"
+          ],
+          "contextTag": "Pascal Üçgeni & Hokey Sopası Özdeşliği",
+          "stem": "Pascal üçgeninde $(n+1)$'inci satırdaki tüm çift indisli elemanların toplamı\n$$K = \\binom{n+1}{0} + \\binom{n+1}{2} + \\binom{n+1}{4} + \\dots = 512$$\nolduğuna göre,\n$$S = \\binom{5}{3} + \\binom{6}{3} + \\binom{7}{3} + \\dots + \\binom{n}{3}$$\ntoplamının değeri kaçtır?",
+          "options": {
+            "A": "121",
+            "B": "205",
+            "C": "209",
+            "D": "210",
+            "E": "325"
+          },
+          "answer": "B",
+          "solution": "Binom açılımında $(1+1)^m + (1-1)^m = 2 \\sum_{j \\ge 0} \\binom{m}{2j}$ eşitliğinden, $m \\ge 1$ için $m$'inci satırdaki tüm çift indisli elemanların toplamı $2^{m-1}$'dir. Burada $m = n + 1$ olduğundan $K = 2^{(n+1)-1} = 2^n = 512 = 2^9 \\Rightarrow n = 9$ bulunur.\nHokey sopası (Pascal yineleme) özdeşliği gereği:\n$\\binom{3}{3} + \\binom{4}{3} + \\binom{5}{3} + \\dots + \\binom{9}{3} = \\binom{10}{4} = \\frac{10 \\cdot 9 \\cdot 8 \\cdot 7}{24} = 210$.\nVerilen $S$ toplamı $\\binom{5}{3}$ ile başladığı için eksik ilk iki terim çıkarılır:\n$S = 210 - \\binom{3}{3} - \\binom{4}{3} = 210 - 1 - 4 = 205$ bulunur.",
+          "trapNote": "Çift indisli toplamı $2^{n+1} = 512$ sanıp $n = 8$ almak $121$ sonucuna, hokey sopasında eksik olan $\\binom{3}{3}$ ve $\\binom{4}{3}$ terimlerini çıkarmamak ise $210$ sonucuna götürür.",
+          "verifyRef": "verify_mat_06_17"
+        },
+        {
+          "id": "MAT-06-18",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.4",
+            "KB2.16",
+            "KB3.2",
+            "MAB4",
+            "Dijital Okuryazarlık"
+          ],
+          "contextTag": "Algoritma Destekli Sayma · Kısıtlı 8-Bit Kod",
+          "stem": "Bir veri sıkıştırma protokolü, $8$ bitlik tüm $(d_1, d_2, \\dots, d_8) \\in \\{0, 1\\}^8$ ikili kodlarını aşağıdaki sözde kodla tarayarak geçerli kod sayısını hesaplamaktadır. Algoritma sonlandığında ekrana yazdırılan `sayac` değeri kaçtır?",
+          "codeBlock": "sayac <- 0\nHER (d1, d2, ..., d8) in {0, 1}^8 İÇİN:\n  toplam <- d1 + d2 + ... + d8\n  ardisik_bir <- YANLIŞ\n  HER i = 1..7 İÇİN:\n    EĞER d_i == 1 VE d_{i+1} == 1 İSE:\n      ardisik_bir <- DOĞRU\n  EĞER (toplam >= 2) VE (ardisik_bir == YANLIŞ) İSE:\n    sayac <- sayac + 1\nYAZDIR sayac",
+          "options": {
+            "A": "26",
+            "B": "41",
+            "C": "43",
+            "D": "45",
+            "E": "46"
+          },
+          "answer": "E",
+          "solution": "Algoritma, $8$ bitlik ikili kodlar arasından en az $2$ tane `1` içeren ve hiçbir iki `1`'in yan yana gelmediği kodları saymaktadır. Koddaki `1` sayısına ($k$) göre boşluk yöntemini uygulayalım ($8 - k$ adet özdeş `0`'ın oluşturduğu $9 - k$ boşluğa $k$ adet özdeş `1` yerleştirilir):\n- $k = 2$ ($6$ sıfır, $7$ boşluk): $\\binom{7}{2} = 21$.\n- $k = 3$ ($5$ sıfır, $6$ boşluk): $\\binom{6}{3} = 20$.\n- $k = 4$ ($4$ sıfır, $5$ boşluk): $\\binom{5}{4} = 5$.\n- $k \\ge 5$: En fazla $4$ tane `1` yan yana gelmeden sığabileceğinden $0$.\nToplam geçerli kod sayısı $21 + 20 + 5 = 46$ olur. (Kontrol: Ardışık `1` içermeyen tüm $8$-bit kod sayısı $55$'tir; $k=0$ için $1$ ve $k=1$ için $8$ kod çıkarılırsa $55 - 1 - 8 = 46$ bulunur.)",
+          "trapNote": "$k = 4$ durumunda yalnızca `10101010` ve `01010101` kodlarını düşünüp aradaki üç `00` boşluklu kodu unutmak $21+20+2 = 43$ yanıtına, $k = 4$'ü tamamen atlamak ise $41$'e götürür.",
+          "verifyRef": "verify_mat_06_18"
+        }
+      ]
+    }
+  ],
+  "openEnded": [
+    {
+      "id": "MAT-06-OE1",
+      "title": "Akıllı İHA Röle Ağı, Görev Çizelgeleme ve Paket Dağıtım Analizi",
+      "tymmCodes": [
+        "KB2.4",
+        "KB2.14",
+        "KB2.16",
+        "MAB1",
+        "MAB2",
+        "MAB4",
+        "Görsel Okuryazarlık"
+      ],
+      "totalPoints": 12,
+      "context": "Bir savunma ve afet haberleşme projesinde Komuta Merkezi (`K`) ile Hedef Üs (`H`) arasındaki tek yönlü şifreli röle ağı aşağıdaki diyagramda verilmiştir. Her ok üzerindeki sayı, iki istasyon arasındaki farklı telsiz kanalı sayısını göstermektedir. Ağın rota kapasitesini, görev sıralamasını, batarya dağıtımını ve kodlama katsayılarını aşağıdaki adımlara göre çözümleyiniz.",
+      "svgSpec": {
+        "type": "dagGraph",
+        "title": "İHA Şifreli Röle İletişim Ağı",
+        "width": 340,
+        "height": 195,
+        "nodeRadius": 16,
+        "nodes": [
+          {
+            "id": "K",
+            "label": "K",
+            "x": 34,
+            "y": 98
+          },
+          {
+            "id": "R1",
+            "label": "R1",
+            "x": 120,
+            "y": 42
+          },
+          {
+            "id": "R2",
+            "label": "R2",
+            "x": 120,
+            "y": 154
+          },
+          {
+            "id": "R3",
+            "label": "R3",
+            "x": 216,
+            "y": 42
+          },
+          {
+            "id": "R4",
+            "label": "R4",
+            "x": 216,
+            "y": 154
+          },
+          {
+            "id": "H",
+            "label": "H",
+            "x": 306,
+            "y": 98
+          }
+        ],
+        "edges": [
+          {
+            "from": "K",
+            "to": "R1",
+            "weight": 2
+          },
+          {
+            "from": "K",
+            "to": "R2",
+            "weight": 3
+          },
+          {
+            "from": "R1",
+            "to": "R3",
+            "weight": 3
+          },
+          {
+            "from": "R1",
+            "to": "R4",
+            "weight": 2,
+            "labelT": 0.3
+          },
+          {
+            "from": "R2",
+            "to": "R3",
+            "weight": 1,
+            "labelT": 0.3
+          },
+          {
+            "from": "R2",
+            "to": "R4",
+            "weight": 2
+          },
+          {
+            "from": "R3",
+            "to": "R4",
+            "weight": 2
+          },
+          {
+            "from": "R3",
+            "to": "H",
+            "weight": 3
+          },
+          {
+            "from": "R4",
+            "to": "H",
+            "weight": 2
+          }
+        ]
+      },
+      "parts": [
+        {
+          "label": "a",
+          "prompt": "`K` merkezinden `H` üssüne ulaşan toplam farklı iletişim rotası sayısını ve bu rotaların kaç tanesinin `R3` istasyonundan geçtiğini düğüm bazlı hesaplayınız.",
+          "points": 3
+        },
+        {
+          "label": "b",
+          "prompt": "`H` üssüne gönderilecek $6$ farklı görev paketi ($G_1, G_2, G_3, G_4, G_5, G_6$) tek sıra hâlinde iletilecektir. $G_1$ ile $G_2$ art arda olmalı, ancak $G_3$ ile $G_4$ art arda olmamalıdır. Bu koşula uygun kaç farklı gönderim sırası vardır?",
+          "points": 3
+        },
+        {
+          "label": "c",
+          "prompt": "Depodaki $12$ adet özdeş yedek batarya, dört röle istasyonuna ($R_1, R_2, R_3, R_4$) her istasyon en az $1$ batarya, $R_1$ istasyonu ise en az $3$ batarya alacak biçimde kaç farklı biçimde dağıtılabilir?",
+          "points": 3
+        },
+        {
+          "label": "d",
+          "prompt": "Hata kontrol modülünde kullanılan $\\left(2x^2 - \\frac{1}{x}\\right)^9$ ifadesinin açılımında $x^6$'lı terimin katsayısının sabit terime ($x^0$) oranı kaçtır?",
+          "points": 3
+        }
+      ],
+      "rubric": [
+        {
+          "criterion": "1. Yönlü Ağda Rota Sayımı (a şıkkı)",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "Her düğümün rota sayısını ($R_1:2, R_2:3, R_3:9, R_4:28$) doğru hesaplar; toplam $83$ rota ve $R_3$'ten geçen $9 \\cdot 7 = 63$ rota sonucuna ulaşır."
+            },
+            {
+              "label": "Kısmi",
+              "points": 1,
+              "descriptor": "Toplam rota sayısı ($83$) veya $R_3$'ten geçen rota sayısından ($63$) yalnızca birini doğru bulur ya da $R_3 \\to R_4$ hattını atlar."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Toplama ve çarpma ilkelerini ağ üzerinde doğru uygulayamaz."
+            }
+          ]
+        },
+        {
+          "criterion": "2. Kısıtlı Görev Permütasyonu (b şıkkı)",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "Blok ve boşluk yöntemiyle $2! \\cdot 3! \\cdot P(4,2) = 144$ (veya tümleyenle $2! \\cdot 5! - 2! \\cdot 2! \\cdot 4! = 240 - 96 = 144$) sonucunu eksiksiz bulur."
+            },
+            {
+              "label": "Kısmi",
+              "points": 1,
+              "descriptor": "Doğru stratejiyi kurar ancak $2!$ blok içi sıralamayı veya boşluk permütasyonunu eksik hesaplar."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Kısıtlı permütasyon modelini kuramaz."
+            }
+          ]
+        },
+        {
+          "criterion": "3. Ayraç Yöntemiyle Özdeş Dağıtım (c şıkkı)",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "Alt sınırları dağıttıktan sonra kalan $12 - 6 = 6$ özdeş batarya için $\\binom{6+4-1}{3} = \\binom{9}{3} = 84$ sonucunu gerekçesiyle bulur."
+            },
+            {
+              "label": "Kısmi",
+              "points": 1,
+              "descriptor": "Alt sınır kaydırmasını doğru kurar ancak ayraç formülünde kombinasyon hesabını hatalı yapar."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Özdeş nesne dağıtımını ayraç yöntemiyle modelleyemez."
+            }
+          ]
+        },
+        {
+          "criterion": "4. Binom Genel Terim ve Oran Analizi (d şıkkı)",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "$r = 4$ için $x^6$ katsayısını $4032$, $r = 6$ için sabit terimi $672$ bulur ve oranı $\\frac{4032}{672} = 6$ olarak doğru hesaplar."
+            },
+            {
+              "label": "Kısmi",
+              "points": 1,
+              "descriptor": "$r = 4$ ve $r = 6$ indislerini doğru tespit eder ancak kuvvet veya işaret hatası nedeniyle yanlış orana ulaşır."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Binom genel terimini kuramaz veya çözüm sunmaz."
+            }
+          ]
+        }
+      ],
+      "sampleSolution": "a) Düğüm bazlı rota sayıları: $K \\to R_1$: $2$, $K \\to R_2$: $3$. $R_3$'e ulaşan rotalar: $2 \\cdot 3 + 3 \\cdot 1 = 9$. $R_4$'e ulaşan rotalar: $2 \\cdot 2 + 3 \\cdot 2 + 9 \\cdot 2 = 4 + 6 + 18 = 28$. Hedef $H$'ye toplam rota sayısı: $9 \\cdot 3 + 28 \\cdot 2 = 27 + 56 = 83$ olur. $R_3$'ten $H$'ye geçiş $3 + 2 \\cdot 2 = 7$ farklı biçimde olduğundan $R_3$'ten geçen rota sayısı $9 \\cdot 7 = 63$'tür.\nb) $G_1$ ve $G_2$ bir blok yapılır (iç sıralama $2! = 2$). $G_3, G_4$ dışındaki $3$ öğe ($[G_1 G_2], G_5, G_6$) kendi arasında $3! = 6$ biçimde dizilir ve $4$ boşluk oluşturur. $G_3$ ile $G_4$ bu $4$ boşluğa $P(4, 2) = 12$ biçimde yerleşir: $2 \\cdot 6 \\cdot 12 = 144$ (tümleyenle kontrol: $2! \\cdot 5! - 2! \\cdot 2! \\cdot 4! = 240 - 96 = 144$).\nc) $x_1 + x_2 + x_3 + x_4 = 12$ ve $x_1 \\ge 3, x_2, x_3, x_4 \\ge 1$ koşulunda önce zorunlu $3 + 1 + 1 + 1 = 6$ batarya dağıtılır. Kalan $6$ özdeş batarya $4$ istasyona ayraç yöntemiyle $\\binom{6 + 4 - 1}{4 - 1} = \\binom{9}{3} = 84$ farklı biçimde dağıtılır.\nd) Genel terim $T_{r+1} = \\binom{9}{r}(2x^2)^{9-r}(-x^{-1})^r = \\binom{9}{r}2^{9-r}(-1)^r x^{18 - 3r}$ olur. $x^6$ için $18 - 3r = 6 \\Rightarrow r = 4$ ve katsayı $\\binom{9}{4}2^5(-1)^4 = 126 \\cdot 32 = 4032$'dir. Sabit terim ($x^0$) için $18 - 3r = 0 \\Rightarrow r = 6$ ve katsayı $\\binom{9}{6}2^3(-1)^6 = 84 \\cdot 8 = 672$'dir. İstenen oran $\\frac{4032}{672} = 6$ olarak bulunur.",
+      "verifyRef": "verify_mat_06_oe1"
+    }
+  ]
+}

@@ -1,0 +1,1207 @@
+{
+  "meta": {
+    "bookTitle": "MAARİF 2028 · Hibrit TYT Sayısal + Türkçe Soru Bankası",
+    "subject": "Fizik",
+    "subjectKey": "fizik",
+    "gradeLevels": [
+      9
+    ],
+    "themeNumber": 2,
+    "themeId": "FIZ-02",
+    "title": "Kuvvet ve Hareket I: Vektörler ve Temel Hareket",
+    "accentColor": "#0369A1",
+    "accentDark": "#0C4A6E",
+    "pastelBg": "#F0F9FF",
+    "borderColor": "#BAE6FD",
+    "estimatedPages": 7
+  },
+  "pusula": {
+    "learningOutcomes": [
+      {
+        "code": "FİZ.9.2.1",
+        "text": "Skaler ve vektörel nicelikleri yön, büyüklük ve SI birimleri açısından sınıflandırabilme",
+        "processComponents": [
+          "Büyüklük ve birimle eksiksiz tanımlanan skaler nicelikleri, yön ve doğrultu gerektiren vektörel niceliklerden ayırt eder.",
+          "Ağırlık ile kütle, ortalama sürat ile ortalama hız, alınan yol ile yer değiştirme çiftlerini SI birimleriyle eşleştirir."
+        ]
+      },
+      {
+        "code": "FİZ.9.2.2",
+        "text": "Aynı düzlemdeki vektörlerle toplama, çıkarma, skaler çarpma ve dik bileşenlere ayırma işlemlerini yapabilme",
+        "processComponents": [
+          "Birim kareli ızgarada ve analitik düzlemde uç uca ekleme ya da bileşen yöntemiyle bileşke vektörü hesaplar.",
+          "Özel açılarda ($60^\\circ, 90^\\circ, 120^\\circ$) vektör üçgeni ve üçgen eşitsizliğini kullanarak sınır değer analizleri yapar."
+        ]
+      },
+      {
+        "code": "FİZ.9.2.3",
+        "text": "Doğadaki dört temel kuvveti menzil, göreli şiddet ve günlük yaşam etkileri bakımından karşılaştırabilme",
+        "processComponents": [
+          "Güçlü nükleer, elektromanyetik, zayıf nükleer ve kütle çekim kuvvetlerini kısa/sonsuz menzil ve göreli şiddet sırasına göre ilişkilendirir.",
+          "Sürtünme ve yüzey tepki kuvvetleri gibi makroskobik temas etkilerinin atomik düzeyde elektromanyetik kökenli olduğunu açıklar."
+        ]
+      },
+      {
+        "code": "FİZ.9.2.4",
+        "text": "Konum, yer değiştirme, alınan yol, ortalama sürat ve ortalama hız kavramlarını tablo ve grafiklerden yorumlayabilme",
+        "processComponents": [
+          "Konum-zaman ($x$-$t$) grafiği ve zaman çizelgelerinden durma, yön değiştirme ve başlangıçtan geçme anlarını ayırt eder.",
+          "Toplam bekleme sürelerini paydaya dahil ederek ortalama sürat ile ortalama hız büyüklüğünü çok etaplı rotalarda hesaplar."
+        ]
+      }
+    ],
+    "tymmBadges": {
+      "kb": [
+        "KB2.4",
+        "KB2.10",
+        "KB2.14",
+        "KB2.16",
+        "KB2.17",
+        "KB3.2"
+      ],
+      "alan": [
+        "FBAB2",
+        "FBAB4",
+        "FBAB8",
+        "FBAB9",
+        "FBAB11",
+        "FBAB12"
+      ],
+      "egilim": [
+        "E1.3",
+        "E3.6",
+        "E3.7"
+      ],
+      "sdb": [
+        "SDB1.2",
+        "SDB3.3"
+      ],
+      "ede": [
+        "Sorumluluk",
+        "Dürüstlük"
+      ],
+      "okuryazarlik": [
+        "Bilgi Okuryazarlığı",
+        "Görsel Okuryazarlık",
+        "Veri Okuryazarlığı"
+      ]
+    },
+    "keyFormulas": [
+      "$\\vec{R} = (R_x,\\, R_y) \\implies |\\vec{R}| = \\sqrt{R_x^2 + R_y^2}$ ve özel açı: $|\\vec{F}_1 + \\vec{F}_2|^2 = F_1^2 + F_2^2 + 2F_1 F_2 \\cos\\theta$",
+      "Üç kuvvetin bileşkesinin sıfır olabilme koşulu: $|F_1 - F_2| \\le F_3 \\le F_1 + F_2$",
+      "Yer değiştirme: $\\Delta\\vec{x} = \\vec{x}_{\\text{son}} - \\vec{x}_{\\text{ilk}}$, Ortalama hız: $\\vec{v}_{\\text{ort}} = \\frac{\\Delta\\vec{x}}{\\Delta t_{\\text{toplam}}}$, Ortalama sürat: $v_s = \\frac{s_{\\text{toplam}}}{\\Delta t_{\\text{toplam}}}$",
+      "Temel kuvvetlerin göreli şiddet sırası: $\\text{Güçlü Nükleer} > \\text{Elektromanyetik} > \\text{Zayıf Nükleer} > \\text{Kütle Çekim}$"
+    ],
+    "trapNotes": [
+      "Ağırlık ($\\text{N}$) vektörel bir kuvvettir; kütle ($\\text{kg}$) ise skaler ve temel bir büyüklüktür.",
+      "Ortalama sürat ve ortalama hız hesabında aracın durduğu ya da beklediği süreler toplam zaman $\\Delta t_{\\text{toplam}}$ içine mutlaka eklenir.",
+      "Konum-zaman ($x$-$t$) grafiğinde zaman eksenini ($x = 0$) kesmek yön değiştirme değildir; yön değiştirme yalnızca eğimin (hızın) işaret değiştirdiği noktalarda olur.",
+      "Doğadaki 4 temel kuvvetin tamamı temas gerektirmeyen alan kuvvetleridir; zayıf nükleer kuvvet elektromanyetik kuvvetten daha zayıf, kütle çekimden ise daha şiddetlidir."
+    ]
+  },
+  "tests": [
+    {
+      "tier": 1,
+      "title": "Basamak 1 · Hızlı Süreç Girişi",
+      "subtitle": "Nicelik sınıflandırması, SI birimleri ve dört temel kuvvetin hızlı doğrulaması",
+      "questions": [
+        {
+          "id": "FIZ-02-01",
+          "tier": 1,
+          "tymmCodes": [
+            "KB2.4",
+            "FBAB2",
+            "FBAB8",
+            "E1.3"
+          ],
+          "contextTag": "Laboratuvar · Ölçüm Protokolü",
+          "stem": "Bir fizik laboratuvarındaki öğrenciler, test aracına ait beş fiziksel niceliği sınıflandırarak SI birimlerini aşağıdaki tabloya kaydetmiştir. Buna göre tablodaki satırlardan hangilerinde hem skaler/vektörel sınıflandırması hem de SI birimi birlikte doğru yazılmıştır?",
+          "table": {
+            "headers": [
+              "No",
+              "Fiziksel Nicelik",
+              "Öğrenci Sınıflandırması",
+              "Yazılan SI Birimi"
+            ],
+            "rows": [
+              [
+                "I",
+                "Yer değiştirme",
+                "Vektörel",
+                "m"
+              ],
+              [
+                "II",
+                "Ortalama sürat",
+                "Vektörel",
+                "m/s"
+              ],
+              [
+                "III",
+                "Kuvvet",
+                "Vektörel",
+                "N"
+              ],
+              [
+                "IV",
+                "Alınan yol",
+                "Skaler",
+                "m"
+              ],
+              [
+                "V",
+                "Ağırlık",
+                "Skaler",
+                "kg"
+              ]
+            ]
+          },
+          "options": {
+            "A": "I, III ve IV",
+            "B": "I, II ve III",
+            "C": "I, III ve V",
+            "D": "II, IV ve V",
+            "E": "I, III, IV ve V"
+          },
+          "answer": "A",
+          "solution": "Her satırı fiziksel tanımına göre denetleyelim: (I) Yer değiştirme ($\\Delta\\vec{x}$) yönlü bir nicelik olduğundan vektöreldir ve SI uzunluk birimi $\\text{m}$'dir; doğru. (II) Ortalama sürat yön bilgisi taşımadığı için skalerdir; tabloda vektörel yazıldığından yanlıştır. (III) Kuvvet ($\\vec{F}$) yön ve doğrultu gerektirdiğinden vektöreldir ve SI birimi $\\text{N}$'dur; doğru. (IV) Alınan yol skalerdir ve SI birimi $\\text{m}$'dir; doğru. (V) Ağırlık ($\\vec{G}$) kütle çekim kuvveti olduğu için vektöreldir ve SI birimi $\\text{N}$'dur; tabloda hem skaler hem de $\\text{kg}$ yazıldığı için yanlıştır. Dolayısıyla I, III ve IV doğrudur (A).",
+          "trapNote": "Günlük dilde ağırlık yerine kütle birimi olan kg kullanılması ve sürat ile hızın ikisinin de vektörel sanılması en sık yapılan sınıflandırma hatasıdır.",
+          "verifyRef": "verify_fiz_02:verify_fiz_02_01"
+        },
+        {
+          "id": "FIZ-02-02",
+          "tier": 1,
+          "tymmCodes": [
+            "KB2.4",
+            "KB2.10",
+            "FBAB2",
+            "FBAB11"
+          ],
+          "contextTag": "Parçacık Fiziği · Temel Etkileşimler",
+          "stem": "Doğadaki dört temel kuvvet $K, L, M$ ve $N$ harfleriyle kodlanmış ve her biri için birer gözlem notu verilmiştir: $K$, atom çekirdeğindeki proton ve nötronları bir arada tutar. $L$, elektrik yüklü parçacıklar arasında itme ya da çekme oluşturur ve menzili sonsuzdur. $M$, bazı kararsız çekirdeklerde beta bozunmasına aracılık eder ve menzili atom çekirdeği boyutundan çok küçüktür. $N$, yalnızca çekme özelliği gösterir, menzili sonsuzdur ve atom içi ölçekte diğer üç kuvvetin yanında ihmal edilir. Buna göre bu kuvvetlerden kısa menzilli olanlar ile göreli şiddeti en büyükten en küçüğe doğru sıralaması hangi seçenekte birlikte doğru verilmiştir?",
+          "options": {
+            "A": "$K$ ve $L$; $K > L > M > N$",
+            "B": "$L$ ve $N$; $L > K > M > N$",
+            "C": "$K$ ve $M$; $K > L > M > N$",
+            "D": "$K$ ve $M$; $K > M > L > N$",
+            "E": "$M$ ve $N$; $K > L > N > M$"
+          },
+          "answer": "C",
+          "solution": "Gözlem notlarını dört temel kuvvetle eşleştirelim: $K$, çekirdek parçacıklarını bağlayan güçlü nükleer kuvvettir (kısa menzilli, $\\approx 10^{-15}\\text{ m}$). $L$, yüklü parçacıklar arası elektromanyetik kuvvettir (sonsuz menzilli). $M$, beta bozunmasından sorumlu zayıf nükleer kuvvettir (kısa menzilli, $\\approx 10^{-18}\\text{ m}$). $N$, yalnızca çekme yapan kütle çekim kuvvetidir (sonsuz menzilli). Bu durumda kısa menzilli kuvvetler $K$ ve $M$'dir. Atom içi etkileşim ölçeğinde göreli şiddet sırası en büyükten en küçüğe güçlü nükleer ($K$) $>$ elektromanyetik ($L$) $>$ zayıf nükleer ($M$) $>$ kütle çekim ($N$) biçimindedir. Doğru eşleştirme $K$ ve $M$; $K > L > M > N$ olup C seçeneğidir.",
+          "trapNote": "Her iki nükleer kuvvetin de elektromanyetik kuvvetten daha şiddetli olduğu sanılır; oysa elektromanyetik kuvvet, zayıf nükleer kuvvetten açıkça daha şiddetlidir.",
+          "verifyRef": "verify_fiz_02:verify_fiz_02_02"
+        }
+      ]
+    },
+    {
+      "tier": 2,
+      "title": "Basamak 2 · Bağlam, Deney ve Veri",
+      "subtitle": "Birim kare vektör ızgarası, dik bileşen üçgeni, saha tabloları ve çoklu ölçek kuvvet sentezi",
+      "questions": [
+        {
+          "id": "FIZ-02-03",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.10",
+            "KB2.14",
+            "FBAB8",
+            "FBAB9",
+            "Görsel Okuryazarlık"
+          ],
+          "contextTag": "Oyun Fiziği · Birim Kare Düzlemi",
+          "stem": "Her küçük karenin kenar uzunluğu $1\\text{ br}$ olan şekildeki koordinat düzleminde $\\vec{K}, \\vec{L}, \\vec{M}$ ve $\\vec{N}$ vektörleri verilmiştir. Buna göre $\\vec{R} = \\vec{K} + \\vec{L} - \\frac{1}{2}\\vec{M} + \\vec{N}$ bileşke vektörünün büyüklüğü kaç birimdir?",
+          "svgSpec": {
+            "type": "coordinatePlot",
+            "title": "Birim Kare Düzlemde K, L, M, N Vektörleri",
+            "width": 340,
+            "height": 230,
+            "padL": 36,
+            "padR": 44,
+            "padT": 24,
+            "padB": 30,
+            "xMin": -1,
+            "xMax": 9,
+            "yMin": -1,
+            "yMax": 7,
+            "xStep": 1,
+            "yStep": 1,
+            "xLabel": "x (br)",
+            "yLabel": "y (br)",
+            "lines": [
+              {
+                "x1": 0,
+                "y1": 0,
+                "x2": 4,
+                "y2": 3,
+                "color": "#0369A1",
+                "width": 2.3,
+                "arrow": true,
+                "label": "K",
+                "labelT": 0.5,
+                "labelDx": -9,
+                "labelDy": -8
+              },
+              {
+                "x1": 1,
+                "y1": 6,
+                "x2": 4,
+                "y2": 5,
+                "color": "#0C4A6E",
+                "width": 2.3,
+                "arrow": true,
+                "label": "L",
+                "labelT": 0.5,
+                "labelDx": 2,
+                "labelDy": -10
+              },
+              {
+                "x1": 5,
+                "y1": 6,
+                "x2": 5,
+                "y2": 2,
+                "color": "#0284C7",
+                "width": 2.3,
+                "arrow": true,
+                "label": "M",
+                "labelT": 0.5,
+                "labelDx": 11,
+                "labelDy": 0
+              },
+              {
+                "x1": 8,
+                "y1": 2,
+                "x2": 7,
+                "y2": 6,
+                "color": "#0369A1",
+                "width": 2.3,
+                "arrow": true,
+                "label": "N",
+                "labelT": 0.5,
+                "labelDx": 11,
+                "labelDy": 2
+              }
+            ],
+            "points": [
+              {
+                "x": 0,
+                "y": 0,
+                "color": "#0369A1"
+              },
+              {
+                "x": 1,
+                "y": 6,
+                "color": "#0C4A6E"
+              },
+              {
+                "x": 5,
+                "y": 6,
+                "color": "#0284C7"
+              },
+              {
+                "x": 8,
+                "y": 2,
+                "color": "#0369A1"
+              }
+            ]
+          },
+          "options": {
+            "A": "$2\\sqrt{13}$",
+            "B": "$10$",
+            "C": "$2\\sqrt{10}$",
+            "D": "$2\\sqrt{34}$",
+            "E": "$14$"
+          },
+          "answer": "B",
+          "solution": "Başlangıç ve bitiş noktalarından her vektörün $(x, y)$ bileşenlerini okuyalım: $\\vec{K} = (4-0,\\, 3-0) = (4, 3)$, $\\vec{L} = (4-1,\\, 5-6) = (3, -1)$, $\\vec{M} = (5-5,\\, 2-6) = (0, -4)$ ve $\\vec{N} = (7-8,\\, 6-2) = (-1, 4)$. Buna göre $-\\frac{1}{2}\\vec{M} = -\\frac{1}{2}(0, -4) = (0, 2)$ elde edilir. Bileşke vektörü bileşen bazında toplayalım: $R_x = 4 + 3 + 0 + (-1) = 6\\text{ br}$ ve $R_y = 3 + (-1) + 2 + 4 = 8\\text{ br}$. Dolayısıyla $|\\vec{R}| = \\sqrt{6^2 + 8^2} = \\sqrt{36 + 64} = \\sqrt{100} = 10\\text{ br}$ bulunur (B).",
+          "trapNote": "Aşağı yönlü M vektörünün y bileşeni negatiftir (-4); -1/2 ile çarpıldığında işaretin +2'ye döndüğü unutulursa ya da bileşenler Pisagor yerine skaler toplanırsa (6+8=14) yanlış sonuca gidilir.",
+          "verifyRef": "verify_fiz_02:verify_fiz_02_03"
+        },
+        {
+          "id": "FIZ-02-04",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.10",
+            "KB2.14",
+            "FBAB4",
+            "FBAB8",
+            "Veri Okuryazarlığı"
+          ],
+          "contextTag": "Saha Ölçümü · Doğrusal Test Pisti",
+          "stem": "Doğrusal bir test rayında hareket eden otonom aracın belirli anlardaki konum değerleri aşağıdaki tabloda verilmiştir. Araç, ardışık iki ölçüm anı arasında yön değiştirmeden hareket ettiğine göre $t = 0$ ile $t = 20\\text{ s}$ aralığında ortalama sürati ve ortalama hızının büyüklüğü sırasıyla kaç $\\text{m/s}$'dir?",
+          "table": {
+            "headers": [
+              "Zaman t (s)",
+              "0",
+              "4",
+              "8",
+              "14",
+              "20"
+            ],
+            "rows": [
+              [
+                "Konum x (m)",
+                "-20",
+                "+28",
+                "+28",
+                "-20",
+                "+12"
+              ]
+            ]
+          },
+          "options": {
+            "A": "$1{,}6$ ve $6{,}4$",
+            "B": "$8{,}0$ ve $2{,}0$",
+            "C": "$6{,}4$ ve $0{,}6$",
+            "D": "$6{,}4$ ve $1{,}6$",
+            "E": "$4{,}8$ ve $1{,}6$"
+          },
+          "answer": "D",
+          "solution": "Her alt aralıktaki yer değiştirmeleri ve alınan yolları ayrı ayrı hesaplayalım: $0$-$4\\text{ s}$ arasında $\\Delta x_1 = 28 - (-20) = +48\\text{ m}$ (yol $48\\text{ m}$), $4$-$8\\text{ s}$ arasında $\\Delta x_2 = 28 - 28 = 0\\text{ m}$ (araç $4\\text{ s}$ durmuştur), $8$-$14\\text{ s}$ arasında $\\Delta x_3 = -20 - 28 = -48\\text{ m}$ (yol $48\\text{ m}$), $14$-$20\\text{ s}$ arasında $\\Delta x_4 = 12 - (-20) = +32\\text{ m}$ (yol $32\\text{ m}$). Toplam alınan yol $s = 48 + 0 + 48 + 32 = 128\\text{ m}$, net yer değiştirme ise $\\Delta x = 12 - (-20) = +32\\text{ m}$'dir. Toplam süre durma dahil $20\\text{ s}$ olduğundan ortalama sürat $v_s = \\frac{128}{20} = 6{,}4\\text{ m/s}$, ortalama hızın büyüklüğü ise $|\\vec{v}_{\\text{ort}}| = \\frac{32}{20} = 1{,}6\\text{ m/s}$ olur (D).",
+          "trapNote": "Aracın durduğu 4-8 s aralığındaki 4 s'yi toplam süreden çıkarmak (16 s'ye bölmek) ya da ilk konumu 0 m varsayıp yer değiştirmeyi 12 m almak çok yaygın hatalardır.",
+          "verifyRef": "verify_fiz_02:verify_fiz_02_04"
+        },
+        {
+          "id": "FIZ-02-05",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.10",
+            "KB2.14",
+            "FBAB8",
+            "FBAB9",
+            "Görsel Okuryazarlık"
+          ],
+          "contextTag": "Mühendislik · Ankraj Plakası Kuvvet Analizi",
+          "stem": "Bir ankraj plakasına etki eden $F_1 = 14\\text{ N}$ ($+x$ yönünde) ve $F_2 = 16\\text{ N}$ kuvvetlerinin uç uca eklenmesiyle oluşan $KLM$ vektör üçgeni şekilde gösterilmiştir. Şekilde $K, L, H$ noktaları doğrusal, $[MH] \\perp [KH]$ ve $m(\\widehat{MLH}) = 60^\\circ$'dir. Aynı noktaya bu iki kuvvete ek olarak $-x$ yönünde (yani $\\vec{F}_1$'e zıt) $F_3 = 20\\text{ N}$ büyüklüğünde üçüncü bir kuvvet daha uygulandığına göre üç kuvvetin bileşkesinin büyüklüğü kaç $\\text{N}$ olur? ($\\cos 60^\\circ = \\frac{1}{2},\\ \\sin 60^\\circ = \\frac{\\sqrt{3}}{2}$)",
+          "svgSpec": {
+            "type": "triangleGeom",
+            "title": "F1 ve F2 Vektör Üçgeni ve Dik Bileşenler",
+            "width": 270,
+            "height": 190,
+            "vertices": [
+              {
+                "id": "K",
+                "x": 42.0,
+                "y": 158.0,
+                "label": "K",
+                "dx": -11,
+                "dy": 4
+              },
+              {
+                "id": "L",
+                "x": 140.0,
+                "y": 158.0,
+                "label": "L",
+                "dx": 0,
+                "dy": 14
+              },
+              {
+                "id": "H",
+                "x": 196.0,
+                "y": 158.0,
+                "label": "H",
+                "dx": 12,
+                "dy": 4
+              },
+              {
+                "id": "M",
+                "x": 196.0,
+                "y": 61.01,
+                "label": "M",
+                "dx": 0,
+                "dy": -12
+              }
+            ],
+            "polygons": [
+              {
+                "vertices": [
+                  "K",
+                  "L",
+                  "M"
+                ],
+                "fill": "#BAE6FD",
+                "opacity": 0.35
+              }
+            ],
+            "rightAngles": [
+              {
+                "vertex": "H",
+                "p1": "L",
+                "p2": "M",
+                "size": 10
+              }
+            ],
+            "angleArcs": [
+              {
+                "vertex": "L",
+                "p1": "H",
+                "p2": "M",
+                "r": 22,
+                "label": "60°"
+              }
+            ],
+            "segments": [
+              {
+                "from": "K",
+                "to": "L",
+                "color": "#0369A1",
+                "width": 2.4,
+                "label": "F₁ = 14 N",
+                "labelT": 0.5,
+                "labelOffset": 14,
+                "labelColor": "#0C4A6E"
+              },
+              {
+                "from": "L",
+                "to": "M",
+                "color": "#0284C7",
+                "width": 2.4,
+                "label": "F₂ = 16 N",
+                "labelT": 0.4,
+                "labelOffset": -12,
+                "labelColor": "#0369A1"
+              },
+              {
+                "from": "K",
+                "to": "M",
+                "color": "#0F172A",
+                "width": 1.8,
+                "dashed": true,
+                "label": "F₁+F₂",
+                "labelT": 0.42,
+                "labelOffset": -15,
+                "labelColor": "#0F172A"
+              },
+              {
+                "from": "L",
+                "to": "H",
+                "color": "#64748B",
+                "width": 1.4,
+                "dashed": true,
+                "label": "F₂x",
+                "labelT": 0.5,
+                "labelOffset": 13,
+                "labelColor": "#475569"
+              },
+              {
+                "from": "M",
+                "to": "H",
+                "color": "#64748B",
+                "width": 1.4,
+                "dashed": true,
+                "label": "F₂y",
+                "labelT": 0.5,
+                "labelOffset": -15,
+                "labelColor": "#475569"
+              }
+            ]
+          },
+          "options": {
+            "A": "$6$",
+            "B": "$8\\sqrt{3}$",
+            "C": "$16$",
+            "D": "$26$",
+            "E": "$14$"
+          },
+          "answer": "E",
+          "solution": "Önce $\\vec{F}_2$ kuvvetini $LMH$ dik üçgeninde dik bileşenlerine ayıralım: $F_{2x} = 16 \\cos 60^\\circ = 16 \\cdot \\frac{1}{2} = 8\\text{ N}$ ($+x$ yönü) ve $F_{2y} = 16 \\sin 60^\\circ = 16 \\cdot \\frac{\\sqrt{3}}{2} = 8\\sqrt{3}\\text{ N}$ ($+y$ yönü). İlk iki kuvvetin bileşkesi $(14 + 8,\\, 8\\sqrt{3}) = (22,\\, 8\\sqrt{3})\\text{ N}$ olup büyüklüğü $\\sqrt{22^2 + (8\\sqrt{3})^2} = \\sqrt{484 + 192} = \\sqrt{676} = 26\\text{ N}$'dur. Üçüncü kuvvet $\\vec{F}_3 = (-20,\\, 0)\\text{ N}$ eklendiğinde yeni bileşke $\\vec{R} = (22 - 20,\\, 8\\sqrt{3}) = (2,\\, 8\\sqrt{3})\\text{ N}$ olur. Büyüklüğü $|\\vec{R}| = \\sqrt{2^2 + (8\\sqrt{3})^2} = \\sqrt{4 + 192} = \\sqrt{196} = 14\\text{ N}$ bulunur (E).",
+          "trapNote": "Önce |F1+F2| = 26 N bulup sonra F3 = 20 N değerini skaler olarak çıkarmak (26-20=6 N) vektör yönleri aynı olmadığı için kesinlikle yanlıştır; işlemler bileşen bazında yapılmalıdır.",
+          "verifyRef": "verify_fiz_02:verify_fiz_02_05"
+        },
+        {
+          "id": "FIZ-02-06",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.10",
+            "KB2.14",
+            "FBAB8",
+            "FBAB11"
+          ],
+          "contextTag": "Ulaşım · Lojistik Teslimat Analizi",
+          "stem": "Doğrusal bir doğu-batı koridorunda hareket eden elektrikli bir kargo aracı, $A$ deposundan doğu yönünde $720\\text{ m}$ uzaklıktaki $B$ istasyonuna $24\\text{ m/s}$ sabit süratle gidiyor. Araç $B$'de yük boşaltmak için $30\\text{ s}$ bekledikten sonra batı yönüne dönerek $A$'nın $360\\text{ m}$ batısındaki $C$ istasyonuna $18\\text{ m/s}$ sabit süratle ulaşıyor. Buna göre $A$-$C$ teslimatının tamamında kargo aracının ortalama sürati ve ortalama hızı sırasıyla hangi seçenekte doğru verilmiştir?",
+          "options": {
+            "A": "$15\\text{ m/s}$ ve $3\\text{ m/s}$ (batı)",
+            "B": "$15\\text{ m/s}$ ve $3\\text{ m/s}$ (doğu)",
+            "C": "$20\\text{ m/s}$ ve $4\\text{ m/s}$ (batı)",
+            "D": "$21\\text{ m/s}$ ve $3\\text{ m/s}$ (batı)",
+            "E": "$9\\text{ m/s}$ ve $3\\text{ m/s}$ (batı)"
+          },
+          "answer": "A",
+          "solution": "Başlangıç noktası $A$'yı orijin ($x = 0$) ve doğuyu ($+$) yön seçersek $x_B = +720\\text{ m}$, $x_C = -360\\text{ m}$ olur. İlk etap süresi $t_1 = \\frac{720}{24} = 30\\text{ s}$, bekleme süresi $t_{\\text{bek}} = 30\\text{ s}$'dir. $B$'den $C$'ye alınan yol $d_2 = |(-360) - 720| = 1080\\text{ m}$ olup ikinci etap süresi $t_2 = \\frac{1080}{18} = 60\\text{ s}$ bulunur. Toplam süre $t_{\\text{top}} = 30 + 30 + 60 = 120\\text{ s}$ ve toplam alınan yol $s = 720 + 1080 = 1800\\text{ m}$'dir. Ortalama sürat $v_s = \\frac{1800}{120} = 15\\text{ m/s}$ olur. Net yer değiştirme $\\Delta\\vec{x} = x_C - x_A = -360\\text{ m}$ (batı yönü) olduğundan ortalama hız $\\vec{v}_{\\text{ort}} = \\frac{-360}{120} = -3\\text{ m/s}$, yani $3\\text{ m/s}$ (batı) bulunur (A).",
+          "trapNote": "Ortalama sürati hızların aritmetik ortalaması (24+18)/2 = 21 m/s sanmak, 30 s bekleme süresini atlamak ya da B-C mesafesini yalnızca 360 m almak sık yapılan hatalardır.",
+          "verifyRef": "verify_fiz_02:verify_fiz_02_06"
+        },
+        {
+          "id": "FIZ-02-07",
+          "tier": 2,
+          "tymmCodes": [
+            "KB2.4",
+            "KB2.16",
+            "FBAB8",
+            "FBAB12",
+            "Bilgi Okuryazarlığı"
+          ],
+          "contextTag": "Bilim Tarihi · Çoklu Ölçek Analizi",
+          "stem": "Aşağıdaki tabloda farklı fiziksel ölçeklerde gözlenen dört olay verilmiştir. Bu olaylarla ilgili olarak; (I) Olay 1 ve Olay 3'te baskın rol oynayan temel kuvvetler kısa menzilli olup çekirdek ve çekirdek-altı ölçeklerde etkindir. (II) Olay 2'de gözlenen sürtünme ve yüzey tepki etkisinin atomik kökeni elektromanyetik etkileşimdir. (III) Dört olaydaki temel kuvvetlerin tamamı temas gerektirmeyen alan kuvvetleridir. (IV) Aynı iki proton arasında $10^{-15}\\text{ m}$ mesafede Olay 4'teki temel kuvvet, Olay 3'tekinden daha şiddetlidir. yargılarından hangileri doğrudur?",
+          "table": {
+            "headers": [
+              "Olay",
+              "Fiziksel Süreç"
+            ],
+            "rows": [
+              [
+                "Olay 1",
+                "Güneş çekirdeğinde protonların çekirdek içinde bir arada tutulması"
+              ],
+              [
+                "Olay 2",
+                "Yürüyen bir insanın ayakkabısı ile zemin arasında sürtünme oluşması"
+              ],
+              [
+                "Olay 3",
+                "Karbon-14 çekirdeğinin beta bozunmasına uğraması"
+              ],
+              [
+                "Olay 4",
+                "Ay'ın Dünya çevresindeki yörüngesini sürdürmesi"
+              ]
+            ]
+          },
+          "options": {
+            "A": "Yalnız I",
+            "B": "I ve II",
+            "C": "I, II ve III",
+            "D": "II ve IV",
+            "E": "I, II, III ve IV"
+          },
+          "answer": "C",
+          "solution": "Olayları temel kuvvetlerle eşleştirelim: Olay 1 güçlü nükleer (kısa menzil), Olay 2 elektromanyetik (yüzey atomlarının elektron bulutları arasındaki itme/çekme etkileşimi), Olay 3 zayıf nükleer (beta bozunması, kısa menzil), Olay 4 kütle çekim kuvvetidir (sonsuz menzil). (I) Güçlü ve zayıf nükleer kuvvetler kısa menzilli olduğundan doğru. (II) Makroskobik sürtünme ve tepki kuvvetlerinin temel kökeni elektromanyetik etkileşimdir; doğru. (III) Doğadaki dört temel kuvvetin tamamı temas gerektirmeyen alan kuvvetleridir; doğru. (IV) Kütle çekim kuvveti dört temel kuvvetin en zayıfıdır; bu nedenle $10^{-15}\\text{ m}$ mesafede bile iki proton arasında zayıf nükleer kuvvetten kat kat küçüktür; yanlış. Buna göre I, II ve III doğrudur (C).",
+          "trapNote": "Sürtünme günlük ölçekte temas kuvveti olarak sınıflandırıldığı için temel kuvvet kökeninin temas gerektirmeyen elektromanyetik etkileşim olduğu gözden kaçabilir.",
+          "verifyRef": "verify_fiz_02:verify_fiz_02_07"
+        }
+      ]
+    },
+    {
+      "tier": 3,
+      "title": "Basamak 3 · 2028 ÖSYM Tavan ve Zenginleştirme",
+      "subtitle": "Grafik sentezi, gizli sınır koşulları, çoklu araç hareketi ve doğrusal vektör sistemleri",
+      "questions": [
+        {
+          "id": "FIZ-02-08",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.10",
+            "KB2.14",
+            "KB2.16",
+            "FBAB4",
+            "FBAB8",
+            "Veri Okuryazarlığı"
+          ],
+          "contextTag": "Kinematik Laboratuvarı · Ultrasonik Konum Sensörü",
+          "stem": "Doğrusal bir ray üzerindeki deney arabasının ultrasonik sensörle kaydedilen konum-zaman ($x$-$t$) grafiği şekilde verilmiştir. Buna göre; (I) Araba $t = 12\\text{ s}$ anında yön değiştirmiştir. (II) $0$-$20\\text{ s}$ aralığında arabanın ortalama sürati, ortalama hızının büyüklüğünün $9$ katıdır. (III) Arabanın süratinin en büyük olduğu aralık $8$-$12\\text{ s}$ olup bu aralıktaki hız büyüklüğü $9\\text{ m/s}$'dir. (IV) $0$-$20\\text{ s}$ aralığında arabanın yer değiştirmesinin büyüklüğü, $8$-$16\\text{ s}$ aralığında aldığı yoldan $48\\text{ m}$ küçüktür. yargılarından hangileri doğrudur?",
+          "svgSpec": {
+            "type": "coordinatePlot",
+            "title": "Deney Arabasının Konum-Zaman (x-t) Grafiği",
+            "width": 350,
+            "height": 230,
+            "padL": 42,
+            "padR": 42,
+            "padT": 26,
+            "padB": 30,
+            "xMin": 0,
+            "xMax": 20,
+            "yMin": -24,
+            "yMax": 36,
+            "xStep": 4,
+            "yStep": 12,
+            "xTicks": [
+              0,
+              4,
+              8,
+              12,
+              16,
+              20
+            ],
+            "yTicks": [
+              -24,
+              -12,
+              0,
+              12,
+              24,
+              36
+            ],
+            "xLabel": "t (s)",
+            "yLabel": "x (m)",
+            "lines": [
+              {
+                "x1": 4,
+                "y1": 0,
+                "x2": 4,
+                "y2": 36,
+                "color": "#94A3B8",
+                "width": 0.9,
+                "dashed": true
+              },
+              {
+                "x1": 8,
+                "y1": 0,
+                "x2": 8,
+                "y2": 36,
+                "color": "#94A3B8",
+                "width": 0.9,
+                "dashed": true
+              },
+              {
+                "x1": 16,
+                "y1": -24,
+                "x2": 16,
+                "y2": 0,
+                "color": "#94A3B8",
+                "width": 0.9,
+                "dashed": true
+              },
+              {
+                "x1": 0,
+                "y1": 36,
+                "x2": 8,
+                "y2": 36,
+                "color": "#94A3B8",
+                "width": 0.9,
+                "dashed": true
+              },
+              {
+                "x1": 0,
+                "y1": -24,
+                "x2": 16,
+                "y2": -24,
+                "color": "#94A3B8",
+                "width": 0.9,
+                "dashed": true
+              }
+            ],
+            "polylines": [
+              {
+                "points": [
+                  [
+                    0,
+                    12
+                  ],
+                  [
+                    4,
+                    36
+                  ],
+                  [
+                    8,
+                    36
+                  ],
+                  [
+                    12,
+                    0
+                  ],
+                  [
+                    16,
+                    -24
+                  ],
+                  [
+                    20,
+                    0
+                  ]
+                ],
+                "color": "#0369A1",
+                "width": 2.4
+              }
+            ],
+            "points": [
+              {
+                "x": 0,
+                "y": 12,
+                "color": "#0369A1"
+              },
+              {
+                "x": 4,
+                "y": 36,
+                "color": "#0369A1"
+              },
+              {
+                "x": 8,
+                "y": 36,
+                "color": "#0369A1"
+              },
+              {
+                "x": 12,
+                "y": 0,
+                "color": "#0C4A6E"
+              },
+              {
+                "x": 16,
+                "y": -24,
+                "color": "#0369A1"
+              },
+              {
+                "x": 20,
+                "y": 0,
+                "color": "#0369A1"
+              }
+            ]
+          },
+          "options": {
+            "A": "I ve II",
+            "B": "II ve III",
+            "C": "I, III ve IV",
+            "D": "I, II ve IV",
+            "E": "II, III ve IV"
+          },
+          "answer": "E",
+          "solution": "Alt aralıklardaki hız ($x$-$t$ eğimi) ve yol değerlerini hesaplayalım: $0$-$4\\text{ s}$'de $\\Delta x = +24\\text{ m}$ ($v = +6\\text{ m/s}$), $4$-$8\\text{ s}$'de $\\Delta x = 0\\text{ m}$ ($v = 0$, durma), $8$-$12\\text{ s}$'de $\\Delta x = -36\\text{ m}$ ($v = -9\\text{ m/s}$), $12$-$16\\text{ s}$'de $\\Delta x = -24\\text{ m}$ ($v = -6\\text{ m/s}$), $16$-$20\\text{ s}$'de $\\Delta x = +24\\text{ m}$ ($v = +6\\text{ m/s}$). (I) $t = 12\\text{ s}$'de araba yalnızca $x = 0$ başlangıç noktasından negatif yönde geçmektedir; hızı $-9$'dan $-6$'ya değişmiş ama hep negatif kalmıştır, yön değiştirme olmamıştır; yanlış. (II) Toplam yol $s = 24 + 0 + 36 + 24 + 24 = 108\\text{ m}$, ortalama sürat $v_s = \\frac{108}{20} = 5{,}4\\text{ m/s}$. Net yer değiştirme $\\Delta x = 0 - 12 = -12\\text{ m}$, ortalama hız büyüklüğü $|\\vec{v}_{\\text{ort}}| = \\frac{12}{20} = 0{,}6\\text{ m/s}$. Oran $\\frac{5{,}4}{0{,}6} = 9$; doğru. (III) Süratler sırasıyla $6, 0, 9, 6, 6\\text{ m/s}$ olduğundan en büyük sürat $8$-$12\\text{ s}$ aralığında $9\\text{ m/s}$'dir; doğru. (IV) $8$-$16\\text{ s}$ aralığında alınan yol $36 + 24 = 60\\text{ m}$ ve $0$-$20\\text{ s}$ yer değiştirme büyüklüğü $12\\text{ m}$ olup fark $60 - 12 = 48\\text{ m}$'dir; doğru. Dolayısıyla yanıt II, III ve IV (E).",
+          "trapNote": "x-t grafiğinde zaman eksenini (x = 0) kesen t = 12 s anını yön değiştirme anı sanmak en klasik TYT grafiği tuzağıdır; yön değişimi için eğimin işaret değiştirmesi gerekir.",
+          "verifyRef": "verify_fiz_02:verify_fiz_02_08"
+        },
+        {
+          "id": "FIZ-02-09",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.10",
+            "KB2.16",
+            "KB3.2",
+            "FBAB8",
+            "FBAB11"
+          ],
+          "contextTag": "Kuvvet Analizi · Sınır Değer ve Geometri Sentezi",
+          "stem": "Aynı düzlemdeki üç kuvvetten $\\vec{F}_1$ ve $\\vec{F}_2$'nin büyüklükleri sırasıyla $F_1 = 8\\text{ N}$ ve $F_2 = 15\\text{ N}$, üçüncü kuvvetin büyüklüğü ise $F_3 = x\\text{ N}$'dur. Bu kuvvetler hakkında iki bilgi biliniyor: (1) Kuvvetlerin yönleri uygun biçimde seçildiğinde üçünün bileşkesi sıfır olabilmektedir. (2) $\\vec{F}_1$ ile $\\vec{F}_2$ arasındaki açı $120^\\circ$ sabit tutulup $\\vec{F}_3$ serbestçe döndürüldüğünde, üç kuvvetin bileşkesinin en küçük büyüklüğü $7\\text{ N}$ olmaktadır. Buna göre $\\vec{F}_1$ ile $\\vec{F}_2$ arasındaki açı $90^\\circ$ yapılıp $\\vec{F}_3$ serbest bırakıldığında, $|\\vec{F}_1 + \\vec{F}_2 + \\vec{F}_3|$ bileşkesinin alabileceği en büyük değer kaç $\\text{N}$ olur? ($\\cos 120^\\circ = -\\frac{1}{2}$)",
+          "options": {
+            "A": "$23$",
+            "B": "$37$",
+            "C": "$33$",
+            "D": "$43$",
+            "E": "$26$"
+          },
+          "answer": "B",
+          "solution": "Birinci koşul olan sıfır bileşke için üçgen eşitsizliği $|F_1 - F_2| \\le x \\le F_1 + F_2$ sağlanmalıdır: $|15 - 8| \\le x \\le 15 + 8 \\implies 7 \\le x \\le 23\\text{ N}$. İkinci koşulda $\\vec{F}_1$ ile $\\vec{F}_2$ arasındaki açı $120^\\circ$ iken ikisinin bileşkesi $R_{12}(120^\\circ) = \\sqrt{8^2 + 15^2 + 2\\cdot 8\\cdot 15\\cdot(-\\frac{1}{2})} = \\sqrt{64 + 225 - 120} = \\sqrt{169} = 13\\text{ N}$ bulunur. $\\vec{F}_3$ ters yöne seçildiğinde en küçük bileşke $|13 - x| = 7$ olur; buradan $x = 6\\text{ N}$ veya $x = 20\\text{ N}$ gelir. Ancak $x = 6\\text{ N}$ birinci koşulu ($7 \\le x \\le 23$) sağlamadığı için elenir ve tek geçerli değer $x = 20\\text{ N}$ olur. Son adımda $\\vec{F}_1 \\perp \\vec{F}_2$ ($90^\\circ$) iken $R_{12}(90^\\circ) = \\sqrt{8^2 + 15^2} = \\sqrt{289} = 17\\text{ N}$'dur. $\\vec{F}_3$ bu bileşkeyle aynı yöne getirildiğinde en büyük bileşke $R_{\\max} = 17 + 20 = 37\\text{ N}$ bulunur (B).",
+          "trapNote": "|13 - x| = 7 denkleminden çıkan x = 6 N kökünü birinci koşula (7 <= x <= 23) göre elemeyi unutmak 23 N tuzağına götürür; 90° yerine 120° bileşkesini (13 N) toplamak ise 33 N verir.",
+          "verifyRef": "verify_fiz_02:verify_fiz_02_09"
+        },
+        {
+          "id": "FIZ-02-10",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.10",
+            "KB2.14",
+            "KB2.17",
+            "FBAB8",
+            "FBAB11"
+          ],
+          "contextTag": "Ulaşım Güvenliği · İki Raylı Test Aracı",
+          "stem": "Doğrusal bir test hattında $t = 0$ anında $K$ aracı $x = 0$ konumunda, $L$ aracı ise $x = +360\\text{ m}$ konumundadır. $K$ aracı $+x$ yönünde $12\\text{ m/s}$ sabit süratle $10\\text{ s}$ ilerler, ardından $4\\text{ s}$ bekler ve sonra $+x$ yönünde $10\\text{ m/s}$ sabit süratle hareketine devam eder. Aynı anda $L$ aracı $-x$ yönünde $15\\text{ m/s}$ sabit süratle $8\\text{ s}$ ilerler, ardından yön değiştirip $+x$ yönünde $10\\text{ m/s}$ sabit süratle $6\\text{ s}$ geri gider ve sonrasında tekrar yön değiştirerek $-x$ yönünde $20\\text{ m/s}$ sabit süratle hareket eder. Buna göre $t = 0$ ile iki aracın karşılaştığı $t^*$ anı arasındaki sürede $L$ aracının ortalama sürati, $K$ aracının ortalama süratinden kaç $\\text{m/s}$ fazladır?",
+          "options": {
+            "A": "$0$",
+            "B": "$3$",
+            "C": "$6$",
+            "D": "$9$",
+            "E": "$10$"
+          },
+          "answer": "C",
+          "solution": "Önce $t = 14\\text{ s}$ anına kadar konumları izleyelim. $K$ aracı: $0$-$10\\text{ s}$'de $+12\\cdot 10 = +120\\text{ m}$ gider ($x_K(10)=120\\text{ m}$); $10$-$14\\text{ s}$'de durur ($x_K(14)=120\\text{ m}$). $L$ aracı: $0$-$8\\text{ s}$'de $-15\\cdot 8 = -120\\text{ m}$ gider ($x_L(8)=240\\text{ m}$); $8$-$14\\text{ s}$'de $+10\\cdot 6 = +60\\text{ m}$ geri gider ($x_L(14)=300\\text{ m}$). İlk $14\\text{ s}$'de araçlar karşılaşmamıştır ($120 < 240$). $t \\ge 14\\text{ s}$ için aradaki mesafe $300 - 120 = 180\\text{ m}$ ve kapanma sürati $10 + 20 = 30\\text{ m/s}$ olduğundan ek süre $\\Delta t = \\frac{180}{30} = 6\\text{ s}$, karşılaşma anı $t^* = 14 + 6 = 20\\text{ s}$ ve konumu $x^* = 120 + 10\\cdot 6 = 180\\text{ m}$ olur. Bu sürede $K$'nın aldığı yol $s_K = 120 + 0 + 60 = 180\\text{ m} \\implies v_s(K) = \\frac{180}{20} = 9\\text{ m/s}$; $L$'nin aldığı yol $s_L = 120 + 60 + 120 = 300\\text{ m} \\implies v_s(L) = \\frac{300}{20} = 15\\text{ m/s}$'dir. Fark $15 - 9 = 6\\text{ m/s}$ bulunur (C).",
+          "trapNote": "İki aracın yer değiştirme büyüklükleri tesadüfen eşit (180 m) olduğu için ortalama hız büyüklüklerini çıkarıp 0 bulmak ya da L'nin 60 m geri dönüş yolunu almamak tipik tuzaktır.",
+          "verifyRef": "verify_fiz_02:verify_fiz_02_10"
+        },
+        {
+          "id": "FIZ-02-11",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.10",
+            "KB2.16",
+            "KB3.2",
+            "FBAB8",
+            "FBAB9",
+            "Görsel Okuryazarlık"
+          ],
+          "contextTag": "Sentez · Doğrusal Vektör Sistemi",
+          "stem": "Her küçük karenin kenar uzunluğu $1\\text{ br}$ olan şekildeki düzlemde, aynı düzlemdeki $\\vec{K}, \\vec{L}$ ve $\\vec{M}$ vektörlerinden oluşturulan $\\vec{P} = \\vec{K} + \\vec{L}$, $\\vec{Q} = \\vec{K} - \\vec{M}$ ve $\\vec{S} = \\vec{L} + 2\\vec{M}$ bileşik vektörleri gösterilmiştir. Buna göre $|\\vec{K} + \\vec{L} + \\vec{M}|$ büyüklüğü kaç birimdir?",
+          "svgSpec": {
+            "type": "coordinatePlot",
+            "title": "P = K+L, Q = K-M ve S = L+2M Vektörleri",
+            "width": 340,
+            "height": 230,
+            "padL": 36,
+            "padR": 44,
+            "padT": 24,
+            "padB": 30,
+            "xMin": -1,
+            "xMax": 9,
+            "yMin": -1,
+            "yMax": 7,
+            "xStep": 1,
+            "yStep": 1,
+            "xLabel": "x (br)",
+            "yLabel": "y (br)",
+            "lines": [
+              {
+                "x1": 0,
+                "y1": 1,
+                "x2": 3,
+                "y2": 5,
+                "color": "#0369A1",
+                "width": 2.3,
+                "arrow": true,
+                "label": "P = K+L",
+                "labelT": 0.55,
+                "labelDx": 30,
+                "labelDy": 6
+              },
+              {
+                "x1": 4,
+                "y1": 0,
+                "x2": 6,
+                "y2": 2,
+                "color": "#0C4A6E",
+                "width": 2.3,
+                "arrow": true,
+                "label": "Q = K-M",
+                "labelT": 0.5,
+                "labelDx": 28,
+                "labelDy": 8
+              },
+              {
+                "x1": 6,
+                "y1": 4,
+                "x2": 8,
+                "y2": 5,
+                "color": "#0284C7",
+                "width": 2.3,
+                "arrow": true,
+                "label": "S = L+2M",
+                "labelT": 0.48,
+                "labelDx": -2,
+                "labelDy": -20
+              }
+            ],
+            "points": [
+              {
+                "x": 0,
+                "y": 1,
+                "color": "#0369A1"
+              },
+              {
+                "x": 4,
+                "y": 0,
+                "color": "#0C4A6E"
+              },
+              {
+                "x": 6,
+                "y": 4,
+                "color": "#0284C7"
+              }
+            ]
+          },
+          "options": {
+            "A": "$5$",
+            "B": "$7$",
+            "C": "$\\sqrt{10}$",
+            "D": "$5\\sqrt{2}$",
+            "E": "$3\\sqrt{2}$"
+          },
+          "answer": "A",
+          "solution": "Izgaradan bileşik vektörlerin bileşenlerini okuyalım: $\\vec{P} = \\vec{K} + \\vec{L} = (3-0,\\, 5-1) = (3, 4)$, $\\vec{Q} = \\vec{K} - \\vec{M} = (6-4,\\, 2-0) = (2, 2)$ ve $\\vec{S} = \\vec{L} + 2\\vec{M} = (8-6,\\, 5-4) = (2, 1)$. Tek tek çözersek $\\vec{P} - \\vec{Q} = \\vec{L} + \\vec{M} = (1, 2)$ bulunur; $\\vec{S} - (\\vec{P} - \\vec{Q}) = \\vec{M} = (2-1,\\, 1-2) = (1, -1)$ olur. Buradan $\\vec{K} = \\vec{Q} + \\vec{M} = (3, 1)$ ve $\\vec{L} = \\vec{P} - \\vec{K} = (0, 3)$ elde edilir. İstenen toplam $\\vec{K} + \\vec{L} + \\vec{M} = (3+0+1,\\, 1+3-1) = (4, 3)$ olup kısa yoldan $\\vec{Q} + \\vec{S} = (\\vec{K}-\\vec{M})+(\\vec{L}+2\\vec{M}) = (4, 3)$ özdeşliğiyle de doğrulanır. Büyüklüğü $\\sqrt{4^2 + 3^2} = 5\\text{ br}$'dir (A).",
+          "trapNote": "Vektörlerin başlangıç noktaları orijin olmadığından yalnızca uç koordinatlarını okumak veya (4,3) bileşenlerini Pisagor yerine 4+3=7 diye toplamak yanlış sonuca götürür.",
+          "verifyRef": "verify_fiz_02:verify_fiz_02_11"
+        },
+        {
+          "id": "FIZ-02-12",
+          "tier": 3,
+          "tymmCodes": [
+            "KB2.10",
+            "KB2.14",
+            "KB2.16",
+            "KB3.2",
+            "FBAB8",
+            "FBAB11"
+          ],
+          "contextTag": "Doğal Yaşam Takibi · Otonom Arazi Robotu",
+          "stem": "Yatay düzlemdeki $A$ noktasından harekete başlayan bir arazi robotu, doğu yönünde $160\\text{ m}$ giderek $B$ noktasına $8\\text{ m/s}$ sabit süratle, ardından kuzey yönünde $120\\text{ m}$ giderek $C$ noktasına $8\\text{ m/s}$ sabit süratle ulaşıyor. $C$'de veri aktarımı için $5\\text{ s}$ bekledikten sonra batı yönünde $70\\text{ m}$ giderek $D$ noktasına $7\\text{ m/s}$ sabit süratle varıyor. Buna göre; (I) Robotun $A$'dan $D$'ye toplam hareketinde ortalama sürati $7\\text{ m/s}$, ortalama hızının büyüklüğü $3\\text{ m/s}$'dir. (II) $A$'dan $D$'ye net yer değiştirme vektörü, doğu yönüyle kuzeye doğru $53^\\circ$ açı yapar. (III) $C$'deki $5\\text{ s}$ bekleme süresi olmasaydı $A$-$D$ arasındaki ortalama hız büyüklüğü yine $3\\text{ m/s}$ olurdu. (IV) Robot $D$'den hiç beklemeden en kısa yoldan sabit $5\\text{ m/s}$ süratle $A$'ya dönseydi tüm kapalı parkurun ortalama sürati $6{,}25\\text{ m/s}$ ve ortalama hızı $0$ olurdu. yargılarından hangileri doğrudur? ($\\sin 53^\\circ = 0{,}8,\\ \\cos 53^\\circ = 0{,}6$)",
+          "options": {
+            "A": "I ve II",
+            "B": "I ve IV",
+            "C": "II, III ve IV",
+            "D": "I, II ve IV",
+            "E": "I, II, III ve IV"
+          },
+          "answer": "D",
+          "solution": "Koordinatları doğu ($+x$), kuzey ($+y$) ve $A = (0, 0)$ seçelim: $B = (160, 0)$, $C = (160, 120)$, $D = (90, 120)$. Süreler: $t_1 = \\frac{160}{8} = 20\\text{ s}$, $t_2 = \\frac{120}{8} = 15\\text{ s}$, $t_{\\text{bek}} = 5\\text{ s}$, $t_3 = \\frac{70}{7} = 10\\text{ s}$; toplam $T = 50\\text{ s}$. Alınan yol $s = 160 + 120 + 70 = 350\\text{ m}$ ve net yer değiştirme $|\\Delta\\vec{x}| = \\sqrt{90^2 + 120^2} = 150\\text{ m}$. (I) $v_s = \\frac{350}{50} = 7\\text{ m/s}$, $|\\vec{v}_{\\text{ort}}| = \\frac{150}{50} = 3\\text{ m/s}$; doğru. (II) $\\cos\\alpha = \\frac{90}{150} = 0{,}6$ ve $\\sin\\alpha = \\frac{120}{150} = 0{,}8$ olduğundan açı $53^\\circ$'dir; doğru. (III) Bekleme olmasaydı $T = 45\\text{ s}$ olacağından $|\\vec{v}_{\\text{ort}}| = \\frac{150}{45} = \\frac{10}{3}\\text{ m/s} \\ne 3\\text{ m/s}$; yanlış. (IV) $D$-$A$ dönüşü $t_d = \\frac{150}{5} = 30\\text{ s}$, toplam yol $350+150=500\\text{ m}$, toplam süre $50+30=80\\text{ s}$ olduğundan $v_s = \\frac{500}{80} = 6{,}25\\text{ m/s}$ ve kapalı parkurda $\\Delta\\vec{x}=0$ olduğundan ortalama hız $0$'dır; doğru. Yanıt D.",
+          "trapNote": "Bekleme süresi alınan yolu ve yer değiştirmeyi değiştirmez ancak toplam zamanı büyüttüğü için hem ortalama sürati hem de ortalama hız büyüklüğünü küçültür.",
+          "verifyRef": "verify_fiz_02:verify_fiz_02_12"
+        }
+      ]
+    }
+  ],
+  "openEnded": [
+    {
+      "id": "FIZ-02-OE1",
+      "title": "Arama-Kurtarma İHA'sının Çok Etaplı Uçuş Rotası ve Temel Kuvvet Analizi",
+      "tymmCodes": [
+        "KB2.10",
+        "KB2.14",
+        "KB2.16",
+        "KB3.2",
+        "FBAB8",
+        "FBAB9",
+        "FBAB11",
+        "Sorumluluk",
+        "Görsel Okuryazarlık"
+      ],
+      "totalPoints": 12,
+      "context": "Bir arama-kurtarma insansız hava aracı (İHA), $A$ üssünden kalkarak yatay düzlemde sabit irtifayla önce doğu ($+x$) yönünde $700\\text{ m}$ uzaklıktaki $B$ noktasına $35\\text{ s}$'de ulaşıyor. $B$ noktasında $15\\text{ s}$ boyunca havada hareketsiz asılı kalarak termal tarama yaptıktan sonra, doğu doğrultusuyla kuzeye doğru $60^\\circ$ açı yapacak biçimde $800\\text{ m}$ uzaklıktaki $C$ noktasına $50\\text{ s}$'de varıyor. Şekilde $A, B, H$ noktaları doğrusal ve $[CH] \\perp [AH]$'dir. ($\\cos 60^\\circ = \\frac{1}{2},\\ \\sin 60^\\circ = \\frac{\\sqrt{3}}{2}$)",
+      "svgSpec": {
+        "type": "triangleGeom",
+        "title": "İHA Çok Etaplı Uçuş Geometrisi (A-B-C)",
+        "width": 310,
+        "height": 185,
+        "vertices": [
+          {
+            "id": "A",
+            "x": 42.0,
+            "y": 155.0,
+            "label": "A",
+            "dx": -11,
+            "dy": 4
+          },
+          {
+            "id": "B",
+            "x": 168.0,
+            "y": 155.0,
+            "label": "B",
+            "dx": 0,
+            "dy": 14
+          },
+          {
+            "id": "H",
+            "x": 240.0,
+            "y": 155.0,
+            "label": "H",
+            "dx": 12,
+            "dy": 4
+          },
+          {
+            "id": "C",
+            "x": 240.0,
+            "y": 30.29,
+            "label": "C",
+            "dx": 0,
+            "dy": -12
+          }
+        ],
+        "polygons": [
+          {
+            "vertices": [
+              "A",
+              "B",
+              "C"
+            ],
+            "fill": "#BAE6FD",
+            "opacity": 0.32
+          }
+        ],
+        "rightAngles": [
+          {
+            "vertex": "H",
+            "p1": "B",
+            "p2": "C",
+            "size": 10
+          }
+        ],
+        "angleArcs": [
+          {
+            "vertex": "B",
+            "p1": "H",
+            "p2": "C",
+            "r": 23,
+            "label": "60°"
+          }
+        ],
+        "segments": [
+          {
+            "from": "A",
+            "to": "B",
+            "color": "#0369A1",
+            "width": 2.4,
+            "label": "700 m",
+            "labelT": 0.5,
+            "labelOffset": 14,
+            "labelColor": "#0C4A6E"
+          },
+          {
+            "from": "B",
+            "to": "C",
+            "color": "#0284C7",
+            "width": 2.4,
+            "label": "800 m",
+            "labelT": 0.52,
+            "labelOffset": -20,
+            "labelColor": "#0369A1"
+          },
+          {
+            "from": "A",
+            "to": "C",
+            "color": "#0F172A",
+            "width": 1.8,
+            "dashed": true,
+            "label": "AC",
+            "labelT": 0.45,
+            "labelOffset": -13,
+            "labelColor": "#0F172A"
+          },
+          {
+            "from": "B",
+            "to": "H",
+            "color": "#64748B",
+            "width": 1.3,
+            "dashed": true,
+            "label": "BH",
+            "labelT": 0.5,
+            "labelOffset": 13,
+            "labelColor": "#475569"
+          },
+          {
+            "from": "C",
+            "to": "H",
+            "color": "#64748B",
+            "width": 1.3,
+            "dashed": true,
+            "label": "CH",
+            "labelT": 0.5,
+            "labelOffset": -14,
+            "labelColor": "#475569"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "label": "a",
+          "prompt": "$BCH$ dik üçgenini kullanarak $[BH]$ ve $[CH]$ dik bileşen uzunluklarını bulunuz ve $A$'dan $C$'ye net yer değiştirme vektörünün büyüklüğü $|AC|$'yi hesaplayınız.",
+          "points": 3
+        },
+        {
+          "label": "b",
+          "prompt": "$B$'deki $15\\text{ s}$ bekleme süresi dahil olmak üzere $A$-$C$ uçuşunun tamamı için ortalama sürati ve ortalama hız büyüklüğünü hesaplayınız; bu iki değerin neden farklı olduğunu açıklayınız.",
+          "points": 3
+        },
+        {
+          "label": "c",
+          "prompt": "İHA, $C$ noktasında hiç beklemeden en kısa yoldan sabit $13\\text{ m/s}$ süratle $A$ üssüne geri dönseydi tüm kapalı rotanın ($A \\to B \\to C \\to A$) toplam süresini, ortalama süratini ve ortalama hızını bulunuz.",
+          "points": 3
+        },
+        {
+          "label": "d",
+          "prompt": "İHA $B$ noktasında $15\\text{ s}$ havada sabit asılı dururken etki eden aşağı yönlü ağırlık kuvveti ile yukarı yönlü pervane itki (kaldırma) kuvvetinin doğadaki dört temel kuvvetten hangilerine dayandığını belirtiniz ve düşey bileşke kuvveti gerekçelendiriniz.",
+          "points": 3
+        }
+      ],
+      "rubric": [
+        {
+          "criterion": "a) Dik Bileşenler ve Net Yer Değiştirme",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "$|BH|=400\\text{ m}$, $|CH|=400\\sqrt{3}\\text{ m}$ ve $|AC|=\\sqrt{1100^2+(400\\sqrt{3})^2}=1300\\text{ m}$ doğru hesaplanır."
+            },
+            {
+              "label": "Kısmi-2",
+              "points": 2,
+              "descriptor": "Bileşenler doğru bulunur ancak Pisagor işleminde küçük aritmetik hata yapılır."
+            },
+            {
+              "label": "Kısmi-1",
+              "points": 1,
+              "descriptor": "Yalnızca $|BH|$ veya $|CH|$ bileşenlerinden biri doğru yazılır."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Bileşenlere ayırma yapılmaz veya hatalı/boş yanıt verilir."
+            }
+          ]
+        },
+        {
+          "criterion": "b) Ortalama Sürat, Ortalama Hız ve Kavram Farkı",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "$t_{\\text{top}}=100\\text{ s}$, $v_s=15\\text{ m/s}$ ve $|\\vec{v}_{\\text{ort}}|=13\\text{ m/s}$ doğru bulunur; alınan yol-yer değiştirme farkı açıklanır."
+            },
+            {
+              "label": "Kısmi-2",
+              "points": 2,
+              "descriptor": "İki hız değeri doğru bulunur ancak farkın nedeni eksik açıklanır."
+            },
+            {
+              "label": "Kısmi-1",
+              "points": 1,
+              "descriptor": "Bekleme süresi atlanarak yalnızca formül kurulumu doğru gösterilir."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Hız ve sürat kavramları karıştırılır veya yanıt boştur."
+            }
+          ]
+        },
+        {
+          "criterion": "c) Kapalı Rota Analizi",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "$t_{\\text{dönüş}}=100\\text{ s}$, $T_{\\text{tüm}}=200\\text{ s}$, toplam yol $2800\\text{ m}$, ortalama sürat $14\\text{ m/s}$ ve ortalama hız $0\\text{ m/s}$ doğru bulunur."
+            },
+            {
+              "label": "Kısmi-2",
+              "points": 2,
+              "descriptor": "Üç sonuçtan ikisi doğru hesaplanır (ör. ortalama hız $0$ ve $T_{\\text{tüm}}=200\\text{ s}$)."
+            },
+            {
+              "label": "Kısmi-1",
+              "points": 1,
+              "descriptor": "Yalnızca dönüş süresi veya kapalı rotada ortalama hızın $0$ olduğu yazılır."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Kapalı rota hesapları hatalıdır veya yanıt boştur."
+            }
+          ]
+        },
+        {
+          "criterion": "d) Temel Kuvvet Kökeni ve Düşey Bileşke",
+          "maxPoints": 3,
+          "levels": [
+            {
+              "label": "Tam",
+              "points": 3,
+              "descriptor": "Ağırlığın kütle çekim, pervane/hava itkisinin elektromanyetik kökenli olduğu belirtilir ve sabit konum için düşey bileşkenin $0\\text{ N}$ olduğu gerekçelendirilir."
+            },
+            {
+              "label": "Kısmi-2",
+              "points": 2,
+              "descriptor": "İki kuvvetten biri veya $0\\text{ N}$ gerekçesi kısmen eksiktir."
+            },
+            {
+              "label": "Kısmi-1",
+              "points": 1,
+              "descriptor": "Yalnızca düşey bileşkenin $0\\text{ N}$ olduğu ya da tek bir temel kuvvet adı doğru yazılır."
+            },
+            {
+              "label": "Yetersiz",
+              "points": 0,
+              "descriptor": "Temel kuvvet eşleştirmeleri yanlıştır veya yanıt boştur."
+            }
+          ]
+        }
+      ],
+      "sampleSolution": "(a) $BCH$ dik üçgeninde $|BH| = 800\\cos 60^\\circ = 800\\cdot\\frac{1}{2} = 400\\text{ m}$ ve $|CH| = 800\\sin 60^\\circ = 800\\cdot\\frac{\\sqrt{3}}{2} = 400\\sqrt{3}\\text{ m}$'dir. Bu durumda $|AH| = |AB| + |BH| = 700 + 400 = 1100\\text{ m}$ olur. Net yer değiştirme büyüklüğü $|AC| = \\sqrt{1100^2 + (400\\sqrt{3})^2} = \\sqrt{1210000 + 480000} = \\sqrt{1690000} = 1300\\text{ m}$ bulunur. (b) Toplam süre $t_{\\text{top}} = 35 + 15 + 50 = 100\\text{ s}$ ve toplam alınan yol $s = 700 + 0 + 800 = 1500\\text{ m}$'dir. Ortalama sürat $v_s = \\frac{1500}{100} = 15\\text{ m/s}$, ortalama hız büyüklüğü ise $|\\vec{v}_{\\text{ort}}| = \\frac{1300}{100} = 13\\text{ m/s}$ olur. Uçuş doğrusal bir tek yönlü doğru parçası boyunca gerçekleşmediği için skaler alınan yol ($1500\\text{ m}$) vektörel yer değiştirme büyüklüğünden ($1300\\text{ m}$) büyüktür; aynı toplam süreye bölündüğünden ortalama sürat ortalama hız büyüklüğünü aşar. (c) $C$-$A$ dönüşü $t_{\\text{dönüş}} = \\frac{1300}{13} = 100\\text{ s}$ sürer. Kapalı rotada toplam süre $T_{\\text{tüm}} = 100 + 100 = 200\\text{ s}$, toplam alınan yol $s_{\\text{tüm}} = 1500 + 1300 = 2800\\text{ m}$ olduğundan ortalama sürat $\\frac{2800}{200} = 14\\text{ m/s}$'dir. Başlangıç ve bitiş noktası çakıştığı için net yer değiştirme $0\\text{ m}$ ve ortalama hız $0\\text{ m/s}$ bulunur. (d) Aşağı yönlü ağırlık kuvveti kütle çekim kuvvetinden (yalnızca çekme, sonsuz menzilli, en zayıf temel kuvvet), yukarı yönlü pervane kaldırma kuvveti ise pervane ile hava molekülleri arasındaki elektron bulutu etkileşimlerine dayandığından elektromanyetik kuvvetten (sonsuz menzilli) kaynaklanır. İHA sabit konumda asılı kaldığı için bu iki kuvvet eşit büyüklükte ve zıt yönlüdür; dolayısıyla düşey bileşke kuvvet $0\\text{ N}$'dur.",
+      "verifyRef": "verify_fiz_02:verify_fiz_02_oe1"
+    }
+  ]
+}
